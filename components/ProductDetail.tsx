@@ -215,7 +215,7 @@ export function ProductDetail({ locale, slug }: { locale: Locale; slug: string }
           <p className="mt-6">
             <Link
               href={lhref(locale, "/products")}
-              className="inline-flex items-center gap-1.5 text-sm font-medium text-accent hover:text-espresso"
+              className="inline-flex min-h-[28px] items-center gap-1.5 text-sm font-medium text-accent hover:text-espresso sm:min-h-0"
             >
               {k.backToAll}
             </Link>

@@ -459,7 +459,7 @@ export function ProductCard({
             <Link
               href={detail.href}
               aria-label={detail.ariaLabel}
-              className="group/detail mt-3 inline-flex items-center gap-1.5 text-sm font-medium text-accent hover:text-espresso"
+              className="group/detail mt-3 inline-flex min-h-[28px] items-center gap-1.5 text-sm font-medium text-accent hover:text-espresso sm:min-h-0"
             >
               {detail.label}
               <ArrowRight size={14} className="transition-transform group-hover/detail:translate-x-0.5" />
@@ -478,9 +478,9 @@ export function ProductCard({
             rel="noopener"
             data-ga-cta_position="product"
             aria-label={copy?.orderLabel ?? `Order ${p.name} on WhatsApp`}
-            className="mt-3 flex w-full items-center justify-center gap-2 rounded-full bg-cta px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-cta-hover"
+            className="mt-3 flex min-h-[44px] w-full items-center justify-center gap-2 rounded-full bg-cta px-4 py-2.5 text-base font-semibold text-white transition-colors hover:bg-cta-hover sm:min-h-0 sm:text-sm"
           >
-            <WhatsApp size={16} /> {copy?.order ?? "Order Now"}
+            <WhatsApp size={16} className="size-[18px] sm:size-4" /> {copy?.order ?? "Order Now"}
           </a>
         </div>
       </div>
@@ -581,7 +581,7 @@ export function TechnologyCard({
         )}
         <Link
           href={href}
-          className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-accent"
+          className="mt-4 inline-flex min-h-[28px] items-center gap-1.5 text-sm font-medium text-accent sm:min-h-0"
         >
           {learnMore} <ArrowRight size={16} className="transition-transform group-hover:translate-x-0.5" />
         </Link>

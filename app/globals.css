@@ -60,6 +60,101 @@
 
 :root {
   color-scheme: light; /* no dark mode at launch */
+  /* Height of the sticky site header. Every offset that clears it (sticky
+     filter rows, the mobile drawer, the homepage hero's overlap) reads this. */
+  --header-h: 68px;
+}
+
+/* ============================================================
+   Phone scale (below `sm`, 640px). The desktop scale read oversized on a
+   390px screen: 41px page titles, 18px intro copy, 64px section gaps, so
+   long pages ran 15–20 screens. Rather than re-class every component, the
+   theme tokens every utility reads are re-pointed here, so the whole site
+   steps down together and stays consistent:
+   - spacing: every p/m/gap/size step is 20% tighter (4px → 3.2px base),
+     which keeps the 20px gutter at a standard 16px;
+   - type: display sizes drop ~25%, reading sizes only one step, so body
+     copy holds at 15px (long-form at 16px) and nothing falls below 11px;
+   - tap targets that matter (WhatsApp CTAs, the menu button) are pinned in
+     px in their components so they stay ≥40–44px.
+   Tablet and desktop are untouched.
+   ============================================================ */
+@media (max-width: 639.98px) {
+  :root {
+    --header-h: 56px;
+    --spacing: 0.2rem;
+
+    --text-xs: 0.71875rem; /* 11.5px (12) */
+    --text-sm: 0.8125rem; /* 13px (14) */
+    --text-base: 0.9375rem; /* 15px (16) */
+    --text-lg: 1rem; /* 16px (18) — intros and leads */
+    --text-xl: 1.125rem; /* 18px (20) — card titles */
+    --text-2xl: 1.3125rem; /* 21px (24) */
+    --text-3xl: 1.5rem; /* 24px (30) */
+    --text-4xl: 1.75rem; /* 28px (36) — page titles */
+    --text-5xl: 2.25rem; /* 36px (48) */
+    --text-6xl: 2.75rem; /* 44px (60) */
+    --text-7xl: 3.25rem; /* 52px (72) */
+    --text-8xl: 4.5rem; /* 72px (96) */
+  }
+  body {
+    font-size: var(--text-base);
+  }
+  /* iOS zooms the page into any field set below 16px. */
+  input,
+  select,
+  textarea {
+    font-size: max(16px, 1em);
+  }
+}
+
+/* Section rhythm on phones. One linear --spacing cut suits padding inside a
+   card, but the big steps that separate whole sections (py-16 sm:py-24 and
+   friends) still left 80–100px of air between bands on a 390px screen. So
+   the large steps compress harder than the small ones:
+     10→7 · 12→8 · 14→9 · 16→10 · 20→12 · 24→14 · 28→16
+   (× the 3.2px phone step: py-16 = 32px, a 64px gap between two sections).
+   Kept in the utilities layer at plain-class specificity, so it outranks the
+   base utility it remaps but loses to any variant on the same element
+   (`first:mt-0`, `last:pb-0`). Only unprefixed classes are remapped.
+   Caveat: being later in the layer, a remapped shorthand also beats a plain
+   longhand on the same element below 640px — `py-12 pt-0` keeps its top
+   padding on phones. Use `!pt-0` when you need that. */
+@layer utilities {
+  @media (max-width: 639.98px) {
+    .py-10 { padding-block: calc(var(--spacing) * 7); }
+    .py-12 { padding-block: calc(var(--spacing) * 8); }
+    .py-14 { padding-block: calc(var(--spacing) * 9); }
+    .py-16 { padding-block: calc(var(--spacing) * 10); }
+    .py-20 { padding-block: calc(var(--spacing) * 12); }
+    .py-24 { padding-block: calc(var(--spacing) * 14); }
+    .py-28 { padding-block: calc(var(--spacing) * 16); }
+    .pt-10 { padding-top: calc(var(--spacing) * 7); }
+    .pt-12 { padding-top: calc(var(--spacing) * 8); }
+    .pt-14 { padding-top: calc(var(--spacing) * 9); }
+    .pt-16 { padding-top: calc(var(--spacing) * 10); }
+    .pt-20 { padding-top: calc(var(--spacing) * 12); }
+    .pt-24 { padding-top: calc(var(--spacing) * 14); }
+    .pb-10 { padding-bottom: calc(var(--spacing) * 7); }
+    .pb-12 { padding-bottom: calc(var(--spacing) * 8); }
+    .pb-14 { padding-bottom: calc(var(--spacing) * 9); }
+    .pb-16 { padding-bottom: calc(var(--spacing) * 10); }
+    .pb-20 { padding-bottom: calc(var(--spacing) * 12); }
+    .pb-24 { padding-bottom: calc(var(--spacing) * 14); }
+    .mt-10 { margin-top: calc(var(--spacing) * 7); }
+    .mt-12 { margin-top: calc(var(--spacing) * 8); }
+    .mt-14 { margin-top: calc(var(--spacing) * 9); }
+    .mt-16 { margin-top: calc(var(--spacing) * 10); }
+    .mt-20 { margin-top: calc(var(--spacing) * 12); }
+    .mt-24 { margin-top: calc(var(--spacing) * 14); }
+    .mb-10 { margin-bottom: calc(var(--spacing) * 7); }
+    .mb-12 { margin-bottom: calc(var(--spacing) * 8); }
+    .mb-16 { margin-bottom: calc(var(--spacing) * 10); }
+    .gap-10 { gap: calc(var(--spacing) * 7); }
+    .gap-12 { gap: calc(var(--spacing) * 8); }
+    .gap-y-10 { row-gap: calc(var(--spacing) * 7); }
+    .gap-y-12 { row-gap: calc(var(--spacing) * 8); }
+  }
 }
 
 html {
@@ -171,6 +266,21 @@ body {
 .on-dark .h-sub {
   color: var(--color-ink-on-dark);
 }
+/* Phone display scale: ~25% under the desktop floor (see "Phone scale").
+   `!important`-free on purpose, so a component's own !text-[…] still wins. */
+@media (max-width: 639.98px) {
+  .h-hero {
+    font-size: clamp(1.875rem, 1.25rem + 2.6vw, 2.125rem); /* ~30px at 390 (was 41) */
+    line-height: 1.06;
+  }
+  .h-section {
+    font-size: clamp(1.5rem, 1.2rem + 1.2vw, 1.75rem); /* ~24px at 390 (was 31) */
+    line-height: 1.12;
+  }
+  .h-sub {
+    font-size: 1.0625rem; /* 17px (was 19) */
+  }
+}
 /* A single deliberate flourish word inside a display heading — same family,
    an italic (not a second typeface, not on every section). Use sparingly. */
 .h-em {
@@ -198,6 +308,11 @@ body {
   font-size: 0.8125rem;
   letter-spacing: 0.01em;
   font-variant-numeric: tabular-nums;
+}
+@media (max-width: 639.98px) {
+  .ledger {
+    font-size: 0.75rem;
+  }
 }
 
 /* Visible focus (WCAG 2.2 — docs/06 §7) */
@@ -628,6 +743,19 @@ body {
 }
 .hscroll-track {
   position: relative; /* offsetParent for the panels HScroll measures */
+}
+@media (max-width: 639.98px) {
+  .hscroll-stage {
+    padding-block: 2.5rem 3rem;
+  }
+  .hscroll-track {
+    gap: 1rem;
+    padding-inline: 1rem;
+  }
+  .hscroll-panel {
+    width: 82vw;
+    padding: 1.25rem;
+  }
 }
 .hscroll.is-pinned .hscroll-stage {
   position: sticky;

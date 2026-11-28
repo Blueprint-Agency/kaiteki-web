@@ -75,7 +75,7 @@ export function PromoModal({
           type="button"
           onClick={() => ref.current?.showModal()}
           style={{ "--glow-rgb": "124 95 71" } as CSSProperties}
-          className="cta-glow inline-flex shrink-0 items-center justify-center rounded-full bg-accent px-7 py-3.5 text-base font-semibold text-white transition-[transform,background-color] duration-150 hover:bg-espresso active:scale-[0.98]"
+          className="cta-glow inline-flex min-h-[44px] shrink-0 items-center justify-center rounded-full bg-accent px-7 py-3.5 text-base font-semibold text-white transition-[transform,background-color] duration-150 hover:bg-espresso active:scale-[0.98]"
         >
           {trigger}
         </button>
@@ -96,7 +96,7 @@ export function PromoModal({
           type="button"
           onClick={() => ref.current?.close()}
           aria-label={copy.close}
-          className="absolute right-3 top-3 z-10 grid h-9 w-9 place-items-center rounded-full bg-black/50 text-lg leading-none text-white transition-colors hover:bg-black/70"
+          className="absolute right-3 top-3 z-10 grid size-[40px] place-items-center sm:size-9 rounded-full bg-black/50 text-xl leading-none sm:text-lg text-white transition-colors hover:bg-black/70"
         >
           ×
         </button>
@@ -122,7 +122,7 @@ export function PromoModal({
             <Link
               href={productsHref}
               onClick={() => ref.current?.close()}
-              className="inline-flex flex-1 items-center justify-center rounded-full border border-ink-900/15 px-5 py-3 text-sm font-semibold text-ink-900 transition-colors hover:bg-tint"
+              className="inline-flex min-h-[40px] flex-1 items-center justify-center rounded-full border border-ink-900/15 px-5 py-3 text-[0.875rem] font-semibold sm:text-sm text-ink-900 transition-colors hover:bg-tint"
             >
               {copy.viewProducts}
             </Link>

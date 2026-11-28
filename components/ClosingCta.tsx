@@ -27,7 +27,7 @@ export function ClosingCta({ locale = "en" }: { locale?: Locale }) {
           {k.h2.pre}<span className="h-em">{k.h2.em}</span>
         </h2>
         <p className="max-w-xl text-lg leading-relaxed text-ink-700">{k.body}</p>
-        <div className="mt-2">
+        <div className="mt-2 w-full sm:w-auto">
           <WhatsAppButton size="lg" position="closing" label={c.cta.book} href={waLink(c.wa.generic)} />
         </div>
         <p className="mt-1 flex items-center gap-2 text-sm text-ink-500">

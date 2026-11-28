@@ -137,7 +137,7 @@ export function ResultsGallery({
               <button
                 type="button"
                 onClick={() => setOpen(null)}
-                className="ml-2 rounded-full border border-ink-on-dark/40 px-4 py-2 text-sm text-ink-on-dark hover:border-ink-on-dark"
+                className="ml-2 min-h-[40px] rounded-full border border-ink-on-dark/40 px-4 py-2 text-[0.875rem] text-ink-on-dark hover:border-ink-on-dark sm:min-h-0 sm:text-sm"
               >
                 {labels.close}
               </button>
@@ -164,7 +164,7 @@ function RowPager({
       type="button"
       onClick={onClick}
       aria-label={label}
-      className="flex size-10 items-center justify-center rounded-full border border-hairline text-ink-700 transition-colors hover:border-mocha hover:text-espresso"
+      className="flex size-[40px] items-center justify-center rounded-full border border-hairline text-ink-700 transition-colors hover:border-mocha hover:text-espresso"
     >
       <ArrowRight size={16} className={back ? "rotate-180" : undefined} />
     </button>
@@ -185,7 +185,7 @@ function Pager({
       type="button"
       onClick={onClick}
       aria-label={label}
-      className="flex size-11 items-center justify-center rounded-full border border-ink-on-dark/40 text-ink-on-dark transition-colors hover:border-ink-on-dark"
+      className="flex size-[44px] items-center justify-center rounded-full border border-ink-on-dark/40 text-ink-on-dark transition-colors hover:border-ink-on-dark"
     >
       <ArrowRight size={18} className={back ? "rotate-180" : undefined} />
     </button>

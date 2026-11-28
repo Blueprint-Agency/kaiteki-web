@@ -65,16 +65,17 @@ export function HomePage({ locale }: { locale: Locale }) {
           banners (1–30 Nov 2026), then the warm-sanctuary fold. Every slide is
           server-rendered inside the client HeroSlider, so the <h1>, the CTAs
           and every concern hotspot link stay in the HTML. Pulled under the
-          transparent header; each slide re-adds the 68px clearance itself.
+          transparent header; each slide re-adds the header clearance
+          (--header-h) itself.
           From lg up all three share one height, the tallest slide's; below lg
           the hero fits the slide on show (see HeroSlider).
           When the campaign ends, render <WarmSlide locale={locale} /> alone
           again; without `lead={false}` its photo gets `priority` back. */}
-      <section className="hero-warm relative -mt-[68px] overflow-hidden">
+      <section className="hero-warm relative -mt-[var(--header-h)] overflow-hidden">
         <HeroSlider
-          // A banner slide's natural height below lg (68px clearance + the
+          // A banner slide's natural height below lg (header clearance + the
           // width-capped 16:9 banner), so hydration doesn't shift anything.
-          initialHeightClass="max-lg:h-[calc(68px+min(56.25vw,100dvh-92px))]"
+          initialHeightClass="max-lg:h-[calc(var(--header-h)+min(56.25vw,100dvh-var(--header-h)-24px))]"
           slides={[
             ...ANNIVERSARY_BANNERS.map((src, i) => ({
               label: copy.campaign.slides[i].label,
@@ -127,9 +128,9 @@ const ANNIVERSARY_BANNERS = [
 function BannerSlide({ locale, index, src }: { locale: Locale; index: number; src: string }) {
   const c = homeCopy[locale].campaign;
   return (
-    <div className="relative flex flex-1 items-center pt-[68px]">
+    <div className="relative flex flex-1 items-center pt-[var(--header-h)]">
       <Image src={src} alt="" aria-hidden fill sizes="100vw" className="scale-110 object-cover opacity-70 blur-2xl" />
-      <div className="relative mx-auto w-full max-w-[calc((100dvh-92px)*1.7778)]">
+      <div className="relative mx-auto w-full max-w-[calc((100dvh-var(--header-h)-24px)*1.7778)]">
         <a
           href={waLink(c.waMessage)}
           target="_blank"
@@ -162,9 +163,9 @@ function WarmSlide({ locale, lead = true }: { locale: Locale; lead?: boolean }) 
     // mt-auto: in the carousel the slide may have spare height (it shares the
     // tallest slide's), and the subject photo has to stay bottom-flush.
     <Container className="relative mt-auto">
-      {/* pt-[68px] offsets the -mt on the section so content clears the
+      {/* The top padding offsets the -mt on the section so content clears the
           transparent header; the fold sizes to its content, not the viewport. */}
-      <div className="grid items-end gap-x-10 pt-[68px] lg:grid-cols-[minmax(0,1fr)_minmax(0,50%)]">
+      <div className="grid items-end gap-x-10 pt-[var(--header-h)] lg:grid-cols-[minmax(0,1fr)_minmax(0,50%)]">
         {/* Copy column — centred on mobile, left-aligned from lg up */}
         <div className="pb-10 pt-10 text-center sm:pt-14 lg:self-center lg:pb-24 lg:pt-16 lg:text-left">
           <p className="rise kicker" style={si(0)}>
@@ -182,7 +183,7 @@ function WarmSlide({ locale, lead = true }: { locale: Locale; lead?: boolean }) 
             <WhatsAppButton size="lg" label={h.cta} href={waLink(chrome[locale].wa.generic)} />
             <Link
               href={lhref(locale, "/treatments")}
-              className="group inline-flex items-center gap-1.5 text-base font-medium text-espresso"
+              className="group inline-flex min-h-[28px] items-center gap-1.5 text-base font-medium text-espresso sm:min-h-0"
             >
               <span className="border-b border-espresso/30 pb-0.5 transition-colors group-hover:border-espresso">
                 {h.explore}

@@ -75,7 +75,7 @@ export function ConcernPicker({
               type="button"
               aria-pressed={active}
               onClick={() => toggle(label)}
-              className={`inline-flex items-center gap-1.5 rounded-full border px-4 py-2 text-sm font-medium transition-colors ${
+              className={`inline-flex min-h-[36px] items-center gap-1.5 rounded-full border px-4 py-2 text-sm font-medium transition-colors sm:min-h-0 ${
                 active
                   ? "border-espresso bg-espresso text-ink-on-dark"
                   : "border-hairline bg-page text-ink-700 hover:border-mocha"
@@ -92,7 +92,7 @@ export function ConcernPicker({
         target="_blank"
         rel="noopener"
         data-ga-cta_position="concern-picker"
-        className="mt-6 inline-flex items-center justify-center gap-2.5 rounded-full bg-cta px-6 py-3 text-sm font-semibold text-white shadow-sm transition-[transform,background-color] duration-150 hover:bg-cta-hover active:scale-[0.98]"
+        className="mt-6 inline-flex min-h-[44px] w-full items-center justify-center gap-2.5 rounded-full bg-cta px-4 py-3 text-base font-semibold sm:w-auto sm:px-6 sm:text-sm text-white shadow-sm transition-[transform,background-color] duration-150 hover:bg-cta-hover active:scale-[0.98]"
       >
         <WhatsApp size={18} />
         {copy?.button ?? "Continue on WhatsApp"}

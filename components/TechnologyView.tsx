@@ -13,7 +13,7 @@ import { AuthorCard } from "@/components/blog/AuthorCard";
 import { ReadNext } from "@/components/blog/ReadNext";
 import { ConcernCard, TreatmentCard, TechnologyCard } from "@/components/cards";
 import { CardRow } from "@/components/CardRow";
-import { Section, FactRail, CostFactors, ArrowLink } from "@/components/treatment-blocks";
+import { Section, CostFactors, ArrowLink } from "@/components/treatment-blocks";
 import { ResultsBlock } from "@/components/concern-blocks";
 import { TechBlocks } from "@/components/tech-blocks";
 import { resultsHeading } from "@/lib/concern-toc";
@@ -58,7 +58,7 @@ import { localePath, type Locale } from "@/lib/i18n";
  * **What the template cannot fix.** Structure is not differentiation. Thirty-five
  * of these 36 pages still share six section headings, which is the actual
  * reason the cluster is uncrawled. The fields added here — `leadAnswer`,
- * `facts`, `costFactors` — exist so `docs/15` item 2.3 can make each page carry
+ * `costFactors` — exist so `docs/15` item 2.3 can make each page carry
  * something only it can say. `docs/16` is the contract; `pnpm check:sameness`
  * is the measure.
  */
@@ -251,10 +251,6 @@ export function TechnologyView({
         </Container>
       </header>
 
-      {/* Extractable facts — depth, energy, session length. Different on every
-          page by design; a device with none authored yet renders no rail. */}
-      <FactRail facts={x.facts} />
-
       {x.leadAnswer && (
         <Container className="py-12 sm:py-14">
           <div className="mx-auto max-w-[68ch]">
@@ -345,7 +341,7 @@ export function TechnologyView({
             </CardRow>
             <Link
               href={link("/technology")}
-              className="mt-9 inline-flex items-center gap-1.5 text-sm font-medium text-accent hover:text-espresso"
+              className="mt-9 inline-flex min-h-[28px] items-center gap-1.5 text-sm font-medium text-accent hover:text-espresso sm:min-h-0"
             >
               {ui.backToAll}
             </Link>

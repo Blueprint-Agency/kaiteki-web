@@ -47,7 +47,7 @@ export function DoctorsFeature({ locale = "en" }: { locale?: Locale }) {
 
             <Link
               href={lhref(locale, "/doctors")}
-              className="group mt-7 inline-flex items-center gap-1.5 text-base font-medium text-espresso"
+              className="group mt-7 inline-flex min-h-[28px] items-center gap-1.5 text-base font-medium text-espresso sm:min-h-0"
             >
               <span className="border-b border-espresso/30 pb-0.5 transition-colors group-hover:border-espresso">
                 {k.meetAll}
@@ -85,10 +85,10 @@ export function DoctorsFeature({ locale = "en" }: { locale?: Locale }) {
                   key={d.slug}
                   href={lhref(locale, `/doctors/${d.slug}`)}
                   aria-label={fmt(k.profileAria, { name: d.name, role: k.roles[d.slug] })}
-                  className="group flex items-center gap-3 rounded-full border border-hairline bg-surface px-4 py-2 shadow-[0_8px_22px_rgb(73_54_40/0.16)] transition-colors hover:border-mocha sm:gap-4 sm:px-5 sm:py-2.5"
+                  className="group flex min-h-[36px] items-center gap-3 rounded-full border border-hairline bg-surface px-4 py-2 sm:min-h-0 shadow-[0_8px_22px_rgb(73_54_40/0.16)] transition-colors hover:border-mocha sm:gap-4 sm:px-5 sm:py-2.5"
                 >
                   <span className="text-left leading-tight">
-                    <span className="block text-xs font-semibold text-espresso sm:text-sm">{d.name}</span>
+                    <span className="block text-sm font-semibold text-espresso">{d.name}</span>
                     <span className="mt-0.5 hidden text-[0.625rem] text-ink-500 sm:block">{k.roles[d.slug]}</span>
                   </span>
                   <ArrowRight

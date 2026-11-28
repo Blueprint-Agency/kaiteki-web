@@ -33,7 +33,15 @@ export function WhatsAppButton({
   position?: string;
   className?: string;
 }) {
-  const sizing = size === "lg" ? "px-7 py-3.5 text-base" : "px-5 py-3 text-sm";
+  // Phone: every WhatsApp CTA is a 15px label (text-base) on a 44px+ pill;
+  // md steps back to its 14px label from `sm` up.
+  // Full-width on a phone, so a long label ("Book a free consultation on
+  // WhatsApp") never wraps raggedly inside a shrink-wrapped pill; natural width
+  // from `sm`. Tighter side padding on phone gives the label the room.
+  const sizing =
+    size === "lg"
+      ? "w-full px-5 py-3.5 text-base sm:w-auto sm:px-7"
+      : "w-full px-4 py-3 text-base sm:w-auto sm:px-5 sm:text-sm";
   const skin =
     variant === "outline"
       ? "border border-cta bg-surface text-cta shadow-[0_6px_18px_-8px_rgb(73_54_40/0.35)] hover:bg-tint"
@@ -44,7 +52,7 @@ export function WhatsAppButton({
       target="_blank"
       rel="noopener"
       data-ga-cta_position={position}
-      className={`inline-flex items-center justify-center gap-2.5 rounded-full font-semibold transition-[transform,background-color] duration-150 active:scale-[0.98] ${skin} ${sizing} ${className}`}
+      className={`inline-flex min-h-[44px] items-center justify-center gap-2.5 rounded-full font-semibold transition-[transform,background-color] duration-150 active:scale-[0.98] ${skin} ${sizing} ${className}`}
     >
       <WhatsApp size={size === "lg" ? 20 : 18} />
       <span>{label}</span>
@@ -84,15 +92,17 @@ export function StickyWhatsApp({
         </span>
       </a>
       {/* Mobile bottom bar */}
-      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-hairline bg-page/95 p-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] backdrop-blur md:hidden">
+      <div className="fixed inset-x-0 bottom-0 z-40 border-t border-hairline bg-page/95 p-2.5 pb-[calc(0.625rem+env(safe-area-inset-bottom))] backdrop-blur md:hidden">
         <a
           href={href}
           target="_blank"
           rel="noopener"
           data-ga-cta_position="sticky"
-          className="flex w-full items-center justify-center gap-2.5 rounded-full bg-cta px-5 py-3.5 text-sm font-semibold text-white shadow-sm transition-colors hover:bg-cta-hover"
+          // 44px is the floor for the page's main tap target, in px so the phone
+          // spacing scale can't shrink it.
+          className="flex min-h-[44px] w-full items-center justify-center gap-2.5 rounded-full bg-cta px-5 py-2 text-base font-semibold text-white shadow-sm sm:text-sm transition-colors hover:bg-cta-hover"
         >
-          <WhatsApp size={20} />
+          <WhatsApp size={18} />
           <span>{label}</span>
         </a>
       </div>

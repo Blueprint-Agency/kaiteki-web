@@ -167,7 +167,7 @@ export function GoogleReviews({
             <a
               href={branch ? branch.mapUrl : "/locations"}
               {...(branch ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-              className="mt-5 inline-flex items-center gap-2 rounded-full border border-hairline bg-surface px-4 py-2 text-sm font-medium text-ink-700 transition-colors hover:border-mocha hover:text-espresso"
+              className="mt-5 inline-flex min-h-[40px] items-center gap-2 rounded-full border border-hairline bg-surface px-4 py-2 text-[0.875rem] font-medium sm:min-h-0 sm:text-sm text-ink-700 transition-colors hover:border-mocha hover:text-espresso"
             >
               <GoogleG size={16} />
               {branch ? (branchCopy?.readAll ?? "Read all reviews on Google") : copy.byBranch}

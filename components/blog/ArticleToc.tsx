@@ -52,7 +52,7 @@ export function ArticleToc({
               <li key={h.id} className={h.level === 3 ? "pl-4" : ""}>
                 <a
                   href={`#${h.id}`}
-                  className="block py-0.5 text-sm leading-snug text-ink-700 hover:text-espresso"
+                  className="block py-1 text-sm leading-snug text-ink-700 hover:text-espresso sm:py-0.5"
                 >
                   {h.text}
                 </a>
@@ -84,7 +84,7 @@ export function ArticleToc({
                         ? "border-mocha font-medium text-espresso"
                         : "border-transparent text-ink-700 hover:text-espresso"
                     }`
-                  : `py-0.5 underline decoration-transparent underline-offset-[3px] hover:decoration-mocha ${
+                  : `py-1 sm:py-0.5 underline decoration-transparent underline-offset-[3px] hover:decoration-mocha ${
                       active === h.id ? "font-medium text-espresso" : "text-ink-700 hover:text-espresso"
                     }`,
               ].join(" ")}

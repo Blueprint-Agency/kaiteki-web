@@ -36,7 +36,7 @@ export function Breadcrumbs({
           return (
             <li key={c.label} className="flex items-center gap-2">
               {c.href && !last ? (
-                <Link href={c.href} className="transition-colors hover:text-espresso">
+                <Link href={c.href} className="inline-flex min-h-[24px] items-center transition-colors hover:text-espresso sm:min-h-0">
                   {c.label}
                 </Link>
               ) : (

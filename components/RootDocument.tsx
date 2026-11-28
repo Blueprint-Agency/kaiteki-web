@@ -117,8 +117,11 @@ export function RootDocument({ locale, children }: { locale: Locale; children: R
         />
         <div className="flex-1">{children}</div>
         <SiteFooter locale={locale} />
-        {/* spacer so the mobile sticky CTA never covers footer content */}
-        <div className="h-16 md:hidden" aria-hidden />
+        {/* spacer so the mobile sticky CTA never covers footer content. In px,
+            like the bar itself (44px button + padding + safe-area inset): a
+            spacing utility would shrink with the phone scale while the bar
+            doesn't. */}
+        <div className="h-[calc(68px+env(safe-area-inset-bottom))] md:hidden" aria-hidden />
         <PageStickyWhatsApp href={wa}label={c.cta.bookShort} hoverLabel={c.cta.sticky} ariaLabel={c.cta.book} />
         <ScrollReveal />
       </body>

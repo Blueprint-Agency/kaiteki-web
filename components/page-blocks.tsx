@@ -19,7 +19,7 @@ import type { ReactNode } from "react";
  * Sections render inside the page's reading column and carry no Container.
  */
 
-/** Clearance for the 68px sticky site header. */
+/** Clearance for the sticky site header (`--header-h`: 68px, 56px on phones). */
 export const CLEAR_HEADER = "scroll-mt-24";
 
 export function Section({

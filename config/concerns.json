@@ -3,7 +3,6 @@
   "referenceImplementation": "acne",
   "blocks": [
     "01-hero",
-    "02-facts",
     "02b-jumpnav",
     "03-what",
     "04-causes",

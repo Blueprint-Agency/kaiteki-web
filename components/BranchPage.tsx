@@ -322,7 +322,7 @@ export function BranchPage({ locale, b }: { locale: Locale; b: Branch }) {
               <li key={n.slug}>
                 <Link
                   href={lhref(locale, `/locations/${n.slug}`)}
-                  className="inline-flex rounded-full border border-hairline bg-surface px-4 py-2 text-sm text-ink-700 transition-colors hover:border-mocha hover:text-espresso"
+                  className="inline-flex min-h-[36px] items-center rounded-full border border-hairline bg-surface px-4 py-2 text-sm text-ink-700 sm:min-h-0 transition-colors hover:border-mocha hover:text-espresso"
                 >
                   {term(locale, "branch", n.slug, n.name)}
                 </Link>
@@ -331,7 +331,7 @@ export function BranchPage({ locale, b }: { locale: Locale; b: Branch }) {
             <li>
               <Link
                 href={lhref(locale, "/locations")}
-                className="inline-flex rounded-full border border-hairline bg-surface px-4 py-2 text-sm font-medium text-accent transition-colors hover:border-mocha"
+                className="inline-flex min-h-[36px] items-center rounded-full border border-hairline bg-surface px-4 py-2 text-sm font-medium text-accent sm:min-h-0 transition-colors hover:border-mocha"
               >
                 {k.allBranches}
               </Link>

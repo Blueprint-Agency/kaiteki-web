@@ -91,7 +91,8 @@ export interface Treatment {
   // optional: a block renders only when its data exists, so switching a block
   // off is a data edit, not a code edit. Block IDs match the spec.
 
-  /** T-02 fact strip. Exactly three PROCESS facts — never a time-to-result. */
+  /** @deprecated No longer rendered: the fact strip was removed site-wide
+   *  (2026-11). Kept only until the data is stripped from content/; then delete. */
   facts?: { value: string; label: string }[];
   /** T-03 jump nav. No longer rendered: the horizontal bar retired with the
    *  heading gutter (docs/14 §"The contents rail"), and the sticky contents
@@ -201,12 +202,8 @@ export interface Technology {
    * sameness problem in miniature (docs/16 R4).
    */
   leadAnswer?: string;
-  /**
-   * Up to three extractable facts for the rail — depth reached, energy type,
-   * session length, how long it lasts. Deliberately different per page: this
-   * is one of the two places a technology page can carry something only it can
-   * say (docs/16 R4).
-   */
+  /** @deprecated No longer rendered: the fact strip was removed site-wide
+   *  (2026-11). Kept only until the data is stripped from content/; then delete. */
   facts?: { value: string; label: string }[];
   /**
    * "What affects the cost" — factors only. **Never a figure, a range or a
@@ -374,8 +371,8 @@ export interface Concern {
   /** From config/concerns.json. `lite` omits block 10 and targets 8 FAQs. */
   depth?: "full" | "lite";
 
-  /** C-02 fact strip. Exactly three neutral PROCESS facts — never a
-   *  time-to-result, which would be an outcome claim (rule R-01). */
+  /** @deprecated No longer rendered: the fact strip was removed site-wide
+   *  (2026-11). Kept only until the data is stripped from content/; then delete. */
   facts?: { value: string; label: string }[];
   /** C-02b jump nav. Max 7; `id` must match a rendered block anchor (R-13). */
   jumpNav?: { id: string; label: string }[];

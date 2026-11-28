@@ -33,7 +33,7 @@ export function NotFoundView({ locale = "en" }: { locale?: Locale }) {
             <li key={l.href}>
               <Link
                 href={l.href}
-                className="text-sm font-medium text-mocha transition-colors hover:text-espresso"
+                className="inline-block py-1 text-sm font-medium text-mocha transition-colors hover:text-espresso sm:py-0"
               >
                 {l.label}
               </Link>

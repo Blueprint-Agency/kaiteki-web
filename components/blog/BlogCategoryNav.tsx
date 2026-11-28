@@ -10,7 +10,9 @@ import type { PostCategory } from "@/lib/types";
 export function BlogCategoryNav({ active }: { active?: PostCategory }) {
   const categories = activeCategories();
   const base =
-    "rounded-full border px-4 py-2 text-sm font-medium transition-colors whitespace-nowrap";
+    // Phone: an inline-flex 36px chip (min-height needs a non-inline box); from
+    // `sm` it is the inline pill it always was.
+    "inline-flex min-h-[36px] items-center rounded-full border px-4 py-2 text-sm font-medium transition-colors whitespace-nowrap sm:inline sm:min-h-0";
 
   return (
     <nav aria-label="Blog categories" className="-mx-4 overflow-x-auto px-4 sm:mx-0 sm:px-0">

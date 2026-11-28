@@ -43,7 +43,7 @@ export function DoctorsSlider() {
           type="button"
           aria-label="Previous doctors"
           onClick={() => scroll(-1)}
-          className="flex size-10 items-center justify-center rounded-full border border-hairline bg-surface text-espresso transition-colors hover:border-mocha"
+          className="flex size-[40px] items-center justify-center rounded-full border border-hairline bg-surface text-espresso transition-colors hover:border-mocha"
         >
           <ArrowRight size={18} className="rotate-180" />
         </button>
@@ -51,7 +51,7 @@ export function DoctorsSlider() {
           type="button"
           aria-label="Next doctors"
           onClick={() => scroll(1)}
-          className="flex size-10 items-center justify-center rounded-full border border-hairline bg-surface text-espresso transition-colors hover:border-mocha"
+          className="flex size-[40px] items-center justify-center rounded-full border border-hairline bg-surface text-espresso transition-colors hover:border-mocha"
         >
           <ArrowRight size={18} />
         </button>

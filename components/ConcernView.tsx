@@ -10,7 +10,7 @@ import { ArticleToc } from "@/components/blog/ArticleToc";
 import { AuthorCard } from "@/components/blog/AuthorCard";
 import { ReadNext } from "@/components/blog/ReadNext";
 import { TechnologyCard } from "@/components/cards";
-import { FactRail, CtaMid } from "@/components/treatment-blocks";
+import { CtaMid } from "@/components/treatment-blocks";
 import {
   Section,
   DriversBlock,
@@ -241,7 +241,7 @@ export function ConcernView({
           // The box keeps the banner's 2.88:1 shape as a minimum: with the copy in
           // normal flow, a headline taller than the artwork (a long Malay or
           // Chinese summary at tablet widths) grows the box instead of spilling
-          // over the breadcrumb and the fact rail, which the absolutely
+          // over the breadcrumb and the section below, which the absolutely
           // positioned copy did. On wide screens the copy fits and nothing moves.
           <div className="relative mt-6 lg:flex lg:aspect-[2.88/1] lg:items-center">
             <Banner c={c} />
@@ -291,9 +291,6 @@ export function ConcernView({
           </Container>
         )}
       </header>
-
-      {/* 02 — three neutral process facts, never a time to a result (R-01). */}
-      <FactRail facts={c.facts} />
 
       {/* ── The reading column. Prose holds its measure; tables, grids and media
           take the column's full width. ─────────────────────────────────────── */}

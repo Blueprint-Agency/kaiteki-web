@@ -119,7 +119,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
 
           <header className="mt-7">
             <PostMeta post={post} />
-            <h1 className="mt-4 font-display text-[2.1rem] font-medium leading-[1.12] tracking-tight text-espresso sm:text-[2.75rem]">
+            <h1 className="mt-4 font-display text-[1.75rem] font-medium leading-[1.12] tracking-tight text-espresso sm:text-[2.75rem]">
               {post.title}
             </h1>
             {!author && post.authorName && (
@@ -173,7 +173,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
             <ArticleToc headings={headings} />
           </div>
 
-          <div className="prose mt-10 text-[1.0625rem]">
+          <div className="prose mt-10 text-[1rem] sm:text-[1.0625rem]">
             <Body />
           </div>
 
@@ -218,7 +218,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
                     <li key={l.href}>
                       <Link
                         href={l.href}
-                        className="inline-flex items-center gap-1.5 rounded-full border border-hairline bg-tint px-4 py-2 text-sm font-medium text-ink-700 transition-colors hover:border-mocha"
+                        className="inline-flex min-h-[36px] items-center gap-1.5 rounded-full border border-hairline bg-tint px-4 py-2 text-sm sm:min-h-0 font-medium text-ink-700 transition-colors hover:border-mocha"
                       >
                         {l.label} <ArrowRight size={14} className="text-accent" />
                       </Link>
@@ -256,7 +256,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
 
         {related.length > 0 && (
           <section className="mt-16 border-t border-hairline pt-10">
-            <h2 className="h-section !text-[1.75rem] sm:!text-[2rem]">Keep reading</h2>
+            <h2 className="h-section !text-[1.375rem] sm:!text-[2rem]">Keep reading</h2>
             <div className="mt-7 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {related.map((p) => (
                 <BlogCard key={p.slug} post={p} />

@@ -1,7 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
-import { Container } from "@/components/Container";
 import { WhatsAppButton } from "@/components/WhatsAppCTA";
 import { ArrowRight } from "@/components/icons";
 import {
@@ -45,7 +44,7 @@ export function ArrowLink({ href, children }: { href: string; children: ReactNod
   return (
     <Link
       href={href}
-      className="group mt-3 inline-flex items-center gap-1.5 text-sm font-medium text-accent hover:text-espresso"
+      className="group mt-3 inline-flex min-h-[28px] items-center gap-1.5 text-sm font-medium text-accent hover:text-espresso sm:min-h-0"
     >
       {children}
       <ArrowRight size={14} className="transition-transform group-hover:translate-x-0.5" />
@@ -54,30 +53,6 @@ export function ArrowLink({ href, children }: { href: string; children: ReactNod
 }
 
 /* ── Blocks ─────────────────────────────────────────────────────────────── */
-
-/**
- * T-02 · Fact rail. Authored process facts, else the derived session/downtime
- * tags. A full-width rule-divided rail rather than three tinted boxes — these
- * are record values, not metrics.
- */
-export function FactRail({ facts }: { facts?: { value: string; label: string }[] }) {
-  if (!facts?.length) return null;
-
-  return (
-    <div className="border-y border-hairline">
-      <Container>
-        <dl className="grid divide-y divide-hairline sm:grid-cols-3 sm:divide-x sm:divide-y-0">
-          {facts.slice(0, 3).map((f) => (
-            <div key={f.label} className="py-5 sm:px-9 sm:py-8 sm:first:pl-0 sm:last:pr-0">
-              <dt className="h-sub">{f.value}</dt>
-              <dd className="mt-1.5 max-w-[34ch] text-sm leading-snug text-ink-500">{f.label}</dd>
-            </div>
-          ))}
-        </dl>
-      </Container>
-    </div>
-  );
-}
 
 /**
  * T-06 · Routing module. The highest-value block on a treatment page: names

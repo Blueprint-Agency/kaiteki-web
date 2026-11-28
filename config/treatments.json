@@ -15,12 +15,6 @@
       "scope": "universal"
     },
     {
-      "id": "T-02",
-      "name": "factStrip",
-      "scope": "universal",
-      "factCount": 3
-    },
-    {
       "id": "T-03",
       "name": "jumpNav",
       "scope": "universal",

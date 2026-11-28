@@ -61,7 +61,7 @@ export function RecognitionCabinet({ locale = "en" }: { locale?: Locale }) {
 
             <Link
               href={lhref(locale, "/doctors")}
-              className="group mt-7 inline-flex items-center gap-1.5 text-sm font-medium text-accent transition-colors hover:text-espresso"
+              className="group mt-7 inline-flex min-h-[28px] items-center gap-1.5 text-sm font-medium text-accent sm:min-h-0 transition-colors hover:text-espresso"
             >
               <span className="border-b border-mocha/40 pb-0.5 transition-colors group-hover:border-espresso">
                 {k.link}
@@ -93,7 +93,7 @@ export function RecognitionCabinet({ locale = "en" }: { locale?: Locale }) {
                     </div>
                   </div>
                   <figcaption className="mt-3 px-0.5">
-                    <span className="block text-[0.625rem] font-semibold uppercase tracking-[0.14em] text-accent">
+                    <span className="block text-[0.6875rem] font-semibold uppercase tracking-[0.14em] text-accent">
                       {a.issuer}
                     </span>
                     <span className="mt-1 block text-sm font-medium leading-snug text-espresso">

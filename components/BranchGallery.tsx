@@ -35,8 +35,10 @@ export function BranchGallery({ photos, alt }: { photos: string[]; alt: string }
       </div>
 
       {photos.length > 1 && (
-        <div className="absolute inset-x-0 bottom-3 flex justify-center gap-2">
+        <div className="absolute inset-x-0 bottom-3 flex justify-center gap-0 sm:gap-2">
           {photos.map((src, i) => (
+            // Phone: a 24px-tall, ~24px-wide hit area around the small dot (the
+            // dot itself is unchanged); from `sm` the button is just the dot.
             <button
               key={src}
               type="button"
@@ -45,10 +47,15 @@ export function BranchGallery({ photos, alt }: { photos: string[]; alt: string }
               onClick={() =>
                 ref.current?.scrollTo({ left: i * ref.current.clientWidth, behavior: "smooth" })
               }
-              className={`h-2 rounded-full border border-white/50 transition-all ${
-                i === active ? "w-6 bg-white" : "w-2 bg-white/50 hover:bg-white/80"
-              }`}
-            />
+              className="flex h-[24px] items-center justify-center px-[9px] sm:h-auto sm:p-0"
+            >
+              <span
+                aria-hidden
+                className={`block h-2 rounded-full border border-white/50 transition-all ${
+                  i === active ? "w-6 bg-white" : "w-2 bg-white/50 hover:bg-white/80"
+                }`}
+              />
+            </button>
           ))}
         </div>
       )}

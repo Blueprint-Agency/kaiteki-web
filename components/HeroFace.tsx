@@ -127,7 +127,7 @@ export function HeroFace({ locale = "en", priority = true }: { locale?: Locale; 
             href={lhref(locale, `/concerns/${s.slug}`)}
             aria-label={fmt(h.spotAria, { name: nameOf(s) })}
             style={spotStyle(s)}
-            className="hero-spot group absolute z-20 -ml-3 -mt-3 flex size-6 items-center justify-center rounded-full"
+            className="hero-spot group absolute z-20 -ml-[12px] -mt-[12px] flex size-[24px] items-center justify-center rounded-full sm:-ml-3 sm:-mt-3 sm:size-6"
           >
             {/* Dot — small so it annotates the face instead of covering it */}
             <span className="hero-spot-dot flex size-3 items-center justify-center rounded-full bg-white/95 shadow-sm transition-transform duration-200 group-hover:scale-125">
@@ -145,7 +145,7 @@ export function HeroFace({ locale = "en", priority = true }: { locale?: Locale; 
             />
             <span
               aria-hidden
-              className="hero-line-v absolute left-[calc(50%-0.5px)] top-[calc(100%-4px)] h-3.5 w-px bg-mocha sm:hidden"
+              className="hero-line-v absolute left-[calc(50%-0.5px)] top-[calc(100%-7px)] h-3.5 w-px bg-mocha sm:hidden"
             />
           </Link>
 

@@ -96,10 +96,11 @@ export function SiteFooter({ locale = "en" }: { locale?: Locale }) {
           <p className="ledger !text-ink-on-dark/70">
             {site.entity} · {f.mmcNote}
           </p>
-          <div className="flex items-center gap-4">
-            <a href={site.instagram} className="hover:text-ink-on-dark">Instagram</a>
-            <a href={site.facebook} className="hover:text-ink-on-dark">Facebook</a>
-            <Link href={href("/privacy")} className="hover:text-ink-on-dark">{f.privacyPdpa}</Link>
+          {/* Phone: 13px labels on a 32px-tall row; `sm` restores the 12px text. */}
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-0">
+            <a href={site.instagram} className="inline-flex min-h-[32px] items-center text-sm hover:text-ink-on-dark sm:min-h-0 sm:text-xs">Instagram</a>
+            <a href={site.facebook} className="inline-flex min-h-[32px] items-center text-sm hover:text-ink-on-dark sm:min-h-0 sm:text-xs">Facebook</a>
+            <Link href={href("/privacy")} className="inline-flex min-h-[32px] items-center text-sm hover:text-ink-on-dark sm:min-h-0 sm:text-xs">{f.privacyPdpa}</Link>
           </div>
         </div>
       </Container>

@@ -66,7 +66,7 @@ export function ReviewByline({
     <>
       {avatar}
       <p className="ledger leading-snug !text-ink-700">
-        <span className="text-[0.625rem] uppercase tracking-[0.12em] text-accent">
+        <span className="text-[0.6875rem] uppercase tracking-[0.12em] text-accent">
           {label}
         </span>
         <br />
