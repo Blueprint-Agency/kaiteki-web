@@ -54,6 +54,7 @@ See **`docs/README.md`** for the full index. Phase status:
 - **Context discipline:** this session uses context-mode — prefer `ctx_*` sandbox tools for large outputs; don't flood context reading `../kaiteki-legacy/` (use Grep/Explore agents). Raw legacy files are huge.
 - **SEO is a gate, not a garnish.** Any new page type must define: clean URL, title/meta template, heading hierarchy, internal-linking role, schema type, and E-E-A-T signals. (`docs/02` is the checklist.)
 - **Preserve rankings:** every legacy URL in `docs/01` §2 needs a 301 to its new home. Don't ship the rebuild without the redirect map (`docs/04`/`docs/07`).
+- **Every scheduled piece gets two checks**, blog post or not: read the results page for its keyword before writing (`content/blog/AUTHORING.md` §0), and have a fresh session review it on staging before the merge (§6).
 - **Medical/YMYL caution:** don't write outcome/efficacy claims, before/after, or testimonials that breach Malaysian advertising rules — see `docs/02` §8. When unsure, flag it.
 - **No secrets in repo;** use `.env.local` (git-ignored). Provide `.env.example`.
 
