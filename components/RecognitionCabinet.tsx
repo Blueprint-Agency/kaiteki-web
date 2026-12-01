@@ -3,7 +3,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { Container } from "./Container";
 import { ArrowRight } from "./icons";
-import { awards, furtherAwards } from "@/content/data/awards";
+import { AwardShowcase } from "./AwardShowcase";
+import { awards, awardShowcases, furtherAwards } from "@/content/data/awards";
 import { homeCopy } from "@/content/i18n/home";
 import { fmt } from "@/content/i18n/chrome";
 import { lhref } from "@/lib/locale-pages";
@@ -14,7 +15,7 @@ const si = (i: number): CSSProperties => ({ "--i": Math.min(i, 8) } as CSSProper
 
 // The manufacturers behind the awards — a short, verifiable list rather than a
 // superlative claim (docs/05 §2).
-const PARTNERS = "Merz · Allergan · Neauvia · Galderma · Neoasia · Elogio";
+const PARTNERS = "Merz · Allergan · Neauvia · Galderma · Neoasia · Elogio · Sunmax";
 
 /**
  * Recognition — the partner awards as a warm gallery wall. Real photos of the
@@ -107,6 +108,11 @@ export function RecognitionCabinet({ locale = "en" }: { locale?: Locale }) {
               </li>
             ))}
           </ul>
+        </div>
+
+        {/* The showcase row — client-supplied composites, tap to enlarge. */}
+        <div className="reveal mt-16 sm:mt-20">
+          <AwardShowcase items={awardShowcases} labels={k.showcase} />
         </div>
 
         {/* The rest of the record — same awards, no plaque photography yet.

@@ -1,10 +1,8 @@
 import type { CSSProperties } from "react";
-import Image from "next/image";
 import Link from "next/link";
 import { Container } from "@/components/Container";
 import { WhatsAppButton } from "@/components/WhatsAppCTA";
 import { HeroFace } from "@/components/HeroFace";
-import { HeroSlider } from "@/components/HeroSlider";
 import { WhyKaiteki } from "@/components/WhyKaiteki";
 import { LeaderBadges } from "@/components/LeaderBadges";
 import { RecognitionCabinet } from "@/components/RecognitionCabinet";
@@ -61,32 +59,14 @@ export function HomePage({ locale }: { locale: Locale }) {
         })}
       />
       <PromoModal copy={copy.promo} productsHref={lhref(locale, "/products")} />
-      {/* HERO — a carousel that auto-advances every 5s: the two 7th Anniversary
-          banners (1–30 Nov 2026), then the warm-sanctuary fold. Every slide is
-          server-rendered inside the client HeroSlider, so the <h1>, the CTAs
-          and every concern hotspot link stay in the HTML. Pulled under the
-          transparent header; each slide re-adds the header clearance
-          (--header-h) itself.
-          From lg up all three share one height, the tallest slide's; below lg
-          the hero fits the slide on show (see HeroSlider).
-          When the campaign ends, render <WarmSlide locale={locale} /> alone
-          again; without `lead={false}` its photo gets `priority` back. */}
+      {/* HERO — warm-sanctuary fold: subject photo with interactive concern
+          hotspots (see HeroFace). Pulled under the transparent header; the
+          slide re-adds the header clearance (--header-h) itself. When a
+          campaign banner is running, wrap this in components/HeroSlider (see
+          git history for the 7th Anniversary banners, #30/#33) and pass
+          `lead={false}` so the banner owns the LCP preload. */}
       <section className="hero-warm relative -mt-[var(--header-h)] overflow-hidden">
-        <HeroSlider
-          // A banner slide's natural height below lg (header clearance + the
-          // width-capped 16:9 banner), so hydration doesn't shift anything.
-          initialHeightClass="max-lg:h-[calc(var(--header-h)+min(56.25vw,100dvh-var(--header-h)-24px))]"
-          slides={[
-            ...ANNIVERSARY_BANNERS.map((src, i) => ({
-              label: copy.campaign.slides[i].label,
-              content: <BannerSlide locale={locale} index={i} src={src} />,
-            })),
-            {
-              label: copy.hero.h1.pre + copy.hero.h1.em,
-              content: <WarmSlide locale={locale} lead={false} />,
-            },
-          ]}
-        />
+        <WarmSlide locale={locale} />
       </section>
 
       {/* Post-hero narrative: concerns → treatments → the doctors who stand
@@ -109,48 +89,6 @@ export function HomePage({ locale }: { locale: Locale }) {
       <ClosingCta locale={locale} />
       <HomeFaq locale={locale} />
     </>
-  );
-}
-
-/* ── Hero — campaign banner slides ───────────────────────────────────────────
-   16:9 artwork from the designer's PDF, hosted on R2. Width-capped so a banner
-   never grows taller than the fold. Tapping it opens WhatsApp with the campaign
-   named (WhatsApp-only conversion). The PDF's artwork had slider arrows printed
-   on it; these renders leave them out so the carousel's own controls are the
-   only navigation. Where the hero is taller or wider than the banner (phones,
-   very wide windows) a blurred copy of it fills the rest: same URL, so no
-   extra download. */
-const ANNIVERSARY_BANNERS = [
-  "https://cdn.kaiteki.my/images/promos/anniversary-2026-hero-1.jpg",
-  "https://cdn.kaiteki.my/images/promos/anniversary-2026-hero-2.jpg",
-];
-
-function BannerSlide({ locale, index, src }: { locale: Locale; index: number; src: string }) {
-  const c = homeCopy[locale].campaign;
-  return (
-    <div className="relative flex flex-1 items-center pt-[var(--header-h)]">
-      <Image src={src} alt="" aria-hidden fill sizes="100vw" className="scale-110 object-cover opacity-70 blur-2xl" />
-      <div className="relative mx-auto w-full max-w-[calc((100dvh-var(--header-h)-24px)*1.7778)]">
-        <a
-          href={waLink(c.waMessage)}
-          target="_blank"
-          rel="noopener"
-          data-ga="cta_click"
-          data-ga-cta_position="hero_banner"
-          className="block"
-        >
-          <Image
-            src={src}
-            alt={c.slides[index].alt}
-            width={2880}
-            height={1620}
-            sizes="100vw"
-            priority={index === 0}
-            className="aspect-[16/9] h-auto w-full"
-          />
-        </a>
-      </div>
-    </div>
   );
 }
 

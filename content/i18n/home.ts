@@ -103,6 +103,8 @@ export type HomeCopy = {
     yearsLabel: string;
     link: string;
     alsoOnRecord: string;
+    /** The award showcase row and its full-size viewer. */
+    showcase: { larger: string; prev: string; next: string; close: string };
   };
   reviews: {
     heading: string;
@@ -133,12 +135,6 @@ export type HomeCopy = {
     imageAlt: string;
     enquire: string;
     viewProducts: string;
-    waMessage: string;
-  };
-  /** Hero campaign banners, in carousel order. Labels must be unique (they key
-   *  the slides). Clear the slides in HomePage when the campaign ends. */
-  campaign: {
-    slides: { label: string; alt: string }[];
     waMessage: string;
   };
 };
@@ -276,6 +272,7 @@ const en: HomeCopy = {
     yearsLabel: "Years",
     link: "Meet the doctors who earned them",
     alsoOnRecord: "Also on record",
+    showcase: { larger: "View larger", prev: "Previous image", next: "Next image", close: "Close" },
   },
   reviews: {
     heading: "What our patients say",
@@ -350,19 +347,6 @@ const en: HomeCopy = {
     enquire: "Enquire on WhatsApp",
     viewProducts: "View products",
     waMessage: "I'd like to know more about the Skincare Mix & Match RM699 promotion.",
-  },
-  campaign: {
-    slides: [
-      {
-        label: "7th Anniversary promotion, part 1",
-        alt: "Kaiteki 7th Anniversary Sale, Positive Face Project, 1 to 30 November. Treatment bundles: Happy Face Reset (39% off), Bye Bye Angry Face, Dull Out Glow On (48% off), BB Face Lift (save RM2,500) and Tired Face Quickfix. Plus a free limited-edition travel perfume, complimentary consultation, free goodie bag and up to RM5,000 in cash credits. Terms and conditions apply.",
-      },
-      {
-        label: "7th Anniversary promotion, part 2",
-        alt: "Kaiteki 7th Anniversary Sale, Positive Face Project, 1 to 30 November. Treatment bundles: Face Sculpt & Slim, Clear Skin Glow (49% off), Sick/Fatigue No More, Blooming Scalp (save RM1,600) and purchase-with-purchase deals at 50% off. Plus a free limited-edition travel perfume, complimentary consultation, free goodie bag and up to RM5,000 in cash credits. Terms and conditions apply.",
-      },
-    ],
-    waMessage: "Hi Kaiteki, I'd like to know more about the 7th Anniversary Positive Face Project promotion.",
   },
 };
 
