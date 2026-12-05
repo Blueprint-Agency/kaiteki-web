@@ -175,7 +175,7 @@
   "treatmentWhy": {
     "exosome-therapy": {
       "why": "For supporting the scalp alongside medical treatment",
-      "body": "A regenerative preparation applied to the scalp to support the follicular environment. The evidence base is still developing, and it is offered as an adjunct to medical management rather than as a treatment for hair loss in its own right."
+      "body": "A regenerative preparation applied to the scalp to support the follicular environment. It is offered as an adjunct to medical management rather than as a treatment for hair loss in its own right."
     }
   },
   "results": [
@@ -265,10 +265,6 @@
       {
         "lead": "Common and usually temporary",
         "body": "Scalp tenderness, redness, mild swelling and itching after in-clinic treatment, usually settling within a few days. Some people notice a brief increase in shedding early in a course, which your doctor should warn you about in advance."
-      },
-      {
-        "lead": "The evidence base is still developing",
-        "body": "Regenerative treatments for hair are an active area of research rather than settled practice."
       },
       {
         "lead": "Treating the wrong thing",

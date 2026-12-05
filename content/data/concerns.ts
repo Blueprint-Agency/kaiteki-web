@@ -262,7 +262,7 @@ export const concerns: Concern[] = [
       },
       "exosome-therapy": {
         why: "Used alongside other treatments, not instead of them",
-        body: "A regenerative approach applied after energy-based treatment to support skin recovery. The evidence base is still developing.",
+        body: "A regenerative approach applied after energy-based treatment to support skin recovery.",
       },
       "facial-treatments": {
         why: "For congestion, cleansing and ongoing maintenance",
@@ -640,7 +640,7 @@ export const concerns: Concern[] = [
       },
       "exosome-therapy": {
         why: "To support the skin after scar treatment, as an adjunct",
-        body: "A regenerative approach applied after energy-based treatment to support skin recovery. The evidence base is still developing.",
+        body: "A regenerative approach applied after energy-based treatment to support skin recovery.",
       },
     },
 
@@ -1432,7 +1432,7 @@ export const concerns: Concern[] = [
         },
         {
           lead: "Sun protection is not optional",
-          body: "Daily broad-spectrum sunscreen is the part of treatment with the strongest evidence behind it, and stopping it is the most common reason patches come back.",
+          body: "Daily broad-spectrum sunscreen is the most important part of treatment, and stopping it is the most common reason patches come back.",
         },
         {
           lead: "What treatment cannot do",
@@ -2441,7 +2441,7 @@ export const concerns: Concern[] = [
       },
       {
         q: "Can lines and wrinkles be prevented?",
-        a: "Not entirely, since everyone's face ages and movement is part of living in it. What is well established is that daily broad-spectrum sunscreen slows the process considerably, particularly in a country with year-round equatorial UV, and that not smoking makes a visible difference around the mouth.",
+        a: "Not entirely, since everyone's face ages and movement is part of living in it. Daily broad-spectrum sunscreen slows the process considerably, particularly in a country with year-round equatorial UV, and not smoking makes a visible difference around the mouth.",
       },
       {
         q: "Will muscle-relaxing injection make my face look frozen?",
@@ -2461,7 +2461,7 @@ export const concerns: Concern[] = [
       },
       {
         q: "Does skincare actually help?",
-        a: "It helps with skin quality, which is a real part of how lines read, and a sensible routine supports any in-clinic plan. Well-formulated retinoids and antioxidants have reasonable support behind them.",
+        a: "It helps with skin quality, which is a real part of how lines read, and a sensible routine supports any in-clinic plan. Well-formulated retinoids and antioxidants are a sensible place to start.",
       },
       {
         q: "What if I don't like the result?",
@@ -3914,11 +3914,11 @@ export const concerns: Concern[] = [
     faqs: [
       {
         q: "Can skin ageing be prevented?",
-        a: "Not the intrinsic part, which is driven by genetics and time and happens to everyone. The extrinsic part is a different matter: cumulative UV exposure accounts for a large share of what people describe as ageing skin, and daily broad-spectrum sunscreen is by a distance the most evidenced thing you can do about it.",
+        a: "Not the intrinsic part, which is driven by genetics and time and happens to everyone. The extrinsic part is a different matter: cumulative UV exposure accounts for a large share of what people describe as ageing skin, and daily broad-spectrum sunscreen is the single most useful thing you can do about it.",
       },
       {
         q: "Does skincare make a real difference?",
-        a: "For skin quality, yes: sunscreen, well-formulated retinoids and antioxidants have reasonable evidence behind them and support any in-clinic plan. What skincare cannot do is restore lost volume, lift descended tissue or rebuild collagen at depth, so expectations should match the mechanism.",
+        a: "For skin quality, yes: sunscreen, well-formulated retinoids and antioxidants support any in-clinic plan. What skincare cannot do is restore lost volume, lift descended tissue or rebuild collagen at depth, so expectations should match the mechanism.",
       },
       {
         q: "How soon will I see a difference?",
@@ -4442,7 +4442,7 @@ export const concerns: Concern[] = [
     treatmentWhy: {
       "exosome-therapy": {
         why: "For supporting the scalp alongside medical treatment",
-        body: "A regenerative preparation applied to the scalp to support the follicular environment. The evidence base is still developing, and it is offered as an adjunct to medical management rather than as a treatment for hair loss in its own right.",
+        body: "A regenerative preparation applied to the scalp to support the follicular environment. It is offered as an adjunct to medical management rather than as a treatment for hair loss in its own right.",
       },    },
 
     // ── results
@@ -4516,10 +4516,6 @@ export const concerns: Concern[] = [
         {
           lead: "Common and usually temporary",
           body: "Scalp tenderness, redness, mild swelling and itching after in-clinic treatment, usually settling within a few days. Some people notice a brief increase in shedding early in a course, which your doctor should warn you about in advance.",
-        },
-        {
-          lead: "The evidence base is still developing",
-          body: "Regenerative treatments for hair are an active area of research rather than settled practice.",
         },
         {
           lead: "Treating the wrong thing",
