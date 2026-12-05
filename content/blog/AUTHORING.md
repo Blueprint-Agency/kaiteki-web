@@ -301,8 +301,8 @@ for SEO and answer engines exactly like prose. Reference post:
 - Icons, named as strings: `layers`, `clock`, `lock`, `tone`, `shield`,
   `badge`, `check`, `eye`, `search`, `sparkle`, `sun`, `droplet`.
 - **No charts of outcomes.** A curve of "improvement over time" reads as a
-  results claim under MAB rules even with no numbers on it. Plot real data
-  only (a study's published figures, cited), or use `StageTimeline`.
+  results claim under MAB rules even with no numbers on it. Use
+  `StageTimeline` instead.
 
 Everything else the page renders for you from metadata: breadcrumbs, byline and
 reviewer line, hero image, lead answer, table of contents, FAQ accordion,
@@ -313,13 +313,19 @@ Do not hand-write any of those in the body.
 
 Non-negotiable, and no regex catches these. `docs/02` §8 is the full rule set.
 
-- No outcome or efficacy guarantees. "Reduces" and "may improve" only where a
-  cited source supports it; never "removes", "cures", "permanent", "guaranteed".
+- No outcome or efficacy guarantees. Hedge with "may improve" or "can help";
+  never "removes", "cures", "permanent", "guaranteed".
 - No before/after imagery, no patient photos, no testimonials, no reviews.
 - No superlatives about the clinic ("best", "leading", "number one").
 - No prices, no "from RM", no promotional discounts in editorial copy.
-- Cite real sources in prose for clinical claims (journal name in italics is the
-  house pattern). Say when evidence is limited.
+- **No study citations on the page** (client decision, December 2026). No "a 2024
+  study in *Journal*…", no "a review in…", no research or evidence sections, and
+  no figures that only a study could back (rates, durations, patient counts).
+  State well-established clinical points plainly and hedged; cut anything that
+  needs a study to stand. Regulator facts (an FDA or MDA approval) and
+  clinical-body guidance are fine. Keep the sources you checked in a code
+  comment beside the post's metadata, for reviewers, never in the body. Say that
+  results vary between individuals.
 - Say plainly when something is not suitable, and that a doctor assesses first.
 
 ## 6. Before you merge
@@ -345,8 +351,9 @@ drafting conversation.
 It reads the post on staging, every language edition, and checks:
 
 1. `leadAnswer` answers the title's question on its own, in 40 to 60 words.
-2. Every clinical claim cites a real source in the prose, and says when the
-   evidence is limited (§5).
+2. No study or journal citations, research sections or study-only figures in
+   the body, FAQs or lead answer (§5). Every clinical claim is well established
+   and hedged.
 3. Nothing from §5: no outcome guarantees, before/after, testimonials,
    superlatives about the clinic, prices or promotions.
 4. Every device or treatment named is one the clinic runs, linked to its page.
@@ -359,7 +366,7 @@ It reads the post on staging, every language edition, and checks:
 
 It returns defects, each naming the section, what is wrong and the fix, and
 posts them as a PR comment. "Make it more authoritative" is not a defect. "What
-causes it: the 70% recurrence figure has no source. Cite it or cut it" is.
+causes it: the 70% recurrence figure only stands with a study behind it. Cut it" is.
 
 Fix only the sections it names, then review those sections again. **Two rounds
 at most.** Whatever is still open goes in the PR description under **Open**, for
