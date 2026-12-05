@@ -112,7 +112,7 @@ const authored: Post[] = [
     publishedAt: "2026-08-05",
     readingMinutes: 8,
     leadAnswer:
-      "Excessive sweating without a clear trigger is a medical condition called hyperhidrosis, affecting roughly 4.8% of people worldwide. Treatment ranges from clinical strength antiperspirants to Botox injections and longer lasting options like miraDry. Which suits you depends on the type, the areas affected and how severe it is.",
+      "Excessive sweating without a clear trigger is a medical condition called hyperhidrosis, and it is more common than many people think. Treatment ranges from clinical strength antiperspirants to Botox injections and longer lasting options like miraDry. Which suits you depends on the type, the areas affected and how severe it is.",
     concerns: ["excessive-sweating"],
     treatments: ["botulinum-toxin"],
   },
@@ -178,9 +178,9 @@ const authored: Post[] = [
   {
     slug: "wegovy-vs-mounjaro",
     title: "Wegovy vs Mounjaro: which is better for you?",
-    seoTitle: "Wegovy vs Mounjaro: What the Trial Shows | Kaiteki",
+    seoTitle: "Wegovy vs Mounjaro: How They Differ | Kaiteki",
     description:
-      "Wegovy and Mounjaro compared on how they work, the SURMOUNT-5 head-to-head data, side effects, switching, and availability in Malaysia.",
+      "Wegovy and Mounjaro compared on how they work, dosing, side effects, switching and availability in Malaysia, and how a doctor helps you choose between them.",
     category: "Weight & Wellness",
     image: "https://cdn.kaiteki.my/blog/wegovy-vs-mounjaro/wegovy-vs-mounjaro.png",
     imageAlt:
@@ -189,7 +189,7 @@ const authored: Post[] = [
     publishedAt: "2026-05-26",
     readingMinutes: 7,
     leadAnswer:
-      "Both are once-weekly prescription injections for weight management. In SURMOUNT-5, the one large head-to-head trial, tirzepatide (Mounjaro) produced greater average weight loss than semaglutide (Wegovy). Averages are not individuals: suitability depends on your medical history, tolerance and a doctor's assessment.",
+      "Both are once-weekly prescription injections for weight management. Wegovy (semaglutide) acts on one gut-hormone pathway, GLP-1, while Mounjaro (tirzepatide) acts on two, GLP-1 and GIP, which may mean more weight loss for some people. Results vary, so suitability depends on your medical history, tolerance and a doctor's assessment.",
     concerns: ["body-slimming"],
     legacyPath: "/wegovy-vs-mounjaro-which-is-better-for-you/",
   },

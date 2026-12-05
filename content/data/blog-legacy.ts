@@ -25,7 +25,7 @@ export const legacyPosts: Post[] = [
   {
     "slug": "plenhyage-vs-rejuran",
     "title": "Plenhyage vs Rejuran: Key Differences, Benefits, and Results",
-    "description": "Plenhyage vs Rejuran compared honestly: marketing vs proven results, costs in Malaysia, downtime, and how to choose the right salmon DNA skin booster.",
+    "description": "Plenhyage vs Rejuran compared honestly: marketing claims, costs in Malaysia, downtime, and how to choose the right salmon DNA skin booster.",
     "category": "Device & Injectables",
     "tags": [
       "Rejuran"
@@ -42,7 +42,7 @@ export const legacyPosts: Post[] = [
   {
     "slug": "dermapen-vs-rf-microneedling",
     "title": "Dermapen or RF Microneedling: Key Differences",
-    "description": "Dermapen vs RF microneedling explained with real depths, acne scar evidence, Asian skin safety, costs, and how to choose the right microneedling treatment.",
+    "description": "Dermapen vs RF microneedling explained with real depths, acne scar treatment, Asian skin safety, costs, and how to choose the right microneedling treatment.",
     "category": "Treatments Explained",
     "tags": [
       "Microneedling"
@@ -78,7 +78,7 @@ export const legacyPosts: Post[] = [
   {
     "slug": "the-secret-behind-glowing-even-skin",
     "title": "The Secret Behind Glowing, Even Skin: What Every Malaysian Needs to Know!",
-    "description": "Uneven skin tone in Malaysia? Learn secret behind glowing even skin causes, prevention, and proven ways to achieve glowing skin.",
+    "description": "Uneven skin tone in Malaysia? Learn secret behind glowing even skin causes, prevention, and practical ways to achieve glowing skin.",
     "category": "Device & Injectables",
     "tags": [
       "Skin Boosters",
@@ -240,7 +240,7 @@ export const legacyPosts: Post[] = [
   {
     "slug": "mounjaro",
     "title": "Mounjaro: The New Weight Loss Injection",
-    "description": "Learn what Mounjaro is, how it helps weight loss, side effects, cost in Malaysia, and current research on its weight effects.",
+    "description": "Learn what Mounjaro is, how it helps weight loss, what to expect, side effects, who it suits, and cost and availability in Malaysia.",
     "category": "Device & Injectables",
     "tags": [
       "Injectables"
@@ -1755,7 +1755,7 @@ export const legacyPosts: Post[] = [
   {
     "slug": "neck-lines",
     "title": "Neck Lines: 10 Easy Ways to Get Rid of Them",
-    "description": "Discover 10 proven ways to banish neck lines and achieve a smoother, youthful-looking neck. Read on!",
+    "description": "Discover 10 ways to soften neck lines and achieve a smoother, youthful-looking neck. Read on!",
     "category": "Skin Concerns",
     "tags": [
       "Sagging",
