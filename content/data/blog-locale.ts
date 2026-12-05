@@ -273,7 +273,7 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       related: ["nasolabial-folds"],
       faqs: [
         { q: "Sculptra 是填充剂吗？", a: "不算一般意义上的填充剂。它是胶原蛋白刺激剂，当天补充的容量很少，主要是随时间促使你自身生成胶原蛋白。" },
-        { q: "Sculptra 和 Radiesse 哪个维持比较久？", a: "两家生产商都有各自研究的数据，但维持时间因人而异，因为材料会被身体代谢，组织也在继续老化。医生会说明对你来说什么是合理的，而不是报一个数字。" },
+        { q: "Sculptra 和 Radiesse 哪个维持比较久？", a: "维持时间因人而异，因为材料会被身体代谢，组织也在继续老化。医生会说明对你来说什么是合理的，而不是报一个数字。" },
         { q: "Sculptra 和 Radiesse 可以一起用吗？", a: "有时可以，用在不同部位或方案的不同阶段。是否适合你，要在评估时决定。" },
         { q: "Sculptra 和 Radiesse 适合亚洲肤色吗？", a: "两者靠生物反应起作用，不是靠光，所以肤色不像激光那样是限制因素。是否适合，取决于你的脸部结构、部位和病史。" },
       ],
@@ -535,7 +535,7 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       related: ["nasolabial-folds"],
       faqs: [
         { q: "Adakah Sculptra sejenis filler?", a: "Bukan dalam erti kata biasa. Ia perangsang kolagen: hanya sedikit isi pada hari itu, dan ia bekerja dengan merangsang kolagen anda sendiri dari semasa ke semasa." },
-        { q: "Mana tahan lebih lama, Sculptra atau Radiesse?", a: "Kedua-dua pengeluar menerbitkan angka daripada kajian mereka sendiri, tetapi tempohnya berbeza antara individu, kerana bahan itu dikeluarkan oleh badan dan tisu anda terus menua. Doktor akan terangkan apa yang realistik untuk anda, bukan memberi satu angka." },
+        { q: "Mana tahan lebih lama, Sculptra atau Radiesse?", a: "Tempohnya berbeza antara individu, kerana bahan itu dikeluarkan oleh badan dan tisu anda terus menua. Doktor akan terangkan apa yang realistik untuk anda, bukan memberi satu angka." },
         { q: "Bolehkah Sculptra dan Radiesse digunakan bersama?", a: "Kadangkala, di kawasan berbeza atau pada peringkat berbeza dalam pelan. Sama ada ia sesuai untuk anda diputuskan semasa penilaian." },
         { q: "Adakah Sculptra dan Radiesse sesuai untuk kulit Asia?", a: "Kedua-duanya bekerja secara biologi, bukan dengan cahaya, jadi warna kulit bukan faktor pengehad seperti pada laser. Kesesuaian bergantung pada anatomi, kawasan dan sejarah perubatan anda." },
       ],

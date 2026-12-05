@@ -372,7 +372,7 @@ const authored: Post[] = [
       },
       {
         q: "How long does chin filler last?",
-        a: "Hyaluronic acid chin fillers commonly last around a year, and some studies have followed results for 18 months. It varies with the product, the amount placed and how quickly your body breaks the gel down.",
+        a: "Hyaluronic acid chin fillers commonly last around a year. It varies with the product, the amount placed and how quickly your body breaks the gel down.",
       },
       {
         q: "Does chin filler look natural?",
@@ -547,7 +547,7 @@ const authored: Post[] = [
       },
       {
         q: "Which lasts longer, Sculptra or Radiesse?",
-        a: "Both manufacturers publish figures from their own studies, but duration varies between people, because the material is cleared by the body and your tissue keeps ageing. Your doctor will explain what is realistic for you rather than quote a number.",
+        a: "Duration varies between people, because the material is cleared by the body and your tissue keeps ageing. Your doctor will explain what is realistic for you rather than quote a number.",
       },
       {
         q: "Can Sculptra and Radiesse be used together?",
@@ -849,7 +849,7 @@ const authored: Post[] = [
     reviewedBy: "dr-chloe-wan",
     publishedAt: "2026-11-20",
     readingMinutes: 9,
-    leadAnswer: "XERF, Oligio X and Density all warm the deeper skin with radiofrequency, without needles, for early to moderate laxity. Oligio X uses one frequency, XERF blends two, and Density pairs monopolar with bipolar RF in each shot. No study compares them directly, so the choice depends on your skin, the area and comfort, after a doctor's assessment.",
+    leadAnswer: "XERF, Oligio X and Density all warm the deeper skin with radiofrequency, without needles, for early to moderate laxity. Oligio X uses one frequency, XERF blends two, and Density pairs monopolar with bipolar RF in each shot. There is no clear winner: the choice depends on your skin, the area and comfort, after a doctor's assessment.",
     concerns: ["face-lifting", "aging"],
     treatments: ["radiofrequency", "hifu"],
     technology: ["xerf", "oligio"],
@@ -857,7 +857,7 @@ const authored: Post[] = [
     faqs: [
       {
         q: "Which is the most painful: XERF, Oligio or Density?",
-        a: "There is no study comparing comfort across the three, and comfort varies a lot between people. Most describe deep warmth rather than sharp pain. Numbing cream and adjusted settings can help, so tell your doctor if a pass feels too hot.",
+        a: "Comfort varies a lot between people. Most describe deep warmth rather than sharp pain. Numbing cream and adjusted settings can help, so tell your doctor if a pass feels too hot.",
       },
       {
         q: "Is RF the same as HIFU?",
@@ -865,7 +865,7 @@ const authored: Post[] = [
       },
       {
         q: "How many sessions of XERF, Oligio or Density do I need?",
-        a: "The published studies used a single session. In practice some plans are one session and others a short course, followed by maintenance. Your doctor sets the plan after assessing your skin.",
+        a: "Some plans are one session and others a short course, followed by maintenance. Your doctor sets the plan after assessing your skin.",
       },
       {
         q: "Is Density the same as Thermage?",
