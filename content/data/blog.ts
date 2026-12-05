@@ -578,13 +578,13 @@ const authored: Post[] = [
     publishedAt: "2026-11-09",
     readingMinutes: 3,
     leadAnswer:
-      "After a facial laser treatment, the rules that matter are protecting your skin from sun and heat, pausing active skincare such as retinoids and acids, and leaving any fine crusts to fall off on their own. How long depends on the laser used. Avoiding soy sauce or dark foods has no evidence behind it.",
+      "After a facial laser treatment, the rules that matter are protecting your skin from sun and heat, pausing active skincare such as retinoids and acids, and leaving any fine crusts to fall off on their own. How long depends on the laser used. Avoiding soy sauce or dark foods is not necessary.",
     concerns: ["pigmentation", "melasma"],
     treatments: ["pico-laser", "resurfacing-laser"],
     faqs: [
       {
         q: "Can I eat soy sauce after a facial laser?",
-        a: "Yes. There is no evidence that soy sauce or other dark-coloured food darkens skin after laser.",
+        a: "Yes. Soy sauce and other dark-coloured food do not darken skin after laser.",
       },
       {
         q: "How long should I wear sunscreen after laser?",

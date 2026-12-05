@@ -324,8 +324,10 @@ Non-negotiable, and no regex catches these. `docs/02` §8 is the full rule set.
   State well-established clinical points plainly and hedged; cut anything that
   needs a study to stand. Regulator facts (an FDA or MDA approval) and
   clinical-body guidance are fine. Keep the sources you checked in a code
-  comment beside the post's metadata, for reviewers, never in the body. Say that
-  results vary between individuals.
+  comment beside the post's metadata, for reviewers, never in the body. No
+  evidence caveats either ("the evidence is still developing", "has the most
+  evidence", "there is no evidence that…"): say what is true plainly, or leave
+  it out. Say that results vary between individuals.
 - Say plainly when something is not suitable, and that a doctor assesses first.
 
 ## 6. Before you merge
