@@ -268,14 +268,6 @@ export const technology: Technology[] = [
         ],
       },
       {
-        heading: "What did the two split-face trials using PicoCare find?",
-        body: [
-          "PicoCare has device-specific trial data, though the studies are small. A 2020 randomised split-face study in Annals of Dermatology treated 20 Korean patients with solar lentigines (sun spots) in a single session, using PicoCare's 532nm picosecond output on one side of the face and a 532nm Q-switched nanosecond laser on the other. Over 12 weeks, blinded dermatologists graded clearance higher on the picosecond side, and post-inflammatory darkening appeared on one of 20 picosecond-treated sides against six of 20 Q-switched sides.",
-          "A 2023 pilot in Frontiers in Medicine followed 31 Chinese adults with skin types II to V and mild to moderate atrophic acne scars through four sessions four weeks apart, with PicoCare's 1064nm micro-lens array on one side and an ablative fractional 2940nm Er:YAG laser on the other. Scar scores improved on both sides with no significant difference between them at 20 weeks. The picosecond side was less painful, shed its crusts sooner and developed post-inflammatory hyperpigmentation less often, but its redness lasted longer, pinpoint bleeding spots were common, and overall satisfaction was higher on the Er:YAG side.",
-          "Both are short studies in a small number of East Asian patients with carefully selected concerns. They show what the device was tested on, not a prediction of what any one person will see.",
-        ],
-      },
-      {
         heading: "Which pigment, ink and scar concerns is PicoCare considered for?",
         body: [
           "Within Kaiteki's Pico laser treatment, PicoCare is commonly considered for the concerns below. It is not suitable for everyone, and a consultation establishes whether it is appropriate for you and which wavelength or handpiece is the sensible starting point.",
@@ -1361,13 +1353,6 @@ export const technology: Technology[] = [
         ],
       },
       {
-        heading: "How much evidence is there for Density on Asian skin?",
-        body: [
-          "Density has device-specific studies, and most of them were done in Asian patients. The largest is a 2026 open-label study in the Journal of Cosmetic Dermatology from King Chulalongkorn Memorial Hospital in Bangkok: 26 adults aged 30 to 60 with mild to moderate lower-face laxity had a single Density Noir session, and in the 23 who completed follow-up, laxity ratings improved at one, three and six months compared with baseline, with 3D imaging also recording smaller nasolabial fold measurements. Smaller case series have looked at five Asian patients with skin type IV, three Asian patients treated around the eyes, and 25 patients across clinics in the United States.",
-          "None of these studies had a control group or compared Density with monopolar-only RF or with another device, and each lists a co-author from the manufacturer's medical affairs team. The authors themselves call for controlled studies. They show what Density has been tested on, mild to moderate laxity treated in a single session, not what any one person will see.",
-        ],
-      },
-      {
         heading: "Lower face, eyelids or body: where Density is considered",
         body: [
           "Density is mainly used for early to moderate loss of firmness on the face. A small eye tip, about half a centimetre square, is designed for the thinner skin around the eyes, and a larger tip covers selected body areas. It is not suitable for everyone, and a consultation determines whether it is appropriate for you.",
@@ -1465,13 +1450,6 @@ export const technology: Technology[] = [
           "The tip cools the skin surface on contact while the heat builds beneath it, so the epidermis is protected and the dermis can reach a useful temperature. The device also monitors contact and tissue impedance through the tip, which helps the energy go in evenly from shot to shot. Energy level, the number of shots and the passes over each area are chosen by the treating doctor for your skin.",
         ],
         links: [{ label: "K Premium Lifting: Oligio X paired with Ultherapy ultrasound", href: "/treatments/k-premium-lifting" }],
-      },
-      {
-        heading: "What the published Oligio studies looked at",
-        body: [
-          "Oligio X builds on the original Oligio, which has device-specific clinical data, not only general RF theory. A 2022 study in Dermatology and Therapy treated 30 Thai patients with skin types III to V and mild to moderate lower-face laxity with a single Oligio session, and blinded dermatologists graded progressive improvement at one, three and six months, with no serious adverse events reported. A 2024 Korean study of 20 women reported improvement in jawline and nasolabial sagging after one session that remained through 24 weeks.",
-          "These are small studies in carefully selected patients, and they describe mild to moderate laxity rather than marked sagging. They are useful for knowing what the device was tested on, not a prediction of what any one person will see.",
-        ],
       },
       {
         heading: "Which concerns is Oligio X considered for?",
@@ -2470,16 +2448,6 @@ export const technology: Technology[] = [
         ],
       },
       {
-        heading: "What have studies of microwave face treatment found?",
-        body: [
-          "A few small, short studies suggest microwave heat may improve loose skin and fat under the chin.",
-          "The closest to Onda Face treated loose skin under the chin in 10 women, using the Pocket in two sessions a month apart. Laxity improved by just over one grade on average at 12 weeks (Zappia et al., Lasers in Medical Science, 2025).",
-          "An earlier study gave 48 people six sessions under the chin with the Shallow handpiece. Fat and laxity scores fell by 12 weeks (Salsi and Fusco, Journal of Cosmetic Dermatology, 2022). Neither study had a control group.",
-          "A 2026 study looked back at 89 East Asian patients treated with microwave face handpieces and 82 treated with focused ultrasound. The microwave group reported about half the pain and more early change. The ultrasound group showed more firming by three months (Aesthetic Surgery Journal, 2026).",
-          "The 2026 study was not randomised and did not name the microwave device. Studies show what was tested, not what any one person will see.",
-        ],
-      },
-      {
         heading: "Jawline, jowls or chin: who is Onda Face for?",
         body: [
           "Onda Face is considered for early to moderate changes in the lower face, in people who prefer to avoid needles. A consultation decides whether it suits you.",
@@ -3339,17 +3307,6 @@ export const technology: Technology[] = [
         ],
       },
       {
-        kind: "callout",
-        heading: "What the research shows so far",
-        badge: "Early evidence",
-        points: [
-          "Small studies report gains in skin density, elasticity, hydration and pore appearance.",
-          "A randomised, double-blinded split-face trial of a human dermal matrix booster reported improved skin measures.",
-          "Lab work reports more fibroblast activity, the cells that make collagen.",
-        ],
-        note: "Studies are small and long-term data is limited. Change builds gradually over weeks, usually across a series of sessions, and results vary between individuals.",
-      },
-      {
         kind: "steps",
         heading: "Your appointment, step by step",
         items: [
@@ -3480,14 +3437,6 @@ export const technology: Technology[] = [
         ],
       },
       {
-        heading: "What have studies of Belotero Revive measured?",
-        body: [
-          "Most of the published work relies on instruments rather than photographs: devices that read skin hydration, elasticity, firmness and roughness, alongside doctor and patient ratings. An early observational study (Hertz-Kleptow and colleagues, 2019) followed 25 women who had three sessions four weeks apart in the lower cheek, measuring up to 36 weeks. A larger multicentre trial (Kerscher and colleagues, 2021) randomised 159 adults with early sun-damaged facial skin to a single session or a course, and tracked hydration in people with dry or very dry skin for up to nine months after the last injection.",
-          "Asian data is more recent and smaller. A 24-week open-label study treated 20 Korean women with three sessions in the cheeks, and a randomised, double-blinded split-face study of 30 participants in Bangkok compared Revive with a glycerol-free gel of the same HA concentration, looking at pore volume and hydration. A single-blinded split-face study of 24 women compared Revive with Profhilo and found no significant differences between the two in the skin measurements it tracked.",
-          "Read these for what they are: small studies, most of them funded by Merz or run by authors with Merz ties, measuring change against each person's own starting point. They describe what was measured, not what will happen to your skin, and results vary between individuals.",
-        ],
-      },
-      {
         heading: "Who should not have Belotero Revive, and does skin type matter?",
         body: [
           "Revive is not used during pregnancy or breastfeeding, under the age of 18, with a general infection or an active autoimmune disease, or where there is inflammation or infection at the intended site. Tell your doctor about any allergy to hyaluronic acid, glycerol or BDDE; a history of streptococcal illness, severe allergies or anaphylaxis; a tendency to keloid or hypertrophic scars; cold sores; blood-thinning medication, anti-inflammatory painkillers or supplements such as vitamin E or ginkgo; and any non-dissolving filler already in the area, since Revive is not injected over one. A recent peel, laser or dermabrasion must have healed fully, and at least two weeks must have passed.",
@@ -3580,13 +3529,6 @@ export const technology: Technology[] = [
           "According to the manufacturer, the hyaluronic acid binds water in the dermis, which supports hydration and softens superficial lines, while the polyrevitalising solution is intended to give fibroblasts, the cells that make collagen and other structural proteins, a favourable environment to work in. Vitamins C and E and glutathione are included for their antioxidant role. Because the hyaluronic acid is not cross-linked, it does not form a gel that holds a shape, and the body gradually breaks it down.",
           "Two details set it apart from the other boosters you may be comparing. Its 5 mg per ml of hyaluronic acid is a light concentration: Profhilo, by comparison, contains 64 mg in 2 ml. And its nucleosides are single building blocks of DNA, not the long purified DNA chains in polynucleotide boosters such as Rejuran or Plinest, so it belongs to a different category from those.",
           "The solution is placed in the dermis as many small, superficial injections, often called micro-papules, which then diffuse into the surrounding skin. Fillmed lists fine needles, cannulas and mesotherapy devices as ways of delivering it. Which is used, the amount and the areas are set by the treating doctor, and any change develops gradually and varies between individuals.",
-        ],
-      },
-      {
-        heading: "What the NCTF 135HA trials measured, and who funded them",
-        body: [
-          "The largest controlled trial, published in the Journal of Dermatological Treatment in 2023, randomly assigned 146 adults to three NCTF 135HA sessions plus a moisturiser, or to the moisturiser alone, and measured superficial wrinkles on the crow's feet area, neck and décolletage, along with hydration and radiance, up to day 120. It reported a greater reduction in measured wrinkles than with the cream alone, and most adverse events were mild and related to the injections themselves. A 2026 trial in China compared it with another non-crosslinked HA solution for neck lines in 188 adults and found the two comparable.",
-          "Two caveats matter. The 2023 trial and most other clinical work on NCTF 135HA were funded by Fillmed or include its staff as authors, and the frequently quoted laboratory figures on collagen come from cell-culture experiments, which cannot show what happens in a person's skin. These studies describe what the product was tested on, not what any one person will see.",
         ],
       },
       {
@@ -4103,13 +4045,6 @@ export const technology: Technology[] = [
         body: [
           "Collagen on its own is broken down quickly by the body's enzymes. Cross-linking bonds the collagen fibres together so the gel resists that breakdown for longer, and the manufacturer describes it forming a soft, fibrous network that stays at the injection site and fills the depression it is placed in. Over the following months it is absorbed into the surrounding connective tissue or broken down by enzymes, so it is biodegradable and temporary, and the manufacturer notes that how long it stays depends on the area and the injection technique.",
           "Sunmax also describes the product as supporting the skin's own collagen over time, which is why Kaiteki groups it with its bio-stimulators. The published studies measured wrinkle grading and instrument readings of the skin rather than new collagen formation directly, so treat that as the manufacturer's account of the mechanism. The depth, the amount and whether a fine needle or a blunt cannula is used are decided by the treating doctor after examining you, and Kaiteki does not publish volumes. Results vary between individuals.",
-        ],
-      },
-      {
-        heading: "What have studies of Sunmax's collagen measured?",
-        body: [
-          "The largest published trial is a 2024 randomised, double-blind study at three Taiwanese hospitals, in which 252 adults had their nasolabial folds treated with one of two Sunmax cross-linked collagen formulations containing lidocaine. Wrinkle-severity scores improved from baseline in both groups, the newer formulation scored better than the older one from 12 to 52 weeks, and the authors observed a gradual decline across the year, which they suggested may reflect the collagen being broken down. The trial was sponsored by Sunmax.",
-          "Evidence for the under-eye area is thinner. A 2024 study of Sunmax's FACIALGAIN collagen around the eyes followed a small group of patients for 12 weeks using skin-measurement instruments: the change in lightness readings had faded by 12 weeks, the authors noted that regular treatment may be needed, and the study was uncontrolled and manufacturer-funded. Neither study names Deusaderm itself, as both use other product names from the same manufacturer's collagen range, and neither is a prediction of how you will respond.",
         ],
       },
       {

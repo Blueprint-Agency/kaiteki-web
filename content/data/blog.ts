@@ -840,7 +840,7 @@ const authored: Post[] = [
     slug: "xerf-vs-oligio-vs-density",
     title: "XERF vs Oligio vs Density: how to choose between the three RF devices",
     seoTitle: "XERF vs Oligio vs Density: How to Choose | Kaiteki",
-    description: "XERF, Oligio X and Density are all needle-free RF skin tightening devices. How they differ in energy, cooling and evidence, and how a doctor picks between them.",
+    description: "XERF, Oligio X and Density are all needle-free RF skin tightening devices. How they differ in energy and cooling, and how a doctor picks between them.",
     category: "Device & Injectables",
     image: "https://cdn.kaiteki.my/blog/xerf-vs-oligio-vs-density/xerf-vs-oligio-vs-density-cover.png",
     imageAlt:

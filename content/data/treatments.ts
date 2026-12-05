@@ -969,18 +969,6 @@ export const treatments: Treatment[] = [
           "Loss of firmness across the cheeks",
         ],
       },
-      {
-        heading: "Is there evidence for combining Ultherapy and Oligio X?",
-        body: [
-          "No published study has tested Ultherapy and Oligio X together. The plan rests on how each device works and on its own studies.",
-          "A few small studies have paired monopolar RF with focused ultrasound, but none used these two devices. All were short, so they show the pairing has been tried, not what it will do for your face.",
-        ],
-        list: [
-          "2018, Journal of Cosmetic and Laser Therapy: 22 adults had both in one session. Laxity scores improved with no serious side effects, but there was no comparison group.",
-          "2024, Malaysian Journal of Medical Sciences: a look back at 56 patients treated with both at one Malaysian clinic. Findings were similar, with no comparison group.",
-          "2025, Dermatologic Surgery: 24 adults had RF first on one side of the face and ultrasound first on the other. Both sides improved, and the better order stayed unclear.",
-        ],
-      },
     ],
     faqs: [
       {
@@ -2611,17 +2599,6 @@ export const treatments: Treatment[] = [
           "Under-eye skin is the thinnest on the body. Anything placed beneath it can show as an outline, a lump or a change in colour.",
           "So the doctor places small amounts, at a depth chosen for your anatomy, and may stage treatment with a review in between.",
           "Collagen also cannot be dissolved, and rare vascular complications are most serious around the eye. So the doctor would rather place less and review.",
-        ],
-      },
-      {
-        heading: "What does research on under-eye collagen show?",
-        body: [
-          "The evidence is limited, and no study predicts how your own eyes will respond. Results vary between individuals.",
-        ],
-        list: [
-          "A 2024 study injected Sunmax's FACIALGAIN collagen around the eyes of a small group. Changes in skin lightness readings had faded by 12 weeks.",
-          "That study had no control group, was funded by the maker, and named a different Sunmax product, not Deusaderm.",
-          "A separate 2024 trial of Sunmax's collagen saw no bluish tint (the Tyndall effect), but it treated smile lines, not the under-eye area.",
         ],
       },
     ],
