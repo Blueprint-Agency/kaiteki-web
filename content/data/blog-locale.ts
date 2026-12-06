@@ -44,6 +44,48 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       ],
     },
     {
+      // kt127 · 双下巴怎么消除 / 消除双下巴 (no zh volume from Ubersuggest for MY).
+      // See the English entry in content/data/blog.ts for keywords and sources.
+      // Onda Face is named but not linked: /zh/technology/onda-face is still a draft.
+      slug: "double-chin",
+      title: "双下巴怎么消除？不开刀的方法，要先看成因",
+      seoTitle: "双下巴怎么消除？不开刀的改善方法 | Kaiteki",
+      description:
+        "双下巴怎么消除？先分清是脂肪、皮肤松弛还是下巴形状，再看冷冻溶脂、微波塑形、HIFU 或玻尿酸是否适合，以及下巴运动和按摩能做到什么。",
+      category: "Skin Concerns",
+      author: "dr-lim-xiao-chien",
+      reviewedBy: "dr-william-yap",
+      publishedAt: "2026-12-06",
+      readingMinutes: 5,
+      leadAnswer:
+        "不开刀消除双下巴，要先看成因：一团脂肪可能靠减重、冷冻溶脂或微波塑形改善；皮肤松弛可考虑 HIFU 或射频；下巴后缩可用玻尿酸增加立体感。下巴运动无法针对那里的脂肪。医生会先检查再建议，效果因人而异。",
+      concerns: ["face-contouring", "face-lifting"],
+      treatments: ["fat-freezing", "microwave-contouring", "hifu", "radiofrequency", "dermal-fillers"],
+      technology: ["coolsculpting", "cooltech", "ultracel-q", "lifthera"],
+      faqs: [
+        {
+          q: "双下巴会自己消失吗？",
+          a: "如果主要是随着体重增加的脂肪，减重后可能会变小。皮肤松弛或下巴形状造成的饱满，不会因为体重改变而消失。",
+        },
+        {
+          q: "为什么我很瘦还有双下巴？",
+          a: "脂肪长在哪里受基因影响，下巴短小后缩或皮肤松弛，也会让这个部位在任何体重下都显得饱满。医生可以判断你属于哪一种。",
+        },
+        {
+          q: "瘦双下巴的运动有用吗？",
+          a: "可能有助改善姿势和肌肉张力，但运动这个部位并不会专门燃烧下巴底下的脂肪。",
+        },
+        {
+          q: "冷冻溶脂和 HIFU，哪个比较适合双下巴？",
+          a: "两者处理的问题不同。冷冻溶脂针对可以捏起的一团脂肪，HIFU 针对皮肤松弛。很多双下巴两者都有，医生会决定先处理哪一个。",
+        },
+        {
+          q: "Kaiteki 有打溶脂针消双下巴吗？",
+          a: "没有。溶脂针是处方药物，不在 Kaiteki 提供的疗程之内。医生检查后，可以为你说明适合的其他选择。",
+        },
+      ],
+    },
+    {
       // kt106, see the English entry in content/data/blog.ts for sources.
       slug: "melasma-vs-pigmentation",
       image: "https://cdn.kaiteki.my/blog/melasma-vs-pigmentation/melasma-vs-pigmentation-cover.png",
@@ -304,6 +346,48 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
         { q: "Berapa lama perlu pakai pelindung matahari selepas laser?", a: "Setiap hari, dan teruskan selepas kulit pulih, kerana matahari ialah punca utama pigmentasi kembali." },
         { q: "Bila boleh pakai solekan semula selepas laser?", a: "Apabila kemerahan reda dan kulit tidak luka. Doktor akan beritahu untuk rawatan anda." },
         { q: "Bolehkah saya bersenam selepas laser muka?", a: "Aktiviti ringan biasanya boleh. Elak senaman berat dan haba untuk tempoh yang doktor tetapkan." },
+      ],
+    },
+    {
+      // kt127 · BM lead "cara hilangkan double chin" (390–480/mo MY) with "dagu
+      // berlapis" (50/mo). See the English entry in content/data/blog.ts for sources.
+      // Onda Face is named but not linked: /ms/technology/onda-face is still a draft.
+      slug: "double-chin",
+      title: "Cara hilangkan double chin (dagu berlapis) tanpa pembedahan",
+      seoTitle: "Cara Hilangkan Double Chin Tanpa Pembedahan | Kaiteki",
+      description:
+        "Cara hilangkan double chin (dagu berlapis) tanpa pembedahan: kenal pasti punca lemak, kulit kendur atau bentuk dagu, dan pilihan seperti fat freezing dan HIFU.",
+      category: "Skin Concerns",
+      author: "dr-lim-xiao-chien",
+      reviewedBy: "dr-william-yap",
+      publishedAt: "2026-12-06",
+      readingMinutes: 6,
+      leadAnswer:
+        "Cara hilangkan double chin tanpa pembedahan bergantung pada puncanya. Poket lemak mungkin berkurang dengan penurunan berat badan, fat freezing atau kontur gelombang mikro; kulit kendur dengan HIFU atau radiofrekuensi; dagu yang ke belakang dengan filler. Senaman dagu tidak menyasarkan lemak itu. Doktor memeriksa dahulu, dan hasilnya berbeza.",
+      concerns: ["face-contouring", "face-lifting"],
+      treatments: ["fat-freezing", "microwave-contouring", "hifu", "radiofrequency", "dermal-fillers"],
+      technology: ["coolsculpting", "cooltech", "ultracel-q", "lifthera"],
+      faqs: [
+        {
+          q: "Bolehkah double chin hilang sendiri?",
+          a: "Jika kebanyakannya lemak yang bertambah bersama berat badan, ia mungkin berkurang apabila berat badan turun. Kepenuhan akibat kulit kendur atau bentuk dagu tidak berubah mengikut berat badan.",
+        },
+        {
+          q: "Kenapa saya ada dagu berlapis walaupun kurus?",
+          a: "Genetik mempengaruhi di mana lemak disimpan, dan dagu yang kecil atau ke belakang atau kulit kendur boleh membuatkan kawasan itu nampak penuh pada sebarang berat. Doktor boleh tentukan yang mana berkaitan dengan anda.",
+        },
+        {
+          q: "Adakah senaman double chin berkesan?",
+          a: "Ia mungkin membantu postur dan tonus otot, tetapi menyenamkan kawasan itu tidak membakar lemak di bawah dagu secara khusus.",
+        },
+        {
+          q: "Fat freezing atau HIFU, mana lebih sesuai untuk double chin?",
+          a: "Kedua-duanya merawat perkara berbeza. Fat freezing untuk poket lemak yang boleh dicubit, dan HIFU untuk kulit kendur. Banyak kes double chin melibatkan kedua-duanya, dan doktor menentukan yang mana dirawat dahulu.",
+        },
+        {
+          q: "Adakah Kaiteki menawarkan suntikan pelarut lemak untuk double chin?",
+          a: "Tidak. Ia ialah ubat preskripsi dan tidak termasuk dalam rawatan yang ditawarkan di Kaiteki. Doktor boleh menerangkan pilihan lain yang ada selepas memeriksa kawasan itu.",
+        },
       ],
     },
     {
