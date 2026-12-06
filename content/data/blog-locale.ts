@@ -299,6 +299,10 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       // kt128, see the English entry in content/data/blog.ts for sources. 中文 lead:
       // 眼袋怎么消除; 眼袋和卧蚕的区别 is the 卧蚕 row of the comparison table.
       slug: "eye-bags",
+      image:
+        "https://cdn.kaiteki.my/blog/eye-bags/eye-bags-cover.png",
+      imageAlt:
+        "线条插图：一名四十多岁的女子，双眼下方以粉色标示",
       title: "眼袋怎么消除？先分清眼袋、黑眼圈、泪沟和卧蚕，再看非手术选择",
       seoTitle: "眼袋怎么消除？成因与非手术改善选择 | Kaiteki",
       description: "眼袋怎么消除？先分清浮肿、脂肪型眼袋、泪沟和卧蚕的区别，了解居家改善方法、医生可能考虑的非手术选择，以及什么情况需要下眼睑手术。",
@@ -821,6 +825,10 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       // kt128, the lead edition ("eyebag" 3,600/mo, "cara hilangkan eyebag" 480/mo);
       // see the English entry in content/data/blog.ts for sources.
       slug: "eye-bags",
+      image:
+        "https://cdn.kaiteki.my/blog/eye-bags/eye-bags-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang wanita dalam usia 40-an, dengan kawasan bawah kedua-dua mata berlorek",
       title: "Cara hilangkan eyebag: punca, jenis dan apa yang rawatan tanpa pembedahan boleh buat",
       seoTitle: "Cara Hilangkan Eyebag: Apa Rawatan Boleh Bantu? | Kaiteki",
       description: "Eyebag, lingkaran gelap atau lekuk? Punca eyebag, ujian mudah di rumah, rawatan tanpa pembedahan yang mungkin membantu, dan bila pembedahan lebih sesuai.",

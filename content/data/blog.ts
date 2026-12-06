@@ -1114,6 +1114,10 @@ const authored: Post[] = [
     description:
       "Eye bags vs dark circles: what causes puffiness and fat-pad bags, which non-surgical options a doctor may consider, and when eyelid surgery is the better route.",
     category: "Skin Concerns",
+    image:
+      "https://cdn.kaiteki.my/blog/eye-bags/eye-bags-cover.png",
+    imageAlt:
+      "Line illustration of a woman in her forties with the area under both eyes shaded",
     author: "dr-chin-wei-horng",
     reviewedBy: "dr-jessie-lim",
     publishedAt: "2026-12-06",
