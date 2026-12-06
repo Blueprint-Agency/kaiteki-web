@@ -600,6 +600,67 @@ const authored: Post[] = [
       },
     ],
   },  {
+    // kt125 · Cystic acne. BM lead on "jerawat batu" (2,900/mo, SD 14; cara
+    // hilangkan jerawat batu 210, jerawat batu di muka 140, punca jerawat batu 110,
+    // ubat jerawat batu 110; Ubersuggest MY, 2026-12-06). EN twin: "cystic acne"
+    // reads 0/mo in Ubersuggest MY; the demand sits on "pimples cysts" (3,600, SD 26)
+    // and "blind pimple" (590, SD 22). 中文 on 囊肿型痘痘 (170/mo, SD 59); 暗疮
+    // (390/mo) is left to /concerns/acne, which already holds it (GSC, 90 days:
+    // 208 impressions, position 5.8). One acne type, not the concern: the hub
+    // /concerns/acne keeps "jerawat", "jenis jerawat" and 暗疮.
+    // Results pages read 2026-12-06 (Firecrawl, Malaysia): BM led by Clinic Cleo
+    // (cliniccleo.com/jerawat-batu-punca-gejala-dan-cara-rawat-berkesan), then
+    // HelloDoktor, Alodokter, Siloam, DrPlus, HelloSehat; EN by Cleveland Clinic,
+    // Healthline, Medical News Today, WebMD; 中文 by Taiwanese brands and clinics
+    // (Paula's Choice TW, Dermayoung), Baidu Baike and Mayo Clinic zh-hans.
+    // Sources checked: Cleveland Clinic, "Cystic acne"; WebMD, "Cystic acne";
+    // Clinic Cleo and DrPlus jerawat batu pages; content/data/concerns.ts (acne:
+    // 8–12 week review, marks vs scars routing, PIH paragraph); treatments.ts
+    // avoidIf for facial-treatments and vascular-pigment-laser (inflamed acne,
+    // recent isotretinoin). Isotretinoin, antibiotics, hormonal treatment and
+    // intralesional steroid are described, not promoted (schedule flag ⚑Y); the
+    // steroid injection is not claimed as a Kaiteki service.
+    // Author dr-jen-meng, reviewer dr-chew-yuhhui (both proposed).
+    slug: "cystic-acne",
+    title: "Cystic acne: why it hurts and when to see a doctor",
+    seoTitle: "Cystic Acne: Why It Hurts & When to See a Doctor | Kaiteki",
+    description:
+      "Cystic acne forms deep, hard lumps that hurt and scar easily. Why it happens, why not to squeeze it, what a doctor may prescribe, and when to book a visit.",
+    category: "Skin Concerns",
+    author: "dr-jen-meng",
+    reviewedBy: "dr-chew-yuhhui",
+    publishedAt: "2026-12-06",
+    readingMinutes: 7,
+    leadAnswer:
+      "Cystic acne hurts because the inflammation sits deep in the skin. The swelling is trapped with no way to drain, so it presses on the tissue and nerves around it. These deep lumps rarely respond to pharmacy products and scar more readily than ordinary pimples. See a doctor early, especially if lumps keep returning, hurt or leave marks.",
+    concerns: ["acne", "acne-scars"],
+    treatments: ["vascular-pigment-laser", "pico-laser", "microneedling", "facial-treatments"],
+    technology: ["pro-yellow"],
+    related: ["ice-pick-scars", "accutane-malaysia", "best-laser-for-acne-scars"],
+    faqs: [
+      {
+        q: "Why does cystic acne hurt so much?",
+        a: "Because the inflammation is deep in the skin with no way out. The trapped swelling presses on the tissue and nerves around it.",
+      },
+      {
+        q: "Will cystic acne go away on its own?",
+        a: "A single lump sometimes settles on its own over a few weeks, but cystic acne that keeps coming back usually needs a doctor's treatment. The longer it continues, the higher the chance of scarring.",
+      },
+      {
+        q: "Can I pop a cystic pimple?",
+        a: "No. There is usually nothing near the surface to release, and squeezing pushes the inflammation deeper and raises the chance of a scar.",
+      },
+      {
+        q: "Does toothpaste help cystic acne?",
+        a: "No. It does not reach a deep lump and can irritate the skin. If deep lumps keep coming back, see a doctor.",
+      },
+      {
+        q: "Does cystic acne always leave a scar?",
+        a: "Not always, but the chance is higher than with ordinary pimples, particularly if a lump is squeezed. Treating it early can help lower that chance.",
+      },
+    ],
+  },
+  {
     // kt106 · Melasma vs pigmentation. BM lead "jeragat vs pigmentasi" (head term
     // jeragat 5,400/mo; docs/03d §3, docs/19 melasma.md); 中文 黄褐斑 vs 色斑 /
     // 黄褐斑和晒斑的区别 (docs/18 §5.1, docs/19 melasma.md); EN "melasma vs
