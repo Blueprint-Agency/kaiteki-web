@@ -1011,6 +1011,66 @@ const authored: Post[] = [
     ],
   },
   {
+    // kt128 · eye-bags. BM leads: "eyebag" 3,600/mo, SD 11; "cara hilangkan eyebag"
+    // 480/mo; "eyebag cause" 260 (Ubersuggest, MY, ms, 2026-12-06). EN twin: "eye
+    // bags treatment" 590/mo, SD 25; "how to remove eye bags" 390 (MY, en). 中文:
+    // 眼袋怎么消除 leads the title, 眼袋和卧蚕的区别 is the comparison table's smile-roll
+    // row (Ubersuggest has no zh volume for MY). Spoke of /concerns/dark-eye-circles
+    // and /treatments/panda-eye-treatment: it answers "bag, circle or hollow, and
+    // which option", and does not target their dark-circle queries.
+    // GSC (Sep-Dec 2026): legacy blog.kaiteki.my/cara-hilangkan-eyebag/ still holds
+    // "cara hilangkan eyebag" at ~12.7, and config/blog-host-redirects.json sends it to
+    // /blog; retarget it here once the BM edition is signed. "eye bag treatment
+    // malaysia" lands on /concerns/dark-eye-circles at ~14, which is the mismatch this
+    // post fixes.
+    // Sources checked: Mayo Clinic, "Bags under eyes: diagnosis and treatment"
+    // (zh-hans, updated 2026-08-20: home care, allergy, blepharoplasty through the
+    // inside of the lower lid, its side effects). Treatment facts kept to the signed
+    // /concerns/dark-eye-circles and the treatments.ts entries for panda-eye-treatment,
+    // dermal-fillers, skin-booster, radiofrequency (Density eye tip) and double-eyelid
+    // (upper lid only: Kaiteki does not perform lower-eyelid surgery).
+    // No hero; the chin-and-tear-trough illustration was not reused because it
+    // shades the chin. Author Dr Chin Wei Horng, reviewer Dr Jessie Lim, both proposed.
+    slug: "eye-bags",
+    title: "Eye bags vs dark circles: causes, and what non-surgical treatment can and cannot do",
+    seoTitle: "Eye Bags Treatment: Causes & Non-Surgical Options | Kaiteki",
+    description:
+      "Eye bags vs dark circles: what causes puffiness and fat-pad bags, which non-surgical options a doctor may consider, and when eyelid surgery is the better route.",
+    category: "Skin Concerns",
+    author: "dr-chin-wei-horng",
+    reviewedBy: "dr-jessie-lim",
+    publishedAt: "2026-12-06",
+    readingMinutes: 6,
+    leadAnswer:
+      "Eye bags are usually fluid puffiness, a bulge of the fat that cushions the eye, or both, often over a hollow that makes them look bigger. Home care eases puffiness. Non-surgical options such as filler, skin boosters or radiofrequency can improve the look of some bags but do not remove fat. A large fat-pad bag needs eyelid surgery.",
+    concerns: ["dark-eye-circles"],
+    treatments: ["panda-eye-treatment", "dermal-fillers", "skin-booster", "radiofrequency", "vascular-pigment-laser"],
+    technology: ["deusaderm", "density"],
+    related: ["chin-filler-before-and-after", "nasolabial-folds"],
+    faqs: [
+      {
+        q: "Can eye bags be removed without surgery?",
+        a: "Puffiness from fluid can ease with home care. Non-surgical treatment can improve the look of some bags by softening the hollow beneath them or improving the skin, but it does not remove fat. A large fat-pad bag needs lower-eyelid surgery.",
+      },
+      {
+        q: "What is the difference between eye bags and dark circles?",
+        a: "An eye bag is a bulge or swelling under the lower lid. A dark circle is a colour change from pigment, visible blood vessels or a shadow. Many people have both, and each is treated differently.",
+      },
+      {
+        q: "Can filler make eye bags worse?",
+        a: "It can. Where the area tends to hold fluid, or the bag is mainly fat, filler may make it look puffier. That is why a doctor checks what is behind your eye bags before suggesting any injectable.",
+      },
+      {
+        q: "Do eye creams get rid of eye bags?",
+        a: "No. Creams with caffeine may reduce puffiness for a few hours, and a good moisturiser helps dry lid skin, but no cream moves fat that has pushed forward.",
+      },
+      {
+        q: "Why are my eye bags worse in the morning?",
+        a: "Fluid collects under the eyes while you lie flat overnight, more so after a salty dinner, alcohol or short sleep. It usually eases as you move around. A bulge that stays all day is more likely fat.",
+      },
+    ],
+  },
+  {
     // kt110 · 水光针和微针的区别 (中文 lead, docs/18 §6 Q9; autocomplete hl=zh-CN gl=my
     // "水光针和微针" → "水光针和微针的区别", no volume). BM: "skin booster vs
     // microneedling" (autocomplete hl=ms gl=my) plus the dermapen framing from

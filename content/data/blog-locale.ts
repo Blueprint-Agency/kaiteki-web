@@ -284,6 +284,45 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       ],
     },
     {
+      // kt128, see the English entry in content/data/blog.ts for sources. 中文 lead:
+      // 眼袋怎么消除; 眼袋和卧蚕的区别 is the 卧蚕 row of the comparison table.
+      slug: "eye-bags",
+      title: "眼袋怎么消除？先分清眼袋、黑眼圈、泪沟和卧蚕，再看非手术选择",
+      seoTitle: "眼袋怎么消除？成因与非手术改善选择 | Kaiteki",
+      description: "眼袋怎么消除？先分清浮肿、脂肪型眼袋、泪沟和卧蚕的区别，了解居家改善方法、医生可能考虑的非手术选择，以及什么情况需要下眼睑手术。",
+      category: "Skin Concerns",
+      author: "dr-chin-wei-horng",
+      reviewedBy: "dr-jessie-lim",
+      publishedAt: "2026-12-06",
+      readingMinutes: 6,
+      leadAnswer: "眼袋通常是水分造成的浮肿、眼周脂肪凸出形成的鼓包，或两者兼有，下方的泪沟还会让它显得更大。居家护理可以减轻浮肿；填充、水光针或射频能改善部分眼袋的外观，但不能去除脂肪。明显的脂肪型眼袋需要下眼睑手术。",
+      concerns: ["dark-eye-circles"],
+      treatments: ["panda-eye-treatment", "dermal-fillers", "skin-booster", "radiofrequency", "vascular-pigment-laser"],
+      technology: ["deusaderm", "density"],
+      faqs: [
+        {
+          q: "不开刀可以消除眼袋吗？",
+          a: "水分造成的浮肿可以靠居家护理减轻。非手术疗程可以改善下方的凹陷或皮肤，让部分眼袋看起来没那么明显，但不能去除脂肪。明显的脂肪型眼袋需要下眼睑手术。",
+        },
+        {
+          q: "眼袋和黑眼圈有什么区别？",
+          a: "眼袋是下眼睑下方的鼓起或浮肿；黑眼圈是颜色变化，来自色素、透出来的血管或阴影。很多人两者都有，处理方法也不同。",
+        },
+        {
+          q: "打填充会让眼袋更明显吗？",
+          a: "有可能。如果这个部位容易积水，或眼袋主要是脂肪，填充可能让它看起来更肿。所以医生会先判断眼袋背后的原因，才考虑任何注射。",
+        },
+        {
+          q: "眼霜可以消除眼袋吗？",
+          a: "不能。含咖啡因的眼霜可能让浮肿在几个小时内减轻，好的保湿也能照顾干燥的眼皮，但没有任何眼霜能让凸出的脂肪归位。",
+        },
+        {
+          q: "为什么早上眼袋特别明显？",
+          a: "整晚平躺时，水分会积在眼下，晚餐吃得咸、喝了酒或睡眠不足时更明显，起床活动后通常会慢慢消退。整天都在的鼓包，比较可能是脂肪。",
+        },
+      ],
+    },
+    {
       // kt109, see the English entry in content/data/blog.ts for sources.
       slug: "fat-freezing-aftercare",
       image: "https://cdn.kaiteki.my/blog/fat-freezing-aftercare/fat-freezing-aftercare-cover.png",
@@ -719,6 +758,45 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
         {
           q: "Bolehkah HIFU atau radiofrekuensi merawat garis senyuman?",
           a: "Ia digunakan untuk kulit kendur, iaitu salah satu punca garis menjadi dalam. Ia tidak menggantikan isipadu yang hilang, jadi kesesuaiannya bergantung pada punca garis anda.",
+        },
+      ],
+    },
+    {
+      // kt128, the lead edition ("eyebag" 3,600/mo, "cara hilangkan eyebag" 480/mo);
+      // see the English entry in content/data/blog.ts for sources.
+      slug: "eye-bags",
+      title: "Cara hilangkan eyebag: punca, jenis dan apa yang rawatan tanpa pembedahan boleh buat",
+      seoTitle: "Cara Hilangkan Eyebag: Apa Rawatan Boleh Bantu? | Kaiteki",
+      description: "Eyebag, lingkaran gelap atau lekuk? Punca eyebag, ujian mudah di rumah, rawatan tanpa pembedahan yang mungkin membantu, dan bila pembedahan lebih sesuai.",
+      category: "Skin Concerns",
+      author: "dr-chin-wei-horng",
+      reviewedBy: "dr-jessie-lim",
+      publishedAt: "2026-12-06",
+      readingMinutes: 6,
+      leadAnswer: "Eyebag biasanya bengkak akibat cecair, kantung daripada lemak yang melapik mata, atau kedua-duanya, selalunya di atas lekuk yang membuatkannya nampak lebih besar. Penjagaan di rumah mengurangkan sembap. Filler, skin booster atau radiofrekuensi boleh memperbaiki rupa sesetengah eyebag tetapi tidak membuang lemak. Kantung lemak yang besar memerlukan pembedahan kelopak mata.",
+      concerns: ["dark-eye-circles"],
+      treatments: ["panda-eye-treatment", "dermal-fillers", "skin-booster", "radiofrequency", "vascular-pigment-laser"],
+      technology: ["deusaderm", "density"],
+      faqs: [
+        {
+          q: "Bolehkah eyebag dihilangkan tanpa pembedahan?",
+          a: "Sembap akibat cecair boleh berkurang dengan penjagaan di rumah. Rawatan tanpa pembedahan boleh memperbaiki rupa sesetengah eyebag dengan melembutkan lekuk di bawahnya atau memperbaiki kulit, tetapi ia tidak membuang lemak. Kantung lemak yang besar memerlukan pembedahan kelopak mata bawah.",
+        },
+        {
+          q: "Apa beza eyebag dengan lingkaran gelap?",
+          a: "Eyebag ialah kantung atau bengkak di bawah kelopak mata bawah. Lingkaran gelap ialah perubahan warna akibat pigmen, saluran darah yang kelihatan atau bayang. Ramai orang ada kedua-duanya, dan setiap satu dirawat dengan cara berbeza.",
+        },
+        {
+          q: "Bolehkah filler membuatkan eyebag lebih teruk?",
+          a: "Boleh. Jika kawasan itu mudah menakung cecair, atau kantung itu kebanyakannya lemak, filler mungkin membuatkannya nampak lebih sembap. Sebab itu doktor memeriksa punca eyebag anda dahulu sebelum mencadangkan sebarang suntikan.",
+        },
+        {
+          q: "Bolehkah krim mata menghilangkan eyebag?",
+          a: "Tidak. Krim yang mengandungi kafein mungkin mengurangkan sembap untuk beberapa jam, dan pelembap yang baik membantu kulit kelopak yang kering, tetapi tiada krim yang boleh mengalihkan lemak yang sudah tertolak ke depan.",
+        },
+        {
+          q: "Kenapa eyebag lebih teruk pada waktu pagi?",
+          a: "Cecair berkumpul di bawah mata semasa anda berbaring rata sepanjang malam, lebih-lebih lagi selepas makan malam yang masin, minum alkohol atau kurang tidur. Ia biasanya berkurang apabila anda mula bergerak. Kantung yang kekal sepanjang hari lebih mungkin lemak.",
         },
       ],
     },
