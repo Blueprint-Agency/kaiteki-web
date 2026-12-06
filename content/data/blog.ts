@@ -866,6 +866,10 @@ const authored: Post[] = [
     description:
       "Cystic acne forms deep, hard lumps that hurt and scar easily. Why it happens, why not to squeeze it, what a doctor may prescribe, and when to book a visit.",
     category: "Skin Concerns",
+    image:
+      "https://cdn.kaiteki.my/blog/cystic-acne/cystic-acne-cover.png",
+    imageAlt:
+      "Line illustration of a young man with his fingertips near his jaw, with a small round area on the lower cheek shaded",
     author: "dr-jen-meng",
     reviewedBy: "dr-chew-yuhhui",
     publishedAt: "2026-12-06",

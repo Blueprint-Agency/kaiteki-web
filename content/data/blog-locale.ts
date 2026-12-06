@@ -493,6 +493,10 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       // kt131's. 囊肿型暗疮 and 硬痘 read 0 and 10. SERP: Taiwanese brands and
       // clinics, Baidu Baike, Mayo Clinic zh-hans; no Malaysian page.
       slug: "cystic-acne",
+      image:
+        "https://cdn.kaiteki.my/blog/cystic-acne/cystic-acne-cover.png",
+      imageAlt:
+        "线条插图：一名年轻男子的指尖靠近下颚，脸颊下方一小块圆形区域以粉色标示",
       title: "囊肿型痘痘为什么会痛？什么时候该看医生",
       seoTitle: "囊肿型痘痘为什么会痛？何时该看医生 | Kaiteki",
       description: "囊肿型痘痘是长在皮肤深处的暗疮，所以又硬又痛，也较容易留疤。了解它为什么不能挤、医生可能开哪些处方药，以及什么情况该尽早看医生。",
@@ -1020,6 +1024,10 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       // sources. "jerawat tiada mata" and "jerawat berdenyut" (GSC queries on
       // /ms/concerns/acne) are answered in the body.
       slug: "cystic-acne",
+      image:
+        "https://cdn.kaiteki.my/blog/cystic-acne/cystic-acne-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang lelaki muda dengan hujung jari dekat rahang, dengan kawasan bulat kecil di pipi bawah berlorek",
       title: "Jerawat batu: kenapa ia sakit dan bila perlu jumpa doktor",
       seoTitle: "Jerawat Batu: Kenapa Sakit & Bila Jumpa Doktor | Kaiteki",
       description: "Jerawat batu terbentuk jauh dalam kulit, jadi ia keras, sakit dan mudah berparut. Kenapa jangan picit, ubat yang doktor mungkin beri, dan bila jumpa doktor.",
