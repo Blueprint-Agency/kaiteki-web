@@ -18,6 +18,48 @@ import type { Post } from "@/lib/types";
 export const localePosts: Record<NonDefaultLocale, Post[]> = {
   zh: [
     {
+      // kt129 · 过年前医美 (中文 SERP: Malaysian clinic promos only; no Ubersuggest
+      // volume). Secondary: 新年前肌肤管理. See the English entry for sources.
+      slug: "glowing-skin-before-chinese-new-year",
+      title: "过年前医美怎么安排？新年前六周的肌肤管理时间表",
+      seoTitle: "过年前医美怎么安排？新年前6周肌肤管理时间表 | Kaiteki",
+      description:
+        "以为过年前一两周再做医美就来得及？从2027年农历新年往回倒数六周：居家护理怎么做，皮秒激光、水光针和Facial最迟何时做，以及哪些疗程最好留到年后。",
+      category: "Skincare",
+      author: "dr-jade",
+      reviewedBy: "dr-lucas-chew",
+      publishedAt: "2026-12-06",
+      readingMinutes: 5,
+      leadAnswer:
+        "最好在农历新年前约六周开始准备，2027年的大年初一是2月6日。居家护理以每天防晒、温和洁面和保湿为主，最后两周不要换新产品。诊所疗程按恢复期安排：激光和水光针疗程先做，Facial 放最后，约在年前一周。效果因人而异。",
+      concerns: ["pigmentation"],
+      treatments: ["skin-booster", "pico-laser", "facial-treatments", "vascular-pigment-laser"],
+      technology: ["rejuran", "profhilo"],
+      related: ["after-facial-laser-aftercare", "skin-booster-vs-microneedling", "melasma-vs-pigmentation"],
+      faqs: [
+        {
+          q: "过年前一周还能做什么让皮肤有光泽？",
+          a: "维持皮肤已经习惯的护理：防晒、温和洁面和保湿，再加上睡眠和喝水。年前约一周做一次没有恢复期的 Facial，可以清洁皮肤表面。这时才开始做激光或注射就太迟了。",
+        },
+        {
+          q: "过年前多久做激光比较好？",
+          a: "皮秒激光的最后一次最好在年前约三周，让脱屑有时间消退。较强的换肤激光建议留到年后再做。",
+        },
+        {
+          q: "过年前可以打水光针吗？",
+          a: "可以，只要时间来得及。小鼓包通常一两天内消退，但瘀青可能更久，所以最后一次最好在年前约两周。水光针是以疗程进行的，要提早开始。",
+        },
+        {
+          q: "过年前可以换新的精华液吗？",
+          a: "离过年至少还有四周才换。一次只加一样，先做局部测试。最后两周不要用任何新产品。",
+        },
+        {
+          q: "过年前一天可以做 Facial 吗？",
+          a: "最好在年前约一周做。清理毛孔后可能会有些泛红或冒痘，一周的时间足够让它平复。",
+        },
+      ],
+    },
+    {
       // kt105 · 激光后注意事项 (also 医美恢复期, 激光祛斑多久恢复; docs/18 §6 Q7).
       slug: "after-facial-laser-aftercare",
       image: "https://cdn.kaiteki.my/blog/after-facial-laser-aftercare/after-facial-laser-aftercare-cover.png",
@@ -280,6 +322,49 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
     },
   ],
   ms: [
+    {
+      // kt129 · BM edition on "kulit glowing" (170/mo, SD 9; kulit muka glowing
+      // 140, muka glowing 110). SERP: HelloDoktor, theAsianparent, lifestyle
+      // titles, no festive angle. See the English entry for sources.
+      slug: "glowing-skin-before-chinese-new-year",
+      title: "Cara dapatkan kulit glowing sebelum Tahun Baru Cina: pelan enam minggu",
+      seoTitle: "Pelan Kulit Glowing Sebelum Tahun Baru Cina | Kaiteki",
+      description:
+        "Pelan enam minggu untuk kulit glowing sebelum Tahun Baru Cina 2027: penjagaan di rumah, dan bila perlu buat setiap rawatan klinik supaya kulit sempat pulih.",
+      category: "Skincare",
+      author: "dr-jade",
+      reviewedBy: "dr-lucas-chew",
+      publishedAt: "2026-12-06",
+      readingMinutes: 6,
+      leadAnswer:
+        "Mulakan kira-kira enam minggu sebelum Tahun Baru Cina, yang jatuh pada 6 Februari 2027. Di rumah, cukup dengan pelindung matahari setiap hari, pencuci yang lembut dan pelembap, dan jangan cuba produk baharu dalam dua minggu terakhir. Di klinik, ikut tempoh pemulihan: laser dan skin booster dahulu, facial paling akhir. Hasil berbeza bagi setiap individu.",
+      concerns: ["pigmentation"],
+      treatments: ["skin-booster", "pico-laser", "facial-treatments", "vascular-pigment-laser"],
+      technology: ["rejuran", "profhilo"],
+      related: ["after-facial-laser-aftercare", "skin-booster-vs-microneedling", "melasma-vs-pigmentation"],
+      faqs: [
+        {
+          q: "Bagaimana nak dapatkan kulit glowing seminggu sebelum Tahun Baru Cina?",
+          a: "Kekalkan rutin yang kulit anda sudah biasa: pelindung matahari, pencuci lembut dan pelembap, tidur dan air. Facial tanpa tempoh pemulihan kira-kira seminggu sebelum boleh membersihkan permukaan kulit. Sudah terlambat untuk memulakan laser atau suntikan.",
+        },
+        {
+          q: "Berapa lama sebelum Tahun Baru Cina patut buat laser?",
+          a: "Untuk Pico Laser, sesi terakhir sebaiknya kira-kira tiga minggu sebelum, supaya kulit yang mengelupas sempat pulih. Laser resurfacing yang lebih kuat lebih sesuai dibuat selepas cuti.",
+        },
+        {
+          q: "Bolehkah buat skin booster sebelum Tahun Baru Cina?",
+          a: "Boleh, jika masa mencukupi. Benjolan kecil biasanya hilang dalam sehari dua, tetapi lebam mungkin lebih lama, jadi sesi terakhir sebaiknya kira-kira dua minggu sebelum. Skin booster dibuat sebagai kursus, jadi mulakan awal.",
+        },
+        {
+          q: "Patutkah saya cuba serum baharu sebelum Tahun Baru Cina?",
+          a: "Hanya jika masih ada sekurang-kurangnya empat minggu. Tambah satu produk pada satu masa dan buat ujian tampalan. Jangan cuba apa-apa yang baharu dalam dua minggu terakhir.",
+        },
+        {
+          q: "Selamatkah buat facial sehari sebelum Tahun Baru Cina?",
+          a: "Lebih baik buat kira-kira seminggu sebelum. Cabutan boleh meninggalkan sedikit kemerahan atau jerawat, dan seminggu memberi masa untuk ia reda.",
+        },
+      ],
+    },
     {
       // kt105 · BM lead piece: pantang selepas laser muka (docs/18 §6 Q7).
       slug: "after-facial-laser-aftercare",

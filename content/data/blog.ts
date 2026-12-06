@@ -17,6 +17,58 @@ import { legacyPosts } from "./blog-legacy.ts";
  */
 const authored: Post[] = [
   {
+    // kt129 · Pre-CNY glow plan. EN "glowing skin" (880/mo, SD 23; Malaysian SERP
+    // held by Healthline, Medical News Today and skincare brands, so the realistic
+    // target is the CNY long tail). 中文 过年前医美 (SERP: clinic promos only, no
+    // volume data) · BM kulit glowing (170/mo, SD 9).
+    // Recovery windows: content/data/treatments.ts (pico-laser, skin-booster,
+    // vascular-pigment-laser, microneedling, resurfacing-laser, facial-treatments).
+    // CNY 2027 = Saturday 6 February. Update the dates every year (CNY 2028 = 26 Jan).
+    slug: "glowing-skin-before-chinese-new-year",
+    title: "Glowing skin before Chinese New Year: a six-week clinic and home plan",
+    seoTitle: "Glowing Skin Before Chinese New Year: 6-Week Plan | Kaiteki",
+    description:
+      "A six-week plan for glowing skin before Chinese New Year 2027: simple home care, and the last week to book each clinic treatment so its downtime clears in time.",
+    category: "Skincare",
+    author: "dr-jade",
+    reviewedBy: "dr-lucas-chew",
+    publishedAt: "2026-12-06",
+    readingMinutes: 5,
+    leadAnswer:
+      "Start about six weeks before Chinese New Year, which falls on 6 February 2027. At home, keep to daily sunscreen, a gentle cleanser and moisturiser, and add nothing new in the final two weeks. In the clinic, book by downtime: lasers and skin booster courses first, a facial last, about a week before. Results vary between individuals.",
+    concerns: ["pigmentation"],
+    treatments: ["skin-booster", "pico-laser", "facial-treatments", "vascular-pigment-laser"],
+    technology: ["rejuran", "profhilo"],
+    related: [
+      "the-secret-behind-glowing-even-skin",
+      "after-facial-laser-aftercare",
+      "how-to-prolong-results-after-skin-booster",
+      "skin-booster-vs-microneedling",
+    ],
+    faqs: [
+      {
+        q: "How can I get glowing skin a week before Chinese New Year?",
+        a: "Keep to what your skin already knows: sunscreen, a gentle cleanser and moisturiser, sleep and water. A no-downtime facial about a week before can clear the surface. It is too late to start lasers or injections.",
+      },
+      {
+        q: "How long before Chinese New Year should I do laser?",
+        a: "For Pico Laser, have the last session about three weeks before, so any flaking has cleared. Stronger resurfacing lasers are better booked after the holidays.",
+      },
+      {
+        q: "Can I have skin booster injections before Chinese New Year?",
+        a: "Yes, if the timing allows. Bumps usually settle within a day or two, but bruising can take longer, so have the last session about two weeks before. Skin boosters work as a course, so start early.",
+      },
+      {
+        q: "Should I start a new serum before Chinese New Year?",
+        a: "Only if there are at least four weeks to go. Add one product at a time and patch-test it. Introduce nothing new in the last two weeks.",
+      },
+      {
+        q: "Is it safe to get a facial the day before Chinese New Year?",
+        a: "It is better to have it about a week before. Extraction can leave some redness or a breakout, and a week gives that time to settle.",
+      },
+    ],
+  },
+  {
     slug: "ultherapy-vs-hifu-difference-which-suits-you",
     title: "Ultherapy vs HIFU: what’s the difference and which suits you?",
     seoTitle: "Ultherapy vs HIFU: What’s the Difference? | Kaiteki",
