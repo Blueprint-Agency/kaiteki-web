@@ -214,6 +214,10 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       // ⚑Y: no brand name in copy; 肉毒杆菌素 / 肌肉放松针 only. See the English
       // entry in content/data/blog.ts for sources.
       slug: "masseter-toxin",
+      image:
+        "https://cdn.kaiteki.my/blog/masseter-toxin/masseter-toxin-cover.png",
+      imageAlt:
+        "线条插图：一名女子以指尖轻触下颚下方，两侧咬肌以粉色标示",
       title: "打咬肌瘦脸针：哪些人适合，哪些人不适合",
       seoTitle: "打咬肌瘦脸针：谁适合、谁不适合 | Kaiteki",
       description:
@@ -728,6 +732,10 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       // out as copy). Toksin botulinum / suntikan pelemas otot only. See the
       // English entry in content/data/blog.ts for sources.
       slug: "masseter-toxin",
+      image:
+        "https://cdn.kaiteki.my/blog/masseter-toxin/masseter-toxin-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang wanita meletakkan hujung jari di bawah rahang, dengan otot rahang di kedua-dua belah berlorek",
       title: "Suntikan kecilkan rahang (otot masseter): siapa sesuai dan siapa tidak",
       seoTitle: "Suntikan Kecilkan Rahang: Siapa Sesuai & Tidak | Kaiteki",
       description:

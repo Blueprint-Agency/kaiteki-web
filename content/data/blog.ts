@@ -428,6 +428,10 @@ const authored: Post[] = [
     description:
       "How a muscle-relaxing injection into the masseter may slim a wide jaw, who it suits and who it does not, how the change develops, and the risks to know first.",
     category: "Device & Injectables",
+    image:
+      "https://cdn.kaiteki.my/blog/masseter-toxin/masseter-toxin-cover.png",
+    imageAlt:
+      "Line illustration of a woman resting her fingertips below the jaw, with the jaw muscle on each side shaded",
     author: "dr-jeremy-low",
     reviewedBy: "dr-yeong-bin",
     publishedAt: "2026-12-06",
