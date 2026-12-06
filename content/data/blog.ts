@@ -30,6 +30,10 @@ const authored: Post[] = [
     description:
       "A six-week plan for glowing skin before Chinese New Year 2027: simple home care, and the last week to book each clinic treatment so its downtime clears in time.",
     category: "Skincare",
+    image:
+      "https://cdn.kaiteki.my/blog/glowing-skin-before-chinese-new-year/glowing-skin-before-chinese-new-year-cover.png",
+    imageAlt:
+      "Line illustration of a woman pressing moisturiser into her cheek, with the cheeks and forehead shaded",
     author: "dr-jade",
     reviewedBy: "dr-lucas-chew",
     publishedAt: "2026-12-06",

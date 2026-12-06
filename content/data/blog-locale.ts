@@ -21,6 +21,10 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       // kt129 · 过年前医美 (中文 SERP: Malaysian clinic promos only; no Ubersuggest
       // volume). Secondary: 新年前肌肤管理. See the English entry for sources.
       slug: "glowing-skin-before-chinese-new-year",
+      image:
+        "https://cdn.kaiteki.my/blog/glowing-skin-before-chinese-new-year/glowing-skin-before-chinese-new-year-cover.png",
+      imageAlt:
+        "线条插图：一名女子将保湿霜轻按在脸颊上，两颊和额头以粉色标示",
       title: "过年前医美怎么安排？新年前六周的肌肤管理时间表",
       seoTitle: "过年前医美怎么安排？新年前6周肌肤管理时间表 | Kaiteki",
       description:
@@ -527,6 +531,10 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       // 140, muka glowing 110). SERP: HelloDoktor, theAsianparent, lifestyle
       // titles, no festive angle. See the English entry for sources.
       slug: "glowing-skin-before-chinese-new-year",
+      image:
+        "https://cdn.kaiteki.my/blog/glowing-skin-before-chinese-new-year/glowing-skin-before-chinese-new-year-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang wanita menekan pelembap ke pipinya, dengan pipi dan dahi berlorek",
       title: "Cara dapatkan kulit glowing sebelum Tahun Baru Cina: pelan enam minggu",
       seoTitle: "Pelan Kulit Glowing Sebelum Tahun Baru Cina | Kaiteki",
       description:
