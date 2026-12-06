@@ -216,6 +216,10 @@ const authored: Post[] = [
     description:
       "What causes a double chin and the non-surgical options that may reduce it, from fat freezing to HIFU and filler, matched to fat, loose skin or chin shape.",
     category: "Skin Concerns",
+    image:
+      "https://cdn.kaiteki.my/blog/double-chin/double-chin-cover.png",
+    imageAlt:
+      "Line illustration of a woman in side profile with the area under the chin shaded",
     author: "dr-lim-xiao-chien",
     reviewedBy: "dr-william-yap",
     publishedAt: "2026-12-06",

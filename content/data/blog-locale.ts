@@ -94,6 +94,10 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       // See the English entry in content/data/blog.ts for keywords and sources.
       // Onda Face is named but not linked: /zh/technology/onda-face is still a draft.
       slug: "double-chin",
+      image:
+        "https://cdn.kaiteki.my/blog/double-chin/double-chin-cover.png",
+      imageAlt:
+        "线条插图：一名女子的侧脸，下巴下方以粉色标示",
       title: "双下巴怎么消除？不开刀的方法，要先看成因",
       seoTitle: "双下巴怎么消除？不开刀的改善方法 | Kaiteki",
       description:
@@ -604,6 +608,10 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       // berlapis" (50/mo). See the English entry in content/data/blog.ts for sources.
       // Onda Face is named but not linked: /ms/technology/onda-face is still a draft.
       slug: "double-chin",
+      image:
+        "https://cdn.kaiteki.my/blog/double-chin/double-chin-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang wanita dari sisi, dengan kawasan bawah dagu berlorek",
       title: "Cara hilangkan double chin (dagu berlapis) tanpa pembedahan",
       seoTitle: "Cara Hilangkan Double Chin Tanpa Pembedahan | Kaiteki",
       description:
