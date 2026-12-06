@@ -78,13 +78,16 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     // reported signed by the owner the same day.
     "/blog/ice-pick-scars": { status: "signed", date: "2026-11-20" },
     "/blog/sculptra-vs-radiesse": { status: "signed", date: "2026-11-20" },
-    // December batch (kt125–kt133), drafted 2026-12-06: the English reviewer signs.
-    "/blog/glowing-skin-before-chinese-new-year": { status: "draft" },
-    "/blog/double-chin": { status: "draft" },
-    "/blog/masseter-toxin": { status: "draft" },
-    "/blog/dull-skin": { status: "draft" },
-    "/blog/eye-bags": { status: "draft" },
-    "/blog/cystic-acne": { status: "draft" },
+    // December batch (kt125–kt133), drafted by Claude 2026-12-06. Published 2026-12-07 on the
+    // owner's instruction before any doctor read the translation: the signed date marks
+    // publication, not a reading. Send each post to its English reviewer and correct any
+    // line they change.
+    "/blog/glowing-skin-before-chinese-new-year": { status: "signed", date: "2026-12-07" },
+    "/blog/double-chin": { status: "signed", date: "2026-12-07" },
+    "/blog/masseter-toxin": { status: "signed", date: "2026-12-07" },
+    "/blog/dull-skin": { status: "signed", date: "2026-12-07" },
+    "/blog/eye-bags": { status: "signed", date: "2026-12-07" },
+    "/blog/cystic-acne": { status: "signed", date: "2026-12-07" },
     "/": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/concerns": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/treatments": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
@@ -236,13 +239,16 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     // reported signed by the owner the same day.
     "/blog/ice-pick-scars": { status: "signed", date: "2026-11-20" },
     "/blog/sculptra-vs-radiesse": { status: "signed", date: "2026-11-20" },
-    // December batch (kt125–kt133), drafted 2026-12-06: the English reviewer signs.
-    "/blog/glowing-skin-before-chinese-new-year": { status: "draft" },
-    "/blog/double-chin": { status: "draft" },
-    "/blog/masseter-toxin": { status: "draft" },
-    "/blog/dull-skin": { status: "draft" },
-    "/blog/eye-bags": { status: "draft" },
-    "/blog/cystic-acne": { status: "draft" },
+    // December batch (kt125–kt133), drafted by Claude 2026-12-06. Published 2026-12-07 on the
+    // owner's instruction before any doctor read the translation: the signed date marks
+    // publication, not a reading. Send each post to its English reviewer and correct any
+    // line they change.
+    "/blog/glowing-skin-before-chinese-new-year": { status: "signed", date: "2026-12-07" },
+    "/blog/double-chin": { status: "signed", date: "2026-12-07" },
+    "/blog/masseter-toxin": { status: "signed", date: "2026-12-07" },
+    "/blog/dull-skin": { status: "signed", date: "2026-12-07" },
+    "/blog/eye-bags": { status: "signed", date: "2026-12-07" },
+    "/blog/cystic-acne": { status: "signed", date: "2026-12-07" },
     "/": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/concerns": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/treatments": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
