@@ -242,7 +242,7 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
         },
         {
           q: "打咬肌效果维持多久？",
-          a: "效果是暂时的。神经讯号会慢慢恢复，肌肉也会回到原本的活动程度，所以这是循环疗程。多久打一次取决于剂量和你的反应，由医生在复诊时决定，而不是固定时间表。",
+          a: "效果是暂时的。神经讯号会在之后几个月慢慢恢复，肌肉也会回到原本的活动程度，所以这是循环疗程。多久打一次取决于剂量和你的反应，由医生在复诊时决定，而不是固定时间表。",
         },
         {
           q: "打咬肌会让脸变松吗？",
@@ -311,7 +311,7 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       reviewedBy: "dr-jessie-lim",
       publishedAt: "2026-12-06",
       readingMinutes: 6,
-      leadAnswer: "眼袋通常是水分造成的浮肿、眼周脂肪凸出形成的鼓包，或两者兼有，下方的泪沟还会让它显得更大。居家护理可以减轻浮肿；填充、水光针或射频能改善部分眼袋的外观，但不能去除脂肪。明显的脂肪型眼袋需要下眼睑手术。",
+      leadAnswer: "眼袋通常是水分造成的浮肿、眼周脂肪凸出形成的鼓包，或两者兼有，下方的泪沟还会让它显得更大；黑眼圈则是色素、血管或阴影造成的颜色变化。居家护理可以减轻浮肿；填充、水光针或射频可能改善部分眼袋的外观，但不能去除脂肪。明显的脂肪型眼袋需要下眼睑手术。",
       concerns: ["dark-eye-circles"],
       treatments: ["panda-eye-treatment", "dermal-fillers", "skin-booster", "radiofrequency", "vascular-pigment-laser"],
       technology: ["deusaderm", "density"],
@@ -776,7 +776,7 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
         },
         {
           q: "Berapa lama kesannya bertahan?",
-          a: "Kesannya sementara. Isyarat saraf kembali perlahan-lahan dan otot kembali aktif seperti biasa, jadi rawatan ialah kitaran berulang. Kekerapannya bergantung pada dos dan tindak balas anda, dan diputuskan semasa temu janji susulan, bukan mengikut jadual tetap.",
+          a: "Kesannya sementara. Dalam beberapa bulan berikutnya, isyarat saraf kembali perlahan-lahan dan otot kembali aktif seperti biasa, jadi rawatan ialah kitaran berulang. Kekerapannya bergantung pada dos dan tindak balas anda, dan diputuskan semasa temu janji susulan, bukan mengikut jadual tetap.",
         },
         {
           q: "Adakah ia menyebabkan muka kendur?",
@@ -845,7 +845,7 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       reviewedBy: "dr-jessie-lim",
       publishedAt: "2026-12-06",
       readingMinutes: 6,
-      leadAnswer: "Eyebag biasanya bengkak akibat cecair, kantung daripada lemak yang melapik mata, atau kedua-duanya, selalunya di atas lekuk yang membuatkannya nampak lebih besar. Penjagaan di rumah mengurangkan sembap. Filler, skin booster atau radiofrekuensi boleh memperbaiki rupa sesetengah eyebag tetapi tidak membuang lemak. Kantung lemak yang besar memerlukan pembedahan kelopak mata bawah.",
+      leadAnswer: "Eyebag biasanya bengkak akibat cecair, kantung daripada lemak yang melapik mata, atau kedua-duanya, selalunya di atas lekuk yang membuatkannya nampak lebih besar; lingkaran gelap pula ialah perubahan warna akibat pigmen, salur darah atau bayang. Penjagaan di rumah boleh mengurangkan sembap. Filler, skin booster atau radiofrekuensi mungkin memperbaiki rupa sesetengah eyebag tetapi tidak membuang lemak. Kantung lemak yang besar memerlukan pembedahan kelopak mata bawah.",
       concerns: ["dark-eye-circles"],
       treatments: ["panda-eye-treatment", "dermal-fillers", "skin-booster", "radiofrequency", "vascular-pigment-laser"],
       technology: ["deusaderm", "density"],
@@ -930,7 +930,7 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       publishedAt: "2026-12-06",
       readingMinutes: 5,
       leadAnswer:
-        "Kulit kusam ialah kulit yang memantulkan cahaya secara tidak sekata, jadi ia nampak hambar, kasar atau letih. Punca biasa ialah sel kulit mati yang terkumpul, kekurangan air, pendedahan matahari, pigmen tidak sekata dan kemerahan, selalunya serentak. Pelindung matahari setiap hari dan rutin yang lembut membantu kebanyakan orang. Jika berterusan, doktor menilai punca dahulu sebelum mencadangkan sebarang rawatan. Hasil berbeza bagi setiap individu.",
+        "Kulit kusam ialah kulit yang memantulkan cahaya secara tidak sekata, jadi ia nampak hambar, kasar atau letih. Punca biasa ialah sel kulit mati yang terkumpul, kekurangan air, pendedahan matahari, pigmen tidak sekata dan kemerahan, selalunya serentak. Pelindung matahari setiap hari dan rutin yang lembut membantu kebanyakan orang. Jika berterusan, doktor menilai puncanya sebelum mencadangkan rawatan. Hasil berbeza bagi setiap individu.",
       concerns: ["pigmentation", "vascular-lesions", "melasma"],
       treatments: ["facial-treatments", "skin-booster", "pico-laser", "vascular-pigment-laser"],
       technology: ["hydrafacial", "silkpeel", "profhilo", "rejuran"],

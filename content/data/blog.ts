@@ -452,7 +452,7 @@ const authored: Post[] = [
       },
       {
         q: "How long does it last?",
-        a: "The effect is temporary. Nerve signalling gradually returns and the muscle resumes its usual activity, so treatment is a repeating cycle. How often depends on the dose and how you respond, and it is decided at review rather than on a fixed schedule.",
+        a: "The effect is temporary. Over the following months nerve signalling gradually returns and the muscle resumes its usual activity, so treatment is a repeating cycle. How often depends on the dose and how you respond, and it is decided at review rather than on a fixed schedule.",
       },
       {
         q: "Will it make my face sag?",
