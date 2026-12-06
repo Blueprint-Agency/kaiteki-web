@@ -293,6 +293,60 @@ const authored: Post[] = [
     ],
   },
   {
+    // kt132 · masseter botox (720/mo MY, SD 17; jaw botox 260). ⚑Y: "Botox" is
+    // the searched keyword only and never appears in copy; prescription-medicine
+    // framing. Every clinical fact is taken from the reviewed clinic data:
+    // treatments.ts botulinum-toxin (avoidIf, sessionSteps, risks, postCare,
+    // durationDowntime) and concerns.ts face-contouring (Muscle tab, clench
+    // test, treatment card, risks, FAQ). The "about two weeks to settle" onset
+    // matches the kt129 CNY post. No brand named (technology.ts lists Botox,
+    // but the row flag rules the brand out).
+    // Checked for coverage, not cited: drnazeliaclinic.my masseter guide,
+    // cliqueclinic.com/blog/masseter-botox, drjaneclinic.com/masseter-btx,
+    // regenxclinic.com masseter price page (all December 2026).
+    slug: "masseter-toxin",
+    title: "Jaw-slimming toxin (masseter): who it suits and who it doesn't",
+    seoTitle: "Masseter Toxin for Jaw Slimming: Who It Suits | Kaiteki",
+    description:
+      "How a muscle-relaxing injection into the masseter may slim a wide jaw, who it suits and who it does not, how the change develops, and the risks to know first.",
+    category: "Device & Injectables",
+    author: "dr-jeremy-low",
+    reviewedBy: "dr-yeong-bin",
+    publishedAt: "2026-12-06",
+    readingMinutes: 6,
+    leadAnswer:
+      "A muscle-relaxing injection into the masseter, the chewing muscle at the back of the jaw, may gradually slim the lower face when that muscle is what makes it wide. It does not help width from fat, loose skin or bone. Botulinum toxin is a prescription medicine, so a doctor examines your jaw first, and the effect is temporary.",
+    concerns: ["face-contouring", "face-lifting"],
+    treatments: ["botulinum-toxin", "fat-freezing", "hifu", "dermal-fillers"],
+    related: ["how-to-get-v-shape-face", "chin-filler-before-and-after"],
+    faqs: [
+      {
+        q: "Will a masseter injection change my face shape?",
+        a: "It can, where the muscle is genuinely adding width at the back of the jaw. The muscle works less forcefully and gradually reduces in bulk over weeks, which may soften the outline from the front. If fat, loose skin or bone is the main cause, it will not.",
+      },
+      {
+        q: "How long before I notice a difference?",
+        a: "The muscle starts to work less within days to about two weeks. Any change in width develops gradually over the weeks after that, and how much you see varies between people. The doctor reviews you before anything further is decided.",
+      },
+      {
+        q: "Is the effect permanent?",
+        a: "No. Nerve signalling gradually returns and the muscle resumes its usual activity, so treatment is a repeating cycle. How often depends on the dose and how you respond, and it is decided at review rather than on a fixed schedule.",
+      },
+      {
+        q: "Will it make my face sag?",
+        a: "The injection does not loosen skin. Where loose skin is already part of the picture, though, reducing the bulk of the muscle underneath may make that laxity more noticeable, which is one reason the doctor checks the skin along the jaw first.",
+      },
+      {
+        q: "Will it affect eating?",
+        a: "Some people find chewing tough or chewy food more tiring for a while, or feel a mild ache. This is usually temporary. Contact the clinic if you have any difficulty swallowing, speaking or breathing.",
+      },
+      {
+        q: "Can it help with teeth grinding?",
+        a: "A doctor may consider it for someone who clenches or grinds, but grinding has consequences for your teeth, so any dental cause is assessed alongside it, usually with your dentist. Mention a sore jaw on waking, headaches or worn teeth at the consultation.",
+      },
+    ],
+  },
+  {
     slug: "lip-filler-malaysia-types-cost-what-to-expect",
     title: "Lip fillers in Malaysia: types, what the cost depends on, and what to expect",
     seoTitle: "Lip Fillers Malaysia: Types, Cost & What to Expect | Kaiteki",
