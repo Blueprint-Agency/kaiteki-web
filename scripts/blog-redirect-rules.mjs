@@ -19,6 +19,8 @@ export const MOVED = {
   "rhinoplasty-vs-nose-thread-lift": "/treatments/nose-thread-lift",
   // Consolidated into the three-device comparison (2026-11-20).
   "oligio-vs-density": "/blog/xerf-vs-oligio-vs-density",
+  // Rewritten in place under the same slug, now an authored post (kt133, 2026-12-06).
+  "dull-skin": "/blog/dull-skin",
 };
 
 /** Old slugs that posts still link to. WordPress 301s the first three; the rest

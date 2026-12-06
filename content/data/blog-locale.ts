@@ -321,6 +321,51 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       ],
     },
     {
+      // kt133 · 中文 on 皮肤暗沉 (no Ubersuggest volume for Malaysia; docs/20:
+      // 皮秒 暗沉 returns in autocomplete, 水光针 暗沉 empty). SERP 2026-12-06:
+      // Taiwan brand blogs (traditional script, whitening product pitches),
+      // Zhihu, a 2016 people.cn page; kaiteki.my/zh/treatments/pico-laser is #2
+      // for 皮秒 暗沉. No whitening wording (⚑Y). See the English entry for sources.
+      slug: "dull-skin",
+      title: "皮肤暗沉怎么办？原因、居家护理与诊所疗程",
+      seoTitle: "皮肤暗沉怎么办？原因与诊所疗程 | Kaiteki",
+      description:
+        "皮肤暗沉是什么意思？角质堆积、缺水、日晒、色素不均和泛红是常见原因。教你按原因在家护理，以及医生何时会建议面部护理、水光针或皮秒激光。",
+      category: "Skin Concerns",
+      author: "dr-teresa-tan",
+      reviewedBy: "dr-jacqueline-tan",
+      publishedAt: "2026-12-06",
+      readingMinutes: 5,
+      leadAnswer:
+        "皮肤暗沉是指皮肤反光不均匀，看起来平淡、粗糙或疲倦。常见原因是老废角质堆积、缺水、日晒、色素不均和泛红，而且常常同时存在。每天防晒和温和的护肤步骤对多数人有帮助；如果仍然暗沉，医生会按原因建议疗程。效果因人而异。",
+      concerns: ["pigmentation", "vascular-lesions", "melasma"],
+      treatments: ["facial-treatments", "skin-booster", "pico-laser", "vascular-pigment-laser"],
+      technology: ["hydrafacial", "silkpeel", "profhilo", "rejuran"],
+      related: ["after-facial-laser-aftercare", "melasma-vs-pigmentation", "skin-booster-vs-microneedling"],
+      faqs: [
+        {
+          q: "皮肤暗沉最主要的原因是什么？",
+          a: "很少只有一个原因。老废角质堆积、冷气房造成的缺水、每天的日晒、色素不均和泛红最常见，而且常常重叠，所以第一步是找出哪几个适用于你。",
+        },
+        {
+          q: "皮肤暗沉和皮肤黑是一样的吗？",
+          a: "不一样。暗沉说的是皮肤反光的状态，不是肤色深浅。任何肤色都可能有光泽，也都可能暗沉，目标是在你原本的肤色下看起来更健康、更均匀。",
+        },
+        {
+          q: "改善皮肤暗沉需要多久？",
+          a: "简单的护肤步骤要坚持几个星期再判断效果。水光针或皮秒激光是以疗程安排的，变化会逐渐出现，效果因人而异。",
+        },
+        {
+          q: "皮肤暗沉适合做什么疗程？",
+          a: "要看原因。面部护理适合角质堆积和毛孔堵塞，水光针适合缺水，皮秒激光可能适合色素不均，血管激光可能适合泛红。医生会先评估，有时并不需要疗程。",
+        },
+        {
+          q: "皮肤暗沉会是健康问题的迹象吗？",
+          a: "有时会。脸色苍白又特别疲倦或气喘，可能是贫血的迹象；皮肤或眼白发黄则需要尽快就医。出现这些情况，请先看普通科医生，再考虑护肤。",
+        },
+      ],
+    },
+    {
       // kt110, see the English entry in content/data/blog.ts for sources.
       slug: "skin-booster-vs-microneedling",
       image: "https://cdn.kaiteki.my/blog/skin-booster-vs-microneedling/skin-booster-vs-microneedling-cover.png",
@@ -711,6 +756,51 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
         {
           q: "Apakah hiperplasia adipos paradoks?",
           a: "Kesan lewat yang jarang di mana lemak yang dirawat menjadi lebih keras dan besar, bukan berkurang. Ia tidak hilang sendiri, jadi jumpa doktor jika anda perasan.",
+        },
+      ],
+    },
+    {
+      // kt133 · BM lead edition on "kulit kusam" (1,900/mo, SD 13; contoh kulit
+      // kusam 210, kulit kusam in english 260, skincare untuk kulit kusam 110).
+      // SERP 2026-12-06: DoctorOnCall, HelloDoktor, cliniccleo.com #3,
+      // hellosehat.com (Indonesian) #4, drchongclinic.com #7, all 7-10 cause
+      // listicles. No whitening wording (⚑Y). See the English entry for sources.
+      slug: "dull-skin",
+      title: "Kulit kusam: punca, dan apa yang membantu di rumah dan di klinik",
+      seoTitle: "Kulit Kusam: Punca dan Rawatan di Klinik | Kaiteki",
+      description:
+        "Maksud kulit kusam, puncanya dalam cuaca Malaysia, penjagaan di rumah yang membantu, dan rawatan klinik yang mungkin dicadangkan doktor selepas punca jelas.",
+      category: "Skin Concerns",
+      author: "dr-teresa-tan",
+      reviewedBy: "dr-jacqueline-tan",
+      publishedAt: "2026-12-06",
+      readingMinutes: 5,
+      leadAnswer:
+        "Kulit kusam ialah kulit yang memantulkan cahaya secara tidak sekata, jadi ia nampak hambar, kasar atau letih. Punca biasa ialah sel kulit mati yang terkumpul, kekurangan air, pendedahan matahari, pigmen tidak sekata dan kemerahan, selalunya serentak. Pelindung matahari setiap hari dan rutin yang lembut membantu kebanyakan orang. Jika berterusan, doktor memilih rawatan mengikut punca.",
+      concerns: ["pigmentation", "vascular-lesions", "melasma"],
+      treatments: ["facial-treatments", "skin-booster", "pico-laser", "vascular-pigment-laser"],
+      technology: ["hydrafacial", "silkpeel", "profhilo", "rejuran"],
+      related: ["after-facial-laser-aftercare", "melasma-vs-pigmentation", "skin-booster-vs-microneedling"],
+      faqs: [
+        {
+          q: "Apakah punca utama kulit kusam?",
+          a: "Jarang hanya satu. Sel kulit mati yang terkumpul, kekurangan air akibat bilik berhawa dingin, pendedahan matahari setiap hari, pigmen tidak sekata dan kemerahan ialah yang paling biasa, dan selalunya bertindih. Sebab itu langkah pertama ialah mengenal pasti punca anda.",
+        },
+        {
+          q: "Adakah kulit kusam sama dengan kulit gelap?",
+          a: "Tidak. Kusam menggambarkan cara kulit memantulkan cahaya, bukan warnanya. Kulit apa-apa warna boleh nampak berseri atau kusam, dan tujuannya ialah kulit yang lebih sihat dan sekata dalam warna asal anda.",
+        },
+        {
+          q: "Berapa lama untuk kulit kusam bertambah baik?",
+          a: "Beri rutin yang ringkas dan konsisten beberapa minggu sebelum menilainya. Rawatan klinik seperti skin booster atau Pico Laser dibuat sebagai kursus, jadi sebarang perubahan berlaku secara beransur-ansur. Hasil berbeza bagi setiap individu.",
+        },
+        {
+          q: "Rawatan klinik apa yang sesuai untuk kulit kusam?",
+          a: "Bergantung pada punca. Facial sesuai untuk sel kulit mati dan pori tersumbat, skin booster untuk kulit kurang air, Pico Laser mungkin sesuai untuk pigmen tidak sekata, dan laser vaskular mungkin sesuai untuk kemerahan. Doktor menilai dahulu, dan kadangkala tiada rawatan diperlukan.",
+        },
+        {
+          q: "Bolehkah kulit kusam menjadi tanda masalah kesihatan?",
+          a: "Kadangkala. Pucat disertai rasa sangat letih atau sesak nafas boleh menjadi tanda anemia, dan kulit atau mata yang kekuningan perlu segera diperiksa doktor. Jumpa doktor am untuk keadaan ini sebelum mencuba penjagaan kulit.",
         },
       ],
     },
