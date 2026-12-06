@@ -188,6 +188,64 @@ const authored: Post[] = [
     treatments: ["resurfacing-laser", "vascular-pigment-laser", "facial-treatments"],
   },
   {
+    // kt127 · double chin. EN "double chin" (3,600/mo MY, SD 21; "double chin removal"
+    // 390, "how to remove double chin" 720, Ubersuggest 2026-12-06). 中文 written on
+    // 双下巴怎么消除 / 消除双下巴 (Ubersuggest returns no zh data for MY; kaiteki.my/zh/
+    // treatments/fat-freezing already ranks #1 for 冷冻溶脂 双下巴 马来西亚, so the post
+    // stays informational and links there). BM written on "cara hilangkan double chin"
+    // (390–480/mo) with "dagu berlapis" (50/mo).
+    // GSC (Sep–Dec 2026): double-chin injection queries land on the legacy
+    // /blog/fat-melting-injection (pos 2–9), which promotes deoxycholic acid. This post
+    // does not link to it; flag for the integrator whether that legacy post should be
+    // retired or redirected here, since Kaiteki no longer lists fat-dissolving injections.
+    // Every treatment fact is taken from the signed /treatments/fat-freezing, /hifu,
+    // /microwave-contouring, /technology/onda-face, cooltech, coolsculpting and
+    // /concerns/face-contouring pages. Sources checked, not cited on the page:
+    // Healthline "How can I get rid of my double chin?"; Johns Hopkins Medicine,
+    // "Double chin surgery: what you need to know"; Acibadem "The exercise myth vs real
+    // options" (red flags for a lump under the jaw); FDA label for deoxycholic acid
+    // (Kybella), a prescription medicine.
+    // Author dr-lim-xiao-chien, reviewer dr-william-yap (both proposed).
+    slug: "double-chin",
+    title: "Double chin: what reduces it without surgery",
+    seoTitle: "Double Chin: What Reduces It Without Surgery | Kaiteki",
+    description:
+      "What causes a double chin and the non-surgical options that may reduce it, from fat freezing to HIFU and filler, matched to fat, loose skin or chin shape.",
+    category: "Skin Concerns",
+    author: "dr-lim-xiao-chien",
+    reviewedBy: "dr-william-yap",
+    publishedAt: "2026-12-06",
+    readingMinutes: 6,
+    leadAnswer:
+      "Without surgery, a double chin is reduced by treating its cause. A pocket of fat may respond to weight loss, fat freezing or microwave contouring; loose skin to HIFU or radiofrequency; a set-back chin to filler that adds projection. Chin exercises do not target the fat. A doctor checks which applies first, and results vary.",
+    concerns: ["face-contouring", "face-lifting"],
+    treatments: ["fat-freezing", "microwave-contouring", "hifu", "radiofrequency", "dermal-fillers"],
+    technology: ["coolsculpting", "cooltech", "onda-face", "ultracel-q", "lifthera"],
+    related: ["fat-freezing-aftercare", "chin-filler-before-and-after"],
+    faqs: [
+      {
+        q: "Can a double chin go away on its own?",
+        a: "If it is mainly fat that grew with your weight, it may reduce as you lose weight. Fullness from loose skin or the shape of your chin does not change with weight.",
+      },
+      {
+        q: "Why do I have a double chin when I am slim?",
+        a: "Your genes influence where fat is stored, and a small or set-back chin or loose skin can make the area look full at any weight. A doctor can tell which applies to you.",
+      },
+      {
+        q: "Do double chin exercises work?",
+        a: "They may help posture and muscle tone, but exercising the area does not burn the fat under the chin in particular.",
+      },
+      {
+        q: "Is fat freezing or HIFU better for a double chin?",
+        a: "They treat different things. Fat freezing is for a pinchable pocket of fat, and HIFU is for loose skin. Many double chins involve both, and a doctor decides which to treat first.",
+      },
+      {
+        q: "Does Kaiteki offer fat-dissolving injections for a double chin?",
+        a: "No. They are prescription medicines and are not among the treatments Kaiteki offers. A doctor can go through the options that are available after examining the area.",
+      },
+    ],
+  },
+  {
     slug: "alma-titanium-lifting",
     title: "Alma Titanium Lifting: is this non-surgical facelift worth it?",
     seoTitle: "Alma Titanium Lifting: Non-Surgical Lifting | Kaiteki",
