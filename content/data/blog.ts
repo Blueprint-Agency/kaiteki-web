@@ -221,7 +221,7 @@ const authored: Post[] = [
     concerns: ["face-contouring", "face-lifting"],
     treatments: ["fat-freezing", "microwave-contouring", "hifu", "radiofrequency", "dermal-fillers"],
     technology: ["coolsculpting", "cooltech", "onda-face", "ultracel-q", "lifthera"],
-    related: ["fat-freezing-aftercare", "chin-filler-before-and-after"],
+    related: ["masseter-toxin", "fat-freezing-aftercare", "chin-filler-before-and-after"],
     faqs: [
       {
         q: "Can a double chin go away on its own?",
@@ -428,7 +428,7 @@ const authored: Post[] = [
       "A muscle-relaxing injection into the masseter, the chewing muscle at the back of the jaw, may gradually slim the lower face when that muscle is what makes it wide. It does not help width from fat, loose skin or bone. Botulinum toxin is a prescription medicine, so a doctor examines your jaw first, and the effect is temporary.",
     concerns: ["face-contouring", "face-lifting"],
     treatments: ["botulinum-toxin", "fat-freezing", "hifu", "dermal-fillers"],
-    related: ["how-to-get-v-shape-face", "chin-filler-before-and-after"],
+    related: ["double-chin", "chin-filler-before-and-after"],
     faqs: [
       {
         q: "Will a masseter injection change my face shape?",
@@ -630,7 +630,7 @@ const authored: Post[] = [
     concerns: ["pigmentation", "vascular-lesions", "melasma"],
     treatments: ["facial-treatments", "skin-booster", "pico-laser", "vascular-pigment-laser"],
     technology: ["hydrafacial", "silkpeel", "profhilo", "rejuran"],
-    related: ["the-secret-behind-glowing-even-skin", "after-facial-laser-aftercare", "melasma-vs-pigmentation"],
+    related: ["glowing-skin-before-chinese-new-year", "the-secret-behind-glowing-even-skin", "melasma-vs-pigmentation"],
     legacyPath: "/dull-skin/",
     faqs: [
       {
