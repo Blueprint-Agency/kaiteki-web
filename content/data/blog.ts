@@ -632,6 +632,10 @@ const authored: Post[] = [
     description:
       "What dull skin means, the common causes in Malaysia's climate, what helps at home, and which clinic treatments a doctor may suggest once the cause is clear.",
     category: "Skin Concerns",
+    image:
+      "https://cdn.kaiteki.my/blog/dull-skin/dull-skin-cover.png",
+    imageAlt:
+      "Line illustration of a man touching his temple with a tired expression, with the forehead and cheeks shaded",
     author: "dr-teresa-tan",
     reviewedBy: "dr-jacqueline-tan",
     publishedAt: "2023-01-08",

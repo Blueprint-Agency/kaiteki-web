@@ -378,6 +378,10 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       // Zhihu, a 2016 people.cn page; kaiteki.my/zh/treatments/pico-laser is #2
       // for 皮秒 暗沉. No whitening wording (⚑Y). See the English entry for sources.
       slug: "dull-skin",
+      image:
+        "https://cdn.kaiteki.my/blog/dull-skin/dull-skin-cover.png",
+      imageAlt:
+        "线条插图：一名神情疲倦的男子以指尖轻触太阳穴，额头和两颊以粉色标示",
       title: "皮肤暗沉怎么办？原因、居家护理与诊所疗程",
       seoTitle: "皮肤暗沉怎么办？原因与诊所疗程 | Kaiteki",
       description:
@@ -896,6 +900,10 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       // hellosehat.com (Indonesian) #4, drchongclinic.com #7, all 7-10 cause
       // listicles. No whitening wording (⚑Y). See the English entry for sources.
       slug: "dull-skin",
+      image:
+        "https://cdn.kaiteki.my/blog/dull-skin/dull-skin-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang lelaki yang kelihatan letih menyentuh pelipisnya, dengan dahi dan pipi berlorek",
       title: "Kulit kusam: punca, dan apa yang membantu di rumah dan di klinik",
       seoTitle: "Kulit Kusam: Punca dan Rawatan di Klinik | Kaiteki",
       description:
