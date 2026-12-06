@@ -2342,25 +2342,6 @@ export const legacyPosts: Post[] = [
     "legacyPath": "/maskne/"
   },
   {
-    "slug": "dull-skin",
-    "title": "Dull Skin Tone: Why Do I Have It? Top 5 Causes",
-    "seoTitle": "Dull Skin Tone: Why Do I Have It? Top 5 Causes - Kaiteki Blog | Skin Care | Updates",
-    "description": "We all want dewy skin tone, don’t we. Who wants dull skin? But maintaining our skin radiance is not always easy. But why?",
-    "category": "Skincare",
-    "tags": [
-      "Skin Care",
-      "Aging"
-    ],
-    "image": "https://cdn.kaiteki.my/blog/dull-skin/dull-skin-tone.jpg",
-    "imageAlt": "dull skin tone",
-    "author": "dr-jessie-lim",
-    "publishedAt": "2023-01-08",
-    "updatedAt": "2023-09-12",
-    "readingMinutes": 4,
-    "legacy": true,
-    "legacyPath": "/dull-skin/"
-  },
-  {
     "slug": "botox",
     "title": "Botox for Body Contouring: A Comprehensive Guide",
     "seoTitle": "Botox for Body Contouring: A Comprehensive Guide - Kaiteki Blog | Skin Care | Updates",

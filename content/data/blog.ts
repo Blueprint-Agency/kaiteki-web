@@ -433,6 +433,65 @@ const authored: Post[] = [
     ],
   },
   {
+    // kt133 · Rewrite of the legacy blog.kaiteki.my/dull-skin/ post (Dr Jessie
+    // Lim, 2023), same slug, answer-first. Its verbatim entry was removed from
+    // blog-legacy.ts and "dull-skin" added to MOVED in
+    // scripts/blog-redirect-rules.mjs, so a re-run of the migration cannot bring
+    // it back; legacyPath keeps the blog-host 301. BM is the lead edition
+    // (kulit kusam 1,900/mo, SD 13); EN "dull skin" 1,600/mo, SD 16 (meaning of
+    // dull skin 210, maksud dull skin 170). GSC Sep-Dec 2026: impressions only,
+    // no clicks, mostly definitional ("dull skin meaning", "what is dull skin",
+    // "maksud dull skin"), so the lead answer defines first. Legacy cover dropped:
+    // it carries baked-in English text. Ubersuggest locId 2458, 2026-12-06.
+    // Sources checked (not cited on the page): Malaysian SERPs 2026-12-06 for
+    // "dull skin" (Healthline, Eucerin MY, Kiehl's MY, CeraVe, Premier Clinic,
+    // BMF MY), "kulit kusam" (DoctorOnCall, HelloDoktor, cliniccleo.com,
+    // hellosehat.com [ID], drchongclinic.com, estika.com) and 皮肤暗沉 / 皮秒 暗沉
+    // (Taiwan brand blogs, Zhihu, siamdermatology.com); NPRA cosmetic
+    // notification check (npra.gov.my); downtimes from content/data/treatments.ts
+    // (facial-treatments, skin-booster, pico-laser, vascular-pigment-laser).
+    slug: "dull-skin",
+    title: "Dull skin: what it means, what causes it, and what helps",
+    seoTitle: "Dull Skin: Meaning, Causes and What Helps | Kaiteki",
+    description:
+      "What dull skin means, the common causes in Malaysia's climate, what helps at home, and which clinic treatments a doctor may suggest once the cause is clear.",
+    category: "Skin Concerns",
+    author: "dr-teresa-tan",
+    reviewedBy: "dr-jacqueline-tan",
+    publishedAt: "2023-01-08",
+    updatedAt: "2026-12-06",
+    readingMinutes: 5,
+    leadAnswer:
+      "Dull skin reflects light unevenly, so it looks flat, rough or tired instead of fresh. The usual causes are dead-cell build-up, dehydration, sun exposure, uneven pigment and redness, often together. Daily sunscreen and a gentle routine help most people. If dullness persists, a doctor matches any clinic treatment to the cause. Results vary between individuals.",
+    concerns: ["pigmentation", "vascular-lesions", "melasma"],
+    treatments: ["facial-treatments", "skin-booster", "pico-laser", "vascular-pigment-laser"],
+    technology: ["hydrafacial", "silkpeel", "profhilo", "rejuran"],
+    related: ["the-secret-behind-glowing-even-skin", "after-facial-laser-aftercare", "melasma-vs-pigmentation"],
+    legacyPath: "/dull-skin/",
+    faqs: [
+      {
+        q: "What is the main cause of dull skin?",
+        a: "There is rarely only one. Dead-cell build-up, dehydration from air-conditioning, daily sun exposure, uneven pigment and redness are the most common, and they often overlap. That is why the first step is working out which ones apply to you.",
+      },
+      {
+        q: "Is dull skin the same as dark skin?",
+        a: "No. Dull describes how skin reflects light, not its shade. Fair and deep skin tones can both look radiant or dull, and the aim is healthier, more even-looking skin in your own tone.",
+      },
+      {
+        q: "How long does it take to improve dull skin?",
+        a: "Give a simple, consistent routine several weeks before judging it. Clinic treatments such as skin boosters or Pico Laser work as a course, so any change builds gradually. Results vary between individuals.",
+      },
+      {
+        q: "Which clinic treatment is good for dull skin?",
+        a: "It depends on the cause. Facials suit build-up and congestion, skin boosters suit dehydration, Pico Laser may suit uneven pigment, and vascular laser may suit redness. A doctor assesses first, and sometimes no treatment is needed.",
+      },
+      {
+        q: "Can dull skin be a sign of a health problem?",
+        a: "Sometimes. Paleness with unusual tiredness or breathlessness can be a sign of anaemia, and yellowing of the skin or eyes needs prompt medical attention. See a GP for these before trying skincare.",
+      },
+    ],
+  },
+  {
     slug: "best-laser-for-acne-scars",
     title: "Best laser for acne scars: how each works and what to expect",
     seoTitle: "Best Laser for Acne Scars: How Each Works | Kaiteki",
