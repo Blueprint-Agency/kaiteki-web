@@ -201,6 +201,52 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       ],
     },
     {
+      // kt132 · 打咬肌 / 瘦脸针 (Ubersuggest has no 中文 volume for Malaysia;
+      // GSC shows 咬肌, 咬肌肉毒, 打咬肌 landing on /zh/treatments/botulinum-toxin).
+      // ⚑Y: no brand name in copy; 肉毒杆菌素 / 肌肉放松针 only. See the English
+      // entry in content/data/blog.ts for sources.
+      slug: "masseter-toxin",
+      title: "打咬肌瘦脸针：哪些人适合，哪些人不适合",
+      seoTitle: "打咬肌瘦脸针：谁适合、谁不适合 | Kaiteki",
+      description:
+        "打咬肌瘦脸针是把肉毒杆菌素注射进咬肌，只对肌肉造成的脸宽有帮助。了解哪些人适合、哪些人不适合、变化多久出现、为什么效果是暂时的，以及注射前要知道的风险。",
+      category: "Device & Injectables",
+      author: "dr-jeremy-low",
+      reviewedBy: "dr-yeong-bin",
+      publishedAt: "2026-12-06",
+      readingMinutes: 6,
+      leadAnswer:
+        "把肉毒杆菌素注射进咬肌，也就是下颚后方负责咀嚼的肌肉，可能让下半脸在几周内慢慢变窄，但前提是脸宽来自这块肌肉。脂肪、皮肤松弛或骨架造成的宽，它帮不上忙。肉毒杆菌素是处方药，医生会先检查你的下颚，而且效果是暂时的。",
+      concerns: ["face-contouring", "face-lifting"],
+      treatments: ["botulinum-toxin", "fat-freezing", "hifu", "dermal-fillers"],
+      faqs: [
+        {
+          q: "打咬肌会改变脸型吗？",
+          a: "如果下颚后方的宽确实来自咬肌，有可能。肌肉收缩没那么用力，体积会在几周内慢慢缩小，从正面看轮廓可能变得柔和。如果主要原因是脂肪、皮肤松弛或骨架，就不会改变。",
+        },
+        {
+          q: "打咬肌多久见效？",
+          a: "肌肉在几天至约两周内开始放松。宽度的变化要在之后几周慢慢出现，看到多少变化因人而异。医生会在复诊时检查，再决定下一步。",
+        },
+        {
+          q: "瘦脸针的效果是永久的吗？",
+          a: "不是。神经讯号会慢慢恢复，肌肉也会回到原本的活动程度，所以这是循环疗程。多久打一次取决于剂量和你的反应，由医生在复诊时决定，而不是固定时间表。",
+        },
+        {
+          q: "打咬肌会让脸变松吗？",
+          a: "注射本身不会让皮肤变松。但如果原本就有皮肤松弛，底下的肌肉变小后，松弛可能会更明显，这也是医生会先检查下颚皮肤的原因之一。",
+        },
+        {
+          q: "打咬肌会影响吃东西吗？",
+          a: "有些人一段时间内咬较硬或有嚼劲的食物会比较累，或有轻微酸痛，通常是暂时的。如果出现吞咽、说话或呼吸困难，请立即联系诊所。",
+        },
+        {
+          q: "打咬肌可以改善磨牙吗？",
+          a: "医生可能会为有咬紧牙关或磨牙习惯的人考虑这个疗程，但磨牙会影响牙齿，所以牙科原因要同时评估，通常会请你的牙医一起看。早上下颚酸痛、常头痛或牙齿磨损，请在咨询时提出。",
+        },
+      ],
+    },
+    {
       // kt108, see the English entry in content/data/blog.ts for sources.
       slug: "nasolabial-folds",
       image: "https://cdn.kaiteki.my/blog/nasolabial-folds/nasolabial-folds-cover.png",
@@ -545,6 +591,52 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
         {
           q: "Bagaimana nak tahu sama ada ia melasma atau kesan laser?",
           a: "Melasma membentuk tompok simetri di kedua-dua pipi, dahi atau atas bibir, manakala kulit gelap selepas laser mengikut kawasan yang dirawat. Doktor perlu memeriksa untuk membezakannya.",
+        },
+      ],
+    },
+    {
+      // kt132 · kecilkan rahang / otot rahang besar (Ubersuggest: no BM volume;
+      // the BM results page is "botox rahang" reels, which the ⚑Y flag rules
+      // out as copy). Toksin botulinum / suntikan pelemas otot only. See the
+      // English entry in content/data/blog.ts for sources.
+      slug: "masseter-toxin",
+      title: "Suntikan kecilkan rahang (otot masseter): siapa sesuai dan siapa tidak",
+      seoTitle: "Suntikan Kecilkan Rahang: Siapa Sesuai & Tidak | Kaiteki",
+      description:
+        "Bagaimana suntikan pelemas otot pada otot masseter boleh membantu rahang yang lebar, siapa sesuai dan siapa tidak, bila perubahan berlaku, dan risikonya.",
+      category: "Device & Injectables",
+      author: "dr-jeremy-low",
+      reviewedBy: "dr-yeong-bin",
+      publishedAt: "2026-12-06",
+      readingMinutes: 6,
+      leadAnswer:
+        "Suntikan pelemas otot ke dalam masseter, iaitu otot mengunyah di belakang rahang, boleh membantu merampingkan muka bahagian bawah secara beransur-ansur jika otot itulah punca rahang lebar. Ia tidak membantu jika puncanya lemak, kulit kendur atau tulang. Toksin botulinum ialah ubat preskripsi, jadi doktor memeriksa rahang anda dahulu, dan kesannya sementara.",
+      concerns: ["face-contouring", "face-lifting"],
+      treatments: ["botulinum-toxin", "fat-freezing", "hifu", "dermal-fillers"],
+      faqs: [
+        {
+          q: "Adakah suntikan masseter mengubah bentuk muka saya?",
+          a: "Boleh, jika otot itu memang menambah kelebaran di belakang rahang. Otot bekerja dengan kurang kuat dan saiznya berkurang perlahan-lahan dalam beberapa minggu, yang boleh melembutkan garis muka dari depan. Jika puncanya kebanyakan lemak, kulit kendur atau tulang, ia tidak akan berubah.",
+        },
+        {
+          q: "Berapa lama sebelum saya nampak perbezaan?",
+          a: "Otot mula kurang aktif dalam beberapa hari hingga kira-kira dua minggu. Sebarang perubahan pada kelebaran berlaku perlahan-lahan dalam minggu-minggu selepas itu, dan berbeza antara individu. Doktor menilai semula anda sebelum langkah seterusnya diputuskan.",
+        },
+        {
+          q: "Adakah kesannya kekal?",
+          a: "Tidak. Isyarat saraf kembali perlahan-lahan dan otot kembali aktif seperti biasa, jadi rawatan ialah kitaran berulang. Kekerapannya bergantung pada dos dan tindak balas anda, dan diputuskan semasa temu janji susulan, bukan mengikut jadual tetap.",
+        },
+        {
+          q: "Adakah ia menyebabkan muka kendur?",
+          a: "Suntikan itu sendiri tidak mengendurkan kulit. Tetapi jika kulit kendur sudah sedia ada, otot di bawahnya yang mengecil boleh menjadikan kekenduran itu lebih ketara, dan itulah salah satu sebab doktor memeriksa kulit di sepanjang rahang dahulu.",
+        },
+        {
+          q: "Adakah ia menjejaskan cara saya makan?",
+          a: "Sesetengah orang rasa mengunyah makanan yang keras atau liat lebih memenatkan untuk seketika, atau rasa lenguh sedikit. Biasanya ia sementara. Hubungi klinik dengan segera jika anda sukar menelan, bercakap atau bernafas.",
+        },
+        {
+          q: "Bolehkah ia membantu tabiat mengisar gigi?",
+          a: "Doktor mungkin mempertimbangkannya untuk orang yang mengetap atau mengisar gigi, tetapi tabiat ini memberi kesan kepada gigi, jadi sebarang punca pergigian dinilai serentak, biasanya bersama doktor gigi anda. Beritahu semasa konsultasi jika anda bangun dengan rahang sakit, kerap sakit kepala atau gigi yang haus.",
         },
       ],
     },
