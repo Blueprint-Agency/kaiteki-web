@@ -38,7 +38,7 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
         "最好在农历新年前约六周开始准备，2027年的大年初一是2月6日。居家护理以每天防晒、温和洁面和保湿为主，最后两周不要换新产品。诊所疗程按恢复期安排：激光和水光针疗程先做，Facial 放最后，约在年前一周。效果因人而异。",
       concerns: ["pigmentation"],
       treatments: ["skin-booster", "pico-laser", "facial-treatments", "vascular-pigment-laser"],
-      technology: ["rejuran", "profhilo"],
+      technology: ["rejuran", "profhilo", "hydrafacial", "silkpeel"],
       related: ["after-facial-laser-aftercare", "skin-booster-vs-microneedling", "melasma-vs-pigmentation"],
       faqs: [
         {
@@ -108,7 +108,7 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       publishedAt: "2026-12-06",
       readingMinutes: 5,
       leadAnswer:
-        "不开刀消除双下巴，要先看成因：一团脂肪可能靠减重、冷冻溶脂或微波塑形改善；皮肤松弛可考虑 HIFU 或射频；下巴后缩可用玻尿酸增加立体感。下巴运动无法针对那里的脂肪。医生会先检查再建议，效果因人而异。",
+        "不开刀改善双下巴，要先看成因：一团脂肪可能靠减重、冷冻溶脂或微波塑形改善；皮肤松弛可考虑 HIFU 或射频；下巴后缩可用玻尿酸增加立体感。下巴运动无法针对那里的脂肪。医生会先检查再建议，效果因人而异。",
       concerns: ["face-contouring", "face-lifting"],
       treatments: ["fat-freezing", "microwave-contouring", "hifu", "radiofrequency", "dermal-fillers"],
       technology: ["coolsculpting", "cooltech", "ultracel-q", "lifthera"],
@@ -130,8 +130,8 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
           a: "两者处理的问题不同。冷冻溶脂针对可以捏起的一团脂肪，HIFU 针对皮肤松弛。很多双下巴两者都有，医生会决定先处理哪一个。",
         },
         {
-          q: "Kaiteki 有打溶脂针消双下巴吗？",
-          a: "没有。溶脂针是处方药物，不在 Kaiteki 提供的疗程之内。医生检查后，可以为你说明适合的其他选择。",
+          q: "双下巴改善后会复发吗？",
+          a: "有可能。冷冻溶脂会减少治疗部位的脂肪细胞，但剩下的脂肪细胞在体重增加时仍会变大；皮肤也会继续老化，所以紧致效果通常需要定期维持。效果因人而异，医生会为你说明可以期待什么。",
         },
       ],
     },
@@ -221,14 +221,14 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       title: "打咬肌瘦脸针：哪些人适合，哪些人不适合",
       seoTitle: "打咬肌瘦脸针：谁适合、谁不适合 | Kaiteki",
       description:
-        "打咬肌瘦脸针是把肉毒杆菌素注射进咬肌，只对肌肉造成的脸宽有帮助。了解哪些人适合、哪些人不适合、变化多久出现、为什么效果是暂时的，以及注射前要知道的风险。",
+        "打咬肌瘦脸针是把肉毒杆菌素注射进咬肌，可能有助于改善肌肉造成的脸宽，但对其他原因无效。了解哪些人适合、哪些人不适合、变化多久出现、为什么效果是暂时的，以及注射前要知道的风险。",
       category: "Device & Injectables",
       author: "dr-jeremy-low",
       reviewedBy: "dr-yeong-bin",
       publishedAt: "2026-12-06",
       readingMinutes: 6,
       leadAnswer:
-        "把肉毒杆菌素注射进咬肌，也就是下颚后方负责咀嚼的肌肉，可能让下半脸在几周内慢慢变窄，但前提是脸宽来自这块肌肉。脂肪、皮肤松弛或骨架造成的宽，它帮不上忙。肉毒杆菌素是处方药，医生会先检查你的下颚，而且效果是暂时的。",
+        "把肉毒杆菌素注射进咬肌，也就是下颚后方负责咀嚼的肌肉，可能让下半脸慢慢变窄，但前提是脸宽来自这块肌肉。脂肪、皮肤松弛或骨架造成的宽，它帮不上忙。肉毒杆菌素是处方药，医生会先检查你的下颚，而且效果是暂时的。",
       concerns: ["face-contouring", "face-lifting"],
       treatments: ["botulinum-toxin", "fat-freezing", "hifu", "dermal-fillers"],
       faqs: [
@@ -241,8 +241,8 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
           a: "肌肉在几天至约两周内开始放松。宽度的变化要在之后几周慢慢出现，看到多少变化因人而异。医生会在复诊时检查，再决定下一步。",
         },
         {
-          q: "瘦脸针的效果是永久的吗？",
-          a: "不是。神经讯号会慢慢恢复，肌肉也会回到原本的活动程度，所以这是循环疗程。多久打一次取决于剂量和你的反应，由医生在复诊时决定，而不是固定时间表。",
+          q: "打咬肌效果维持多久？",
+          a: "效果是暂时的。神经讯号会慢慢恢复，肌肉也会回到原本的活动程度，所以这是循环疗程。多久打一次取决于剂量和你的反应，由医生在复诊时决定，而不是固定时间表。",
         },
         {
           q: "打咬肌会让脸变松吗？",
@@ -250,11 +250,11 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
         },
         {
           q: "打咬肌会影响吃东西吗？",
-          a: "有些人一段时间内咬较硬或有嚼劲的食物会比较累，或有轻微酸痛，通常是暂时的。如果出现吞咽、说话或呼吸困难，请立即联系诊所。",
+          a: "有些人一段时间内咬较硬或有嚼劲的食物会比较累，或有轻微酸痛，通常是暂时的。如果出现吞咽、说话或呼吸困难，请立即联系诊所或就医。",
         },
         {
           q: "打咬肌可以改善磨牙吗？",
-          a: "医生可能会为有咬紧牙关或磨牙习惯的人考虑这个疗程，但磨牙会影响牙齿，所以牙科原因要同时评估，通常会请你的牙医一起看。早上下颚酸痛、常头痛或牙齿磨损，请在咨询时提出。",
+          a: "在效果持续期间，它可能减轻咬肌咬紧的力度，有些人觉得下颚的紧绷或酸痛因此缓解。但它本身不能戒掉磨牙习惯，也不能保护牙齿，所以牙科原因要同时评估，通常会请你的牙医一起看。早上下颚酸痛、常头痛或牙齿磨损，请在咨询时提出。",
         },
       ],
     },
@@ -396,7 +396,7 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       publishedAt: "2026-12-06",
       readingMinutes: 5,
       leadAnswer:
-        "皮肤暗沉是指皮肤反光不均匀，看起来平淡、粗糙或疲倦。常见原因是老废角质堆积、缺水、日晒、色素不均和泛红，而且常常同时存在。每天防晒和温和的护肤步骤对多数人有帮助；如果仍然暗沉，医生会按原因建议疗程。效果因人而异。",
+        "皮肤暗沉是指皮肤反光不均匀，看起来平淡、粗糙或疲倦。常见原因是老废角质堆积、缺水、日晒、色素不均和泛红，而且常常同时存在。每天防晒和温和的护肤步骤对多数人有帮助；如果仍然暗沉，医生会按原因判断是否需要疗程、适合哪一种。效果因人而异。",
       concerns: ["pigmentation", "vascular-lesions", "melasma"],
       treatments: ["facial-treatments", "skin-booster", "pico-laser", "vascular-pigment-laser"],
       technology: ["hydrafacial", "silkpeel", "profhilo", "rejuran"],
@@ -507,10 +507,14 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       readingMinutes: 6,
       leadAnswer: "囊肿型痘痘会痛，是因为发炎发生在皮肤深处，肿胀被困住、无处排出，压迫周围的组织和神经。这类深层痘痘很少靠药房产品就能改善，也比一般暗疮更容易留下痘疤。如果它反复出现、很痛或开始留印，应尽早看医生。",
       concerns: ["acne", "acne-scars"],
-      treatments: ["vascular-pigment-laser", "pico-laser", "microneedling", "facial-treatments"],
+      treatments: ["vascular-pigment-laser", "pico-laser", "microneedling", "facial-treatments", "resurfacing-laser"],
       technology: ["pro-yellow"],
       related: ["ice-pick-scars", "melasma-vs-pigmentation"],
       faqs: [
+        {
+          q: "囊肿型痘痘怎么消？",
+          a: "单独一颗有时会自己消退，但反复长的囊肿型痘痘通常需要医生评估。医生可能按你的情况考虑处方药膏、口服抗生素或其他药物。不要挤，也避免会刺激皮肤的偏方。效果因人而异。",
+        },
         { q: "囊肿型痘痘为什么那么痛？", a: "因为发炎发生在皮肤深处，没有出口。被困住的肿胀会压迫周围的组织和神经。" },
         { q: "囊肿型痘痘会自己消吗？", a: "单颗肿块有时会在几周内自行消退，但反复出现的囊肿型痘痘通常需要医生治疗。拖得越久，留疤的机会越高。" },
         { q: "囊肿型痘痘可以挤吗？", a: "不可以。表面通常没有东西可以挤出来，挤压会把发炎推得更深，增加留疤的机会。" },
@@ -565,10 +569,10 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       publishedAt: "2026-12-06",
       readingMinutes: 6,
       leadAnswer:
-        "Mulakan kira-kira enam minggu sebelum Tahun Baru Cina, yang jatuh pada 6 Februari 2027. Di rumah, cukup dengan pelindung matahari setiap hari, pencuci yang lembut dan pelembap, dan jangan cuba produk baharu dalam dua minggu terakhir. Di klinik, ikut tempoh pemulihan: laser dan skin booster dahulu, facial paling akhir. Hasil berbeza bagi setiap individu.",
+        "Mulakan kira-kira enam minggu sebelum Tahun Baru Cina, yang jatuh pada 6 Februari 2027. Di rumah, cukup dengan pelindung matahari setiap hari, pencuci yang lembut dan pelembap, dan jangan cuba produk baharu dalam dua minggu terakhir. Di klinik, ikut tempoh pemulihan: laser dan skin booster dahulu, facial paling akhir, kira-kira seminggu sebelum. Hasil berbeza bagi setiap individu.",
       concerns: ["pigmentation"],
       treatments: ["skin-booster", "pico-laser", "facial-treatments", "vascular-pigment-laser"],
-      technology: ["rejuran", "profhilo"],
+      technology: ["rejuran", "profhilo", "hydrafacial", "silkpeel"],
       related: ["after-facial-laser-aftercare", "skin-booster-vs-microneedling", "melasma-vs-pigmentation"],
       faqs: [
         {
@@ -638,7 +642,7 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       publishedAt: "2026-12-06",
       readingMinutes: 6,
       leadAnswer:
-        "Cara hilangkan double chin tanpa pembedahan bergantung pada puncanya. Poket lemak mungkin berkurang dengan penurunan berat badan, fat freezing atau kontur gelombang mikro; kulit kendur dengan HIFU atau radiofrekuensi; dagu yang ke belakang dengan filler. Senaman dagu tidak menyasarkan lemak itu. Doktor memeriksa dahulu, dan hasilnya berbeza.",
+        "Cara mengurangkan double chin tanpa pembedahan bergantung pada puncanya. Poket lemak mungkin berkurang dengan penurunan berat badan, fat freezing atau kontur gelombang mikro; kulit kendur dengan HIFU atau radiofrekuensi; dagu yang ke belakang dengan filler. Senaman dagu tidak menyasarkan lemak itu. Doktor memeriksa dahulu, dan hasilnya berbeza.",
       concerns: ["face-contouring", "face-lifting"],
       treatments: ["fat-freezing", "microwave-contouring", "hifu", "radiofrequency", "dermal-fillers"],
       technology: ["coolsculpting", "cooltech", "ultracel-q", "lifthera"],
@@ -660,8 +664,8 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
           a: "Kedua-duanya merawat perkara berbeza. Fat freezing untuk poket lemak yang boleh dicubit, dan HIFU untuk kulit kendur. Banyak kes double chin melibatkan kedua-duanya, dan doktor menentukan yang mana dirawat dahulu.",
         },
         {
-          q: "Adakah Kaiteki menawarkan suntikan pelarut lemak untuk double chin?",
-          a: "Tidak. Ia ialah ubat preskripsi dan tidak termasuk dalam rawatan yang ditawarkan di Kaiteki. Doktor boleh menerangkan pilihan lain yang ada selepas memeriksa kawasan itu.",
+          q: "Bolehkah double chin kembali selepas rawatan?",
+          a: "Boleh. Fat freezing mengurangkan sel lemak yang dirawat, tetapi sel lemak yang tinggal masih boleh membesar jika berat badan naik, dan kulit terus menua, jadi kesan pengetatan biasanya memerlukan sesi susulan. Hasilnya berbeza bagi setiap individu, dan doktor akan menerangkan apa yang boleh dijangka.",
         },
       ],
     },
@@ -771,8 +775,8 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
           a: "Otot mula kurang aktif dalam beberapa hari hingga kira-kira dua minggu. Sebarang perubahan pada kelebaran berlaku perlahan-lahan dalam minggu-minggu selepas itu, dan berbeza antara individu. Doktor menilai semula anda sebelum langkah seterusnya diputuskan.",
         },
         {
-          q: "Adakah kesannya kekal?",
-          a: "Tidak. Isyarat saraf kembali perlahan-lahan dan otot kembali aktif seperti biasa, jadi rawatan ialah kitaran berulang. Kekerapannya bergantung pada dos dan tindak balas anda, dan diputuskan semasa temu janji susulan, bukan mengikut jadual tetap.",
+          q: "Berapa lama kesannya bertahan?",
+          a: "Kesannya sementara. Isyarat saraf kembali perlahan-lahan dan otot kembali aktif seperti biasa, jadi rawatan ialah kitaran berulang. Kekerapannya bergantung pada dos dan tindak balas anda, dan diputuskan semasa temu janji susulan, bukan mengikut jadual tetap.",
         },
         {
           q: "Adakah ia menyebabkan muka kendur?",
@@ -780,11 +784,11 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
         },
         {
           q: "Adakah ia menjejaskan cara saya makan?",
-          a: "Sesetengah orang rasa mengunyah makanan yang keras atau liat lebih memenatkan untuk seketika, atau rasa lenguh sedikit. Biasanya ia sementara. Hubungi klinik dengan segera jika anda sukar menelan, bercakap atau bernafas.",
+          a: "Sesetengah orang rasa mengunyah makanan yang keras atau liat lebih memenatkan untuk seketika, atau rasa lenguh sedikit. Biasanya ia sementara. Jika anda sukar menelan, bercakap atau bernafas, hubungi klinik atau dapatkan rawatan perubatan dengan segera.",
         },
         {
           q: "Bolehkah ia membantu tabiat mengisar gigi?",
-          a: "Doktor mungkin mempertimbangkannya untuk orang yang mengetap atau mengisar gigi, tetapi tabiat ini memberi kesan kepada gigi, jadi sebarang punca pergigian dinilai serentak, biasanya bersama doktor gigi anda. Beritahu semasa konsultasi jika anda bangun dengan rahang sakit, kerap sakit kepala atau gigi yang haus.",
+          a: "Ia mungkin mengurangkan kekuatan otot rahang mengetap selagi kesannya ada, dan sesetengah orang mendapati rahang yang tegang atau lenguh terasa lebih lega. Ia tidak menghentikan tabiat itu atau melindungi gigi dengan sendirinya, jadi sebarang punca pergigian dinilai serentak, biasanya bersama doktor gigi anda. Beritahu semasa konsultasi jika anda bangun dengan rahang sakit, kerap sakit kepala atau gigi yang haus.",
         },
       ],
     },
@@ -841,7 +845,7 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       reviewedBy: "dr-jessie-lim",
       publishedAt: "2026-12-06",
       readingMinutes: 6,
-      leadAnswer: "Eyebag biasanya bengkak akibat cecair, kantung daripada lemak yang melapik mata, atau kedua-duanya, selalunya di atas lekuk yang membuatkannya nampak lebih besar. Penjagaan di rumah mengurangkan sembap. Filler, skin booster atau radiofrekuensi boleh memperbaiki rupa sesetengah eyebag tetapi tidak membuang lemak. Kantung lemak yang besar memerlukan pembedahan kelopak mata.",
+      leadAnswer: "Eyebag biasanya bengkak akibat cecair, kantung daripada lemak yang melapik mata, atau kedua-duanya, selalunya di atas lekuk yang membuatkannya nampak lebih besar. Penjagaan di rumah mengurangkan sembap. Filler, skin booster atau radiofrekuensi boleh memperbaiki rupa sesetengah eyebag tetapi tidak membuang lemak. Kantung lemak yang besar memerlukan pembedahan kelopak mata bawah.",
       concerns: ["dark-eye-circles"],
       treatments: ["panda-eye-treatment", "dermal-fillers", "skin-booster", "radiofrequency", "vascular-pigment-laser"],
       technology: ["deusaderm", "density"],
@@ -864,7 +868,7 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
         },
         {
           q: "Kenapa eyebag lebih teruk pada waktu pagi?",
-          a: "Cecair berkumpul di bawah mata semasa anda berbaring rata sepanjang malam, lebih-lebih lagi selepas makan malam yang masin, minum alkohol atau kurang tidur. Ia biasanya berkurang apabila anda mula bergerak. Kantung yang kekal sepanjang hari lebih mungkin lemak.",
+          a: "Cecair berkumpul di bawah mata semasa anda berbaring rata sepanjang malam, lebih-lebih lagi selepas makan malam yang masin, minum alkohol atau kurang tidur. Ia biasanya berkurang apabila anda mula bergerak. Kantung yang ada sepanjang hari lebih mungkin lemak.",
         },
       ],
     },
@@ -916,7 +920,7 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
         "https://cdn.kaiteki.my/blog/dull-skin/dull-skin-cover.png",
       imageAlt:
         "Ilustrasi garis seorang lelaki yang kelihatan letih menyentuh pelipisnya, dengan dahi dan pipi berlorek",
-      title: "Kulit kusam: punca, dan apa yang membantu di rumah dan di klinik",
+      title: "Kulit kusam: punca dan cara membantu di rumah dan di klinik",
       seoTitle: "Kulit Kusam: Punca dan Rawatan di Klinik | Kaiteki",
       description:
         "Maksud kulit kusam, puncanya dalam cuaca Malaysia, penjagaan di rumah yang membantu, dan rawatan klinik yang mungkin dicadangkan doktor selepas punca jelas.",
@@ -926,7 +930,7 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       publishedAt: "2026-12-06",
       readingMinutes: 5,
       leadAnswer:
-        "Kulit kusam ialah kulit yang memantulkan cahaya secara tidak sekata, jadi ia nampak hambar, kasar atau letih. Punca biasa ialah sel kulit mati yang terkumpul, kekurangan air, pendedahan matahari, pigmen tidak sekata dan kemerahan, selalunya serentak. Pelindung matahari setiap hari dan rutin yang lembut membantu kebanyakan orang. Jika berterusan, doktor memilih rawatan mengikut punca.",
+        "Kulit kusam ialah kulit yang memantulkan cahaya secara tidak sekata, jadi ia nampak hambar, kasar atau letih. Punca biasa ialah sel kulit mati yang terkumpul, kekurangan air, pendedahan matahari, pigmen tidak sekata dan kemerahan, selalunya serentak. Pelindung matahari setiap hari dan rutin yang lembut membantu kebanyakan orang. Jika berterusan, doktor menilai punca dahulu sebelum mencadangkan sebarang rawatan. Hasil berbeza bagi setiap individu.",
       concerns: ["pigmentation", "vascular-lesions", "melasma"],
       treatments: ["facial-treatments", "skin-booster", "pico-laser", "vascular-pigment-laser"],
       technology: ["hydrafacial", "silkpeel", "profhilo", "rejuran"],
@@ -1038,10 +1042,14 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       readingMinutes: 7,
       leadAnswer: "Jerawat batu sakit kerana keradangannya berlaku jauh di dalam kulit. Bengkaknya terperangkap tanpa jalan keluar, lalu menekan tisu dan saraf di sekelilingnya. Ketulan dalam ini jarang pulih dengan produk farmasi dan lebih mudah meninggalkan parut berbanding jerawat biasa. Jumpa doktor awal, terutamanya jika ia kerap berulang, sakit atau meninggalkan bekas.",
       concerns: ["acne", "acne-scars"],
-      treatments: ["vascular-pigment-laser", "pico-laser", "microneedling", "facial-treatments"],
+      treatments: ["vascular-pigment-laser", "pico-laser", "microneedling", "facial-treatments", "resurfacing-laser"],
       technology: ["pro-yellow"],
       related: ["ice-pick-scars", "melasma-vs-pigmentation"],
       faqs: [
+        {
+          q: "Bagaimana cara hilangkan jerawat batu?",
+          a: "Satu ketulan boleh reda sendiri, tetapi jerawat batu yang berulang biasanya perlu dinilai doktor, yang mungkin mempertimbangkan krim preskripsi, antibiotik oral atau rawatan lain. Jangan picit, dan elakkan petua rumah yang boleh merengsakan kulit. Hasilnya berbeza bagi setiap individu.",
+        },
         { q: "Kenapa jerawat batu sangat sakit?", a: "Kerana keradangannya berlaku jauh di dalam kulit tanpa jalan keluar. Bengkak yang terperangkap menekan tisu dan saraf di sekelilingnya." },
         { q: "Bolehkah jerawat batu hilang sendiri?", a: "Kadangkala satu ketulan reda sendiri dalam beberapa minggu, tetapi jerawat batu yang kerap berulang biasanya memerlukan rawatan doktor. Lebih lama ia berterusan, lebih tinggi risiko parut." },
         { q: "Bolehkah saya picit jerawat batu?", a: "Tidak. Biasanya tiada apa-apa dekat permukaan untuk dikeluarkan, dan memicit menolak keradangan lebih dalam serta meningkatkan risiko parut." },

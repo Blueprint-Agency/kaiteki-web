@@ -42,7 +42,7 @@ const authored: Post[] = [
       "Start about six weeks before Chinese New Year, which falls on 6 February 2027. At home, keep to daily sunscreen, a gentle cleanser and moisturiser, and add nothing new in the final two weeks. In the clinic, book by downtime: lasers and skin booster courses first, a facial last, about a week before. Results vary between individuals.",
     concerns: ["pigmentation"],
     treatments: ["skin-booster", "pico-laser", "facial-treatments", "vascular-pigment-laser"],
-    technology: ["rejuran", "profhilo"],
+    technology: ["rejuran", "profhilo", "hydrafacial", "silkpeel"],
     related: [
       "the-secret-behind-glowing-even-skin",
       "after-facial-laser-aftercare",
@@ -225,7 +225,7 @@ const authored: Post[] = [
     publishedAt: "2026-12-06",
     readingMinutes: 6,
     leadAnswer:
-      "Without surgery, a double chin is reduced by treating its cause. A pocket of fat may respond to weight loss, fat freezing or microwave contouring; loose skin to HIFU or radiofrequency; a set-back chin to filler that adds projection. Chin exercises do not target the fat. A doctor checks which applies first, and results vary.",
+      "Without surgery, what may reduce a double chin depends on its cause. A pocket of fat may respond to weight loss, fat freezing or microwave contouring; loose skin to HIFU or radiofrequency; a set-back chin to filler that adds projection. Chin exercises do not target the fat. A doctor checks which applies first, and results vary.",
     concerns: ["face-contouring", "face-lifting"],
     treatments: ["fat-freezing", "microwave-contouring", "hifu", "radiofrequency", "dermal-fillers"],
     technology: ["coolsculpting", "cooltech", "onda-face", "ultracel-q", "lifthera"],
@@ -248,8 +248,8 @@ const authored: Post[] = [
         a: "They treat different things. Fat freezing is for a pinchable pocket of fat, and HIFU is for loose skin. Many double chins involve both, and a doctor decides which to treat first.",
       },
       {
-        q: "Does Kaiteki offer fat-dissolving injections for a double chin?",
-        a: "No. They are prescription medicines and are not among the treatments Kaiteki offers. A doctor can go through the options that are available after examining the area.",
+        q: "Can a double chin come back after treatment?",
+        a: "It can. Fat freezing reduces the treated fat cells, but the ones that remain can still enlarge if you gain weight, and skin keeps ageing, so tightening usually needs maintenance over time. Results vary between individuals, and a doctor will go through what to expect for you.",
       },
     ],
   },
@@ -451,8 +451,8 @@ const authored: Post[] = [
         a: "The muscle starts to work less within days to about two weeks. Any change in width develops gradually over the weeks after that, and how much you see varies between people. The doctor reviews you before anything further is decided.",
       },
       {
-        q: "Is the effect permanent?",
-        a: "No. Nerve signalling gradually returns and the muscle resumes its usual activity, so treatment is a repeating cycle. How often depends on the dose and how you respond, and it is decided at review rather than on a fixed schedule.",
+        q: "How long does it last?",
+        a: "The effect is temporary. Nerve signalling gradually returns and the muscle resumes its usual activity, so treatment is a repeating cycle. How often depends on the dose and how you respond, and it is decided at review rather than on a fixed schedule.",
       },
       {
         q: "Will it make my face sag?",
@@ -460,11 +460,11 @@ const authored: Post[] = [
       },
       {
         q: "Will it affect eating?",
-        a: "Some people find chewing tough or chewy food more tiring for a while, or feel a mild ache. This is usually temporary. Contact the clinic if you have any difficulty swallowing, speaking or breathing.",
+        a: "Some people find chewing tough or chewy food more tiring for a while, or feel a mild ache. This is usually temporary. Difficulty swallowing, speaking or breathing is rare but needs urgent medical attention: contact the clinic or seek care at once.",
       },
       {
         q: "Can it help with teeth grinding?",
-        a: "A doctor may consider it for someone who clenches or grinds, but grinding has consequences for your teeth, so any dental cause is assessed alongside it, usually with your dentist. Mention a sore jaw on waking, headaches or worn teeth at the consultation.",
+        a: "It may reduce how forcefully the jaw muscle clenches while the effect lasts, which some people find eases a tight or aching jaw. It does not stop the habit or protect teeth on its own, so any dental cause is assessed alongside it, usually with your dentist. Mention a sore jaw on waking, headaches or worn teeth at the consultation.",
       },
     ],
   },
@@ -638,8 +638,9 @@ const authored: Post[] = [
       "Line illustration of a man touching his temple with a tired expression, with the forehead and cheeks shaded",
     author: "dr-teresa-tan",
     reviewedBy: "dr-jacqueline-tan",
-    publishedAt: "2023-01-08",
-    updatedAt: "2026-12-06",
+    // Full rewrite (kt133) of the 2023 post by Dr Jessie Lim, so it carries the rewrite date
+    // and its own author; the legacy URL and its 301s are unchanged.
+    publishedAt: "2026-12-06",
     readingMinutes: 5,
     leadAnswer:
       "Dull skin reflects light unevenly, so it looks flat, rough or tired instead of fresh. The usual causes are dead-cell build-up, dehydration, sun exposure, uneven pigment and redness, often together. Daily sunscreen and a gentle routine help most people. If dullness persists, a doctor matches any clinic treatment to the cause. Results vary between individuals.",
@@ -877,10 +878,14 @@ const authored: Post[] = [
     leadAnswer:
       "Cystic acne hurts because the inflammation sits deep in the skin. The swelling is trapped with no way to drain, so it presses on the tissue and nerves around it. These deep lumps rarely respond to pharmacy products and scar more readily than ordinary pimples. See a doctor early, especially if lumps keep returning, hurt or leave marks.",
     concerns: ["acne", "acne-scars"],
-    treatments: ["vascular-pigment-laser", "pico-laser", "microneedling", "facial-treatments"],
+    treatments: ["vascular-pigment-laser", "pico-laser", "microneedling", "facial-treatments", "resurfacing-laser"],
     technology: ["pro-yellow"],
-    related: ["ice-pick-scars", "accutane-malaysia", "best-laser-for-acne-scars"],
+    related: ["ice-pick-scars", "best-laser-for-acne-scars"],
     faqs: [
+      {
+        q: "How do you get rid of cystic acne?",
+        a: "A single lump can settle on its own, but cystic acne that keeps coming back usually needs a doctor's assessment. A doctor may consider prescription creams, oral antibiotics or other medicines, depending on your skin. Do not squeeze it, and avoid home remedies that irritate the skin. Results vary between individuals.",
+      },
       {
         q: "Why does cystic acne hurt so much?",
         a: "Because the inflammation is deep in the skin with no way out. The trapped swelling presses on the tissue and nerves around it.",
@@ -1127,7 +1132,7 @@ const authored: Post[] = [
     publishedAt: "2026-12-06",
     readingMinutes: 6,
     leadAnswer:
-      "Eye bags are usually fluid puffiness, a bulge of the fat that cushions the eye, or both, often over a hollow that makes them look bigger. Home care eases puffiness. Non-surgical options such as filler, skin boosters or radiofrequency can improve the look of some bags but do not remove fat. A large fat-pad bag needs eyelid surgery.",
+      "Eye bags are a bulge under the lower lid, from fluid, the fat that cushions the eye, or both; dark circles are a colour change from pigment, vessels or shadow. Home care can ease puffiness. Filler, skin boosters or radiofrequency may improve how some bags look but do not remove fat. A large fat-pad bag needs lower-eyelid surgery.",
     concerns: ["dark-eye-circles"],
     treatments: ["panda-eye-treatment", "dermal-fillers", "skin-booster", "radiofrequency", "vascular-pigment-laser"],
     technology: ["deusaderm", "density"],
