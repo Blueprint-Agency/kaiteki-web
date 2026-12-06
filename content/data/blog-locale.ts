@@ -467,6 +467,34 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       ],
     },
     {
+      // kt125, see the English entry in content/data/blog.ts for sources. 中文 on
+      // 囊肿型痘痘 (170/mo, SD 59, Ubersuggest MY): 暗疮 (390/mo) stays with
+      // /zh/concerns/acne, which already ranks for it, and 下巴长痘痘的原因 is
+      // kt131's. 囊肿型暗疮 and 硬痘 read 0 and 10. SERP: Taiwanese brands and
+      // clinics, Baidu Baike, Mayo Clinic zh-hans; no Malaysian page.
+      slug: "cystic-acne",
+      title: "囊肿型痘痘为什么会痛？什么时候该看医生",
+      seoTitle: "囊肿型痘痘为什么会痛？何时该看医生 | Kaiteki",
+      description: "囊肿型痘痘是长在皮肤深处的暗疮，所以又硬又痛，也较容易留疤。了解它为什么不能挤、医生可能开哪些处方药，以及什么情况该尽早看医生。",
+      category: "Skin Concerns",
+      author: "dr-jen-meng",
+      reviewedBy: "dr-chew-yuhhui",
+      publishedAt: "2026-12-06",
+      readingMinutes: 6,
+      leadAnswer: "囊肿型痘痘会痛，是因为发炎发生在皮肤深处，肿胀被困住、无处排出，压迫周围的组织和神经。这类深层痘痘很少靠药房产品就能改善，也比一般暗疮更容易留下痘疤。如果它反复出现、很痛或开始留印，应尽早看医生。",
+      concerns: ["acne", "acne-scars"],
+      treatments: ["vascular-pigment-laser", "pico-laser", "microneedling", "facial-treatments"],
+      technology: ["pro-yellow"],
+      related: ["ice-pick-scars", "melasma-vs-pigmentation"],
+      faqs: [
+        { q: "囊肿型痘痘为什么那么痛？", a: "因为发炎发生在皮肤深处，没有出口。被困住的肿胀会压迫周围的组织和神经。" },
+        { q: "囊肿型痘痘会自己消吗？", a: "单颗肿块有时会在几周内自行消退，但反复出现的囊肿型痘痘通常需要医生治疗。拖得越久，留疤的机会越高。" },
+        { q: "囊肿型痘痘可以挤吗？", a: "不可以。表面通常没有东西可以挤出来，挤压会把发炎推得更深，增加留疤的机会。" },
+        { q: "牙膏可以消囊肿型痘痘吗？", a: "不可以。牙膏到不了深层肿块，还可能刺激皮肤。如果深层肿块反复出现，请看医生。" },
+        { q: "囊肿型痘痘一定会留疤吗？", a: "不一定，但留疤的机会比一般痘痘高，挤过的尤其如此。及早治疗有助降低这个机会。" },
+      ],
+    },
+    {
       // kt104, see the English entry in content/data/blog.ts for sources. 中文 on
       // radiesse 和 sculptra (autocomplete returns it, gl=my hl=zh-CN, 2026-11-20).
       // The street names 童颜针 and 微晶瓷 are kept out (docs/19 _treatment-names.md,
@@ -942,6 +970,35 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
         { q: "Bolehkah pico laser merawat parut ice pick?", a: "Pico laser kebanyakannya untuk kesan rata di sekeliling parut. Ia tidak sampai ke kedalaman parut ice pick dengan sendirinya." },
         { q: "Adakah parut ice pick bertambah teruk dengan usia?", a: "Ia boleh kelihatan lebih ketara apabila kulit kehilangan isi dan kekencangan, walaupun parut itu sendiri tidak berubah." },
         { q: "Berapa sesi TCA CROSS yang diperlukan?", a: "Ia biasanya diulang dalam beberapa sesi dengan jarak beberapa minggu. Bilangannya ditetapkan selepas doktor memeriksa setiap parut." },
+      ],
+    },
+    {
+      // kt125 · BM lead piece on "jerawat batu" (2,900/mo, SD 14; cara hilangkan
+      // jerawat batu 210, jerawat batu di muka 140, punca jerawat batu 110,
+      // Ubersuggest MY). SERP: Clinic Cleo #1, then HelloDoktor and Indonesian
+      // health portals (Alodokter, Siloam, HelloSehat). See the English entry for
+      // sources. "jerawat tiada mata" and "jerawat berdenyut" (GSC queries on
+      // /ms/concerns/acne) are answered in the body.
+      slug: "cystic-acne",
+      title: "Jerawat batu: kenapa ia sakit dan bila perlu jumpa doktor",
+      seoTitle: "Jerawat Batu: Kenapa Sakit & Bila Jumpa Doktor | Kaiteki",
+      description: "Jerawat batu terbentuk jauh dalam kulit, jadi ia keras, sakit dan mudah berparut. Kenapa jangan picit, ubat yang doktor mungkin beri, dan bila jumpa doktor.",
+      category: "Skin Concerns",
+      author: "dr-jen-meng",
+      reviewedBy: "dr-chew-yuhhui",
+      publishedAt: "2026-12-06",
+      readingMinutes: 7,
+      leadAnswer: "Jerawat batu sakit kerana keradangannya berlaku jauh di dalam kulit. Bengkaknya terperangkap tanpa jalan keluar, lalu menekan tisu dan saraf di sekelilingnya. Ketulan dalam ini jarang pulih dengan produk farmasi dan lebih mudah meninggalkan parut berbanding jerawat biasa. Jumpa doktor awal, terutamanya jika ia kerap berulang, sakit atau meninggalkan bekas.",
+      concerns: ["acne", "acne-scars"],
+      treatments: ["vascular-pigment-laser", "pico-laser", "microneedling", "facial-treatments"],
+      technology: ["pro-yellow"],
+      related: ["ice-pick-scars", "melasma-vs-pigmentation"],
+      faqs: [
+        { q: "Kenapa jerawat batu sangat sakit?", a: "Kerana keradangannya berlaku jauh di dalam kulit tanpa jalan keluar. Bengkak yang terperangkap menekan tisu dan saraf di sekelilingnya." },
+        { q: "Bolehkah jerawat batu hilang sendiri?", a: "Kadangkala satu ketulan reda sendiri dalam beberapa minggu, tetapi jerawat batu yang kerap berulang biasanya memerlukan rawatan doktor. Lebih lama ia berterusan, lebih tinggi risiko parut." },
+        { q: "Bolehkah saya picit jerawat batu?", a: "Tidak. Biasanya tiada apa-apa dekat permukaan untuk dikeluarkan, dan memicit menolak keradangan lebih dalam serta meningkatkan risiko parut." },
+        { q: "Adakah ubat gigi boleh hilangkan jerawat batu?", a: "Tidak. Ubat gigi tidak sampai ke ketulan yang dalam dan boleh merengsakan kulit. Jika jerawat batu kerap berulang, jumpa doktor." },
+        { q: "Adakah jerawat batu sentiasa meninggalkan parut?", a: "Tidak semestinya, tetapi risikonya lebih tinggi berbanding jerawat biasa, terutamanya jika ketulan itu dipicit. Rawatan awal boleh membantu mengurangkan risiko itu." },
       ],
     },
     {
