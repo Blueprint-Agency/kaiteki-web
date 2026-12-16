@@ -1381,9 +1381,9 @@ const authored: Post[] = [
     // kt158 · "thermage vs ultherapy" (170/mo, SD 11; "ultherapy versus thermage"
     // 140/mo, SD 8; Ubersuggest MY, 2026-12-16). Gap file:
     // docs/24-content-plan-research/december-gap/kt158-thermage-vs-ultherapy.md.
-    // Kaiteki offers Thermage (confirmed by the owner, 2026-12-16). It has no
-    // technology.ts entry yet, so the version, branches and session plan are not
-    // stated here. Proposed reviewer: dr-hong-peiyi. No reviewedBy until a
+    // Kaiteki does NOT offer Thermage (owner, 2026-12-16, correcting an earlier
+    // message the same day). The post compares it and says so plainly; never
+    // invite a booking for it. Proposed reviewer: dr-hong-peiyi. No reviewedBy until a
     // doctor has read it; the fat-loss FAQ needs that check most.
     // Sources checked: FDA 510(k) K170758 (Thermage FLX, Solta Medical: 6.78 MHz
     // monopolar, disposable tip, return pad, surface cooling, wrinkles incl. upper

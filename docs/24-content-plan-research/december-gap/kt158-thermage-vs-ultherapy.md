@@ -109,7 +109,7 @@ BeauLife's face page is the strongest competitor here: zone table, risks, one li
 
 The EN and BM figures look like one pool of searches counted in both language sets. Do not add them together.
 
-Head terms left alone: thermage (480 / 25) and thermage flx (170 / 13). Those searchers want a clinic that offers it. Kaiteki does (confirmed by the owner, 16 Dec 2026), but that intent needs a device page at `/technology/thermage`, which does not exist yet, not this comparison.
+Head terms left alone: thermage (480 / 25) and thermage flx (170 / 13). Those searchers want a clinic that offers it. Kaiteki does not (owner, 16 Dec 2026), so they are not a target.
 
 Search Console: the pair already brings a few impressions to the wrong pages. "ultherapy vs thermage" had 1 click at position 2 on `/blog/onda-face-vs-ultherapy`, and "thermage vs ultherapy vs hifu in malaysia" had 4 impressions at position 26.8 on the Ultherapy vs HIFU post. Thermage FLX queries also show `/concerns/aging` (369 impressions, position 19.8).
 
