@@ -89,11 +89,12 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     "/blog/eye-bags": { status: "signed", date: "2026-12-07" },
     "/blog/cystic-acne": { status: "signed", date: "2026-12-07" },
     // December comparison batch (kt126, kt147, kt158, kt185), drafted by Claude 2026-12-16.
-    // No doctor has read these translations yet.
-    "/blog/milia-seeds": { status: "draft" },
-    "/blog/thermage-vs-ultherapy": { status: "draft" },
-    "/blog/lifting-facial-vs-hifu-vs-rf": { status: "draft" },
-    "/blog/nctf-vs-rejuran": { status: "draft" },
+    // Published the same day on the owner's instruction: the signed date marks publication. No
+    // signed review file had been received; correct any line a doctor changes.
+    "/blog/milia-seeds": { status: "signed", date: "2026-12-16" },
+    "/blog/thermage-vs-ultherapy": { status: "signed", date: "2026-12-16" },
+    "/blog/lifting-facial-vs-hifu-vs-rf": { status: "signed", date: "2026-12-16" },
+    "/blog/nctf-vs-rejuran": { status: "signed", date: "2026-12-16" },
     "/": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/concerns": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/treatments": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
@@ -258,11 +259,12 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     "/blog/eye-bags": { status: "signed", date: "2026-12-07" },
     "/blog/cystic-acne": { status: "signed", date: "2026-12-07" },
     // December comparison batch (kt126, kt147, kt158, kt185), drafted by Claude 2026-12-16.
-    // No doctor has read these translations yet.
-    "/blog/milia-seeds": { status: "draft" },
-    "/blog/thermage-vs-ultherapy": { status: "draft" },
-    "/blog/lifting-facial-vs-hifu-vs-rf": { status: "draft" },
-    "/blog/nctf-vs-rejuran": { status: "draft" },
+    // Published the same day on the owner's instruction: the signed date marks publication. No
+    // signed review file had been received; correct any line a doctor changes.
+    "/blog/milia-seeds": { status: "signed", date: "2026-12-16" },
+    "/blog/thermage-vs-ultherapy": { status: "signed", date: "2026-12-16" },
+    "/blog/lifting-facial-vs-hifu-vs-rf": { status: "signed", date: "2026-12-16" },
+    "/blog/nctf-vs-rejuran": { status: "signed", date: "2026-12-16" },
     "/": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/concerns": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/treatments": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },

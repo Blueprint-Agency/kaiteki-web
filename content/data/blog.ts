@@ -546,7 +546,7 @@ const authored: Post[] = [
       "What a milia seed is, why milia form around the eyes, how to tell them from syringoma and whiteheads, why not to pop them, and how a doctor removes them.",
     category: "Skin Concerns",
     author: "dr-teresa-tan",
-    publishedAt: "2026-12-17",
+    publishedAt: "2026-12-16",
     readingMinutes: 8,
     leadAnswer:
       "Milia seeds are tiny, firm white cysts that form when keratin, a skin protein, gets trapped under the surface. They are harmless and have no opening, so squeezing does not work. Once the diagnosis is clear, a doctor usually opens the skin over each one with a sterile needle and lifts the plug out.",
@@ -644,7 +644,7 @@ const authored: Post[] = [
       "What a lifting facial treatment can and cannot do, how HIFU and RF differ, which may suit jowls or a softer jawline, and when to ask a surgeon instead.",
     category: "Treatments Explained",
     author: "dr-jacqueline-tan",
-    publishedAt: "2026-12-17",
+    publishedAt: "2026-12-16",
     readingMinutes: 9,
     leadAnswer:
       "A lifting facial works on the skin surface. It can cleanse, hydrate and ease puffiness briefly, but it does not lift sagging tissue. HIFU focuses ultrasound at set depths, including the deeper support layer, while RF warms the skin more broadly. Both may gradually firm early to moderate laxity. Heavy sagging needs a surgical opinion.",
@@ -1095,7 +1095,7 @@ const authored: Post[] = [
       "NCTF vs Rejuran compared: hyaluronic acid with nutrients, or salmon polynucleotide. Which skin each suits, who should avoid them, and when neither is right.",
     category: "Device & Injectables",
     author: "dr-lucas-chew",
-    publishedAt: "2026-12-17",
+    publishedAt: "2026-12-16",
     readingMinutes: 6,
     leadAnswer:
       "NCTF 135HA is usually considered for dull, dehydrated skin: it is light hyaluronic acid with vitamins and amino acids. Rejuran is usually considered for sensitive, rough or easily irritated skin: it is a salmon-derived polynucleotide directed at repair. Neither adds volume, and a doctor decides whether one, both or neither fits your skin.",
@@ -1410,7 +1410,7 @@ const authored: Post[] = [
     description: "Thermage vs Ultherapy compared: radiofrequency or ultrasound, which skin layer each heats, who each suits or does not, and where Oligio and Density fit.",
     category: "Device & Injectables",
     author: "dr-jade",
-    publishedAt: "2026-12-17",
+    publishedAt: "2026-12-16",
     readingMinutes: 8,
     leadAnswer: "Thermage uses monopolar radiofrequency to warm a broad area of the dermis, so it is considered for loose or crepey skin. Ultherapy focuses ultrasound at set depths down to the SMAS, with on-screen imaging, so it is considered for a softening jawline, brow or neck. A doctor checks which layer has loosened first.",
     concerns: ["face-lifting", "aging"],
