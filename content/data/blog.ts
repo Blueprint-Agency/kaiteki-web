@@ -1093,7 +1093,7 @@ const authored: Post[] = [
     concerns: ["aging", "fine-lines-wrinkles"],
     treatments: ["skin-booster"],
     technology: ["nctf", "rejuran", "profhilo"],
-    related: ["skin-booster-vs-microneedling", "plinest-vs-rejuran", "plenhyage-vs-rejuran", "dull-skin"],
+    related: ["skin-booster-vs-microneedling", "dull-skin"],
     faqs: [
       {
         q: "Which is better, NCTF or Rejuran?",
