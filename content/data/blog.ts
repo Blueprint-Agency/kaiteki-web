@@ -1266,6 +1266,66 @@ const authored: Post[] = [
     ],
   },
   {
+    // kt158 · "thermage vs ultherapy" (170/mo, SD 11; "ultherapy versus thermage"
+    // 140/mo, SD 8; Ubersuggest MY, 2026-12-16). Gap file:
+    // docs/24-content-plan-research/december-gap/kt158-thermage-vs-ultherapy.md.
+    // Thermage is NOT in technology.ts and whether Kaiteki offers it is
+    // unconfirmed, so the post uses it for comparison only and never invites a
+    // booking for it. Proposed reviewer: dr-hong-peiyi. No reviewedBy until a
+    // doctor has read it; the fat-loss FAQ needs that check most.
+    // Sources checked: FDA 510(k) K170758 (Thermage FLX, Solta Medical: 6.78 MHz
+    // monopolar, disposable tip, return pad, surface cooling, wrinkles incl. upper
+    // and lower eyelids); thermage.com and thermage.com/hcp (pacemaker and implanted
+    // device contraindication, side effects); ultherapy.com (Merz Aesthetics; brow,
+    // under the chin, neck); technology.ts (ultherapy-system, oligio, density, xerf);
+    // treatments.ts (ultherapy, radiofrequency, k-premium-lifting). The page itself
+    // cites no studies (client rule).
+    slug: "thermage-vs-ultherapy",
+    title: "Thermage vs Ultherapy: how they differ, and where Oligio and Density fit",
+    seoTitle: "Thermage vs Ultherapy: How They Differ | Kaiteki",
+    description: "Thermage vs Ultherapy compared: radiofrequency or ultrasound, which skin layer each heats, who each suits or does not, and where Oligio and Density fit.",
+    category: "Device & Injectables",
+    author: "dr-jade",
+    publishedAt: "2026-12-17",
+    readingMinutes: 8,
+    leadAnswer: "Thermage uses monopolar radiofrequency to warm a broad area of the dermis, so it is considered for loose or crepey skin. Ultherapy focuses ultrasound at set depths down to the SMAS, with on-screen imaging, so it is considered for a softening jawline, brow or neck. A doctor checks which layer has loosened first.",
+    concerns: ["face-lifting", "aging"],
+    treatments: ["ultherapy", "radiofrequency", "k-premium-lifting"],
+    technology: ["ultherapy-system", "oligio", "density", "xerf"],
+    related: [
+      "xerf-vs-oligio-vs-density",
+      "ultherapy-vs-hifu-difference-which-suits-you",
+      "radiofrequency-skin-tightening",
+      "ultherapy-prime-vs-ultherapy",
+    ],
+    faqs: [
+      {
+        q: "Is Thermage the same as Ultherapy?",
+        a: "No. Thermage is a radiofrequency device from Solta Medical that heats the dermis. Ultherapy is a focused ultrasound device from Merz Aesthetics that can also reach the SMAS, with live imaging. They are sometimes considered for the same face, but for different layers.",
+      },
+      {
+        q: "Which is more painful, Thermage or Ultherapy?",
+        a: "It varies from person to person. Radiofrequency is usually described as bursts of heat, and Ultherapy as deep prickling that is stronger over bone. Ask about comfort measures before the session, and speak up during it so the settings can be adjusted.",
+      },
+      {
+        q: "Is Thermage or Ultherapy used around the eyes?",
+        a: "Radiofrequency can be used on eyelid skin, but only with a tip made for the eye area and with eye protection. Ultherapy is used around the brow, not on the eyelid itself. Puffiness or a heavy lid that blocks vision needs a different assessment.",
+      },
+      {
+        q: "What is the difference between Thermage and HIFU?",
+        a: "Thermage uses radiofrequency and heats a broad area of the dermis. HIFU uses focused ultrasound and heats small points at set depths. Ultherapy belongs to the focused ultrasound group, with imaging added, while many HIFU devices work without it.",
+      },
+      {
+        q: "Can Thermage cause fat loss in the face?",
+        a: "Thermage is aimed at skin, not fat. Too much heat in the wrong place can affect the fat underneath, which is why the settings and the person performing it matter. If your face is already thin or hollow, tell the doctor before any heat-based treatment.",
+      },
+      {
+        q: "Ultherapy or Oligio X: how are they different?",
+        a: "Ultherapy is focused ultrasound placed at chosen depths, the deepest at the SMAS. Oligio X is monopolar radiofrequency that warms the dermis. A doctor may suggest one, both or neither, depending on whether the skin or the deeper support has loosened.",
+      },
+    ],
+  },
+  {
     slug: "xerf-vs-oligio-vs-density",
     title: "XERF vs Oligio vs Density: how to choose between the three RF devices",
     seoTitle: "XERF vs Oligio vs Density: How to Choose | Kaiteki",

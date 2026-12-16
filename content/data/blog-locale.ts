@@ -469,6 +469,52 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       ],
     },
     {
+      // kt158, see the English entry in content/data/blog.ts for sources. 中文 on
+      // 超声刀和热玛吉的区别 (third Google suggestion for 超声刀, gl=my, 2026-12-16;
+      // no Ubersuggest MY volume; 超声刀 itself 170/mo, SD 8). 超声刀 is used loosely
+      // here for any HIFU, so the post says it means Ultherapy. Density and K Premium
+      // Lifting are draft in 中文: named, not linked.
+      slug: "thermage-vs-ultherapy",
+      title: "超声刀和热玛吉的区别：作用层次、适合谁，Oligio 和 Density 又算哪一类",
+      seoTitle: "超声刀和热玛吉的区别：层次、感觉与适合谁 | Kaiteki",
+      description: "超声刀和热玛吉的区别在哪里？一个是带影像的微聚焦超声波，一个是单极射频。比较作用层次、疼痛感、恢复期、哪些人不适合，以及 Oligio 和 Density 属于哪一类。",
+      category: "Device & Injectables",
+      author: "dr-jade",
+      publishedAt: "2026-12-17",
+      readingMinutes: 6,
+      leadAnswer: "热玛吉用单极射频大范围加热真皮层，较常考虑用于皮肤松、起细皱；超声刀（Ultherapy）把微聚焦超声波放在选定深度，最深到 SMAS 筋膜层，并有实时影像，较常考虑用于下颚线、眉部和颈部松弛。哪一种适合，要由医生先看是哪一层松了。",
+      concerns: ["face-lifting", "aging"],
+      treatments: ["ultherapy", "radiofrequency"],
+      technology: ["ultherapy-system", "oligio", "xerf"],
+      related: ["double-chin", "nasolabial-folds", "sculptra-vs-radiesse"],
+      faqs: [
+        {
+          q: "超声刀和热玛吉可以一起做吗？",
+          a: "有些人会在同一个方案里用到超声刀和射频，因为两者到达的层次不同。是否有需要、同一天还是分开做，由医生评估后决定。只有一层松弛时，通常一种就够了。",
+        },
+        {
+          q: "超声刀和热玛吉哪个比较痛？",
+          a: "每个人的感受不同。射频多形容为一阵阵的热，超声刀则是深层刺痛，靠近骨头的位置较明显。疗程前先问清楚减轻不适的方法，过程中觉得太热或太痛，要马上告诉医生。",
+        },
+        {
+          q: "眼周松弛可以做热玛吉或超声刀吗？",
+          a: "射频可以用在眼皮皮肤，但必须使用眼部专用探头，并做好眼球保护。超声刀用在眉部周围，不会直接打在眼皮上。如果是眼袋浮肿，或眼皮下垂到遮住视线，需要另外评估。",
+        },
+        {
+          q: "超声刀和 HIFU 是一样的吗？",
+          a: "两者都是聚焦超声波。Ultherapy 内置实时影像，医生可以看到层次，而许多 HIFU 仪器没有这个功能。由于“超声刀”在本地有时泛指所有 HIFU，预约前最好问清楚仪器的全名。",
+        },
+        {
+          q: "热玛吉会让脸部脂肪流失吗？",
+          a: "热玛吉针对的是皮肤，不是脂肪。不过热能过高或位置不对，有可能影响底下的脂肪，所以参数和操作的人很重要。如果脸本来就偏瘦或凹陷，做任何热能疗程前请先告诉医生。",
+        },
+        {
+          q: "超声刀和 Oligio X 有什么不同？",
+          a: "超声刀是聚焦超声波，可选择深度，最深到 SMAS 筋膜层；Oligio X 是单极射频，加热真皮层。医生会看松的是皮肤还是较深的支撑层，再建议其中一种、两种都用，或都不做。",
+        },
+      ],
+    },
+    {
       // kt110, see the English entry in content/data/blog.ts for sources.
       slug: "skin-booster-vs-microneedling",
       image: "https://cdn.kaiteki.my/blog/skin-booster-vs-microneedling/skin-booster-vs-microneedling-cover.png",
@@ -1044,6 +1090,51 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
         {
           q: "Bolehkah kulit kusam menjadi tanda masalah kesihatan?",
           a: "Kadangkala. Pucat disertai rasa sangat letih atau sesak nafas boleh menjadi tanda anemia, dan kulit atau mata yang kekuningan perlu segera diperiksa doktor. Jumpa doktor am untuk keadaan ini sebelum mencuba penjagaan kulit.",
+        },
+      ],
+    },
+    {
+      // kt158, see the English entry in content/data/blog.ts for sources. BM on
+      // thermage vs ultherapy (170/mo, SD 8 in the BM set; kulit muka kendur 20/mo as
+      // support; "beza ..." wordings return no volume; Ubersuggest MY, 2026-12-16).
+      // Density and K Premium Lifting are draft in BM: named, not linked.
+      slug: "thermage-vs-ultherapy",
+      title: "Thermage vs Ultherapy: apa bezanya, dan di mana kedudukan Oligio dan Density",
+      seoTitle: "Thermage vs Ultherapy: Apa Bezanya | Kaiteki",
+      description: "Thermage vs Ultherapy: satu guna radiofrekuensi, satu lagi ultrabunyi berfokus. Beza lapisan, rasa, siapa yang tidak sesuai, dan kedudukan Oligio.",
+      category: "Device & Injectables",
+      author: "dr-jade",
+      publishedAt: "2026-12-17",
+      readingMinutes: 7,
+      leadAnswer: "Thermage menggunakan radiofrekuensi monopolar untuk memanaskan kawasan dermis yang luas, jadi ia dipertimbangkan untuk kulit longgar atau berkedut halus. Ultherapy memfokuskan ultrabunyi pada kedalaman tertentu hingga ke SMAS, dengan imej pada skrin, jadi ia dipertimbangkan untuk garis rahang, kening atau leher yang kendur. Doktor menilai lapisan yang kendur dahulu.",
+      concerns: ["face-lifting", "aging"],
+      treatments: ["ultherapy", "radiofrequency"],
+      technology: ["ultherapy-system", "oligio", "xerf"],
+      related: ["double-chin", "nasolabial-folds", "sculptra-vs-radiesse"],
+      faqs: [
+        {
+          q: "Adakah Thermage sama dengan Ultherapy?",
+          a: "Tidak. Thermage ialah peranti radiofrekuensi daripada Solta Medical yang memanaskan dermis. Ultherapy ialah peranti ultrabunyi berfokus daripada Merz Aesthetics yang boleh sampai ke SMAS, dengan imej secara langsung. Lapisan sasarannya berbeza.",
+        },
+        {
+          q: "Mana lebih sakit, Thermage atau Ultherapy?",
+          a: "Ia berbeza bagi setiap orang. Radiofrekuensi biasanya digambarkan sebagai haba yang datang sekejap-sekejap, manakala Ultherapy sebagai rasa mencucuk yang lebih kuat di kawasan bertulang. Tanya cara mengurangkan rasa tidak selesa sebelum sesi bermula.",
+        },
+        {
+          q: "Bolehkah Thermage atau Ultherapy dibuat di sekitar mata?",
+          a: "Radiofrekuensi boleh digunakan pada kulit kelopak mata, tetapi hanya dengan hujung khas mata dan pelindung mata. Ultherapy digunakan di sekitar kening, bukan pada kelopak mata. Kelopak yang jatuh hingga menghalang penglihatan perlu dinilai secara berasingan.",
+        },
+        {
+          q: "Apa beza Thermage dan HIFU?",
+          a: "Thermage menggunakan radiofrekuensi dan memanaskan kawasan dermis yang luas. HIFU menggunakan ultrabunyi berfokus pada titik kecil di kedalaman tertentu. Ultherapy tergolong dalam kumpulan ultrabunyi berfokus, dengan tambahan imej yang tiada pada banyak mesin HIFU.",
+        },
+        {
+          q: "Bolehkah Thermage menyebabkan muka hilang lemak?",
+          a: "Thermage disasarkan pada kulit, bukan lemak. Namun haba yang terlalu tinggi di tempat yang salah boleh menjejaskan lemak di bawahnya, sebab itu tetapan dan orang yang melakukannya penting. Jika muka anda sudah kurus atau cekung, beritahu doktor dahulu.",
+        },
+        {
+          q: "Ultherapy atau Oligio X, apa bezanya?",
+          a: "Ultherapy ialah ultrabunyi berfokus pada kedalaman yang dipilih, yang paling dalam pada SMAS. Oligio X ialah radiofrekuensi monopolar yang memanaskan dermis. Doktor mungkin mencadangkan salah satu, kedua-duanya atau tiada, bergantung pada lapisan yang kendur.",
         },
       ],
     },
