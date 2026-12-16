@@ -61,6 +61,14 @@ Google Autocomplete, `gl=my`, `hl=zh-CN` and `hl=ms`, 105 probes in four batches
 
 The ten location entries in `content/i18n/pages.ts` are drafts that name **Dr Chew** (client, 2026-10-17: Dr Chew reviews every page without an English reviewer). Branch pages show no reviewer byline in any language, so the name is a record only. They go live the day his date comes back for each page (`docs/15a` Sheet C).
 
+## Kota Damansara (tenth branch, 2026-12-16)
+
+`/locations/kota-damansara`, soft launch 14 December 2026. The address, phone, hours and coordinates come from its Google Business Profile. The autocomplete probes above were not re-run: the titles follow the pattern of the other branches (area kept, head term + city). The English results page for "aesthetic clinic kota damansara" is local clinics' own pages (B+, Hessa, Klinik De Era, True Clinic), so a branch page is the right format.
+
+中文 and BM are signed (Dr Chew, reported by the owner 2026-12-16). The three legacy blog doorways for Kota Damansara now 301 here instead of to Petaling Jaya (`config/blog-host-redirects.json`).
+
+The owner confirmed the unit number ("3-0G"), phone and parking on 2026-12-16. Eight clinic photos were added the same day, from small WhatsApp copies. Still open: full-size originals and a check of `serves`.
+
 ## Open for the client
 
 - `serves`, `parking` and `gettingHere` are flagged in `content/data/branches.ts` as inferred from each address and still to be verified by the clinic. The translations carry the same facts, so a correction there must be made in `locations.ts` too.

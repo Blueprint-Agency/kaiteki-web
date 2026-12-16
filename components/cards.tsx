@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import { ArrowRight, MapPin, WhatsApp } from "./icons";
+import { BranchPhotoFallback } from "./BranchPhotoFallback";
 import { ExpandableText } from "./ExpandableText";
 import type { Treatment, Concern, Branch, Doctor, Product, Technology } from "@/lib/types";
 import { treatmentHref } from "@/content/data/treatments";
@@ -247,13 +248,17 @@ export function BranchCard({
   return (
     <Link href={href} style={style} className={`${cardBase} overflow-hidden ${className}`}>
       <div className="relative aspect-[3/2] overflow-hidden bg-tint">
-        <Image
-          src={b.photo}
-          alt={alt ?? `Kaiteki Skin Aesthetic Clinic ${name}, ${where}`}
-          fill
-          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
-          className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
-        />
+        {b.photo ? (
+          <Image
+            src={b.photo}
+            alt={alt ?? `Kaiteki Skin Aesthetic Clinic ${name}, ${where}`}
+            fill
+            sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+            className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+          />
+        ) : (
+          <BranchPhotoFallback />
+        )}
       </div>
       <div className="flex flex-1 items-center justify-between gap-3 p-4">
         <div>

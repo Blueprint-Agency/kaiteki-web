@@ -481,8 +481,9 @@ export interface Branch {
   city: string;
   state: string;
   region: Region;
-  /** Photo under https://cdn.kaiteki.my/images/branches/. */
-  photo: string;
+  /** Photo under https://cdn.kaiteki.my/images/branches/. Unset for a new branch
+   *  the clinic has not photographed yet: the logo stands in (BranchPhotoFallback). */
+  photo?: string;
   /** Extra branch photos (storefront, interior) shown after `photo` in the
    *  swipeable cover gallery. */
   photos?: string[];

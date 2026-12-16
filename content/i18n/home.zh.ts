@@ -7,19 +7,19 @@ import type { HomeCopy } from "./home";
 // reading doctor signs it (content/i18n/pages.ts).
 export const homeZh: HomeCopy = {
   meta: {
-    title: "Kaiteki 皮肤医美诊所｜吉隆坡、雪兰莪、新山、亚庇 9间分店",
+    title: "Kaiteki 皮肤医美诊所｜吉隆坡、雪兰莪、新山、亚庇 10间分店",
     // ~80 CJK characters: Google cuts Chinese snippets at roughly half the
     // Latin character budget (docs/18 §3 note 1).
     description:
-      "Kaiteki 皮肤医美诊所在吉隆坡、雪兰莪、新山和亚庇设有9间分店。先由MMC注册医生评估你的皮肤问题，再建议合适的疗程，不推销配套。WhatsApp 预约免费咨询。",
+      "Kaiteki 皮肤医美诊所在吉隆坡、雪兰莪、新山和亚庇设有10间分店。先由MMC注册医生评估你的皮肤问题，再建议合适的疗程，不推销配套。WhatsApp 预约免费咨询。",
   },
   hero: {
     kicker: "皮肤 · 医美 · 激光",
     h1: { pre: "日式细致的", em: "皮肤医美护理", post: "" },
-    sub: "不急着推疗程，先由医生看清楚你的皮肤。全马9间分店、{n}位医生，每一个疗程都从评估开始。",
+    sub: "不急着推疗程，先由医生看清楚你的皮肤。全马10间分店、{n}位医生，每一个疗程都从评估开始。",
     cta: "WhatsApp 预约免费咨询",
     explore: "查看医美疗程",
-    branchesLine: "全马9间分店：吉隆坡、雪兰莪、柔佛、沙巴。",
+    branchesLine: "全马10间分店：吉隆坡、雪兰莪、柔佛、沙巴。",
     findNearest: "找附近的分店",
     imageAlt: "一位皮肤状态平稳、面带微笑的女士，双手托着下巴",
     spotCta: "医生评估后的选择",
@@ -107,7 +107,7 @@ export const homeZh: HomeCopy = {
   },
   doctors: {
     h2: "认识为你看诊的医生",
-    body: "{n}位持有LCP认证、MMC注册的医美医生，分布在全马9间分店。每个疗程页面都写明负责医生，我们宁愿你看资历，而不是看见证。",
+    body: "{n}位持有LCP认证、MMC注册的医美医生，分布在全马10间分店。每个疗程页面都写明负责医生，我们宁愿你看资历，而不是看见证。",
     teamLabel: "医疗团队",
     teamValue: "{n}位医美医生",
     credLabel: "资历",
@@ -130,7 +130,7 @@ export const homeZh: HomeCopy = {
         body: "每一个计划都由MMC注册医生评估和执行，不会交给销售人员。",
       },
       {
-        title: "9间分店，同一个标准",
+        title: "10间分店，同一个标准",
         body: "吉隆坡、雪兰莪、柔佛和沙巴，每一间都是同样的医生团队、同样的流程。",
       },
       {
@@ -161,7 +161,7 @@ export const homeZh: HomeCopy = {
   },
   branches: {
     h2: "找一间离你近的分店",
-    sub: "9间分店，遍布吉隆坡、雪兰莪、柔佛和沙巴。每间分店都是同样的医生团队、同样的标准。",
+    sub: "10间分店，遍布吉隆坡、雪兰莪、柔佛和沙巴。每间分店都是同样的医生团队、同样的标准。",
     all: "所有分店",
     allTab: "全部分店",
   },
@@ -169,7 +169,7 @@ export const homeZh: HomeCopy = {
     kicker: "免费咨询 · 没有购买压力",
     h2: { pre: "不知道", em: "从哪里开始？" },
     body: "先和医生聊一聊。WhatsApp 预约免费咨询，我们帮你找合适的分店和合适的方案，不必马上决定。",
-    branchesLine: "全马9间分店：吉隆坡、雪兰莪、柔佛、沙巴",
+    branchesLine: "全马10间分店：吉隆坡、雪兰莪、柔佛、沙巴",
   },
   faq: {
     h2: "常见问题",
@@ -192,7 +192,7 @@ export const homeZh: HomeCopy = {
       },
       {
         q: "Kaiteki 在吉隆坡、新山、亚庇有哪些分店？去哪一间比较方便？",
-        a: "我们在吉隆坡、雪兰莪、柔佛和沙巴共有9间分店。每间分店提供相同的疗程、遵循相同的流程，并由注册医生看诊。选离你近的那间就可以，或者在 WhatsApp 问我们，我们会建议有空档、离你近的分店，尽早为你安排。",
+        a: "我们在吉隆坡、雪兰莪、柔佛和沙巴共有10间分店。每间分店提供相同的疗程、遵循相同的流程，并由注册医生看诊。选离你近的那间就可以，或者在 WhatsApp 问我们，我们会建议有空档、离你近的分店，尽早为你安排。",
       },
       {
         q: "做医美要多少钱？价钱怎么算？",

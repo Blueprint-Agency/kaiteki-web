@@ -127,7 +127,7 @@ export const AREA_TO_BRANCH = {
   "petaling-jaya": "petaling-jaya",
   ss2: "petaling-jaya",
   damansara: "petaling-jaya",
-  "kota-damansara": "petaling-jaya",
+  "kota-damansara": "kota-damansara",
   ttdi: "petaling-jaya",
   "subang-jaya": "petaling-jaya",
   "shah-alam": "kota-kemuning",

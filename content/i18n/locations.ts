@@ -1,4 +1,4 @@
-// Copy for the /locations hub and the nine /locations/[slug] branch pages, per
+// Copy for the /locations hub and the ten /locations/[slug] branch pages, per
 // locale. Keyword log: docs/22-location-keywords/README.md.
 //
 // What stays out of translation, on purpose:
@@ -99,12 +99,12 @@ const en: LocationsCopy = {
   hub: {
     title: "Find a Branch | Kaiteki Skin Aesthetic Clinic",
     description:
-      "Doctor-led aesthetic care at 9 locations across Malaysia. Find your nearest branch with full address, hours and directions. Book a free consultation.",
+      "Doctor-led aesthetic care at 10 locations across Malaysia. Find your nearest branch with full address, hours and directions. Book a free consultation.",
     crumb: "Locations",
-    eyebrow: "Nine branches",
+    eyebrow: "Ten branches",
     h1: "Find your nearest branch",
     headerDescription:
-      "Nine locations across KL, Selangor, Johor and Sabah. Same doctors, same protocols, same standard of care at every one.",
+      "Ten locations across KL, Selangor, Johor and Sabah. Same doctors, same protocols, same standard of care at every one.",
     lede: "Every Kaiteki branch offers the same treatments, the same doctor-led process and the same standard of care. Choose the location closest to you. Each branch page has directions, opening hours and contact details.",
     all: "All branches",
     countOne: "{n} branch",
@@ -139,7 +139,7 @@ const en: LocationsCopy = {
       "Not every device is present at every branch. Message us and we’ll confirm what is available at {name}, or point you to the nearest branch that has it.",
     faqHeading: "Kaiteki {name}: common questions",
     nearby: "Other Kaiteki branches in {region}",
-    allBranches: "All 9 branches",
+    allBranches: "All 10 branches",
     reviewsHeading: "What patients say about {name}",
     readAllReviews: "Read all reviews on Google",
     listJoin: ", ",
@@ -157,7 +157,7 @@ const en: LocationsCopy = {
       parkingA: "{parking} If you are unsure where to enter, message us on WhatsApp and we will send directions.",
       servesQ: "Which areas does Kaiteki {name} serve?",
       servesA:
-        "Kaiteki {name} is convenient for {serves}, and for anyone travelling within {city}. Kaiteki has nine branches across Malaysia, so if another is closer to you we will say so.",
+        "Kaiteki {name} is convenient for {serves}, and for anyone travelling within {city}. Kaiteki has ten branches across Malaysia, so if another is closer to you we will say so.",
       bookQ: "How do I book an appointment at Kaiteki {name}?",
       bookA:
         "Booking is by WhatsApp on {phone} or through the button on this page. Your first visit is a free consultation with a doctor rather than a treatment: the doctor assesses your skin and explains what is appropriate, and sometimes the honest answer is to wait or to do something else.",
@@ -170,11 +170,11 @@ const zh: LocationsCopy = {
   hub: {
     title: "Kaiteki 分店｜吉隆坡、雪兰莪、新山、亚庇医美诊所",
     description:
-      "Kaiteki 皮肤医美诊所在吉隆坡、雪兰莪、新山和亚庇设有9间分店。查看每间分店的地址、营业时间、停车和交通指引，再在 WhatsApp 预约免费咨询。",
+      "Kaiteki 皮肤医美诊所在吉隆坡、雪兰莪、新山和亚庇设有10间分店。查看每间分店的地址、营业时间、停车和交通指引，再在 WhatsApp 预约免费咨询。",
     crumb: "分店",
-    eyebrow: "9间分店",
+    eyebrow: "10间分店",
     h1: "找一间离你近的分店",
-    headerDescription: "9间分店遍布吉隆坡、雪兰莪、柔佛和沙巴。每一间都是同样的医生团队、同样的流程、同样的护理标准。",
+    headerDescription: "10间分店遍布吉隆坡、雪兰莪、柔佛和沙巴。每一间都是同样的医生团队、同样的流程、同样的护理标准。",
     lede: "每一间 Kaiteki 分店都提供同样的疗程、同样由医生主导的流程和同样的护理标准。选一间离你近的分店就可以了。每个分店页面都有交通指引、营业时间和联络方式。",
     all: "所有分店",
     countOne: "{n} 间分店",
@@ -206,7 +206,7 @@ const zh: LocationsCopy = {
     notEvery: "不是每一间分店都有每一台仪器。欢迎联络我们，我们会确认 {name} 分店有哪些仪器，或告诉你哪一间分店有。",
     faqHeading: "Kaiteki {name}：常见问题",
     nearby: "{region}的其他 Kaiteki 分店",
-    allBranches: "所有9间分店",
+    allBranches: "所有10间分店",
     reviewsHeading: "患者对 Kaiteki {name} 的评价",
     readAllReviews: "在 Google 查看所有评价",
     listJoin: "、",
@@ -223,7 +223,7 @@ const zh: LocationsCopy = {
       parkingQ: "Kaiteki {name} 有停车位吗？",
       parkingA: "{parking}如果不确定从哪里进去，可以在 WhatsApp 问我们，我们会把路线发给你。",
       servesQ: "Kaiteki {name} 方便哪些地区的人前往？",
-      servesA: "从{serves}，以及{city}一带过来都很方便。Kaiteki 在全马有9间分店，如果另一间离你更近，我们会告诉你。",
+      servesA: "从{serves}，以及{city}一带过来都很方便。Kaiteki 在全马有10间分店，如果另一间离你更近，我们会告诉你。",
       bookQ: "怎样预约 Kaiteki {name}？",
       bookA:
         "可以通过 WhatsApp {phone} 预约，或点击这个页面上的按钮。第一次来是和医生的免费咨询，不是直接做疗程：医生会先评估你的皮肤，说明哪些做法适合你。有时候，诚实的建议是先等一等，或者换一个方法。",
@@ -244,14 +244,14 @@ const zh: LocationsCopy = {
 
 const ms: LocationsCopy = {
   hub: {
-    title: "9 Cawangan Klinik Estetik di KL, Selangor, JB & KK | Kaiteki",
+    title: "10 Cawangan Klinik Estetik: KL, Selangor, JB & KK | Kaiteki",
     description:
       "Klinik estetik Kaiteki di Kuala Lumpur, Selangor, Johor Bahru dan Kota Kinabalu. Lihat alamat, waktu operasi dan arah ke setiap cawangan. Tempah konsultasi percuma.",
     crumb: "Lokasi",
-    eyebrow: "Sembilan cawangan",
+    eyebrow: "Sepuluh cawangan",
     h1: "Cari cawangan terdekat anda",
     headerDescription:
-      "Sembilan lokasi di KL, Selangor, Johor dan Sabah. Doktor, protokol dan standard penjagaan yang sama di setiap cawangan.",
+      "Sepuluh lokasi di KL, Selangor, Johor dan Sabah. Doktor, protokol dan standard penjagaan yang sama di setiap cawangan.",
     lede: "Setiap cawangan Kaiteki menawarkan rawatan yang sama, proses yang dipimpin doktor yang sama dan standard penjagaan yang sama. Pilih lokasi yang paling dekat dengan anda. Setiap halaman cawangan ada arah, waktu operasi dan butiran untuk dihubungi.",
     all: "Semua cawangan",
     countOne: "{n} cawangan",
@@ -285,7 +285,7 @@ const ms: LocationsCopy = {
       "Bukan semua peranti ada di setiap cawangan. Hubungi kami dan kami akan sahkan apa yang ada di {name}, atau tunjukkan cawangan terdekat yang memilikinya.",
     faqHeading: "Kaiteki {name}: soalan lazim",
     nearby: "Cawangan Kaiteki lain di {region}",
-    allBranches: "Semua 9 cawangan",
+    allBranches: "Semua 10 cawangan",
     reviewsHeading: "Kata pesakit tentang Kaiteki {name}",
     readAllReviews: "Baca semua ulasan di Google",
     listJoin: ", ",
@@ -303,7 +303,7 @@ const ms: LocationsCopy = {
       parkingA: "{parking} Kalau tak pasti di mana pintu masuknya, hantar mesej kepada kami di WhatsApp dan kami akan hantar arah.",
       servesQ: "Kawasan mana yang dekat dengan Kaiteki {name}?",
       servesA:
-        "Kaiteki {name} mudah dikunjungi dari {serves}, dan oleh sesiapa yang berada di sekitar {city}. Kaiteki ada sembilan cawangan di seluruh Malaysia, jadi kalau ada cawangan lain yang lebih dekat dengan anda, kami akan beritahu.",
+        "Kaiteki {name} mudah dikunjungi dari {serves}, dan oleh sesiapa yang berada di sekitar {city}. Kaiteki ada sepuluh cawangan di seluruh Malaysia, jadi kalau ada cawangan lain yang lebih dekat dengan anda, kami akan beritahu.",
       bookQ: "Bagaimana nak tempah di Kaiteki {name}?",
       bookA:
         "Tempahan dibuat melalui WhatsApp di {phone} atau melalui butang di halaman ini. Lawatan pertama anda ialah konsultasi percuma dengan doktor, bukan rawatan: doktor menilai kulit anda dan menerangkan apa yang sesuai, dan kadangkala jawapan yang jujur ialah tunggu dahulu atau cuba cara lain.",
@@ -361,6 +361,22 @@ export const branchCopy: Record<NonDefaultLocale, Record<string, BranchCopy>> = 
       hours: STD_ZH,
       seoTitle: "八打灵再也医美诊所 PJ SS2 | Kaiteki",
       seoDescription: "Kaiteki 八打灵再也分店位于 SS2 的 The Hub：由医生主导的皮肤与医美咨询。查看地址、营业时间和医生，在 WhatsApp 预约免费咨询。",
+    },
+    "kota-damansara": {
+      gettingHere: "Kaiteki Kota Damansara 位于 PJU 5 Persiaran Mahogani 的 Sunsuria Avenue（Street Wing），靠近 Tropicana Gardens Mall。从 MRT Surian 站步行约1公里。",
+      parking: "Sunsuria Avenue 收费停车场。",
+      serves: ["Kota Damansara 哥打白沙罗", "Mutiara Damansara", "Damansara Perdana", "Tropicana", "Sungai Buloh 双溪毛糯"],
+      hours: STD_ZH,
+      seoTitle: "PJ 医美诊所 Kota Damansara | Kaiteki",
+      seoDescription: "Kaiteki 哥打白沙罗分店位于 Sunsuria Avenue：由医生主导的皮肤与医美咨询，一周七天营业。查看地址、营业时间和停车，在 WhatsApp 预约免费咨询。",
+      about: {
+        heading: "Kaiteki 在八打灵再也的两间诊所之一",
+        body: [
+          "Kaiteki Kota Damansara 是我们的第10间诊所，2026年12月在 Sunsuria Avenue 开业。Kaiteki 在八打灵再也的另一间诊所位于 Seksyen 19 的 The Hub SS2，在这里东南方，直线距离约5.5公里。",
+          "两间诊所的营业时间相同，也都由医生主导，所以哪一间对你来说比较方便，就选哪一间。从 Mutiara Damansara、Tropicana 或 Sungai Buloh 过来，Kota Damansara 比较近；从 Kelana Jaya 或 Section 17 过来，SS2 比较近。",
+          "第一次来是医生咨询，不是疗程。如果你已经想好要做哪一种仪器，出发前请先在 WhatsApp 问我们，两间诊所中哪一间有这台仪器。",
+        ],
+      },
     },
     "kota-kemuning": {
       gettingHere: "Kaiteki Kota Kemuning 位于莎阿南 Seksyen 31 哥打甘文宁的 Jalan Anggerik Vanilla。店屋前有路边停车位。",
@@ -443,6 +459,22 @@ export const branchCopy: Record<NonDefaultLocale, Record<string, BranchCopy>> = 
       hours: STD_MS,
       seoTitle: "Klinik Estetik di Petaling Jaya, Selangor | Kaiteki",
       seoDescription: "Klinik estetik Kaiteki di Petaling Jaya (SS2): konsultasi kulit dan estetik oleh doktor. Lihat waktu operasi dan doktor. Tempah konsultasi percuma di WhatsApp.",
+    },
+    "kota-damansara": {
+      gettingHere: "Kaiteki Kota Damansara terletak di Street Wing, Sunsuria Avenue, Persiaran Mahogani, PJU 5, berhampiran Tropicana Gardens Mall. Stesen MRT Surian kira-kira 1 km berjalan kaki.",
+      parking: "Tempat letak kereta berbayar di Sunsuria Avenue.",
+      serves: ["Kota Damansara", "Mutiara Damansara", "Damansara Perdana", "Tropicana", "Sungai Buloh"],
+      hours: STD_MS,
+      seoTitle: "Klinik Estetik di Kota Damansara, Selangor | Kaiteki",
+      seoDescription: "Klinik estetik Kaiteki di Kota Damansara (Sunsuria Avenue): konsultasi kulit dan estetik oleh doktor, dibuka setiap hari. Tempah konsultasi percuma di WhatsApp.",
+      about: {
+        heading: "Salah satu daripada dua klinik Kaiteki di Petaling Jaya",
+        body: [
+          "Kaiteki Kota Damansara ialah klinik kami yang kesepuluh, dibuka pada Disember 2026 di Sunsuria Avenue. Klinik Kaiteki yang satu lagi di Petaling Jaya terletak di The Hub SS2, Seksyen 19, kira-kira 5.5 km ke tenggara dalam garis lurus.",
+          "Waktu operasi kedua-dua klinik sama dan prosesnya sama-sama dikendalikan oleh doktor, jadi pilihlah klinik yang lebih mudah untuk anda sampai. Kota Damansara lebih dekat jika anda datang dari Mutiara Damansara, Tropicana atau Sungai Buloh; SS2 lebih dekat dari Kelana Jaya atau Seksyen 17.",
+          "Lawatan pertama anda ialah konsultasi dengan doktor, bukan rawatan. Jika anda sudah ada peranti tertentu dalam fikiran, tanya kami di WhatsApp klinik mana yang memilikinya sebelum anda datang.",
+        ],
+      },
     },
     "kota-kemuning": {
       gettingHere: "Kaiteki Kota Kemuning terletak di Jalan Anggerik Vanilla, Kota Kemuning, Seksyen 31, Shah Alam. Tempat letak kereta di tepi jalan disediakan di hadapan rumah kedai.",

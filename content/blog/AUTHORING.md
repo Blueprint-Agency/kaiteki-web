@@ -41,7 +41,7 @@ volumes. Open the top three to five results and note:
 - **What every result covers.** The reader expects it. Cover it.
 - **What is stale or missing.** Superseded devices, old guidance, no Malaysian detail.
 - **What only Kaiteki can add.** The doctor's own assessment and review, the devices
-  the clinic actually runs (`content/data/technology.ts`), the nine branches.
+  the clinic actually runs (`content/data/technology.ts`), the ten branches.
 
 **Each language gets its own read.** The Chinese and Malay results pages differ from
 the English one, so search each edition's own keyword, not a translation.

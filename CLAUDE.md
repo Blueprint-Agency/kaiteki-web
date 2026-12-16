@@ -4,7 +4,7 @@ Guidance for Claude Code (and humans) working in this repo.
 
 ## What this project is
 
-A **ground-up rebuild** of [kaiteki.my](https://kaiteki.my) — **Kaiteki Skin Aesthetic Clinic**, a Malaysian medical-aesthetic clinic chain (9 branches) — on a modern **Next.js** stack. The old site is dated static HTML/PHP (see `docs/01-legacy-site-audit.md`).
+A **ground-up rebuild** of [kaiteki.my](https://kaiteki.my) — **Kaiteki Skin Aesthetic Clinic**, a Malaysian medical-aesthetic clinic chain (10 branches) — on a modern **Next.js** stack. The old site is dated static HTML/PHP (see `docs/01-legacy-site-audit.md`).
 
 **Goal:** out-perform aesthetic-industry competitors (benchmark: [cliniccleo.com](https://cliniccleo.com)) on **web design quality** *and* **SEO** — best-practice technical SEO, on-page SEO, internal linking, E-E-A-T, plus 2026 **AEO/GEO** (AI-search) and **local SEO**.
 
@@ -15,7 +15,7 @@ This is a **YMYL / medical** site: health-content accuracy, E-E-A-T, and **Malay
 | | |
 |---|---|
 | Domain | `https://kaiteki.my` — canonical host is **non-www** |
-| Branches | 9 (KL, Selangor, Johor, Sabah) — see `docs/01` §1.7 |
+| Branches | 10 (KL, Selangor, Johor, Sabah) — `content/data/branches.ts`; the nine legacy ones in `docs/01` §1.7, plus Kota Damansara (Dec 2026) |
 | Conversion | **WhatsApp-only** — pre-filled chat to **+60 10-381 8170** ("Book a FREE consultation") |
 | Social | Instagram `@kaiteki.my` · Facebook `mykaiteki` |
 | Blog | legacy WordPress on `blog.kaiteki.my` → **now rebuilt in-repo at `/blog`** (migration of the back-catalogue ongoing) |

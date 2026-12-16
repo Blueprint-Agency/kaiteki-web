@@ -2,7 +2,7 @@
   "doctors": {
     "hub": {
       "title": "Doktor Estetik Berdaftar MMC di Malaysia | Kaiteki",
-      "description": "20 doktor estetik berdaftar MMC dan bertauliah LCP di 9 cawangan. Setiap pelan rawatan dinilai dan dilaksanakan oleh doktor perubatan berdaftar.",
+      "description": "20 doktor estetik berdaftar MMC dan bertauliah LCP di 10 cawangan. Setiap pelan rawatan dinilai dan dilaksanakan oleh doktor perubatan berdaftar.",
       "crumb": "Doktor",
       "eyebrow": "Berdaftar MMC",
       "h1": "Doktor kami",
@@ -37,7 +37,7 @@
   },
   "ourStory": {
     "title": "Kisah Kami | Kaiteki Skin Aesthetic Clinic",
-    "description": "Kisah di sebalik Kaiteki. Klinik estetik berinspirasikan Jepun yang diasaskan oleh doktor, dibina atas penjagaan yang tenang dan teliti, kini di 9 cawangan.",
+    "description": "Kisah di sebalik Kaiteki. Klinik estetik berinspirasikan Jepun yang diasaskan oleh doktor, dibina atas penjagaan yang tenang dan teliti, kini di 10 cawangan.",
     "crumb": "Tentang Kami",
     "eyebrow": "Tentang Kaiteki",
     "h1Lead": "Kaiteki bermaksud",
@@ -62,7 +62,7 @@
     "founders": {
       "eyebrow": "Pengasas",
       "title": "Diasaskan oleh doktor, dikendalikan oleh doktor",
-      "intro": "Sebagai doktor, mereka mempunyai pengetahuan dan kemahiran untuk merangka protokol rawatan yang disesuaikan untuk setiap individu. Pasukan kami kini mempunyai {n} doktor di 9 cawangan.",
+      "intro": "Sebagai doktor, mereka mempunyai pengetahuan dan kemahiran untuk merangka protokol rawatan yang disesuaikan untuk setiap individu. Pasukan kami kini mempunyai {n} doktor di 10 cawangan.",
       "photoAlt": "{name}, {credentials}, pengasas bersama Kaiteki Skin Aesthetic Clinic",
       "readProfile": "Baca profil penuh →",
       "readInterview": "Baca temu bual beliau ↗",

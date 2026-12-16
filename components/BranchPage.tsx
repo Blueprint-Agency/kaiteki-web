@@ -63,7 +63,7 @@ type Fields = ReturnType<typeof fieldsFor>;
 
 /**
  * Branch FAQ built from this branch's own fields, so the answers differ across
- * the nine pages instead of repeating one template. Only facts already in
+ * the branch pages instead of repeating one template. Only facts already in
  * `branches.ts` are used — nothing here is inferred beyond what that file
  * already flags as client-verifiable.
  */
@@ -156,7 +156,7 @@ export function BranchPage({ locale, b }: { locale: Locale; b: Branch }) {
         </div>
 
         <BranchGallery
-          photos={[b.photo, ...(b.photos ?? [])]}
+          photos={[...(b.photo ? [b.photo] : []), ...(b.photos ?? [])]}
           alt={fmt(k.galleryAlt, { name: f.name, city: f.city, state: f.state })}
         />
       </div>
@@ -300,7 +300,7 @@ export function BranchPage({ locale, b }: { locale: Locale; b: Branch }) {
       </section>
 
       {/* Branch FAQ. Every answer is drawn from this branch's own data, so the
-          nine pages differ rather than repeating one template — which is the
+          branch pages differ rather than repeating one template — which is the
           actual local-SEO risk, not word count. No FAQPage JSON-LD, per the
           schema rule in lib/schema.ts. A translated FAQ keeps the English ids. */}
       <section className="mt-14">

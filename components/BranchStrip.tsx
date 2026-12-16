@@ -9,7 +9,7 @@ import { lhref } from "@/lib/locale-pages";
 import { branchCardsFor } from "./LocationsHub";
 import type { Locale } from "@/lib/i18n";
 
-/** Nine-branch locator section. */
+/** Ten-branch locator section. */
 export function BranchStrip({ locale = "en" }: { locale?: Locale }) {
   const k = homeCopy[locale].branches;
   return (

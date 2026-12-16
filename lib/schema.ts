@@ -64,7 +64,7 @@ export function medicalClinicNode(b: Branch) {
     "@type": "MedicalClinic",
     "@id": `${site.url}/locations/${b.slug}#clinic`,
     name: `Kaiteki ${b.name}`,
-    image: abs(b.photo),
+    ...(b.photo ? { image: abs(b.photo) } : {}),
     url: `${site.url}/locations/${b.slug}`,
     telephone: b.phone,
     hasMap: b.mapUrl,

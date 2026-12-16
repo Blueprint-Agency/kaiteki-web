@@ -90,6 +90,7 @@ const terms: Record<NonDefaultLocale, Record<Kind, Names>> = {
       "mont-kiara": "Mont Kiara 满家乐",
       "bukit-jalil": "Bukit Jalil 武吉加里尔",
       "petaling-jaya": "Petaling Jaya 八打灵再也",
+      "kota-damansara": "Kota Damansara 哥打白沙罗",
       "kota-kemuning": "Kota Kemuning 哥打甘文宁",
       "southkey-johor-bahru": "Southkey 新山",
       "pelangi-johor-bahru": "Pelangi 彩虹花园 新山",

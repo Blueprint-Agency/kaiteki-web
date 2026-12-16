@@ -143,15 +143,15 @@ const en: HomeCopy = {
   meta: {
     title: "Kaiteki: Japanese-Inspired Aesthetic Clinic in Malaysia",
     description:
-      "9 branches, {n} doctors, one standard of aesthetic care across KL, Selangor, Johor and Sabah. Your concern is assessed first, then the right treatment follows.",
+      "10 branches, {n} doctors, one standard of aesthetic care across KL, Selangor, Johor and Sabah. Your concern is assessed first, then the right treatment follows.",
   },
   hero: {
     kicker: "Skin · Aesthetic · Laser",
     h1: { pre: "Japanese-inspired skin & ", em: "aesthetic care", post: "." },
-    sub: "A calm, considered approach to your skin. Nine branches across Malaysia, {n} doctors, and every treatment starts with an assessment.",
+    sub: "A calm, considered approach to your skin. Ten branches across Malaysia, {n} doctors, and every treatment starts with an assessment.",
     cta: "Book a Free Consultation",
     explore: "Explore treatments",
-    branchesLine: "9 branches across KL, Selangor, Johor & Sabah:",
+    branchesLine: "10 branches across KL, Selangor, Johor & Sabah:",
     findNearest: "find your nearest",
     imageAlt: "A smiling woman with calm, healthy-looking skin, resting her hands beneath her chin",
     spotCta: "Doctor-assessed options",
@@ -231,7 +231,7 @@ const en: HomeCopy = {
   },
   doctors: {
     h2: "Meet the doctors behind your care",
-    body: "20 LCP-certified, MMC-registered physicians across nine branches. We name the doctor on every treatment page because we’d rather you trust credentials than testimonials.",
+    body: "20 LCP-certified, MMC-registered physicians across ten branches. We name the doctor on every treatment page because we’d rather you trust credentials than testimonials.",
     teamLabel: "Medical team",
     teamValue: "{n} aesthetic physicians",
     credLabel: "Credentials",
@@ -254,7 +254,7 @@ const en: HomeCopy = {
         body: "Every plan is assessed and carried out by an MMC-registered doctor, never handed to a salesperson.",
       },
       {
-        title: "Nine branches, one standard",
+        title: "Ten branches, one standard",
         body: "Across KL, Selangor, Johor and Sabah: the same doctors and the same protocols at each.",
       },
       {
@@ -285,7 +285,7 @@ const en: HomeCopy = {
   },
   branches: {
     h2: "Find your nearest branch",
-    sub: "Nine locations across KL, Selangor, Johor and Sabah. Same doctors, same protocols at every one.",
+    sub: "Ten locations across KL, Selangor, Johor and Sabah. Same doctors, same protocols at every one.",
     all: "All locations",
     allTab: "All branches",
   },
@@ -293,7 +293,7 @@ const en: HomeCopy = {
     kicker: "Free consultation · No obligation",
     h2: { pre: "Not sure ", em: "where to start?" },
     body: "Talk to a doctor first. Message us on WhatsApp for a free consultation. We’ll help you find the right branch and the right plan, no obligation.",
-    branchesLine: "9 branches across KL, Selangor, Johor & Sabah",
+    branchesLine: "10 branches across KL, Selangor, Johor & Sabah",
   },
   faq: {
     h2: "Frequently asked questions",
@@ -316,7 +316,7 @@ const en: HomeCopy = {
       },
       {
         q: "How do I know which branch to visit?",
-        a: "You can visit any of our nine branches across KL, Selangor, Johor and Sabah. All branches offer the same treatments, follow the same protocols, and are staffed by registered doctors. Choose the one closest to you, or message us on WhatsApp and we'll suggest the nearest branch with the earliest availability.",
+        a: "You can visit any of our ten branches across KL, Selangor, Johor and Sabah. All branches offer the same treatments, follow the same protocols, and are staffed by registered doctors. Choose the one closest to you, or message us on WhatsApp and we'll suggest the nearest branch with the earliest availability.",
       },
       {
         q: "How much do treatments cost?",

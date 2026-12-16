@@ -24,7 +24,7 @@ import { PAGE_WA } from "@/lib/wa";
 const PATH = "/anniversary/2026";
 const TITLE = "Kaiteki | 7 Years of Confidence";
 const DESCRIPTION =
-  "Celebrate Kaiteki's 7th anniversary. Discover our Positive Face Project and visit one of nine branches across Malaysia.";
+  "Celebrate Kaiteki's 7th anniversary. Discover our Positive Face Project and visit one of ten branches across Malaysia.";
 const SHARE_IMAGE = "https://cdn.kaiteki.my/images/promos/anniversary-2026-1.jpg";
 
 export function anniversary2026Meta() {
@@ -250,14 +250,14 @@ function Branches() {
             Find your <span className="h-em">Kaiteki.</span>
           </h2>
           <p className="mt-4 text-lg leading-relaxed text-ink-700">
-            Nine branches across Kuala Lumpur, Selangor, Johor and Sabah.
+            Ten branches across Kuala Lumpur, Selangor, Johor and Sabah.
           </p>
         </div>
         <ul className="mt-10 grid grid-cols-2 gap-3 lg:grid-cols-3">
           {branches.map((b) => (
             <li
               key={b.slug}
-              // Two columns below lg leave the ninth card alone; centre it.
+              // Two columns below lg leave an odd last card alone; centre it.
               className="reveal flex flex-col items-center rounded-[10px] border border-hairline bg-surface px-3 py-5 text-center sm:items-start sm:p-6 sm:text-left max-lg:last:odd:col-span-2 max-lg:last:odd:mx-auto max-lg:last:odd:w-[calc(50%-0.375rem)]"
             >
               <p className="kicker !tracking-[0.1em] sm:!tracking-[0.16em]">{b.region}</p>

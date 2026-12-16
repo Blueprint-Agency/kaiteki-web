@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useRef, useState } from "react";
+import { BranchPhotoFallback } from "./BranchPhotoFallback";
 
 /** Swipeable branch cover. Native scroll-snap does the swiping (touch, trackpad,
  *  arrow keys via focus); the dots are just an affordance + jump target.
@@ -12,6 +13,7 @@ export function BranchGallery({ photos, alt }: { photos: string[]; alt: string }
 
   return (
     <div className="relative aspect-[4/3] overflow-hidden rounded-2xl border border-hairline bg-tint">
+      {photos.length === 0 && <BranchPhotoFallback />}
       <div
         ref={ref}
         onScroll={(e) => {

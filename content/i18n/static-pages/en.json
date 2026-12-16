@@ -2,7 +2,7 @@
   "doctors": {
     "hub": {
       "title": "Meet Our Doctors | Kaiteki Aesthetic Clinic",
-      "description": "20 LCP board-certified, MMC-registered aesthetic doctors across 9 branches. Every treatment plan is assessed and carried out by a registered physician.",
+      "description": "20 LCP board-certified, MMC-registered aesthetic doctors across 10 branches. Every treatment plan is assessed and carried out by a registered physician.",
       "crumb": "Doctors",
       "eyebrow": "MMC-registered",
       "h1": "Our doctors",
@@ -58,7 +58,7 @@
     "founders": {
       "eyebrow": "The founders",
       "title": "Founded by doctors, run by doctors",
-      "intro": "Being doctors, they have the knowledge and skills to design curated treatment protocols for each individual. The team now has {n} doctors across 9 branches.",
+      "intro": "Being doctors, they have the knowledge and skills to design curated treatment protocols for each individual. The team now has {n} doctors across 10 branches.",
       "photoAlt": "{name}, {credentials}, co-founder of Kaiteki Skin Aesthetic Clinic",
       "readProfile": "Read full profile →",
       "readInterview": "Read her interview ↗",

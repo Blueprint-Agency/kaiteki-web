@@ -118,6 +118,8 @@ export function GoogleReviews({
   const reviews = branch ? reviewsFor(branch.slug) : reviewsAcrossBranches();
   if (reviews.length === 0) return null;
 
+  // `countAll` names how many branches these come from, so it counts rated
+  // branches, not all of them: Kota Damansara (Dec 2026) has no reviews yet.
   const rated = branches.filter(
     (b) => b.googleRating != null && b.googleReviewCount != null,
   );
@@ -142,7 +144,7 @@ export function GoogleReviews({
           <div>
             <h2 className="h-section">{heading}</h2>
             <div className="mt-5 flex items-center gap-3">
-              {branch && (
+              {branch?.photo && (
                 <div className="relative size-14 shrink-0 overflow-hidden rounded-xl border border-hairline bg-tint">
                   <Image
                     src={branch.photo}

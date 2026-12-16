@@ -27,7 +27,7 @@ export type LocationsExplorerCopy = {
 // entirely. Region-scoped brand queries keep every branch on screen with no
 // Maps API key.
 // ponytail: region-query embeds; swap for one plotted map once the clinic
-// supplies verified lat/lng for all nine branches.
+// supplies verified lat/lng for all ten branches.
 const REGION_ZOOM: Record<Branch["region"], number> = {
   "Kuala Lumpur": 11,
   Selangor: 10,
@@ -37,7 +37,7 @@ const REGION_ZOOM: Record<Branch["region"], number> = {
 
 /** Filterable branch directory for the /locations hub — mirrors ConcernsExplorer.
  *  Defaults to "All", which renders every region section (each with its own map)
- *  so crawlers and no-JS visitors get all nine branches. */
+ *  so crawlers and no-JS visitors get all ten branches. */
 export function LocationsExplorer({
   cards,
   copy,

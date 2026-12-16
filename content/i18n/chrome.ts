@@ -103,7 +103,7 @@ const en: Chrome = {
   },
   footer: {
     tagline: "Skin · Aesthetic · Laser",
-    positioning: "MOH-licensed skin & aesthetic clinic, 9 branches across Malaysia.",
+    positioning: "MOH-licensed skin & aesthetic clinic, 10 branches across Malaysia.",
     treatments: "Treatments",
     concerns: "Concerns",
     locations: "Locations",
@@ -161,7 +161,7 @@ const zh: Chrome = {
   },
   footer: {
     tagline: "皮肤 · 医美 · 激光",
-    positioning: "持有卫生部执照的皮肤医美诊所，全马9间分店。",
+    positioning: "持有卫生部执照的皮肤医美诊所，全马10间分店。",
     treatments: "医美疗程",
     concerns: "皮肤问题",
     locations: "分店",
@@ -220,7 +220,7 @@ const ms: Chrome = {
   },
   footer: {
     tagline: "Kulit · Estetik · Laser",
-    positioning: "Klinik kulit & estetik berlesen KKM, 9 cawangan di seluruh Malaysia.",
+    positioning: "Klinik kulit & estetik berlesen KKM, 10 cawangan di seluruh Malaysia.",
     treatments: "Rawatan",
     concerns: "Masalah Kulit",
     locations: "Lokasi",

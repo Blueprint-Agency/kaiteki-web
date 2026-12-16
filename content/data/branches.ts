@@ -103,6 +103,47 @@ export const branches: Branch[] = [
     seoDescription: "Kaiteki's aesthetic clinic in Petaling Jaya (SS2): doctor-led skin & aesthetic consultations. See hours & doctors. Book free via WhatsApp.",
   },
   {
+    // Tenth branch, soft launch 14 Dec 2026 (@kaiteki.my, 13 Dec). NAP, hours and
+    // coordinates read off its Google Business Profile on 2026-12-16; the parking
+    // and access facts are from the developer's page and public parking/transit
+    // listings. Unit number ("3-0G"), phone and parking confirmed by the owner the
+    // same day; `serves` is still inferred. Photos are the clinic's own
+    // (2026-12-16), pre-cropped to the 4:3 cover frame from 563px-wide WhatsApp
+    // copies. Upload sharper ones under new names: the CDN caches for a year.
+    // No rating: the profile has no reviews yet.
+    slug: "kota-damansara", name: "Kota Damansara", city: "Petaling Jaya", state: "Selangor", region: "Selangor",
+    photo: "https://cdn.kaiteki.my/images/branches/kota-damansara.jpg",
+    photos: [
+      "https://cdn.kaiteki.my/images/branches/kota-damansara-8.jpg",
+      "https://cdn.kaiteki.my/images/branches/kota-damansara-2.jpg",
+      "https://cdn.kaiteki.my/images/branches/kota-damansara-3.jpg",
+      "https://cdn.kaiteki.my/images/branches/kota-damansara-6.jpg",
+      "https://cdn.kaiteki.my/images/branches/kota-damansara-7.jpg",
+      "https://cdn.kaiteki.my/images/branches/kota-damansara-4.jpg",
+      "https://cdn.kaiteki.my/images/branches/kota-damansara-5.jpg",
+    ],
+    address: "3-0G, 3-01, 3-02, Street Wing, Sunsuria Avenue, Persiaran Mahogani, PJU 5 Kota Damansara, 47810 Petaling Jaya, Selangor",
+    phone: "+6012-318 8714", hours: STD_HOURS, hoursSpec: STD_SPEC,
+    // The profile's CID link: stable, unlike a share link it needs no app to make.
+    mapUrl: "https://maps.google.com/?cid=7060601787871671013",
+    lat: 3.1551161, lng: 101.5905856,
+    gettingHere: "Kaiteki Kota Damansara is in the Street Wing of Sunsuria Avenue on Persiaran Mahogani, PJU 5, near Tropicana Gardens Mall. MRT Surian is about 1 km away on foot.",
+    parking: "Paid parking at Sunsuria Avenue.",
+    serves: ["Kota Damansara", "Mutiara Damansara", "Damansara Perdana", "Tropicana", "Sungai Buloh"],
+    seoTitle: "Aesthetic Clinic in Kota Damansara, Selangor | Kaiteki",
+    seoDescription: "Kaiteki's aesthetic clinic in Kota Damansara, at Sunsuria Avenue: doctor-led skin & aesthetic consultations, open seven days. Book free via WhatsApp.",
+    // Two branches share the Petaling Jaya locality, so say how they differ (the
+    // kt115 pattern). The 5.5 km is the straight line between their coordinates.
+    about: {
+      heading: "One of two Kaiteki clinics in Petaling Jaya",
+      body: [
+        "Kaiteki Kota Damansara is our tenth clinic, opened in December 2026 at Sunsuria Avenue. Kaiteki's other Petaling Jaya clinic is at The Hub SS2 in Seksyen 19, about 5.5 km to the south-east in a straight line.",
+        "Both clinics keep the same hours and follow the same doctor-led process, so the better choice is the one easier for you to reach. Kota Damansara is closer if you are coming from Mutiara Damansara, Tropicana or Sungai Buloh; SS2 is closer from Kelana Jaya or Section 17.",
+        "Your first visit is a consultation with a doctor, not a treatment. If you already have a particular device in mind, ask us on WhatsApp which of the two clinics has it before you travel.",
+      ],
+    },
+  },
+  {
     slug: "kota-kemuning", name: "Kota Kemuning", city: "Shah Alam", state: "Selangor", region: "Selangor",
     photo: "https://cdn.kaiteki.my/images/branches/kota-kemuning.jpg",
     address: "6-1, 8 Jalan Anggerik Vanilla BE31/BE, Kota Kemuning, Seksyen 31, 40460 Shah Alam, Selangor",

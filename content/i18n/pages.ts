@@ -141,6 +141,8 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     "/locations/bukit-jalil": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/locations/four-seasons-kl": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/locations/petaling-jaya": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
+    // Tenth branch. Sign-off reported by the owner, 2026-12-16.
+    "/locations/kota-damansara": { status: "signed", date: "2026-12-16", doctor: "dr-chew-yuhhui" },
     "/locations/kota-kemuning": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/locations/southkey-johor-bahru": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/locations/pelangi-johor-bahru": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
@@ -302,6 +304,7 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     "/locations/bukit-jalil": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/locations/four-seasons-kl": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/locations/petaling-jaya": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
+    "/locations/kota-damansara": { status: "signed", date: "2026-12-16", doctor: "dr-chew-yuhhui" },
     "/locations/kota-kemuning": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/locations/southkey-johor-bahru": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/locations/pelangi-johor-bahru": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
