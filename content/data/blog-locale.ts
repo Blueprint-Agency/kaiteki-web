@@ -172,6 +172,50 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       ],
     },
     {
+      // kt126 · 脂肪粒怎么去除 (Ubersuggest MY returns no zh volume; head term 脂肪粒, medical
+      // term 粟丘疹). See the English entry for sources and open points. Author and reviewer
+      // (Dr Chang Chee Seong) proposed; reviewedBy waits for a real review.
+      slug: "milia-seeds",
+      title: "脂肪粒怎么去除？为什么会长，医生又是怎么处理的",
+      seoTitle: "脂肪粒怎么去除？成因、分辨方法与医生的做法 | Kaiteki",
+      description:
+        "脂肪粒怎么去除？先弄清楚它为什么会长，怎么和汗管瘤、闭口粉刺区分，为什么不要自己挑，医生一般用什么方法处理，以及去除后皮肤怎么恢复、怎么减少反黑。",
+      category: "Skin Concerns",
+      author: "dr-teresa-tan",
+      publishedAt: "2026-12-17",
+      readingMinutes: 6,
+      leadAnswer:
+        "脂肪粒是角蛋白困在皮肤浅层形成的小囊肿，对健康没有影响。它没有开口，所以挤不出来，也不应该自己挑。医生确认是脂肪粒后，通常用无菌针在上方开一个小口，把内容物取出；数量多时可能考虑激光。有些脂肪粒也会自己消退。",
+      concerns: ["skin-tags-moles"],
+      related: ["darkening-after-laser", "after-facial-laser-aftercare", "eye-bags"],
+      faqs: [
+        {
+          q: "脂肪粒怎么去除？",
+          a: "先让医生确认是不是脂肪粒。不处理也可以，有些会在几周到几个月内自己消退。如果介意，医生可以用无菌针在每一颗上方开小口，把里面的角蛋白取出。不要自己挤或挑。",
+        },
+        {
+          q: "痘痘贴可以去脂肪粒吗？",
+          a: "不可以。痘痘贴吸的是破口或发炎痘痘的液体，而脂肪粒是干的、实心的，又在完整的皮肤下面，没有东西可以吸出来。",
+        },
+        {
+          q: "脂肪粒是眼霜太油造成的吗？",
+          a: "不一定。厚重的眼霜对某些人可能有影响，尤其是眼周。如果涂的位置一直长新的，可以换清爽一点的产品。不过没有用眼霜的人也会长脂肪粒。",
+        },
+        {
+          q: "水杨酸或A醇对脂肪粒有用吗？",
+          a: "它们可能帮助老废细胞较均匀地脱落，但很少能让已经形成的脂肪粒消失，很多对眼皮也太刺激。A醇类产品在怀孕期间不使用。要用在眼周之前，请先问医生。",
+        },
+        {
+          q: "做 Hydrafacial 可以去脂肪粒吗？",
+          a: "不可以。Hydrafacial 清洁的是皮肤表面和有开口的毛孔，脂肪粒则在完整的皮肤下面。它可能适合毛孔容易堵塞的皮肤，但不是用来处理脂肪粒的。",
+        },
+        {
+          q: "去除脂肪粒会痛吗？",
+          a: "多数人会觉得每一颗有短暂的刺痛。数量较多或靠近眼睛时，医生可能会先敷麻药。之后一天左右，该部位可能有点酸痛。",
+        },
+      ],
+    },
+    {
       // kt107, see the English entry in content/data/blog.ts for sources.
       slug: "darkening-after-laser",
       image: "https://cdn.kaiteki.my/blog/darkening-after-laser/darkening-after-laser-cover.png",
@@ -702,6 +746,51 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
         {
           q: "Tanda gelap selepas jerawat boleh hilang sendiri ke?",
           a: "Selalunya ia pudar dalam beberapa bulan selepas jerawat reda, terutama dengan pelindung matahari setiap hari. Kulit lebih gelap mungkin mengambil masa lebih lama.",
+        },
+      ],
+    },
+    {
+      // kt126 · biji milia (210/mo, SD 15, Ubersuggest MY ms, 16 Dec 2026); also milia seed
+      // (1,600/13) and bintik putih di muka (140/15). See the English entry for sources and
+      // open points. Author and reviewer (Dr Chang Chee Seong) proposed; reviewedBy waits
+      // for a real review.
+      slug: "milia-seeds",
+      title: "Biji milia pada muka: punca, beza dengan bintik lain, dan cara doktor membuangnya",
+      seoTitle: "Biji Milia pada Muka: Punca & Cara Doktor Buang | Kaiteki",
+      description:
+        "Apa itu biji milia, puncanya, beza dengan syringoma dan whitehead, sebab ia tidak patut dipicit, dan cara doktor membuang milia seed di muka dan bawah mata.",
+      category: "Skin Concerns",
+      author: "dr-teresa-tan",
+      publishedAt: "2026-12-17",
+      readingMinutes: 8,
+      leadAnswer:
+        "Biji milia ialah sista kecil yang terbentuk apabila keratin, sejenis protein kulit, terperangkap di bawah permukaan. Ia tidak berbahaya dan tiada bukaan, jadi memicitnya tidak berkesan. Selepas memastikan jenisnya, doktor biasanya membuka kulit di atas setiap bintik dengan jarum steril lalu mengeluarkan isinya.",
+      concerns: ["skin-tags-moles"],
+      related: ["darkening-after-laser", "after-facial-laser-aftercare", "eye-bags"],
+      faqs: [
+        {
+          q: "Bagaimana cara hilangkan biji milia?",
+          a: "Mulakan dengan pemeriksaan doktor untuk memastikan ia memang milia. Ia boleh dibiarkan, kerana sesetengahnya hilang dalam beberapa minggu hingga bulan. Jika ia mengganggu anda, doktor boleh membuka kulit di atasnya dengan jarum steril dan mengeluarkan isinya. Jangan picit atau cucuk sendiri.",
+        },
+        {
+          q: "Bolehkah pimple patch membuang milia?",
+          a: "Tidak. Pimple patch menyerap cecair daripada jerawat yang terbuka atau meradang. Milia ialah isi yang kering dan padat di bawah kulit yang tertutup, jadi tiada apa yang boleh diserap.",
+        },
+        {
+          q: "Adakah krim mata menyebabkan milia?",
+          a: "Krim yang pekat mungkin menyumbang bagi sesetengah orang, terutamanya di sekeliling mata. Jika bintik baharu asyik muncul di tempat anda menyapunya, cuba produk yang lebih ringan. Milia juga boleh tumbuh tanpa apa-apa produk.",
+        },
+        {
+          q: "Bolehkah retinol atau asid salisilik menghilangkan milia?",
+          a: "Ia mungkin membantu sel kulit mati gugur dengan lebih sekata, tetapi jarang menghilangkan milia yang sudah terbentuk. Kebanyakannya terlalu kuat untuk kelopak mata. Retinoid tidak digunakan semasa hamil. Tanya doktor sebelum menggunakannya dekat mata.",
+        },
+        {
+          q: "Bolehkah Hydrafacial membuang milia?",
+          a: "Tidak. Hydrafacial membersihkan permukaan kulit dan liang yang terbuka, sedangkan milia berada di bawah kulit yang tertutup. Ia mungkin sesuai untuk kulit yang mudah tersumbat, tetapi bukan rawatan untuk milia.",
+        },
+        {
+          q: "Sakitkah buang biji milia?",
+          a: "Kebanyakan orang merasa cucukan yang sekejap pada setiap bintik. Krim kebas mungkin disapu dahulu, terutamanya jika bilangannya banyak atau dekat dengan mata. Kawasan itu mungkin sedikit pedih selama sehari dua.",
         },
       ],
     },

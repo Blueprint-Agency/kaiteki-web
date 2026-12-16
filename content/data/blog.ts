@@ -521,6 +521,62 @@ const authored: Post[] = [
     ],
   },
   {
+    // kt126 · milia seed (1,600/mo, SD 12 on 16 Dec 2026; also milia 4,400/39, milia face
+    // 1,000/20, milia seeds removal 260/12, syringoma vs milia 140/12).
+    // Gap analysis: docs/24-content-plan-research/december-gap/kt126-milia-seeds.md.
+    // Sources checked: DermNet NZ, "Milium" (keratin cyst, primary/secondary types,
+    // look-alikes, de-roofing, diathermy, cryotherapy, laser, retinoids, course) and
+    // "Syringoma" (site, depth, course, recurrence); Cleveland Clinic, "Milia" (newborns,
+    // do not squeeze, when to see a provider). Darkening, dermatoscope and consultation
+    // copy kept to the signed /concerns/skin-tags-moles page.
+    // For the reviewer to confirm: healing timings (pinpoint scab, one to two weeks) come
+    // from general practice and published clinic pages, not from a Kaiteki protocol.
+    // Not confirmed by the client: whether Kaiteki offers milia removal. The copy says so
+    // neutrally and the resurfacing laser is named only to separate it from milia removal,
+    // so `treatments` is left out on purpose.
+    // Author Dr Teresa Tan and reviewer Dr Chang Chee Seong are both proposed; reviewedBy
+    // is set only after a real review.
+    slug: "milia-seeds",
+    title: "Milia seeds: why the tiny white bumps form and how a doctor removes them",
+    seoTitle: "Milia Seeds: Causes and How Doctors Remove Them | Kaiteki",
+    description:
+      "What a milia seed is, why milia form around the eyes, how to tell them from syringoma and whiteheads, why not to pop them, and how a doctor removes them.",
+    category: "Skin Concerns",
+    author: "dr-teresa-tan",
+    publishedAt: "2026-12-17",
+    readingMinutes: 8,
+    leadAnswer:
+      "Milia seeds are tiny, firm white cysts that form when keratin, a skin protein, gets trapped under the surface. They are harmless and have no opening, so squeezing does not work. Once the diagnosis is clear, a doctor usually opens the skin over each one with a sterile needle and lifts the plug out.",
+    concerns: ["skin-tags-moles"],
+    related: ["skin-bumps", "darkening-after-laser", "after-facial-laser-aftercare"],
+    faqs: [
+      {
+        q: "How do I get rid of milia?",
+        a: "Start by having a doctor confirm that the bumps are milia. They can be left alone, as some clear over weeks to months. If they bother you, a doctor can open the skin over each one with a sterile needle and lift out the keratin. Do not squeeze or pick at them yourself.",
+      },
+      {
+        q: "Can a pimple patch remove milia?",
+        a: "No. A pimple patch draws fluid from an open or inflamed spot. A milium is a dry, solid plug under closed skin, so the patch has nothing to draw out.",
+      },
+      {
+        q: "Can skincare or eye cream cause milia?",
+        a: "Rich, heavy creams may add to milia in some people, especially around the eyes. If new bumps keep appearing where you apply one, try a lighter product. Milia also form without any product involved.",
+      },
+      {
+        q: "Does salicylic acid or retinol work on milia?",
+        a: "They may help dead skin shed more evenly, but they rarely clear a milium that has already formed. Many are too irritating for the eyelids. Retinoids are not used in pregnancy. Ask a doctor before using either near your eyes.",
+      },
+      {
+        q: "Will a Hydrafacial remove milia?",
+        a: "No. A Hydrafacial cleans the skin's surface and open pores, while a milium sits under closed skin. It may suit congested skin, but it is not a treatment for milia.",
+      },
+      {
+        q: "Is milia removal painful?",
+        a: "Most people feel a brief prick at each spot. A numbing cream may be used first, particularly if there are several or they sit near the eyes. The area can feel slightly sore for a day or so.",
+      },
+    ],
+  },
+  {
     slug: "chin-filler-before-and-after",
     title: "Chin filler before and after: what changes, and when",
     seoTitle: "Chin Filler Before and After: What to Expect | Kaiteki",
