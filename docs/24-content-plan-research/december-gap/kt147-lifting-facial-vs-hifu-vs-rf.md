@@ -193,3 +193,10 @@ to HIFU vs RF.
 3. What can I do about jowls without surgery in KL?
 4. HIFU 和射频有什么区别，嘴边肉应该做哪一种？
 5. Facial lifting dengan HIFU, apa beza dan mana sesuai untuk pipi jatuh?
+
+## Addendum: results page for "facial lifting treatment", language Malay (16 Dec 2026)
+
+Ubersuggest's stored Malaysia results, collected 2026-12-08. Ranks count every block on the page, not only organic links.
+
+- An AI Overview block is first, then a local pack and People Also Ask. The tool shows that they are there, not what they say.
+- Every organic title is in English: Dr Chong, Cleveland Clinic, Clinic Cleo, Mayo Clinic, Victoria Facelift, V Square, then our own `/concerns/face-lifting`, SingHealth, myclinic. No BM page shows, so a BM edition has little direct competition, but also no proof that Google wants one for this query.

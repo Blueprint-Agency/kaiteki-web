@@ -185,3 +185,11 @@ here. That section currently recommends exfoliating acids for milia more strongl
 DermNet NZ, "Milium" and "Syringoma"; Cleveland Clinic, "Milia". The StatPearls entry could not be
 opened. Healing times (scabs off within one to two weeks) rest on published clinic pages, so the
 reviewing doctor should confirm them.
+
+## Addendum: BM results page for "biji milia" (16 Dec 2026)
+
+Ubersuggest's stored Malaysia results, collected 2026-12-11, language Malay. Ranks count every block on the page, not only organic links.
+
+- An AI Overview block sits first. The tool shows that it is there, not what it says.
+- Organic, in order: HelloDoktor (home removal), a TikTok video, glowwe.my, a Facebook post, Hello Sehat (Indonesia), Harian Metro, Klinik Nur Raisha, a second Facebook post, drann.my, Dr Chong (BM page).
+- Titles only; these pages were not opened for this addendum. Most promise "cara hilangkan" (how to get rid of it), so the post's plain answer on home removal matches what searchers ask. "Biji milia" is confirmed as the BM target.
