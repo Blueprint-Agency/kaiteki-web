@@ -1429,7 +1429,7 @@ const authored: Post[] = [
       },
       {
         q: "Can Thermage cause fat loss in the face?",
-        a: "Thermage is aimed at skin, not fat. Too much heat in the wrong place can affect the fat underneath, which is why the settings and the person performing it matter. If your face is already thin or hollow, tell the doctor before any heat-based treatment.",
+        a: "It is possible, though not the aim: Thermage targets skin, not fat. Too much heat in the wrong place can affect the fat underneath, which is why the settings and the person performing it matter. If your face is already thin or hollow, tell the doctor before any heat-based treatment.",
       },
       {
         q: "Ultherapy or Oligio X: how are they different?",

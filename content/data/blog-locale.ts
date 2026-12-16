@@ -549,7 +549,7 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
         },
         {
           q: "热玛吉会让脸部脂肪流失吗？",
-          a: "热玛吉针对的是皮肤，不是脂肪。不过热能过高或位置不对，有可能影响底下的脂肪，所以参数和操作的人很重要。如果脸本来就偏瘦或凹陷，做任何热能疗程前请先告诉医生。",
+          a: "有可能，但这不是疗程的目的：热玛吉针对的是皮肤，不是脂肪。不过热能过高或位置不对，有可能影响底下的脂肪，所以参数和操作的人很重要。如果脸本来就偏瘦或凹陷，做任何热能疗程前请先告诉医生。",
         },
         {
           q: "超声刀和 Oligio X 有什么不同？",
@@ -1254,7 +1254,7 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
         },
         {
           q: "Mana lebih sakit, Thermage atau Ultherapy?",
-          a: "Ia berbeza bagi setiap orang. Radiofrekuensi biasanya digambarkan sebagai haba yang datang sekejap-sekejap, manakala Ultherapy sebagai rasa mencucuk yang lebih kuat di kawasan bertulang. Tanya cara mengurangkan rasa tidak selesa sebelum sesi bermula.",
+          a: "Ia berbeza bagi setiap orang. Radiofrekuensi biasanya digambarkan sebagai haba yang datang sekejap-sekejap, manakala Ultherapy sebagai rasa mencucuk yang lebih kuat di kawasan bertulang. Tanya cara mengurangkan rasa tidak selesa sebelum sesi bermula. Semasa sesi, beritahu doktor jika terlalu panas atau sakit supaya tetapan boleh dilaraskan.",
         },
         {
           q: "Bolehkah Thermage atau Ultherapy dibuat di sekitar mata?",
@@ -1266,7 +1266,7 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
         },
         {
           q: "Bolehkah Thermage menyebabkan muka hilang lemak?",
-          a: "Thermage disasarkan pada kulit, bukan lemak. Namun haba yang terlalu tinggi di tempat yang salah boleh menjejaskan lemak di bawahnya, sebab itu tetapan dan orang yang melakukannya penting. Jika muka anda sudah kurus atau cekung, beritahu doktor dahulu.",
+          a: "Mungkin, tetapi itu bukan tujuannya: Thermage disasarkan pada kulit, bukan lemak. Namun haba yang terlalu tinggi di tempat yang salah boleh menjejaskan lemak di bawahnya, sebab itu tetapan dan orang yang melakukannya penting. Jika muka anda sudah kurus atau cekung, beritahu doktor dahulu.",
         },
         {
           q: "Ultherapy atau Oligio X, apa bezanya?",
