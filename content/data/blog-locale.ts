@@ -595,6 +595,54 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       ],
     },
     {
+      // kt185, see the English entry in content/data/blog.ts for sources. 中文 on
+      // NCTF 水光针 (autocomplete: nctf 水光针, nctf 是什么, nctf 135ha 是什么; also
+      // 水光针种类, 水光针过敏), no measured volume. The China-market nicknames are
+      // left out, as docs/21 rejuran.md and docs/20 skin-booster.md decided.
+      // No link to /zh/technology/nctf: still a draft.
+      slug: "nctf-vs-rejuran",
+      title: "NCTF 水光针和 Rejuran 的区别：哪种皮肤适合哪一种？",
+      seoTitle: "NCTF 水光针和 Rejuran 区别：哪种皮肤适合哪种 | Kaiteki",
+      description:
+        "NCTF 水光针和 Rejuran 有什么区别？一个是玻尿酸加营养成分，一个是三文鱼多核苷酸。比较各自适合的皮肤、疗程安排、鱼类过敏等禁忌，以及什么时候两种都不适合。",
+      category: "Device & Injectables",
+      author: "dr-lucas-chew",
+      publishedAt: "2026-12-17",
+      readingMinutes: 6,
+      leadAnswer:
+        "NCTF 135HA 通常在皮肤暗沉、缺水时考虑，它是低浓度玻尿酸，加上维生素和氨基酸。Rejuran 通常在皮肤敏感、粗糙或容易受刺激时考虑，它是来自三文鱼的多核苷酸，针对皮肤修复。两者都不会增加容量，适合其中一种、两种都用或都不用，由医生评估后决定。",
+      concerns: ["aging", "fine-lines-wrinkles"],
+      treatments: ["skin-booster"],
+      technology: ["rejuran", "profhilo"],
+      related: ["skin-booster-vs-microneedling", "dull-skin", "glowing-skin-before-chinese-new-year"],
+      faqs: [
+        {
+          q: "NCTF 和 Rejuran 哪个好？",
+          a: "没有哪一个整体上比较好，因为两者的作用不同。NCTF 135HA 通常在皮肤暗沉或缺水时考虑，Rejuran 则在皮肤敏感、屏障受刺激或纹理粗糙时考虑。医生会先检查皮肤，再给建议。",
+        },
+        {
+          q: "NCTF 135HA 是什么？是三文鱼 DNA 吗？",
+          a: "不是三文鱼 DNA。NCTF 135HA 是玻尿酸溶液，配方里的五种核苷是 DNA 的单个组成单位。Rejuran 才是多核苷酸，由来自三文鱼、经过纯化的长 DNA 链组成。",
+        },
+        {
+          q: "NCTF 和 Rejuran 是填充剂吗？",
+          a: "两者都不是当作填充剂使用。它们属于水光针，针对的是肤质，并不是为了恢复容量、填平深的皱褶或改变脸型而设计。",
+        },
+        {
+          q: "眼周细纹适合打 NCTF 还是 Rejuran？",
+          a: "两者都有可能。NCTF 135HA 适用于眼周，Rejuran 系列也有眼部版本。眼下凹陷、浮肿和色素是其他原因造成的，所以医生会先确认你看到的是哪一种。",
+        },
+        {
+          q: "NCTF 和 Rejuran 要打几次？",
+          a: "Fillmed 为 NCTF 135HA 定的标准方案是三次，每次相隔三个星期。Rejuran 同样是分几次进行，每次相隔几个星期。次数由医生按你的皮肤安排，之后通常也会谈到维持疗程。",
+        },
+        {
+          q: "NCTF 和 Rejuran 是清真（halal）的吗？",
+          a: "这一点诊所无法判定，应该请教宗教机构。我们能说明的是，Rejuran 的多核苷酸来自三文鱼。NCTF 135HA 有 60 种成分，决定之前，可以在咨询时要求查看厂方的成分资料。",
+        },
+      ],
+    },
+    {
       // kt102, see the English entry in content/data/blog.ts for sources. 中文 on
       // 冰锥型痘疤 (docs/19 acne-scars.md; autocomplete also 痘坑能修复吗, 痘坑类型,
       // gl=my hl=zh-CN, 2026-11-20). Added 20 Nov when the blog went trilingual again.
@@ -1260,6 +1308,55 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
         {
           q: "Adakah Rejuran sesuai jika saya alah kepada ikan?",
           a: "Rejuran dan Plinest berasal daripada ikan, jadi alahan ikan atau makanan laut mesti dimaklumkan kepada doktor sebelum rawatan.",
+        },
+      ],
+    },
+    {
+      // kt185, see the English entry in content/data/blog.ts for sources. BM on
+      // "nctf atau rejuran" (autocomplete, also "bagus nctf atau rejuran"; no volume)
+      // and "skin booster nctf untuk apa" (10/mo, SD 14); nctf skin booster is 170/mo,
+      // SD 40 in the ms set. "Halal" FAQ: autocomplete "nctf 135ha halal", "rejuran skin
+      // booster halal" (docs/24 N52): ingredient source only, never a ruling.
+      // No link to /ms/technology/nctf: still a draft.
+      slug: "nctf-vs-rejuran",
+      title: "NCTF atau Rejuran: skin booster mana sesuai untuk kulit anda?",
+      seoTitle: "NCTF atau Rejuran: Skin Booster Mana Sesuai? | Kaiteki",
+      description:
+        "NCTF atau Rejuran? Satu asid hialuronik bersama nutrien, satu lagi polinukleotida salmon. Kulit yang sesuai, siapa perlu elak, dan bila tiada satu pun sesuai.",
+      category: "Device & Injectables",
+      author: "dr-lucas-chew",
+      publishedAt: "2026-12-17",
+      readingMinutes: 6,
+      leadAnswer:
+        "NCTF 135HA biasanya dipertimbangkan untuk kulit kusam dan kurang lembap: ia asid hialuronik ringan bersama vitamin dan asid amino. Rejuran biasanya untuk kulit sensitif, kasar atau mudah terganggu: ia polinukleotida daripada ikan salmon yang ditujukan kepada pemulihan. Kedua-duanya tidak menambah volum, dan doktor menentukan sama ada satu, kedua-duanya atau tiada yang sesuai.",
+      concerns: ["aging", "fine-lines-wrinkles"],
+      treatments: ["skin-booster"],
+      technology: ["rejuran", "profhilo"],
+      related: ["skin-booster-vs-microneedling", "dull-skin", "glowing-skin-before-chinese-new-year"],
+      faqs: [
+        {
+          q: "Mana lebih bagus, NCTF atau Rejuran?",
+          a: "Tiada satu yang lebih bagus secara keseluruhan, kerana tujuannya berbeza. NCTF 135HA biasanya dipertimbangkan untuk kulit kusam atau kurang lembap, dan Rejuran untuk kulit sensitif, lapisan pelindung yang terganggu atau tekstur kasar. Doktor memeriksa kulit anda dahulu sebelum mencadangkan mana-mana.",
+        },
+        {
+          q: "Adakah NCTF sama dengan DNA salmon?",
+          a: "Tidak. NCTF 135HA ialah larutan asid hialuronik dengan lima nukleosida, iaitu unit binaan tunggal DNA. Rejuran ialah polinukleotida: rantai DNA panjang yang ditulenkan daripada ikan salmon.",
+        },
+        {
+          q: "Adakah NCTF atau Rejuran sejenis filler?",
+          a: "Kedua-duanya tidak digunakan sebagai filler. Ia skin booster untuk kualiti kulit, dan tidak direka untuk memulihkan volum, mengisi lipatan dalam atau mengubah bentuk muka.",
+        },
+        {
+          q: "NCTF atau Rejuran untuk bawah mata?",
+          a: "Salah satu mungkin dipertimbangkan untuk garis halus di sekitar mata. NCTF 135HA ditujukan juga untuk kawasan itu, dan rangkaian Rejuran ada versi untuk mata. Cengkung, sembap dan pigmen mempunyai punca lain, jadi doktor memeriksanya dahulu.",
+        },
+        {
+          q: "Berapa sesi NCTF atau Rejuran diperlukan?",
+          a: "Protokol standard Fillmed untuk NCTF 135HA ialah tiga sesi, berselang tiga minggu. Rejuran juga dirancang sebagai beberapa sesi berselang beberapa minggu. Doktor menetapkan bilangannya mengikut kulit anda, dan sesi penyelenggaraan biasanya turut dirancang.",
+        },
+        {
+          q: "Adakah NCTF dan Rejuran halal?",
+          a: "Klinik tidak boleh memutuskan perkara itu; ia soalan untuk pihak berkuasa agama. Yang boleh kami nyatakan, polinukleotida Rejuran berasal daripada ikan salmon. Untuk NCTF 135HA, yang mempunyai 60 bahan, minta maklumat bahan daripada pengeluar semasa konsultasi sebelum membuat keputusan.",
         },
       ],
     },

@@ -1067,6 +1067,61 @@ const authored: Post[] = [
     ],
   },
   {
+    // kt185 · nctf vs rejuran (docs/content-schedule.md). Keywords, results page and
+    // gaps: docs/24-content-plan-research/december-gap/kt185-nctf-vs-rejuran.md.
+    // EN nctf vs rejuran (10/mo); serves the "which one" side of nctf skin booster
+    // (590) and rejuran skin booster (590). "What is NCTF" stays with /technology/nctf.
+    // Product facts come from content/data/technology.ts (nctf, rejuran, profhilo) and
+    // treatments.ts (skin-booster). Checked 2026-12-16: Fillmed's NCTF 135 HA page
+    // (60 ingredients, 5 mg/ml HA, three sessions three weeks apart, contraindications).
+    // Byline proposed: author Dr Lucas Chew, reviewer Dr Joaan Kong. Neither has read
+    // it yet; add reviewedBy only once the review is done. For the reviewer: the
+    // skin-type table, and the ingredient-source wording (Fillmed's page does not state
+    // the origin of NCTF's ingredients, so the post makes no animal-free or halal claim).
+    // Cover and in-body illustration still to come.
+    slug: "nctf-vs-rejuran",
+    title: "NCTF 135HA vs Rejuran: which skin booster suits which skin",
+    seoTitle: "NCTF vs Rejuran: Which Skin Booster Suits You? | Kaiteki",
+    description:
+      "NCTF vs Rejuran compared: hyaluronic acid with nutrients, or salmon polynucleotide. Which skin each suits, who should avoid them, and when neither is right.",
+    category: "Device & Injectables",
+    author: "dr-lucas-chew",
+    publishedAt: "2026-12-17",
+    readingMinutes: 6,
+    leadAnswer:
+      "NCTF 135HA is usually considered for dull, dehydrated skin: it is light hyaluronic acid with vitamins and amino acids. Rejuran is usually considered for sensitive, rough or easily irritated skin: it is a salmon-derived polynucleotide directed at repair. Neither adds volume, and a doctor decides whether one, both or neither fits your skin.",
+    concerns: ["aging", "fine-lines-wrinkles"],
+    treatments: ["skin-booster"],
+    technology: ["nctf", "rejuran", "profhilo"],
+    related: ["skin-booster-vs-microneedling", "plinest-vs-rejuran", "plenhyage-vs-rejuran", "dull-skin"],
+    faqs: [
+      {
+        q: "Which is better, NCTF or Rejuran?",
+        a: "Neither is better overall, because they do different jobs. NCTF 135HA is usually considered for dull or dehydrated skin, and Rejuran for sensitive skin, an irritated barrier or rough texture. A doctor examines your skin before suggesting either.",
+      },
+      {
+        q: "Is NCTF a polynucleotide or salmon DNA?",
+        a: "No. NCTF 135HA is a hyaluronic acid solution whose formula includes five nucleosides, which are single building blocks of DNA. Rejuran is the polynucleotide: long, purified DNA chains from salmon.",
+      },
+      {
+        q: "Is NCTF or Rejuran a filler?",
+        a: "Neither is used as a filler. Both are skin boosters aimed at skin quality, and neither is designed to restore volume, fill deep folds or change the shape of the face.",
+      },
+      {
+        q: "NCTF or Rejuran for under the eyes?",
+        a: "Either may be considered for fine lines around the eyes. NCTF 135HA is indicated for that area, and the Rejuran range has an eye-area version. Hollows, puffiness and pigment have other causes, so the doctor checks what you are seeing first.",
+      },
+      {
+        q: "How many sessions of NCTF or Rejuran are needed?",
+        a: "Fillmed's standard protocol for NCTF 135HA is three sessions, three weeks apart. Rejuran is also planned as several sessions a few weeks apart. Your doctor sets the number for your skin, and maintenance visits are commonly part of the plan.",
+      },
+      {
+        q: "Are NCTF and Rejuran halal?",
+        a: "A clinic cannot rule on that; it is a question for a religious authority. What we can tell you is that Rejuran's polynucleotides come from salmon. For NCTF 135HA, which has 60 ingredients, ask at your consultation for the manufacturer's ingredient information before you decide.",
+      },
+    ],
+  },
+  {
     // kt107 · darkening after laser (docs/content-schedule.md). 中文 lead on
     // 激光反黑怎么办 (also 打斑后反黑; docs/18 §6 Q4, docs/19 acne.md, pigmentation.md),
     // BM on "kulit gelap selepas laser" (laser kulit gelap), EN twin on "darkening
