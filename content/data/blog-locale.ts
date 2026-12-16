@@ -383,6 +383,49 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       ],
     },
     {
+      // kt147, see the English entry in content/data/blog.ts for sources. Keyword: HIFU 和射频的区别
+      // (no volume data for Chinese). 提拉紧致 stays with /zh/concerns/face-lifting.
+      // Not yet reviewed by a doctor (proposed: dr-chin-wei-horng).
+      slug: "lifting-facial-vs-hifu-vs-rf",
+      title: "HIFU 和射频的区别，以及提拉 Facial 能做到什么",
+      seoTitle: "HIFU 和射频的区别？提拉 Facial 能提拉吗 | Kaiteki",
+      description: "提拉 Facial、HIFU 和射频的区别在哪里？一张表比较作用深度、可能改善的问题、次数和恢复期，并说明嘴边肉的成因，以及什么时候该听外科意见。",
+      category: "Treatments Explained",
+      author: "dr-jacqueline-tan",
+      publishedAt: "2026-12-17",
+      readingMinutes: 7,
+      leadAnswer: "HIFU 和射频的区别在于深度和范围：HIFU 把超声波聚焦在选定的深度，包括较深的支撑层；射频则较大范围地加热皮肤。两者都可能慢慢改善早期至中度的松弛。提拉 Facial 作用在皮肤表层，可以清洁、补水和暂时减轻浮肿，但不能提起下垂的组织。明显下垂需要听外科意见。",
+      concerns: ["face-lifting", "face-contouring"],
+      treatments: ["facial-treatments", "hifu", "radiofrequency", "ultherapy"],
+      technology: ["hydrafacial", "silkpeel", "ultracel-q", "lifthera"],
+      faqs: [
+        {
+          q: "HIFU Facial 是什么？",
+          a: "这是有些地方对脸部 HIFU 的叫法。HIFU 是送到皮肤底下的聚焦超声波，用来帮助维持紧致度。它不清洁、不去角质，也不补水，所以不是一般所说的 Facial，也不能代替 Facial。",
+        },
+        {
+          q: "HIFU 和射频哪个好？",
+          a: "没有哪一个对所有人都更好。HIFU 针对选定的深度，常考虑用于开始模糊的下颚线；射频加热范围较广，常考虑用于整体变松的皮肤。医生会检查皮肤厚度、松弛程度和容量后再决定。",
+        },
+        {
+          q: "HIFU 可以改善嘴边肉吗？",
+          a: "如果成因是皮肤松弛或组织开始下移，HIFU 可能帮助改善早期至中度的嘴边肉。它不能补回脸颊流失的容量，也不能去掉多余的皮肤，所以明显的嘴边肉通常需要别的计划，或听外科意见。",
+        },
+        {
+          q: "HIFU 效果可以维持多久？",
+          a: "效果不是永久的。变化会在几周到几个月里慢慢出现，之后随着皮肤继续老化而减退。维持多久因年龄、肤质和松弛程度而异，所以医生会安排复诊，而不是承诺一个日期。",
+        },
+        {
+          q: "脸部按摩可以提拉吗？",
+          a: "不能持久地提拉。按摩可以推动水分、减轻浮肿，脸可能暂时看起来小一点，但不会让松弛的皮肤变紧，也不会把下移的组织推回原位。",
+        },
+        {
+          q: "Facial 可以和 HIFU 或射频一起做吗？",
+          a: "可以安排在同一个计划里，因为作用的层次不同。先后次序和相隔时间由医生决定；如果皮肤泛红、破损或受刺激，就要先等它恢复。",
+        },
+      ],
+    },
+    {
       // kt109, see the English entry in content/data/blog.ts for sources.
       slug: "fat-freezing-aftercare",
       image: "https://cdn.kaiteki.my/blog/fat-freezing-aftercare/fat-freezing-aftercare-cover.png",
@@ -1004,6 +1047,51 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
         {
           q: "Kenapa eyebag lebih teruk pada waktu pagi?",
           a: "Cecair berkumpul di bawah mata semasa anda berbaring rata sepanjang malam, lebih-lebih lagi selepas makan malam yang masin, minum alkohol atau kurang tidur. Ia biasanya berkurang apabila anda mula bergerak. Kantung yang ada sepanjang hari lebih mungkin lemak.",
+        },
+      ],
+    },
+    {
+      // kt147, see the English entry in content/data/blog.ts for sources. Keyword: facial lifting
+      // ("facial lifting treatment" 390/mo in the Malay database). "Rawatan tegang muka" stays with
+      // /ms/concerns/face-lifting. Not yet reviewed by a doctor (proposed: dr-chin-wei-horng).
+      slug: "lifting-facial-vs-hifu-vs-rf",
+      title: "Facial lifting, HIFU atau RF: apa yang setiap satu boleh angkat",
+      seoTitle: "Rawatan Facial Lifting, HIFU atau RF: Apa Beza? | Kaiteki",
+      description:
+        "Apa yang rawatan facial lifting boleh buat, apa beza HIFU dan RF, yang mana mungkin sesuai untuk pipi jatuh, dan bila pandangan pakar bedah lebih wajar.",
+      category: "Treatments Explained",
+      author: "dr-jacqueline-tan",
+      publishedAt: "2026-12-17",
+      readingMinutes: 9,
+      leadAnswer:
+        "Facial lifting bekerja di permukaan kulit. Ia boleh membersihkan dan melembapkan kulit serta mengurangkan sembap sementara, tetapi tidak mengangkat tisu yang kendur. HIFU memfokuskan ultrabunyi pada kedalaman tertentu, manakala RF memanaskan kulit dengan lebih meluas. Kedua-duanya mungkin membantu kekenduran awal hingga sederhana secara beransur-ansur. Kekenduran yang teruk memerlukan pandangan pakar bedah.",
+      concerns: ["face-lifting", "face-contouring"],
+      treatments: ["facial-treatments", "hifu", "radiofrequency", "ultherapy"],
+      technology: ["hydrafacial", "silkpeel", "ultracel-q", "lifthera"],
+      faqs: [
+        {
+          q: "Apa itu facial HIFU?",
+          a: "Itu nama yang digunakan sesetengah tempat untuk HIFU pada muka. HIFU ialah ultrabunyi berfokus yang dihantar ke bawah kulit untuk menyokong ketegangan. Ia tidak membersihkan, mengeksfoliasi atau melembapkan kulit, jadi ia bukan facial biasa dan tidak menggantikannya.",
+        },
+        {
+          q: "HIFU atau RF, mana lebih bagus?",
+          a: "Tiada yang lebih bagus untuk semua orang. HIFU menyasarkan kedalaman tertentu dan sering dipertimbangkan untuk garis rahang yang mula kabur. RF memanaskan kawasan lebih luas dan sering dipertimbangkan untuk kulit yang longgar secara umum. Doktor memeriksa ketebalan kulit, kekenduran dan volum dahulu.",
+        },
+        {
+          q: "Bolehkah HIFU angkat pipi jatuh?",
+          a: "Ia mungkin membantu pipi jatuh tahap awal hingga sederhana apabila puncanya kulit kendur atau tisu yang mula turun. Ia tidak menggantikan volum pipi yang hilang atau membuang kulit berlebihan, jadi pipi jatuh yang teruk biasanya memerlukan pelan lain atau pandangan pakar bedah.",
+        },
+        {
+          q: "Berapa lama kesan HIFU bertahan?",
+          a: "Kesannya tidak kekal. Perubahan muncul dalam beberapa minggu hingga beberapa bulan, kemudian berkurangan apabila kulit terus menua. Tempohnya berbeza mengikut umur, kulit dan tahap kekenduran, jadi doktor merancang semakan dan bukan menjanjikan tarikh.",
+        },
+        {
+          q: "Adakah urutan muka boleh menegangkan muka?",
+          a: "Bukan secara berpanjangan. Urutan boleh menggerakkan cecair dan mengurangkan sembap, jadi muka mungkin nampak lebih kecil buat sementara. Ia tidak menegangkan kulit kendur atau mengalihkan tisu yang sudah turun.",
+        },
+        {
+          q: "Boleh buat facial dan HIFU atau RF bersama?",
+          a: "Boleh dirancang dalam pelan yang sama kerana lapisan yang dirawat berbeza. Doktor menentukan urutan dan jarak masa antara rawatan, dan akan menunggu jika kulit merah, luka atau terganggu.",
         },
       ],
     },

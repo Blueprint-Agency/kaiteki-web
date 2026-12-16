@@ -621,6 +621,63 @@ const authored: Post[] = [
     ],
   },
   {
+    // kt147. EN "lifting facial treatment" (390/mo, SD 10) and "lifting facial" (590/mo, SD 25).
+    // Takes the dropped kt130 angle (jowls) as a section. Results pages read 2026-12-16; gap file:
+    // docs/24-content-plan-research/december-gap/kt147-lifting-facial-vs-hifu-vs-rf.md.
+    // Checked against: content/data/treatments.ts and technology.ts (device, maker, sessions,
+    // exclusions); Medical Device (Designated Medical Device) Order 2026, P.U.(A) 10/2026, on the
+    // MDA site (HIFU is item 2, in force 1 June 2026); Cleveland Clinic on non-surgical facelifts
+    // and gua sha (fluid, not lift); reviews of jowl anatomy on PubMed.
+    // "Kaiteki does not offer facelift surgery" follows the signed double-chin post.
+    // Proposed author: dr-jacqueline-tan. Proposed reviewer: dr-chin-wei-horng. Not yet
+    // reviewed by a doctor, so reviewedBy is left out.
+    slug: "lifting-facial-vs-hifu-vs-rf",
+    title: "Lifting facial vs HIFU vs RF: what each treatment can lift",
+    seoTitle: "Lifting Facial Treatment vs HIFU vs RF | Kaiteki",
+    description:
+      "What a lifting facial treatment can and cannot do, how HIFU and RF differ, which may suit jowls or a softer jawline, and when to ask a surgeon instead.",
+    category: "Treatments Explained",
+    author: "dr-jacqueline-tan",
+    publishedAt: "2026-12-17",
+    readingMinutes: 9,
+    leadAnswer:
+      "A lifting facial works on the skin surface. It can cleanse, hydrate and ease puffiness briefly, but it does not lift sagging tissue. HIFU focuses ultrasound at set depths, including the deeper support layer, while RF warms the skin more broadly. Both may gradually firm early to moderate laxity. Heavy sagging needs a surgical opinion.",
+    concerns: ["face-lifting", "face-contouring"],
+    treatments: ["facial-treatments", "hifu", "radiofrequency", "ultherapy"],
+    technology: ["hydrafacial", "silkpeel", "ultracel-q", "lifthera", "wonderface"],
+    related: [
+      "ultherapy-vs-hifu-difference-which-suits-you",
+      "radiofrequency-skin-tightening",
+      "double-chin",
+    ],
+    faqs: [
+      {
+        q: "What is a HIFU facial treatment?",
+        a: "It is a name some places use for HIFU on the face. HIFU is focused ultrasound sent below the skin to support firmness. It does not cleanse, exfoliate or hydrate, so it is not a facial in the usual sense and does not replace one.",
+      },
+      {
+        q: "Is HIFU better than RF for lifting?",
+        a: "Neither is better for everyone. HIFU targets a chosen depth and is often considered for a softening jawline. RF warms a broader area and is often considered for general looseness. A doctor decides by checking skin thickness, laxity and volume.",
+      },
+      {
+        q: "Can HIFU lift jowls?",
+        a: "It may firm early to moderate jowls when loose skin or descending tissue is the cause. It does not replace lost cheek volume or remove excess skin, so heavy jowls usually need a different plan or a surgical opinion.",
+      },
+      {
+        q: "How long does a HIFU facial treatment last?",
+        a: "It is not permanent. Any change builds over weeks to months, then fades as the skin keeps ageing. How long that takes varies with your age, skin and degree of laxity, so the doctor plans a review instead of promising a date.",
+      },
+      {
+        q: "Does facial massage lift the face?",
+        a: "Not in a lasting way. Massage can move fluid and ease puffiness, so the face may look slimmer for a short time. It does not tighten loose skin or move tissue that has descended.",
+      },
+      {
+        q: "Can I have a facial and HIFU or RF together?",
+        a: "They can be part of the same plan, because they work on different layers. The doctor decides the order and the gap between them, and will wait if your skin is red, broken or irritated.",
+      },
+    ],
+  },
+  {
     slug: "radiofrequency-skin-tightening",
     title: "Radiofrequency skin tightening: how it works and what it treats",
     seoTitle: "Radiofrequency Skin Tightening: How It Works | Kaiteki",
