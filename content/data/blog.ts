@@ -537,6 +537,9 @@ const authored: Post[] = [
     // Author Dr Teresa Tan and reviewer Dr Chang Chee Seong are both proposed; reviewedBy
     // is set only after a real review.
     slug: "milia-seeds",
+    image: "https://cdn.kaiteki.my/blog/milia-seeds/milia-seeds-cover.png",
+    imageAlt:
+      "Line illustration of a woman with small round white bumps under both eyes, the area shaded pink",
     title: "Milia seeds: why the tiny white bumps form and how a doctor removes them",
     seoTitle: "Milia Seeds: Causes and How Doctors Remove Them | Kaiteki",
     description:
@@ -632,6 +635,9 @@ const authored: Post[] = [
     // Proposed author: dr-jacqueline-tan. Proposed reviewer: dr-chin-wei-horng. Not yet
     // reviewed by a doctor, so reviewedBy is left out.
     slug: "lifting-facial-vs-hifu-vs-rf",
+    image: "https://cdn.kaiteki.my/blog/lifting-facial-vs-hifu-vs-rf/lifting-facial-vs-hifu-vs-rf-cover.png",
+    imageAlt:
+      "Line illustration of a woman in side profile, with the lower cheek and jawline shaded pink",
     title: "Lifting facial vs HIFU vs RF: what each treatment can lift",
     seoTitle: "Lifting Facial Treatment vs HIFU vs RF | Kaiteki",
     description:
@@ -1080,6 +1086,9 @@ const authored: Post[] = [
     // the origin of NCTF's ingredients, so the post makes no animal-free or halal claim).
     // Cover and in-body illustration still to come.
     slug: "nctf-vs-rejuran",
+    image: "https://cdn.kaiteki.my/blog/nctf-vs-rejuran/nctf-vs-rejuran-cover.png",
+    imageAlt:
+      "Line illustration of a woman resting both hands along her jaw, with the cheeks and under-eye areas shaded pink",
     title: "NCTF 135HA vs Rejuran: which skin booster suits which skin",
     seoTitle: "NCTF vs Rejuran: Which Skin Booster Suits You? | Kaiteki",
     description:
@@ -1393,6 +1402,9 @@ const authored: Post[] = [
     // treatments.ts (ultherapy, radiofrequency, k-premium-lifting). The page itself
     // cites no studies (client rule).
     slug: "thermage-vs-ultherapy",
+    image: "https://cdn.kaiteki.my/blog/thermage-vs-ultherapy/thermage-vs-ultherapy-cover.png",
+    imageAlt:
+      "Line illustration of a woman in her fifties touching her chin, with the cheek and jawline shaded pink",
     title: "Thermage vs Ultherapy: how they differ, and where Oligio and Density fit",
     seoTitle: "Thermage vs Ultherapy: How They Differ | Kaiteki",
     description: "Thermage vs Ultherapy compared: radiofrequency or ultrasound, which skin layer each heats, who each suits or does not, and where Oligio and Density fit.",

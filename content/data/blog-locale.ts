@@ -176,6 +176,9 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       // term 粟丘疹). See the English entry for sources and open points. Author and reviewer
       // (Dr Chang Chee Seong) proposed; reviewedBy waits for a real review.
       slug: "milia-seeds",
+      image: "https://cdn.kaiteki.my/blog/milia-seeds/milia-seeds-cover.png",
+      imageAlt:
+        "线条插图：一名女子双眼下方有几颗白色小圆粒，该区域以粉色标示",
       title: "脂肪粒怎么去除？为什么会长，医生又是怎么处理的",
       seoTitle: "脂肪粒怎么去除？成因、分辨方法与医生的做法 | Kaiteki",
       description:
@@ -387,6 +390,9 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       // (no volume data for Chinese). 提拉紧致 stays with /zh/concerns/face-lifting.
       // Not yet reviewed by a doctor (proposed: dr-chin-wei-horng).
       slug: "lifting-facial-vs-hifu-vs-rf",
+      image: "https://cdn.kaiteki.my/blog/lifting-facial-vs-hifu-vs-rf/lifting-facial-vs-hifu-vs-rf-cover.png",
+      imageAlt:
+        "线条插图：一名女子的侧脸，脸颊下方到下颚线以粉色标示",
       title: "HIFU 和射频的区别，以及提拉 Facial 能做到什么",
       seoTitle: "HIFU 和射频的区别？提拉 Facial 能提拉吗 | Kaiteki",
       description: "提拉 Facial、HIFU 和射频的区别在哪里？一张表比较作用深度、可能改善的问题、次数和恢复期，并说明嘴边肉的成因，以及什么时候该听外科意见。",
@@ -518,6 +524,9 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       // here for any HIFU, so the post says it means Ultherapy. Density and K Premium
       // Lifting are draft in 中文: named, not linked.
       slug: "thermage-vs-ultherapy",
+      image: "https://cdn.kaiteki.my/blog/thermage-vs-ultherapy/thermage-vs-ultherapy-cover.png",
+      imageAlt:
+        "线条插图：一名五十多岁的女子手指轻触下巴，脸颊和下颚线以粉色标示",
       title: "超声刀和热玛吉的区别：作用层次、适合谁，Oligio 和 Density 又算哪一类",
       seoTitle: "超声刀和热玛吉的区别：层次、感觉与适合谁 | Kaiteki",
       description: "超声刀和热玛吉的区别在哪里？一个是带影像的微聚焦超声波，一个是单极射频。比较作用层次、疼痛感、恢复期、哪些人不适合，以及 Oligio 和 Density 属于哪一类。",
@@ -601,6 +610,9 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       // left out, as docs/21 rejuran.md and docs/20 skin-booster.md decided.
       // No link to /zh/technology/nctf: still a draft.
       slug: "nctf-vs-rejuran",
+      image: "https://cdn.kaiteki.my/blog/nctf-vs-rejuran/nctf-vs-rejuran-cover.png",
+      imageAlt:
+        "线条插图：一名女子双手轻托下颚，两颊和眼下以粉色标示",
       title: "NCTF 水光针和 Rejuran 的区别：哪种皮肤适合哪一种？",
       seoTitle: "NCTF 水光针和 Rejuran 区别：哪种皮肤适合哪种 | Kaiteki",
       description:
@@ -892,6 +904,9 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       // open points. Author and reviewer (Dr Chang Chee Seong) proposed; reviewedBy waits
       // for a real review.
       slug: "milia-seeds",
+      image: "https://cdn.kaiteki.my/blog/milia-seeds/milia-seeds-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang wanita dengan bintik putih kecil di bawah kedua-dua mata, kawasan itu diwarnakan merah jambu",
       title: "Biji milia pada muka: punca, beza dengan bintik lain, dan cara doktor membuangnya",
       seoTitle: "Biji Milia pada Muka: Punca & Cara Doktor Buang | Kaiteki",
       description:
@@ -1103,6 +1118,9 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       // ("facial lifting treatment" 390/mo in the Malay database). "Rawatan tegang muka" stays with
       // /ms/concerns/face-lifting. Not yet reviewed by a doctor (proposed: dr-chin-wei-horng).
       slug: "lifting-facial-vs-hifu-vs-rf",
+      image: "https://cdn.kaiteki.my/blog/lifting-facial-vs-hifu-vs-rf/lifting-facial-vs-hifu-vs-rf-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang wanita dari sisi, dengan bahagian bawah pipi dan garis rahang diwarnakan merah jambu",
       title: "Facial lifting, HIFU atau RF: apa yang setiap satu boleh angkat",
       seoTitle: "Rawatan Facial Lifting, HIFU atau RF: Apa Beza? | Kaiteki",
       description:
@@ -1235,6 +1253,9 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       // support; "beza ..." wordings return no volume; Ubersuggest MY, 2026-12-16).
       // Density and K Premium Lifting are draft in BM: named, not linked.
       slug: "thermage-vs-ultherapy",
+      image: "https://cdn.kaiteki.my/blog/thermage-vs-ultherapy/thermage-vs-ultherapy-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang wanita berusia lima puluhan menyentuh dagunya, dengan pipi dan garis rahang diwarnakan merah jambu",
       title: "Thermage vs Ultherapy: apa bezanya, dan di mana kedudukan Oligio dan Density",
       seoTitle: "Thermage vs Ultherapy: Apa Bezanya | Kaiteki",
       description: "Thermage vs Ultherapy: satu guna radiofrekuensi, satu lagi ultrabunyi berfokus. Beza lapisan, rasa, siapa yang tidak sesuai, dan kedudukan Oligio.",
@@ -1319,6 +1340,9 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       // booster halal" (docs/24 N52): ingredient source only, never a ruling.
       // No link to /ms/technology/nctf: still a draft.
       slug: "nctf-vs-rejuran",
+      image: "https://cdn.kaiteki.my/blog/nctf-vs-rejuran/nctf-vs-rejuran-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang wanita memegang rahangnya dengan kedua-dua tangan, dengan pipi dan bawah mata diwarnakan merah jambu",
       title: "NCTF atau Rejuran: skin booster mana sesuai untuk kulit anda?",
       seoTitle: "NCTF atau Rejuran: Skin Booster Mana Sesuai? | Kaiteki",
       description:
