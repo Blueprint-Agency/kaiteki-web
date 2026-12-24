@@ -541,7 +541,7 @@ export function RelatedConcernsBlock({
       </List>
       <Link
         href={allHref}
-        className="mt-8 inline-flex items-center gap-1.5 text-sm font-medium text-accent hover:text-espresso"
+        className="mt-8 inline-flex min-h-[28px] items-center gap-1.5 text-sm font-medium text-accent hover:text-espresso sm:min-h-0"
       >
         {ui.backToAll}
       </Link>

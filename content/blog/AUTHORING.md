@@ -18,6 +18,42 @@ long as you like. To see it rendered before merge, merge the branch into
 `staging` (deploys to staging.kaiteki.my, which is noindexed) — one shared
 environment, so only one post at a time sits there.
 
+Two checks bracket the writing: read the results page before the first word
+(§0), and have a fresh session review the staged post before the merge (§6).
+
+---
+
+## 0. Before writing: read the results page
+
+The schedule row gives the keyword. The results page tells you what shape the post
+has to be, and most weak posts were the wrong shape before a word was written.
+
+Search the primary keyword as a reader in Malaysia would: Google set to Malaysia, in
+the post's language. Ubersuggest's SERP analysis (Malaysia) gives the same list with
+volumes. Open the top three to five results and note:
+
+- **Format.** What ranks: a short answer, a treatment page, a long guide, a forum
+  thread. Match it. If the top five are 600-word answers, a 2,500-word guide is the
+  wrong post.
+- **AI Overview, featured snippet, People Also Ask.** Whether each appears, and what
+  the AI Overview already says. A post that only repeats it earns no click, so note
+  what it leaves out. The People Also Ask questions are the `faqs` first candidates.
+- **What every result covers.** The reader expects it. Cover it.
+- **What is stale or missing.** Superseded devices, old guidance, no Malaysian detail.
+- **What only Kaiteki can add.** The doctor's own assessment and review, the devices
+  the clinic actually runs (`content/data/technology.ts`), the ten branches.
+
+**Each language gets its own read.** The Chinese and Malay results pages differ from
+the English one, so search each edition's own keyword, not a translation.
+
+**For a refresh of a post that already ranks, start from Search Console**: its
+queries over the last 28 days, and its title and description beside the results above
+it. Impressions with a CTR under 1% usually need a better title, description or
+`leadAnswer`, not a longer body.
+
+Put the notes in the PR description under **Results page**, five bullets per
+language. The §6 review checks the post against them.
+
 ---
 
 ## 1. Metadata
@@ -265,8 +301,8 @@ for SEO and answer engines exactly like prose. Reference post:
 - Icons, named as strings: `layers`, `clock`, `lock`, `tone`, `shield`,
   `badge`, `check`, `eye`, `search`, `sparkle`, `sun`, `droplet`.
 - **No charts of outcomes.** A curve of "improvement over time" reads as a
-  results claim under MAB rules even with no numbers on it. Plot real data
-  only (a study's published figures, cited), or use `StageTimeline`.
+  results claim under MAB rules even with no numbers on it. Use
+  `StageTimeline` instead.
 
 Everything else the page renders for you from metadata: breadcrumbs, byline and
 reviewer line, hero image, lead answer, table of contents, FAQ accordion,
@@ -277,13 +313,21 @@ Do not hand-write any of those in the body.
 
 Non-negotiable, and no regex catches these. `docs/02` §8 is the full rule set.
 
-- No outcome or efficacy guarantees. "Reduces" and "may improve" only where a
-  cited source supports it; never "removes", "cures", "permanent", "guaranteed".
+- No outcome or efficacy guarantees. Hedge with "may improve" or "can help";
+  never "removes", "cures", "permanent", "guaranteed".
 - No before/after imagery, no patient photos, no testimonials, no reviews.
 - No superlatives about the clinic ("best", "leading", "number one").
 - No prices, no "from RM", no promotional discounts in editorial copy.
-- Cite real sources in prose for clinical claims (journal name in italics is the
-  house pattern). Say when evidence is limited.
+- **No study citations on the page** (client decision, December 2026). No "a 2024
+  study in *Journal*…", no "a review in…", no research or evidence sections, and
+  no figures that only a study could back (rates, durations, patient counts).
+  State well-established clinical points plainly and hedged; cut anything that
+  needs a study to stand. Regulator facts (an FDA or MDA approval) and
+  clinical-body guidance are fine. Keep the sources you checked in a code
+  comment beside the post's metadata, for reviewers, never in the body. No
+  evidence caveats either ("the evidence is still developing", "has the most
+  evidence", "there is no evidence that…"): say what is true plainly, or leave
+  it out. Say that results vary between individuals.
 - Say plainly when something is not suitable, and that a doctor assesses first.
 
 ## 6. Before you merge
@@ -297,3 +341,36 @@ pnpm build         # optional locally; Vercel builds it on deploy
 `check:blog` prints warnings (thin description, few internal links, reading time
 drift) and errors (anything that would ship broken). Warnings are a judgement
 call. Errors block.
+
+### A fresh session reviews the staged post
+
+`check:blog` proves the post is well formed, not that it is right. The session
+that wrote the post is the worst judge of that: it remembers what it meant to
+write, not what shipped. Give the review to a new Claude session, or a subagent,
+that has only the schedule row, the PR description and the staging URL. Not the
+drafting conversation.
+
+It reads the post on staging, every language edition, and checks:
+
+1. `leadAnswer` answers the title's question on its own, in 40 to 60 words.
+2. No study or journal citations, research sections or study-only figures in
+   the body, FAQs or lead answer (§5). Every clinical claim is well established
+   and hedged.
+3. Nothing from §5: no outcome guarantees, before/after, testimonials,
+   superlatives about the clinic, prices or promotions.
+4. Every device or treatment named is one the clinic runs, linked to its page.
+5. It covers what the **Results page** notes say every result covers, and has the
+   thing only Kaiteki can add.
+6. The `faqs` answer real People Also Ask questions where there are any.
+7. Where the post exists in more than one language, each edition has the same
+   blocks as the English: every table, visual block, image and FAQ. Compare block
+   by block. A dropped block raises no error and only shows on the page.
+
+It returns defects, each naming the section, what is wrong and the fix, and
+posts them as a PR comment. "Make it more authoritative" is not a defect. "What
+causes it: the 70% recurrence figure only stands with a study behind it. Cut it" is.
+
+Fix only the sections it names, then review those sections again. **Two rounds
+at most.** Whatever is still open goes in the PR description under **Open**, for
+the person who merges. The human merge stays: the reviewer has already done the
+checklist, so the person merging spends their time on the medical judgement.

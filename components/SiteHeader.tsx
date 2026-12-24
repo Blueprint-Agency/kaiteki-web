@@ -84,7 +84,7 @@ export function SiteHeader({
       onMouseLeave={() => setOpen(null)}
     >
       <Container>
-        <div className="flex h-[68px] items-center justify-between gap-6">
+        <div className="flex h-[var(--header-h)] items-center justify-between gap-6">
           <Link href={model.homeHref} className="shrink-0" aria-label={h.homeLabel}>
             <Image
               src="/brand/kaiteki-logo.png"
@@ -224,24 +224,26 @@ export function SiteHeader({
             {/* Mobile hamburger */}
             <button
               type="button"
-              className="inline-flex size-10 items-center justify-center rounded-md text-espresso lg:hidden"
+              // Pinned in px: the X's ±7px offsets assume a 16px-tall icon, and the
+              // phone spacing scale would otherwise shrink the tap target to 32px.
+              className="inline-flex size-[40px] items-center justify-center rounded-md text-espresso lg:hidden"
               aria-label={mobileOpen ? h.closeMenu : h.openMenu}
               aria-expanded={mobileOpen}
               onClick={() => setMobileOpen((o) => !o)}
             >
-              <span className="relative flex h-4 w-6 flex-col justify-between">
+              <span className="relative flex h-[16px] w-[24px] flex-col justify-between">
                 <span
-                  className={`h-0.5 w-full bg-current transition-transform ${
+                  className={`h-[2px] w-full bg-current transition-transform ${
                     mobileOpen ? "translate-y-[7px] rotate-45" : ""
                   }`}
                 />
                 <span
-                  className={`h-0.5 w-full bg-current transition-opacity ${
+                  className={`h-[2px] w-full bg-current transition-opacity ${
                     mobileOpen ? "opacity-0" : ""
                   }`}
                 />
                 <span
-                  className={`h-0.5 w-full bg-current transition-transform ${
+                  className={`h-[2px] w-full bg-current transition-transform ${
                     mobileOpen ? "-translate-y-[7px] -rotate-45" : ""
                   }`}
                 />
@@ -299,11 +301,11 @@ export function SiteHeader({
       {/* Mobile drawer — rendered OUTSIDE the backdrop-blur <header> so its
           position:fixed resolves against the viewport. A header with
           backdrop-filter becomes the containing block for its fixed descendants,
-          which collapsed this drawer to 0px (inset-0/top-[68px] resolved against
-          the 68px header box, not the screen). As a sibling it fills the
-          viewport below the header. */}
+          which collapsed this drawer to 0px (inset-0/top resolved against the
+          header box, not the screen). As a sibling it fills the viewport below
+          the header. */}
       {mobileOpen && (
-        <div className="fixed inset-0 top-[68px] z-40 overflow-y-auto bg-page lg:hidden">
+        <div className="fixed inset-0 top-[var(--header-h)] z-40 overflow-y-auto bg-page lg:hidden">
           <Container>
             {/* Full names in the drawer: the header pill keeps only short codes. */}
             <LanguageSwitcher
@@ -392,16 +394,18 @@ function MobileGroup({
         {title}
         <ChevronDown size={20} className="text-accent transition-transform group-open:rotate-180" />
       </summary>
-      <ul className="grid grid-cols-2 gap-x-4 gap-y-3 pb-4">
+      <ul className="grid grid-cols-2 gap-x-4 gap-y-0.5 pb-4 sm:gap-y-3">
         {children.map((l) => (
           <li key={l.href}>
-            <Link href={l.href} onClick={onNavigate} className="text-sm text-ink-700">
+            {/* Phone: the padding makes each row a ≥28px tap target, and the
+                tighter row gap keeps the list the height it was. */}
+            <Link href={l.href} onClick={onNavigate} className="block py-1.5 text-sm text-ink-700 sm:inline sm:py-0">
               {l.label}
             </Link>
           </li>
         ))}
         <li className="col-span-2">
-          <Link href={seeAll} onClick={onNavigate} className="text-sm font-medium text-accent">
+          <Link href={seeAll} onClick={onNavigate} className="block py-1.5 text-sm font-medium text-accent sm:inline sm:py-0">
             {seeAllLabel}
           </Link>
         </li>

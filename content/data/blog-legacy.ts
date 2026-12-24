@@ -25,7 +25,7 @@ export const legacyPosts: Post[] = [
   {
     "slug": "plenhyage-vs-rejuran",
     "title": "Plenhyage vs Rejuran: Key Differences, Benefits, and Results",
-    "description": "Plenhyage vs Rejuran compared honestly: marketing vs proven results, costs in Malaysia, downtime, and how to choose the right salmon DNA skin booster.",
+    "description": "Plenhyage vs Rejuran compared honestly: marketing claims, costs in Malaysia, downtime, and how to choose the right salmon DNA skin booster.",
     "category": "Device & Injectables",
     "tags": [
       "Rejuran"
@@ -42,7 +42,7 @@ export const legacyPosts: Post[] = [
   {
     "slug": "dermapen-vs-rf-microneedling",
     "title": "Dermapen or RF Microneedling: Key Differences",
-    "description": "Dermapen vs RF microneedling explained with real depths, acne scar evidence, Asian skin safety, costs, and how to choose the right microneedling treatment.",
+    "description": "Dermapen vs RF microneedling explained with real depths, acne scar treatment, Asian skin safety, costs, and how to choose the right microneedling treatment.",
     "category": "Treatments Explained",
     "tags": [
       "Microneedling"
@@ -78,7 +78,7 @@ export const legacyPosts: Post[] = [
   {
     "slug": "the-secret-behind-glowing-even-skin",
     "title": "The Secret Behind Glowing, Even Skin: What Every Malaysian Needs to Know!",
-    "description": "Uneven skin tone in Malaysia? Learn secret behind glowing even skin causes, prevention, and proven ways to achieve glowing skin.",
+    "description": "Uneven skin tone in Malaysia? Learn secret behind glowing even skin causes, prevention, and practical ways to achieve glowing skin.",
     "category": "Device & Injectables",
     "tags": [
       "Skin Boosters",
@@ -240,7 +240,7 @@ export const legacyPosts: Post[] = [
   {
     "slug": "mounjaro",
     "title": "Mounjaro: The New Weight Loss Injection",
-    "description": "Learn what Mounjaro is, how it helps weight loss, side effects, cost in Malaysia, and current research on its weight effects.",
+    "description": "Learn what Mounjaro is, how it helps weight loss, what to expect, side effects, who it suits, and cost and availability in Malaysia.",
     "category": "Device & Injectables",
     "tags": [
       "Injectables"
@@ -291,25 +291,6 @@ export const legacyPosts: Post[] = [
     "readingMinutes": 3,
     "legacy": true,
     "legacyPath": "/ultherapy-prime-vs-ultherapy/"
-  },
-  {
-    "slug": "oligio-vs-density",
-    "title": "Oligio vs Density: Which Skin Tightening Treatment Should You Choose?",
-    "description": "Compare Oligio vs Density for skin tightening and rejuvenation. Discover key differences in technology, results, and comfort to choose your best option.",
-    "category": "Treatments Explained",
-    "tags": [
-      "Treatment vs Treatment",
-      "Aging",
-      "Lifting"
-    ],
-    "image": "https://cdn.kaiteki.my/blog/oligio-vs-density/135.png",
-    "imageAlt": "oligio vs density",
-    "author": "dr-lucas-chew",
-    "publishedAt": "2025-09-10",
-    "updatedAt": "2025-09-29",
-    "readingMinutes": 4,
-    "legacy": true,
-    "legacyPath": "/oligio-vs-density/"
   },
   {
     "slug": "fotona-starwalker-pqx-vs-pico-laser",
@@ -394,7 +375,7 @@ export const legacyPosts: Post[] = [
   {
     "slug": "density-treatment",
     "title": "Density Treatment: Options, Benefits & What to Expect",
-    "description": "Explore density treatment options for fuller hair and rejuvenated skin. Book a free consultation at Kaiteki Clinic.",
+    "description": "Explore Density radiofrequency treatment for skin laxity and texture: how it works, who it suits and what to expect. Book a free consultation at Kaiteki Clinic.",
     "category": "Treatments Explained",
     "tags": [
       "Skin rejuvenation",
@@ -627,7 +608,7 @@ export const legacyPosts: Post[] = [
     "slug": "deusaderm-collagen-boosting-injectable",
     "title": "Deusaderm — The Collagen-Boosting Injectable You’ve Been Waiting For",
     "seoTitle": "Deusaderm — The Collagen-Boosting Injectable You’ve Been Waiting For - Kaiteki Blog | Skin Care | Updates",
-    "description": "Deusaderm revives skin naturally by boosting collagen without puffiness. Discover the gentle, regenerative injectable you've been waiting for",
+    "description": "Deusaderm is a porcine collagen injectable with no hyaluronic acid. What it is, how it differs from HA filler, what it is used for and its side effects.",
     "category": "Device & Injectables",
     "tags": [
       "Injectables",
@@ -647,7 +628,7 @@ export const legacyPosts: Post[] = [
     "slug": "deusaderm",
     "title": "Deusaderm – How can it help with Overfilled Syndrome?",
     "seoTitle": "Deusaderm - How can it help with Overfilled Syndrome? - Kaiteki Blog | Skin Care | Updates",
-    "description": "Deusaderm offers alternative to traditional hyaluronic acid fillers. Learn how it combats overfilled syndrome, reduces swelling naturally.",
+    "description": "Deusaderm is a porcine collagen injectable, an alternative to hyaluronic acid fillers. Why doctors consider it for overfilled faces, and its limits.",
     "category": "Device & Injectables",
     "tags": [
       "Injectables",
@@ -923,9 +904,9 @@ export const legacyPosts: Post[] = [
   },
   {
     "slug": "belotero-revive",
-    "title": "Belotero Revive Price, Benefits & Before-After",
-    "seoTitle": "Belotero Revive Price, Benefits & Before-After - Kaiteki Blog | Skin Care | Updates",
-    "description": "Discover Belotero Revive's price, amazing benefits, and stunning before-after results. Learn why it’s a top choice for radiant, hydrated skin.",
+    "title": "Belotero Revive: How It Works, Treatment & Aftercare",
+    "seoTitle": "Belotero Revive: How It Works, Treatment & Aftercare - Kaiteki Blog | Skin Care | Updates",
+    "description": "Belotero Revive pairs cross-linked hyaluronic acid with glycerol for dry skin and fine lines. How treatment works, aftercare, cost factors and who it suits.",
     "category": "Skin Concerns",
     "tags": [
       "Sensitive skin",
@@ -1774,7 +1755,7 @@ export const legacyPosts: Post[] = [
   {
     "slug": "neck-lines",
     "title": "Neck Lines: 10 Easy Ways to Get Rid of Them",
-    "description": "Discover 10 proven ways to banish neck lines and achieve a smoother, youthful-looking neck. Read on!",
+    "description": "Discover 10 ways to soften neck lines and achieve a smoother, youthful-looking neck. Read on!",
     "category": "Skin Concerns",
     "tags": [
       "Sagging",
@@ -2099,23 +2080,6 @@ export const legacyPosts: Post[] = [
     "legacyPath": "/overfilled-face/"
   },
   {
-    "slug": "nose-thread-lift",
-    "title": "Nose Thread Lift: Get Yourself 100% Prepared!",
-    "description": "This blog post explores nose thread lift, a non-surgical nose enhancement procedure. It covers the how it works, benefits, results, and the cost!",
-    "category": "Treatments Explained",
-    "tags": [
-      "Lifting"
-    ],
-    "image": "https://cdn.kaiteki.my/blog/nose-thread-lift/nose-thread-lift.gif",
-    "imageAlt": "nose thread lift cover",
-    "author": "dr-yeong-bin",
-    "publishedAt": "2023-07-27",
-    "updatedAt": "2023-12-27",
-    "readingMinutes": 6,
-    "legacy": true,
-    "legacyPath": "/nose-thread-lift/"
-  },
-  {
     "slug": "skin-bumps",
     "title": "Skin Bumps Decoded: Know Your Bumps, Find the Right Solutions",
     "description": "Explore the world of skin bumps in our comprehensive guide. Learn what causes these pesky bumps, effective treatments, and prevention tips.",
@@ -2359,26 +2323,6 @@ export const legacyPosts: Post[] = [
     "legacyPath": "/ceramide/"
   },
   {
-    "slug": "dark-eye-circles",
-    "title": "Dark Eye Circles: Top 5 Effective Treatments",
-    "seoTitle": "Dark Eye Circles: Top 5 Effective Treatments - Kaiteki Blog | Skin Care | Updates",
-    "description": "Top 5 effective treatment for dark eye circles! Your friends will never say you look tired again! Read on for more information!",
-    "category": "Device & Injectables",
-    "tags": [
-      "Injectables",
-      "Dark Eye Circles",
-      "Lasers"
-    ],
-    "image": "https://cdn.kaiteki.my/blog/dark-eye-circles/dark-eye-circle.gif",
-    "imageAlt": "dark eye circles",
-    "author": "dr-chew-yuhhui",
-    "publishedAt": "2023-01-22",
-    "updatedAt": "2024-11-06",
-    "readingMinutes": 4,
-    "legacy": true,
-    "legacyPath": "/dark-eye-circles/"
-  },
-  {
     "slug": "maskne",
     "title": "Maskne is a Real Thing:  Here’s Why and How to Prevent It",
     "seoTitle": "Maskne is a Real Thing: Here's Why and How to Prevent It - Kaiteki Blog | Skin Care | Updates",
@@ -2396,25 +2340,6 @@ export const legacyPosts: Post[] = [
     "readingMinutes": 3,
     "legacy": true,
     "legacyPath": "/maskne/"
-  },
-  {
-    "slug": "dull-skin",
-    "title": "Dull Skin Tone: Why Do I Have It? Top 5 Causes",
-    "seoTitle": "Dull Skin Tone: Why Do I Have It? Top 5 Causes - Kaiteki Blog | Skin Care | Updates",
-    "description": "We all want dewy skin tone, don’t we. Who wants dull skin? But maintaining our skin radiance is not always easy. But why?",
-    "category": "Skincare",
-    "tags": [
-      "Skin Care",
-      "Aging"
-    ],
-    "image": "https://cdn.kaiteki.my/blog/dull-skin/dull-skin-tone.jpg",
-    "imageAlt": "dull skin tone",
-    "author": "dr-jessie-lim",
-    "publishedAt": "2023-01-08",
-    "updatedAt": "2023-09-12",
-    "readingMinutes": 4,
-    "legacy": true,
-    "legacyPath": "/dull-skin/"
   },
   {
     "slug": "botox",
@@ -2564,23 +2489,6 @@ export const legacyPosts: Post[] = [
     "readingMinutes": 3,
     "legacy": true,
     "legacyPath": "/8-facts-about-botox/"
-  },
-  {
-    "slug": "rhinoplasty-vs-nose-thread-lift",
-    "title": "Rhinoplasty vs Nose Thread Lift : Which is Better for Me?",
-    "description": "Rhinoplasty is a surgical nose reshaping procedure, while nose thread lift is a non-surgical nose contouring procedure that uses threads.",
-    "category": "Treatments Explained",
-    "tags": [
-      "Lifting"
-    ],
-    "image": "https://cdn.kaiteki.my/blog/rhinoplasty-vs-nose-thread-lift/nose-thread-vs-rhino.jpg",
-    "imageAlt": "Rhinoplasty vs Nose Thread Lift",
-    "author": "dr-yeong-bin",
-    "publishedAt": "2022-08-24",
-    "updatedAt": "2023-09-01",
-    "readingMinutes": 4,
-    "legacy": true,
-    "legacyPath": "/rhinoplasty-vs-nose-thread-lift/"
   },
   {
     "slug": "blue-light-and-its-impact",

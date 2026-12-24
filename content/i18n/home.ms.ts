@@ -8,17 +8,17 @@ import type { HomeCopy } from "./home";
 // signs it (content/i18n/pages.ts).
 export const homeMs: HomeCopy = {
   meta: {
-    title: "Klinik Estetik & Kulit di Malaysia, 9 Cawangan | Kaiteki",
+    title: "Klinik Estetik & Kulit di Malaysia, 10 Cawangan | Kaiteki",
     description:
       "Klinik estetik Kaiteki di KL, Selangor, Johor Bahru dan Kota Kinabalu. Doktor berdaftar MMC menilai kulit anda dahulu. Tempah konsultasi percuma di WhatsApp.",
   },
   hero: {
     kicker: "Kulit · Estetik · Laser",
     h1: { pre: "Rawatan kulit dan estetik dengan ", em: "ketelitian ala Jepun", post: "." },
-    sub: "Kami tak tergesa-gesa cadangkan rawatan. Doktor akan nilai kulit anda dahulu. 9 cawangan di seluruh Malaysia, {n} doktor, dan setiap rawatan bermula dengan penilaian.",
+    sub: "Kami tak tergesa-gesa cadangkan rawatan. Doktor akan nilai kulit anda dahulu. 10 cawangan di seluruh Malaysia, {n} doktor, dan setiap rawatan bermula dengan penilaian.",
     cta: "Tempah Konsultasi Percuma",
     explore: "Lihat rawatan",
-    branchesLine: "9 cawangan di KL, Selangor, Johor dan Sabah:",
+    branchesLine: "10 cawangan di KL, Selangor, Johor dan Sabah:",
     findNearest: "cari cawangan terdekat",
     imageAlt: "Seorang wanita tersenyum dengan kulit yang tenang dan sihat, tangan di bawah dagu",
     spotCta: "Pilihan selepas penilaian doktor",
@@ -33,6 +33,18 @@ export const homeMs: HomeCopy = {
   },
   // No badges: "paling banyak … di Malaysia" is a superlative (docs/18 §8.1).
   // Restore as a stated count once one is verified.
+  bestSellers: {
+    h2: "5 Terlaris",
+    sub: "Lima pilihan untuk bermula, dan setiap rawatan dinilai doktor dahulu.",
+    learnMore: "Ketahui lebih lanjut",
+    items: [
+      { title: "Rawatan Mata Panda Deusaderm" },
+      { title: "K Premium Lifting", sub: "Ultherapy + Oligio X, pengangkatan tanpa pembedahan" },
+      { title: "Onda Face", sub: "Pengetatan muka dengan gelombang mikro" },
+      { title: "Juvelook Advance Skin Booster" },
+      { title: "Kaiteki® DoubleBlock UV Sunscreen", sub: "Pelindung matahari muka SPF 50" },
+    ],
+  },
   concerns: {
     h2: "Apa masalah kulit anda?",
     sub: "Beritahu kami masalahnya. Doktor akan menilai dahulu sebelum mencadangkan sebarang rawatan.",
@@ -94,7 +106,7 @@ export const homeMs: HomeCopy = {
   },
   doctors: {
     h2: "Kenali doktor yang merawat anda",
-    body: "{n} doktor estetik bertauliah LCP dan berdaftar MMC di 9 cawangan. Kami namakan doktor di setiap halaman rawatan kerana kami mahu anda menilai kelayakan, bukan testimoni.",
+    body: "{n} doktor estetik bertauliah LCP dan berdaftar MMC di 10 cawangan. Kami namakan doktor di setiap halaman rawatan kerana kami mahu anda menilai kelayakan, bukan testimoni.",
     teamLabel: "Pasukan perubatan",
     teamValue: "{n} doktor estetik",
     credLabel: "Kelayakan",
@@ -117,7 +129,7 @@ export const homeMs: HomeCopy = {
         body: "Setiap pelan dinilai dan dijalankan oleh doktor berdaftar MMC, bukan diserahkan kepada jurujual.",
       },
       {
-        title: "Sembilan cawangan, satu standard",
+        title: "Sepuluh cawangan, satu standard",
         body: "Di KL, Selangor, Johor dan Sabah: doktor yang sama dan protokol yang sama di setiap cawangan.",
       },
       {
@@ -135,6 +147,7 @@ export const homeMs: HomeCopy = {
     yearsLabel: "Tahun",
     link: "Kenali doktor yang memenanginya",
     alsoOnRecord: "Turut dalam rekod",
+    showcase: { larger: "Lihat lebih besar", prev: "Imej sebelumnya", next: "Imej seterusnya", close: "Tutup" },
   },
   reviews: {
     heading: "Kata pesakit kami",
@@ -147,7 +160,7 @@ export const homeMs: HomeCopy = {
   },
   branches: {
     h2: "Cari cawangan terdekat anda",
-    sub: "Sembilan lokasi di KL, Selangor, Johor dan Sabah. Doktor yang sama, protokol yang sama di setiap cawangan.",
+    sub: "Sepuluh lokasi di KL, Selangor, Johor dan Sabah. Doktor yang sama, protokol yang sama di setiap cawangan.",
     all: "Semua lokasi",
     allTab: "Semua cawangan",
   },
@@ -155,7 +168,7 @@ export const homeMs: HomeCopy = {
     kicker: "Konsultasi percuma · Tiada paksaan",
     h2: { pre: "Tak pasti ", em: "nak mula dari mana?" },
     body: "Berbincang dengan doktor dahulu. WhatsApp kami untuk konsultasi percuma. Kami bantu anda cari cawangan dan pelan yang sesuai, tanpa paksaan.",
-    branchesLine: "9 cawangan di KL, Selangor, Johor dan Sabah",
+    branchesLine: "10 cawangan di KL, Selangor, Johor dan Sabah",
   },
   faq: {
     h2: "Soalan Lazim",
@@ -178,7 +191,7 @@ export const homeMs: HomeCopy = {
       },
       {
         q: "Kaiteki ada cawangan di mana? Mana satu paling dekat dengan saya?",
-        a: "Kami ada sembilan cawangan di KL, Selangor, Johor dan Sabah. Semua cawangan menawarkan rawatan yang sama, mengikut protokol yang sama, dan dikendalikan oleh doktor berdaftar. Pilih yang paling dekat dengan anda, atau WhatsApp kami dan kami akan cadangkan cawangan berdekatan dengan slot terawal.",
+        a: "Kami ada sepuluh cawangan di KL, Selangor, Johor dan Sabah. Semua cawangan menawarkan rawatan yang sama, mengikut protokol yang sama, dan dikendalikan oleh doktor berdaftar. Pilih yang paling dekat dengan anda, atau WhatsApp kami dan kami akan cadangkan cawangan berdekatan dengan slot terawal.",
       },
       {
         q: "Berapa kos rawatan di Kaiteki?",
@@ -209,18 +222,5 @@ export const homeMs: HomeCopy = {
     enquire: "Tanya di WhatsApp",
     viewProducts: "Lihat produk",
     waMessage: "Hai Kaiteki, saya nak tahu lebih lanjut tentang promosi Skincare Mix & Match RM699.",
-  },
-  campaign: {
-    slides: [
-      {
-        label: "Promosi Ulang Tahun ke-7, bahagian 1",
-        alt: "Jualan Ulang Tahun ke-7 Kaiteki, Positive Face Project, 1 hingga 30 November. Pakej rawatan: Happy Face Reset (diskaun 39%), Bye Bye Angry Face, Dull Out Glow On (diskaun 48%), BB Face Lift (jimat RM2,500) dan Tired Face Quickfix. Juga percuma minyak wangi perjalanan edisi terhad, konsultasi percuma, beg cenderahati percuma dan kredit tunai sehingga RM5,000. Tertakluk pada terma dan syarat.",
-      },
-      {
-        label: "Promosi Ulang Tahun ke-7, bahagian 2",
-        alt: "Jualan Ulang Tahun ke-7 Kaiteki, Positive Face Project, 1 hingga 30 November. Pakej rawatan: Face Sculpt & Slim, Clear Skin Glow (diskaun 49%), Sick/Fatigue No More, Blooming Scalp (jimat RM1,600) dan tawaran beli dengan pembelian (diskaun 50%). Juga percuma minyak wangi perjalanan edisi terhad, konsultasi percuma, beg cenderahati percuma dan kredit tunai sehingga RM5,000. Tertakluk pada terma dan syarat.",
-      },
-    ],
-    waMessage: "Hai Kaiteki, saya nak tahu lebih lanjut tentang promosi Positive Face Project sempena Ulang Tahun ke-7.",
   },
 };

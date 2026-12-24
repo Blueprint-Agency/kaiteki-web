@@ -72,7 +72,7 @@ export function OurStory({ locale }: { locale: Locale }) {
       <section className="relative overflow-hidden bg-page">
         <span
           aria-hidden
-          className="pointer-events-none absolute -right-6 top-1/2 -translate-y-1/2 select-none whitespace-nowrap text-[7rem] font-semibold leading-none text-mocha/10 sm:text-[10rem] lg:text-[13rem]"
+          className="pointer-events-none absolute -right-6 top-1/2 -translate-y-1/2 select-none whitespace-nowrap text-[5rem] font-semibold leading-none text-mocha/10 sm:text-[10rem] lg:text-[13rem]"
         >
           かいてき
         </span>

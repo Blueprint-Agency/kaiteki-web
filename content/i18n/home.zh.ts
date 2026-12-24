@@ -7,19 +7,19 @@ import type { HomeCopy } from "./home";
 // reading doctor signs it (content/i18n/pages.ts).
 export const homeZh: HomeCopy = {
   meta: {
-    title: "Kaiteki 皮肤医美诊所｜吉隆坡、雪兰莪、新山、亚庇 9间分店",
+    title: "Kaiteki 皮肤医美诊所｜吉隆坡、雪兰莪、新山、亚庇 10间分店",
     // ~80 CJK characters: Google cuts Chinese snippets at roughly half the
     // Latin character budget (docs/18 §3 note 1).
     description:
-      "Kaiteki 皮肤医美诊所在吉隆坡、雪兰莪、新山和亚庇设有9间分店。先由MMC注册医生评估你的皮肤问题，再建议合适的疗程，不推销配套。WhatsApp 预约免费咨询。",
+      "Kaiteki 皮肤医美诊所在吉隆坡、雪兰莪、新山和亚庇设有10间分店。先由MMC注册医生评估你的皮肤问题，再建议合适的疗程，不推销配套。WhatsApp 预约免费咨询。",
   },
   hero: {
     kicker: "皮肤 · 医美 · 激光",
     h1: { pre: "日式细致的", em: "皮肤医美护理", post: "" },
-    sub: "不急着推疗程，先由医生看清楚你的皮肤。全马9间分店、{n}位医生，每一个疗程都从评估开始。",
+    sub: "不急着推疗程，先由医生看清楚你的皮肤。全马10间分店、{n}位医生，每一个疗程都从评估开始。",
     cta: "WhatsApp 预约免费咨询",
     explore: "查看医美疗程",
-    branchesLine: "全马9间分店：吉隆坡、雪兰莪、柔佛、沙巴。",
+    branchesLine: "全马10间分店：吉隆坡、雪兰莪、柔佛、沙巴。",
     findNearest: "找附近的分店",
     imageAlt: "一位皮肤状态平稳、面带微笑的女士，双手托着下巴",
     spotCta: "医生评估后的选择",
@@ -34,6 +34,18 @@ export const homeZh: HomeCopy = {
   },
   // No badges: "the most … in Malaysia" is a superlative, and 全马最多 would
   // double it (docs/18 §8.1). Restore as a stated count once one is verified.
+  bestSellers: {
+    h2: "热销 Top 5",
+    sub: "五个入门之选，每项疗程都先由医生评估。",
+    learnMore: "了解更多",
+    items: [
+      { title: "Deusaderm 熊猫眼疗程" },
+      { title: "K Premium Lifting", sub: "Ultherapy + Oligio X 非手术提拉" },
+      { title: "Onda Face", sub: "微波面部紧致" },
+      { title: "Juvelook Advance 水光针" },
+      { title: "Kaiteki® DoubleBlock UV Sunscreen", sub: "SPF 50 面部防晒霜" },
+    ],
+  },
   concerns: {
     h2: "你想改善哪一个皮肤问题？",
     sub: "告诉我们你的困扰，医生会先评估，再建议是否需要疗程。",
@@ -95,7 +107,7 @@ export const homeZh: HomeCopy = {
   },
   doctors: {
     h2: "认识为你看诊的医生",
-    body: "{n}位持有LCP认证、MMC注册的医美医生，分布在全马9间分店。每个疗程页面都写明负责医生，我们宁愿你看资历，而不是看见证。",
+    body: "{n}位持有LCP认证、MMC注册的医美医生，分布在全马10间分店。每个疗程页面都写明负责医生，我们宁愿你看资历，而不是看见证。",
     teamLabel: "医疗团队",
     teamValue: "{n}位医美医生",
     credLabel: "资历",
@@ -118,7 +130,7 @@ export const homeZh: HomeCopy = {
         body: "每一个计划都由MMC注册医生评估和执行，不会交给销售人员。",
       },
       {
-        title: "9间分店，同一个标准",
+        title: "10间分店，同一个标准",
         body: "吉隆坡、雪兰莪、柔佛和沙巴，每一间都是同样的医生团队、同样的流程。",
       },
       {
@@ -136,6 +148,7 @@ export const homeZh: HomeCopy = {
     yearsLabel: "年份",
     link: "认识获得这些奖项的医生",
     alsoOnRecord: "其他奖项纪录",
+    showcase: { larger: "查看大图", prev: "上一张", next: "下一张", close: "关闭" },
   },
   reviews: {
     heading: "患者怎么说",
@@ -148,7 +161,7 @@ export const homeZh: HomeCopy = {
   },
   branches: {
     h2: "找一间离你近的分店",
-    sub: "9间分店，遍布吉隆坡、雪兰莪、柔佛和沙巴。每间分店都是同样的医生团队、同样的标准。",
+    sub: "10间分店，遍布吉隆坡、雪兰莪、柔佛和沙巴。每间分店都是同样的医生团队、同样的标准。",
     all: "所有分店",
     allTab: "全部分店",
   },
@@ -156,7 +169,7 @@ export const homeZh: HomeCopy = {
     kicker: "免费咨询 · 没有购买压力",
     h2: { pre: "不知道", em: "从哪里开始？" },
     body: "先和医生聊一聊。WhatsApp 预约免费咨询，我们帮你找合适的分店和合适的方案，不必马上决定。",
-    branchesLine: "全马9间分店：吉隆坡、雪兰莪、柔佛、沙巴",
+    branchesLine: "全马10间分店：吉隆坡、雪兰莪、柔佛、沙巴",
   },
   faq: {
     h2: "常见问题",
@@ -179,7 +192,7 @@ export const homeZh: HomeCopy = {
       },
       {
         q: "Kaiteki 在吉隆坡、新山、亚庇有哪些分店？去哪一间比较方便？",
-        a: "我们在吉隆坡、雪兰莪、柔佛和沙巴共有9间分店。每间分店提供相同的疗程、遵循相同的流程，并由注册医生看诊。选离你近的那间就可以，或者在 WhatsApp 问我们，我们会建议有空档、离你近的分店，尽早为你安排。",
+        a: "我们在吉隆坡、雪兰莪、柔佛和沙巴共有10间分店。每间分店提供相同的疗程、遵循相同的流程，并由注册医生看诊。选离你近的那间就可以，或者在 WhatsApp 问我们，我们会建议有空档、离你近的分店，尽早为你安排。",
       },
       {
         q: "做医美要多少钱？价钱怎么算？",
@@ -210,18 +223,5 @@ export const homeZh: HomeCopy = {
     enquire: "WhatsApp 询问",
     viewProducts: "查看护肤产品",
     waMessage: "你好 Kaiteki，我想了解 Skincare Mix & Match RM699 优惠。",
-  },
-  campaign: {
-    slides: [
-      {
-        label: "7周年庆优惠（一）",
-        alt: "Kaiteki 7周年庆 Positive Face Project，11月1日至30日。疗程配套：Happy Face Reset（39% 折扣）、Bye Bye Angry Face、Dull Out Glow On（48% 折扣）、BB Face Lift（节省 RM2,500）及 Tired Face Quickfix。另送限量版旅行香水、免费咨询、免费礼品袋及高达 RM5,000 现金抵用额。受条款与条件约束。",
-      },
-      {
-        label: "7周年庆优惠（二）",
-        alt: "Kaiteki 7周年庆 Positive Face Project，11月1日至30日。疗程配套：Face Sculpt & Slim、Clear Skin Glow（49% 折扣）、Sick/Fatigue No More、Blooming Scalp（节省 RM1,600）及加购优惠（50% 折扣）。另送限量版旅行香水、免费咨询、免费礼品袋及高达 RM5,000 现金抵用额。受条款与条件约束。",
-      },
-    ],
-    waMessage: "你好 Kaiteki，我想了解 7周年庆 Positive Face Project 优惠。",
   },
 };

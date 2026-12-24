@@ -10,7 +10,7 @@ Malaysian aesthetic-treatment seekers — predominantly women 25–55 researchin
 
 ## Product Purpose
 
-kaiteki.my is the marketing and discovery surface for Kaiteki Skin Aesthetic Clinic — a 9-branch MOH-licensed Malaysian chain (KL, Selangor, Johor, Sabah). It exists to (1) win organic and AI-answer visibility for treatments, concerns, and locations, (2) establish medical trust (E-E-A-T: named MMC-registered doctors, KKLIU-compliant claims), and (3) convert that trust into WhatsApp consultations. Success = more qualified WhatsApp leads, better rankings than competitors (benchmark: cliniccleo.com), and full compliance with Malaysian medical-advertising law. The design IS the product: a visitor's impression in the first fold decides whether Kaiteki reads as a premium, credible clinic or another templated aesthetic site.
+kaiteki.my is the marketing and discovery surface for Kaiteki Skin Aesthetic Clinic — a 10-branch MOH-licensed Malaysian chain (KL, Selangor, Johor, Sabah). It exists to (1) win organic and AI-answer visibility for treatments, concerns, and locations, (2) establish medical trust (E-E-A-T: named MMC-registered doctors, KKLIU-compliant claims), and (3) convert that trust into WhatsApp consultations. Success = more qualified WhatsApp leads, better rankings than competitors (benchmark: cliniccleo.com), and full compliance with Malaysian medical-advertising law. The design IS the product: a visitor's impression in the first fold decides whether Kaiteki reads as a premium, credible clinic or another templated aesthetic site.
 
 ## Brand Personality
 

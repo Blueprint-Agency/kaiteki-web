@@ -4,6 +4,15 @@
   "publicBase": "https://cdn.kaiteki.my/treatments/",
   "assets": [
     {
+      "source": "treatments/panda-eye-treatment/hero.png",
+      "key": "treatments/panda-eye-treatment/hero.png",
+      "treatment": "panda-eye-treatment",
+      "family": "hero",
+      "width": 1440,
+      "height": 900,
+      "manual": true
+    },
+    {
       "source": "treatments/bio-stimulator/hero-2.jpg",
       "key": "treatments/bio-stimulator/hero-2.jpg",
       "treatment": "bio-stimulator",
@@ -830,14 +839,6 @@
       "family": "figure",
       "width": 1735,
       "height": 1410
-    },
-    {
-      "source": "treatments/resurfacing-laser/procedure-01.jpg",
-      "key": "treatments/resurfacing-laser/procedure-01.jpg",
-      "treatment": "resurfacing-laser",
-      "family": "procedure",
-      "width": 1200,
-      "height": 1200
     },
     {
       "source": "treatments/resurfacing-laser/procedure-02.jpg",

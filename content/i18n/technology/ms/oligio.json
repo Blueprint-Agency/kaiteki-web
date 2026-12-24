@@ -4,7 +4,8 @@
   "group": "Lifting & Tightening",
   "type": "device",
   "treatments": [
-    "radiofrequency"
+    "radiofrequency",
+    "k-premium-lifting"
   ],
   "image": "https://cdn.kaiteki.my/treatments/radiofrequency/image-oligio.jpg",
   "summary": "Platform radiofrekuensi monopolar 6.78 MHz dari Korea dengan penyejukan sentuhan pada permukaan kulit, digunakan dalam rawatan RF untuk kekenduran muka yang ringan hingga sederhana.",
@@ -35,13 +36,12 @@
       "body": [
         "Oligio X menghantar tenaga RF pada 6.78 MHz melalui hujung pakai buang yang diletakkan pada kulit. Apabila arus bertemu rintangan semula jadi tisu, ia ditukar menjadi haba di dalam dermis. Kehangatan terkawal itu membuatkan kolagen sedia ada mengecut sedikit, kemudian mencetuskan tindak balas pembentukan semula yang lebih perlahan dalam beberapa bulan berikutnya, dan dari situlah datangnya apa-apa ketegangan kulit yang beransur-ansur.",
         "Hujung itu menyejukkan permukaan kulit semasa bersentuhan sementara haba terbina di bawahnya, jadi epidermis dilindungi dan dermis boleh mencapai suhu yang berguna. Peranti ini juga memantau sentuhan dan impedans tisu melalui hujung tersebut, yang membantu tenaga masuk secara sekata dari satu tembakan ke tembakan seterusnya. Tahap tenaga, bilangan tembakan dan bilangan laluan di setiap kawasan dipilih oleh doktor yang merawat mengikut kulit anda."
-      ]
-    },
-    {
-      "heading": "Apa yang dikaji dalam kajian Oligio yang diterbitkan",
-      "body": [
-        "Oligio X dibangunkan daripada Oligio yang asal, yang mempunyai data klinikal khusus untuk peranti ini, bukan sekadar teori RF secara umum. Satu kajian pada 2022 dalam Dermatology and Therapy merawat 30 pesakit Thailand dengan jenis kulit III hingga V dan kekenduran ringan hingga sederhana di bahagian bawah muka dengan satu sesi Oligio, dan pakar dermatologi yang menilai secara buta (blinded) menggredkan penambahbaikan secara berperingkat pada bulan pertama, ketiga dan keenam, tanpa kesan buruk serius dilaporkan. Satu kajian Korea pada 2024 ke atas 20 wanita melaporkan penambahbaikan pada kekenduran garis rahang dan kawasan nasolabial selepas satu sesi, yang masih dilihat sehingga minggu ke-24.",
-        "Ini ialah kajian kecil ke atas pesakit yang dipilih dengan teliti, dan ia menggambarkan kekenduran ringan hingga sederhana, bukan kulit yang jatuh dengan ketara. Kajian ini berguna untuk mengetahui keadaan yang diuji pada peranti ini, bukan ramalan tentang apa yang akan dilihat oleh mana-mana individu."
+      ],
+      "links": [
+        {
+          "label": "K Premium Lifting: Oligio X digandingkan dengan ultrabunyi Ultherapy",
+          "href": "/treatments/k-premium-lifting"
+        }
       ]
     },
     {

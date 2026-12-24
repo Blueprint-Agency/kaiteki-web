@@ -13,7 +13,10 @@ import { AuthorCard } from "@/components/blog/AuthorCard";
 import { ReadNext } from "@/components/blog/ReadNext";
 import { ConcernCard, TreatmentCard, TechnologyCard } from "@/components/cards";
 import { CardRow } from "@/components/CardRow";
-import { Section, FactRail, CostFactors } from "@/components/treatment-blocks";
+import { Section, CostFactors, ArrowLink } from "@/components/treatment-blocks";
+import { ResultsBlock } from "@/components/concern-blocks";
+import { TechBlocks } from "@/components/tech-blocks";
+import { resultsHeading } from "@/lib/concern-toc";
 import {
   treatmentsOfTechnology,
   concernsOfTechnology,
@@ -55,7 +58,7 @@ import { localePath, type Locale } from "@/lib/i18n";
  * **What the template cannot fix.** Structure is not differentiation. Thirty-five
  * of these 36 pages still share six section headings, which is the actual
  * reason the cluster is uncrawled. The fields added here — `leadAnswer`,
- * `facts`, `costFactors` — exist so `docs/15` item 2.3 can make each page carry
+ * `costFactors` — exist so `docs/15` item 2.3 can make each page carry
  * something only it can say. `docs/16` is the contract; `pnpm check:sameness`
  * is the measure.
  */
@@ -192,6 +195,9 @@ export function TechnologyView({
       faqHeading: cu.faqHeading,
       typeWord: ui.typeWord,
       alternatives,
+      results: x.results?.length
+        ? resultsHeading(x.results, { illustrated: cu.resultsIllustrated, patients: cu.resultsPatients })
+        : undefined,
     },
     source,
   );
@@ -245,10 +251,6 @@ export function TechnologyView({
         </Container>
       </header>
 
-      {/* Extractable facts — depth, energy, session length. Different on every
-          page by design; a device with none authored yet renders no rail. */}
-      <FactRail facts={x.facts} />
-
       {x.leadAnswer && (
         <Container className="py-12 sm:py-14">
           <div className="mx-auto max-w-[68ch]">
@@ -263,6 +265,11 @@ export function TechnologyView({
             <ArticleToc headings={headings} label={cu.onThisPage} />
           </div>
         )}
+
+        {/* The clinic's own photographs of this product, straight under the
+            answer as the treatment page places them. Captioned per image and
+            disclaimed by the block itself (ADR-0001 §3, §7). */}
+        <ResultsBlock items={x.results} ui={cu} locale={locale} />
 
         {/* The reading spine. Anchor ids derive from the heading, so every
             section is addressable without a second data field — which is what
@@ -286,10 +293,22 @@ export function TechnologyView({
                 ))}
               </ul>
             )}
+            {s.links && (
+              <div className="mt-3 flex flex-wrap gap-x-6">
+                {s.links.map((l) => (
+                  <ArrowLink key={l.href} href={link(l.href)}>
+                    {l.label}
+                  </ArrowLink>
+                ))}
+              </div>
+            )}
           </Section>
         ))}
 
-        {sections.length === 0 && (
+        {/* Visual blocks: icon cards, timeline, chips, diagram (tech-blocks.tsx). */}
+        <TechBlocks blocks={x.blocks} />
+
+        {sections.length === 0 && !x.blocks?.length && (
           <Section>
             <p className="max-w-[68ch] text-lg leading-relaxed text-ink-700">
               {fmt(ui.pending, { summary: x.summary, name: x.name })}
@@ -322,7 +341,7 @@ export function TechnologyView({
             </CardRow>
             <Link
               href={link("/technology")}
-              className="mt-9 inline-flex items-center gap-1.5 text-sm font-medium text-accent hover:text-espresso"
+              className="mt-9 inline-flex min-h-[28px] items-center gap-1.5 text-sm font-medium text-accent hover:text-espresso sm:min-h-0"
             >
               {ui.backToAll}
             </Link>

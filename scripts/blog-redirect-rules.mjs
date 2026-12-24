@@ -12,6 +12,18 @@ export const MOVED = {
   "wegovy-vs-mounjaro-which-is-better-for-you": "/blog/wegovy-vs-mounjaro",
   // Consolidated into the concern page, not a post (kt101, 2026-11-09).
   "skin-tag-removal-malaysia": "/concerns/skin-tags-moles",
+  // Consolidated into the signed concern page (kt113 follow-up, 2026-11-18).
+  "dark-eye-circles": "/concerns/dark-eye-circles",
+  // Consolidated into the signed treatment page (kt103, 2026-11-20).
+  "nose-thread-lift": "/treatments/nose-thread-lift",
+  "rhinoplasty-vs-nose-thread-lift": "/treatments/nose-thread-lift",
+  // Consolidated into the three-device comparison (2026-11-20).
+  "oligio-vs-density": "/blog/xerf-vs-oligio-vs-density",
+  // Rewritten in place under the same slug, now an authored post (kt133, 2026-12-06).
+  "dull-skin": "/blog/dull-skin",
+  // Malay posts whose topic now has a signed BM edition (kt128, kt133, 2026-12-07).
+  "cara-hilangkan-eyebag": "/ms/blog/eye-bags",
+  "kulit-muka-kusam": "/ms/blog/dull-skin",
 };
 
 /** Old slugs that posts still link to. WordPress 301s the first three; the rest
@@ -115,7 +127,7 @@ export const AREA_TO_BRANCH = {
   "petaling-jaya": "petaling-jaya",
   ss2: "petaling-jaya",
   damansara: "petaling-jaya",
-  "kota-damansara": "petaling-jaya",
+  "kota-damansara": "kota-damansara",
   ttdi: "petaling-jaya",
   "subang-jaya": "petaling-jaya",
   "shah-alam": "kota-kemuning",
@@ -145,10 +157,8 @@ export const SPAM = ["kmspico-download-for-windows-10", "microsoft-office-activa
  *  until a /ms locale exists to give them a real home. */
 export const MALAY = [
   "apakah-itu-post-inflammatory-hyperpigmentation-pih-parut-jerawat-hitam",
-  "cara-hilangkan-eyebag",
   "jeragat-muka-punca-jenis-cara-hilangkan-degan-selamat",
   "kulit-muka-kering-punca-cara-rawatan-berkesan",
-  "kulit-muka-kusam",
   "muka-breakout-punca-cara-atasi-dan-bila-perlu-rawatan-klinik",
   "pigmentasi-vs-jeragat-punca-ciri-pilihan-rawatan",
   "punca-rambut-gugur-kenali-sebab-dan-cara-mengatasinya",

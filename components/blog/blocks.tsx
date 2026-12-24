@@ -149,19 +149,22 @@ export function Timeline({
   return (
     <figure className="mt-8 rounded-2xl bg-tint p-6 ring-1 ring-hairline sm:p-8">
       <ol
-        className="grid gap-7 md:grid-cols-[repeat(var(--steps),minmax(0,1fr))] md:gap-5"
+        // The connector line below is offset in px (left-[7px], bottom-[-1.75rem]),
+        // so the dot and the gap it spans are pinned in px too: the phone
+        // spacing scale would otherwise shrink them out from under the line.
+        className="grid gap-[28px] md:grid-cols-[repeat(var(--steps),minmax(0,1fr))] md:gap-5"
         style={{ "--steps": steps.length } as CSSProperties}
       >
         {steps.map((s, i) => (
           <li key={s.when} className="relative pl-8 md:pl-0 md:pt-9">
             <span
               aria-hidden
-              className={`absolute left-0 top-1 size-4 rounded-full border-2 border-mocha md:top-0 ${s.mark ? "bg-mocha" : "bg-page"}`}
+              className={`absolute left-0 top-[4px] size-[16px] rounded-full border-2 border-mocha md:top-0 ${s.mark ? "bg-mocha" : "bg-page"}`}
             />
             {i < steps.length - 1 && (
               <span
                 aria-hidden
-                className="absolute bottom-[-1.75rem] left-[7px] top-6 w-px bg-sand md:bottom-auto md:left-6 md:right-[-1.25rem] md:top-[7px] md:h-px md:w-auto"
+                className="absolute bottom-[-1.75rem] left-[7px] top-[24px] w-px bg-sand md:bottom-auto md:left-6 md:right-[-1.25rem] md:top-[7px] md:h-px md:w-auto"
               />
             )}
             <p className="font-display text-lg font-medium leading-tight text-espresso">{s.when}</p>

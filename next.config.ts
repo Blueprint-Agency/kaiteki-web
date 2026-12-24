@@ -7,7 +7,9 @@ const nextConfig: NextConfig = {
   // Lean container image: emit a self-contained server (.next/standalone) for Docker.
   output: "standalone",
   // Pin the workspace root so Next doesn't infer it from a stray parent lockfile.
-  // (docs/07 §14 — this repo root is the app root; well-known/ is excluded reference.)
+  // (docs/07 §14 — this repo root is the app root.) The legacy-site reference that
+  // used to sit in well-known/ now lives beside the repo in ../kaiteki-legacy:
+  // 43k files under this root made the dev server watch them all.
   turbopack: {
     root: __dirname,
   },
@@ -18,9 +20,16 @@ const nextConfig: NextConfig = {
   },
   // Dev-only: allow HMR when previewing from another device on the LAN.
   allowedDevOrigins: ["192.168.101.7"],
-  // Modern formats for the warm imagery (docs/02 §2).
+  // Images resize on Cloudflare, not Vercel (lib/cloudflare-image-loader.ts):
+  // Vercel's optimizer was the biggest metered line on the bill. Cloudflare picks
+  // AVIF/WebP per browser (format=auto), so `formats` no longer applies (docs/02 §2).
   images: {
-    formats: ["image/avif", "image/webp"],
+    loader: "custom",
+    loaderFile: "./lib/cloudflare-image-loader.ts",
+    // Every width is a separate Cloudflare transformation per source per month
+    // (free plan: 5,000). Next's defaults add 750, 2048 and 3840; none earns its
+    // keep on a layout that tops out at 1920.
+    deviceSizes: [640, 828, 1080, 1200, 1920],
     // New blog media lives in Cloudflare R2 (bucket kaiteki-web-prod) behind the
     // existing cdn.kaiteki.my, under a blog/ prefix so it stays clear of the
     // brand/ objects already there. See content/blog/AUTHORING.md §3.
@@ -36,6 +45,8 @@ const nextConfig: NextConfig = {
     // uploads straight from the designer's folder via scripts/sync-media.mjs (ADR-0001 §4).
     // The list is a fence, not a convenience: an authored URL outside these prefixes is a
     // storage boundary drifting, which is why validate-concerns.mts Q-14 also checks it.
+    // With the custom loader Next no longer enforces this list at runtime, so Q-14 and
+    // validate:refs are now the only gate; the list stays as the written contract.
     remotePatterns: [
       { protocol: "https", hostname: "cdn.kaiteki.my", pathname: "/blog/**" },
       { protocol: "https", hostname: "cdn.kaiteki.my", pathname: "/concerns/**" },
@@ -66,6 +77,21 @@ const nextConfig: NextConfig = {
       // kt101 (2026-11-09): the thin legacy skin tag post (ranked #3) consolidated
       // into the signed concern page, so the two stop competing (docs/03e decision 5).
       { source: "/blog/skin-tag-removal-malaysia", destination: "/concerns/skin-tags-moles", statusCode: 301 },
+      // 2026-11-18 (kt113 follow-up): the legacy "Top 5 Effective Treatments" post
+      // (pos 49, no clicks; "gold standard" claims, retired phone numbers)
+      // consolidated into the signed concern page, which ranks 2-7 for the same queries.
+      { source: "/blog/dark-eye-circles", destination: "/concerns/dark-eye-circles", statusCode: 301 },
+      // 2026-11-20 (kt103): the two archive thread-lift posts (durations, "cost-effective",
+      // "lunch break") consolidated into the signed treatment page. Owner decision.
+      { source: "/blog/nose-thread-lift", destination: "/treatments/nose-thread-lift", statusCode: 301 },
+      { source: "/blog/rhinoplasty-vs-nose-thread-lift", destination: "/treatments/nose-thread-lift", statusCode: 301 },
+      // 2026-11-20: /treatments/prp was live for about an hour before the client
+      // confirmed the clinic does not offer PRP. Sent to the hair loss concern page.
+      { source: "/treatments/prp", destination: "/concerns/hair-loss", statusCode: 301 },
+      // 2026-11-20: the thin legacy Oligio vs Density post (unsupported "scientifically
+      // validated" / "safe for all skin types" copy) consolidated into the new
+      // three-device comparison requested by Dr Chew.
+      { source: "/blog/oligio-vs-density", destination: "/blog/xerf-vs-oligio-vs-density", statusCode: 301 },
       // Page 1 of a blog listing is its base URL; never a second copy of it.
       { source: "/blog/page/1", destination: "/blog", statusCode: 301 },
       { source: "/blog/category/:slug/page/1", destination: "/blog/category/:slug", statusCode: 301 },

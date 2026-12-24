@@ -28,7 +28,7 @@ export function BranchesExplorer({
 
   return (
     <div>
-      <div className="mb-8 flex flex-wrap gap-2.5">
+      <div className="mb-8 flex flex-wrap gap-2 sm:gap-2.5">
         {tabs.map((tab) => {
           const count = tab === "All" ? branches.length : branches.filter((b) => b.region === tab).length;
           const active = region === tab;
@@ -37,7 +37,7 @@ export function BranchesExplorer({
               key={tab}
               type="button"
               onClick={() => setRegion(tab)}
-              className={`inline-flex items-center gap-1.5 rounded-full border px-4 py-2 text-sm font-semibold transition-colors ${
+              className={`inline-flex min-h-[36px] items-center gap-1.5 rounded-full border px-4 py-2 text-sm font-semibold transition-colors sm:min-h-0 ${
                 active
                   ? "border-espresso bg-espresso text-ink-on-dark"
                   : "border-hairline bg-surface text-ink-700 hover:border-mocha"

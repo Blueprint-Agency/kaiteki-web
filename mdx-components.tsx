@@ -21,7 +21,7 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
     h2: (props) => (
       <h2
         {...props}
-        className="h-section mt-14 scroll-mt-28 border-t border-hairline pt-10 !text-[1.75rem] first:mt-0 first:border-t-0 first:pt-0 sm:!text-[2rem]"
+        className="h-section mt-14 scroll-mt-28 border-t border-hairline pt-10 !text-[1.375rem] first:mt-0 first:border-t-0 first:pt-0 sm:!text-[2rem]"
       />
     ),
     h3: (props) => (
@@ -30,7 +30,7 @@ export function useMDXComponents(components: MDXComponents): MDXComponents {
     h4: (props) => (
       <h4
         {...props}
-        className="mt-7 scroll-mt-28 font-sans text-base font-semibold text-espresso"
+        className="mt-7 scroll-mt-28 font-sans text-[1rem] font-semibold text-espresso"
       />
     ),
     p: (props) => <p {...props} className="mt-5 leading-[1.75] text-ink-700" />,

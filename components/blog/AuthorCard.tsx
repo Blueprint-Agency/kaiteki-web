@@ -57,7 +57,7 @@ export function AuthorCard({
           )}
           <Link
             href={`/doctors/${doctor.slug}`}
-            className="mt-4 inline-flex items-center gap-1.5 text-sm font-medium text-accent hover:text-espresso"
+            className="mt-4 inline-flex min-h-[28px] items-center gap-1.5 text-sm font-medium text-accent hover:text-espresso sm:min-h-0"
           >
             {viewProfile} <ArrowRight size={16} />
           </Link>

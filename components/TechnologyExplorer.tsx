@@ -120,14 +120,14 @@ export function TechnologyExplorer({
   }, [shown]);
 
   const categoryChip = (active: boolean) =>
-    `flex-none rounded-full border px-3.5 py-1.5 text-sm font-medium transition-colors ${
+    `min-h-[36px] flex-none rounded-full border px-3.5 py-1.5 text-sm font-medium transition-colors sm:min-h-0 ${
       active
         ? "border-espresso bg-espresso text-ink-on-dark"
         : "border-hairline bg-surface text-ink-700 hover:border-mocha"
     }`;
 
   const segment = (active: boolean) =>
-    `flex-1 rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors sm:flex-none ${
+    `min-h-[36px] flex-1 rounded-full px-3.5 py-1.5 text-sm font-medium transition-colors sm:min-h-0 sm:flex-none ${
       active ? "bg-espresso text-ink-on-dark" : "text-ink-700 hover:text-espresso"
     }`;
 
@@ -135,7 +135,7 @@ export function TechnologyExplorer({
     <div>
       <div
         ref={rowRef}
-        className="sticky top-[68px] z-30 -mx-5 border-b border-hairline bg-page px-5 pb-4 pt-2 sm:mx-0 sm:px-0"
+        className="sticky top-[var(--header-h)] z-30 -mx-5 border-b border-hairline bg-page px-5 pb-4 pt-2 sm:mx-0 sm:px-0"
       >
         <div className="flex flex-col gap-3 sm:flex-row sm:items-center">
           <div className="relative flex-1">
@@ -146,16 +146,16 @@ export function TechnologyExplorer({
               onChange={(e) => setQuery(e.target.value)}
               placeholder={ui?.searchPlaceholder ?? "Search devices & injectables…"}
               aria-label={ui?.searchAria ?? "Search technology by name"}
-              className="w-full appearance-none rounded-full border border-hairline bg-surface py-2.5 pl-11 pr-10 text-sm text-espresso outline-none transition-colors placeholder:text-ink-500 focus:border-mocha [&::-webkit-search-cancel-button]:hidden"
+              className="w-full appearance-none rounded-full border border-hairline bg-surface min-h-[40px] py-2.5 pl-11 pr-[44px] text-sm sm:pr-10 text-espresso outline-none sm:min-h-0 transition-colors placeholder:text-ink-500 focus:border-mocha [&::-webkit-search-cancel-button]:hidden"
             />
             {query && (
               <button
                 type="button"
                 onClick={() => setQuery("")}
                 aria-label={ui?.clearSearch ?? "Clear search"}
-                className="absolute right-3 top-1/2 -translate-y-1/2 text-ink-500 hover:text-espresso"
+                className="absolute right-1 top-1/2 grid size-[40px] -translate-y-1/2 place-items-center text-ink-500 hover:text-espresso sm:right-3 sm:size-auto"
               >
-                <X size={16} />
+                <X size={16} className="size-[18px] sm:size-4" />
               </button>
             )}
           </div>

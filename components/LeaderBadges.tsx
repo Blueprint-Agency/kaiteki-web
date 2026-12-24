@@ -119,9 +119,11 @@ export function LeaderBadges({ locale = "en" }: { locale?: Locale }) {
           </linearGradient>
         </svg>
 
-        <ul className="mx-auto grid max-w-3xl grid-cols-1 gap-y-7 sm:grid-cols-3 sm:gap-x-6">
+        {/* Phone: a swipe row (one seal and a peek of the next) instead of three
+            stacked seals, which cost ~650px before the first real section. */}
+        <ul className="scrollbar-none -mx-5 flex snap-x snap-mandatory gap-2 overflow-x-auto overflow-y-hidden px-5 sm:mx-auto sm:grid sm:max-w-3xl sm:grid-cols-3 sm:gap-x-6 sm:overflow-visible sm:px-0">
           {b.seals.map(([subject, noun], i) => (
-            <li key={subject} className="reveal" style={si(i)}>
+            <li key={subject} className="reveal w-[62%] shrink-0 snap-center sm:w-auto" style={si(i)}>
               <Seal subject={subject} noun={noun} most={b.most} where={b.where} />
             </li>
           ))}

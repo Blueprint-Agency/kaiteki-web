@@ -12,7 +12,7 @@ export const site = {
   shortName: "Kaiteki",
   tagline: "Skin · Aesthetic · Laser",
   url: "https://kaiteki.my",
-  positioning: "MOH-licensed skin & aesthetic clinic, 9 branches across Malaysia.",
+  positioning: "MOH-licensed skin & aesthetic clinic, 10 branches across Malaysia.",
   instagram: "https://instagram.com/kaiteki.my",
   facebook: "https://facebook.com/mykaiteki",
   // Registered entity, matching the Privacy Notice (app/(en)/privacy/notice.ts)

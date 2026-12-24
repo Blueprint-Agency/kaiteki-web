@@ -94,7 +94,11 @@ export function LanguageSwitcher({
                   aria-current={l === locale ? "true" : undefined}
                   onClick={() => setPicked(i)}
                   className={`flex items-center justify-center whitespace-nowrap rounded-full font-semibold leading-none transition-colors duration-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent ${
-                    full ? "px-2 py-2.5 text-sm" : "min-w-9 px-2.5 py-1.5 text-xs"
+                    // Phone: 32px chips at a 12px label. Any taller and the pill
+                    // crowds the 56px phone header; 32px clears the 24px AA floor.
+                    full
+                      ? "min-h-[40px] px-2 py-2.5 text-sm sm:min-h-0"
+                      : "min-h-[32px] min-w-[34px] px-2 py-1 text-[0.75rem] sm:min-h-0 sm:min-w-9 sm:px-2.5 sm:py-1.5 sm:text-xs"
                   } ${on ? "text-ink-on-dark" : "text-ink-700 hover:text-espresso"}`}
                 >
                   {full ? localeMeta[l].name : localeMeta[l].short}

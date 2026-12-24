@@ -2,7 +2,7 @@
   "doctors": {
     "hub": {
       "title": "Kaiteki 医美医生团队｜MMC注册医生",
-      "description": "Kaiteki 在全马9间分店共有20位持有LCP认证、MMC注册的医美医生。每一个疗程方案，都由注册医生亲自评估与执行，每一篇疗程指南也注明审阅医生。",
+      "description": "Kaiteki 在全马10间分店共有20位持有LCP认证、MMC注册的医美医生。每一个疗程方案，都由注册医生亲自评估与执行，每一篇疗程指南也注明审阅医生。",
       "crumb": "医生团队",
       "eyebrow": "MMC注册",
       "h1": "我们的医生",
@@ -37,7 +37,7 @@
   },
   "ourStory": {
     "title": "Kaiteki 是什么意思？我们的故事｜Kaiteki 医美诊所",
-    "description": "Kaiteki 是日文「快適」的意思，指身心都舒适自在。这是一家由医生创办、受日本文化启发的医美诊所，以平静、用心的照护为本，如今在马来西亚设有9间分店。",
+    "description": "Kaiteki 是日文「快適」的意思，指身心都舒适自在。这是一家由医生创办、受日本文化启发的医美诊所，以平静、用心的照护为本，如今在马来西亚设有10间分店。",
     "crumb": "关于我们",
     "eyebrow": "关于 Kaiteki",
     "h1Lead": "Kaiteki 的意思是",
@@ -62,7 +62,7 @@
     "founders": {
       "eyebrow": "创办人",
       "title": "由医生创办，由医生经营",
-      "intro": "身为医生，她们具备为每个人量身设计疗程方案的知识与技术。团队目前在9间分店共有 {n} 位医生。",
+      "intro": "身为医生，她们具备为每个人量身设计疗程方案的知识与技术。团队目前在10间分店共有 {n} 位医生。",
       "photoAlt": "{name}，{credentials}，Kaiteki 皮肤医美诊所联合创办人",
       "readProfile": "阅读完整简介 →",
       "readInterview": "阅读她的专访 ↗",
@@ -135,6 +135,19 @@
       "waOrder": "你好 Kaiteki，我想订购 {name}。",
       "readMore": "展开阅读",
       "readLess": "收起"
+    },
+    "detail": {
+      "ctaHero": "通过 WhatsApp 咨询这款产品",
+      "waAsk": "你好 Kaiteki，我想咨询 {name}。",
+      "imageAlt": "{name}（{category}），Kaiteki 皮肤医美诊所护肤品",
+      "glance": "产品速览",
+      "priceLabel": "价格",
+      "ingredientLabel": "主要成分",
+      "typeLabel": "类型",
+      "featuresLabel": "特点",
+      "backToAll": "返回所有产品",
+      "viewDetails": "产品详情",
+      "viewDetailsLabel": "{name}：产品详情"
     }
   },
   "privacy": {

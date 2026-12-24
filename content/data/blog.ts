@@ -17,6 +17,62 @@ import { legacyPosts } from "./blog-legacy.ts";
  */
 const authored: Post[] = [
   {
+    // kt129 · Pre-CNY glow plan. EN "glowing skin" (880/mo, SD 23; Malaysian SERP
+    // held by Healthline, Medical News Today and skincare brands, so the realistic
+    // target is the CNY long tail). 中文 过年前医美 (SERP: clinic promos only, no
+    // volume data) · BM kulit glowing (170/mo, SD 9).
+    // Recovery windows: content/data/treatments.ts (pico-laser, skin-booster,
+    // vascular-pigment-laser, microneedling, resurfacing-laser, facial-treatments).
+    // CNY 2027 = Saturday 6 February. Update the dates every year (CNY 2028 = 26 Jan).
+    slug: "glowing-skin-before-chinese-new-year",
+    title: "Glowing skin before Chinese New Year: a six-week clinic and home plan",
+    seoTitle: "Glowing Skin Before Chinese New Year: 6-Week Plan | Kaiteki",
+    description:
+      "A six-week plan for glowing skin before Chinese New Year 2027: simple home care, and the last week to book each clinic treatment so its downtime clears in time.",
+    category: "Skincare",
+    image:
+      "https://cdn.kaiteki.my/blog/glowing-skin-before-chinese-new-year/glowing-skin-before-chinese-new-year-cover.png",
+    imageAlt:
+      "Line illustration of a woman pressing moisturiser into her cheek, with the cheeks and forehead shaded",
+    author: "dr-jade",
+    reviewedBy: "dr-lucas-chew",
+    publishedAt: "2026-12-06",
+    readingMinutes: 5,
+    leadAnswer:
+      "Start about six weeks before Chinese New Year, which falls on 6 February 2027. At home, keep to daily sunscreen, a gentle cleanser and moisturiser, and add nothing new in the final two weeks. In the clinic, book by downtime: lasers and skin booster courses first, a facial last, about a week before. Results vary between individuals.",
+    concerns: ["pigmentation"],
+    treatments: ["skin-booster", "pico-laser", "facial-treatments", "vascular-pigment-laser"],
+    technology: ["rejuran", "profhilo", "hydrafacial", "silkpeel"],
+    related: [
+      "the-secret-behind-glowing-even-skin",
+      "after-facial-laser-aftercare",
+      "how-to-prolong-results-after-skin-booster",
+      "skin-booster-vs-microneedling",
+    ],
+    faqs: [
+      {
+        q: "How can I get glowing skin a week before Chinese New Year?",
+        a: "Keep to what your skin already knows: sunscreen, a gentle cleanser and moisturiser, sleep and water. A no-downtime facial about a week before can clear the surface. It is too late to start lasers or injections.",
+      },
+      {
+        q: "How long before Chinese New Year should I do laser?",
+        a: "For Pico Laser, have the last session about three weeks before, so any flaking has cleared. Stronger resurfacing lasers are better booked after the holidays.",
+      },
+      {
+        q: "Can I have skin booster injections before Chinese New Year?",
+        a: "Yes, if the timing allows. Bumps usually settle within a day or two, but bruising can take longer, so have the last session about two weeks before. Skin boosters work as a course, so start early.",
+      },
+      {
+        q: "Should I start a new serum before Chinese New Year?",
+        a: "Only if there are at least four weeks to go. Add one product at a time and patch-test it. Introduce nothing new in the last two weeks.",
+      },
+      {
+        q: "Is it safe to get a facial the day before Chinese New Year?",
+        a: "It is better to have it about a week before. Extraction can leave some redness or a breakout, and a week gives that time to settle.",
+      },
+    ],
+  },
+  {
     slug: "ultherapy-vs-hifu-difference-which-suits-you",
     title: "Ultherapy vs HIFU: what’s the difference and which suits you?",
     seoTitle: "Ultherapy vs HIFU: What’s the Difference? | Kaiteki",
@@ -112,7 +168,7 @@ const authored: Post[] = [
     publishedAt: "2026-08-05",
     readingMinutes: 8,
     leadAnswer:
-      "Excessive sweating without a clear trigger is a medical condition called hyperhidrosis, affecting roughly 4.8% of people worldwide. Treatment ranges from clinical strength antiperspirants to Botox injections and longer lasting options like miraDry. Which suits you depends on the type, the areas affected and how severe it is.",
+      "Excessive sweating without a clear trigger is a medical condition called hyperhidrosis, and it is more common than many people think. Treatment ranges from clinical strength antiperspirants to Botox injections and longer lasting options like miraDry. Which suits you depends on the type, the areas affected and how severe it is.",
     concerns: ["excessive-sweating"],
     treatments: ["botulinum-toxin"],
   },
@@ -134,6 +190,68 @@ const authored: Post[] = [
       "Moisturisers that help most with keratosis pilaris contain a chemical exfoliant: lactic acid, salicylic acid or urea. These loosen the keratin plugs, and ceramides alongside them support the skin barrier. Allow four to six weeks of daily use. Where creams are not enough, a doctor can discuss prescription retinoids, clinic peels or laser.",
     concerns: ["excessive-sweating", "acne"],
     treatments: ["resurfacing-laser", "vascular-pigment-laser", "facial-treatments"],
+  },
+  {
+    // kt127 · double chin. EN "double chin" (3,600/mo MY, SD 21; "double chin removal"
+    // 390, "how to remove double chin" 720, Ubersuggest 2026-12-06). 中文 written on
+    // 双下巴怎么消除 / 消除双下巴 (Ubersuggest returns no zh data for MY; kaiteki.my/zh/
+    // treatments/fat-freezing already ranks #1 for 冷冻溶脂 双下巴 马来西亚, so the post
+    // stays informational and links there). BM written on "cara hilangkan double chin"
+    // (390–480/mo) with "dagu berlapis" (50/mo).
+    // GSC (Sep–Dec 2026): double-chin injection queries land on the legacy
+    // /blog/fat-melting-injection (pos 2–9), which promotes deoxycholic acid. This post
+    // does not link to it; flag for the integrator whether that legacy post should be
+    // retired or redirected here, since Kaiteki no longer lists fat-dissolving injections.
+    // Every treatment fact is taken from the signed /treatments/fat-freezing, /hifu,
+    // /microwave-contouring, /technology/onda-face, cooltech, coolsculpting and
+    // /concerns/face-contouring pages. Sources checked, not cited on the page:
+    // Healthline "How can I get rid of my double chin?"; Johns Hopkins Medicine,
+    // "Double chin surgery: what you need to know"; Acibadem "The exercise myth vs real
+    // options" (red flags for a lump under the jaw); FDA label for deoxycholic acid
+    // (Kybella), a prescription medicine.
+    // Author dr-lim-xiao-chien, reviewer dr-william-yap (both proposed).
+    slug: "double-chin",
+    title: "Double chin: what reduces it without surgery",
+    seoTitle: "Double Chin: What Reduces It Without Surgery | Kaiteki",
+    description:
+      "What causes a double chin and the non-surgical options that may reduce it, from fat freezing to HIFU and filler, matched to fat, loose skin or chin shape.",
+    category: "Skin Concerns",
+    image:
+      "https://cdn.kaiteki.my/blog/double-chin/double-chin-cover.png",
+    imageAlt:
+      "Line illustration of a woman in side profile with the area under the chin shaded",
+    author: "dr-lim-xiao-chien",
+    reviewedBy: "dr-william-yap",
+    publishedAt: "2026-12-06",
+    readingMinutes: 6,
+    leadAnswer:
+      "Without surgery, what may reduce a double chin depends on its cause. A pocket of fat may respond to weight loss, fat freezing or microwave contouring; loose skin to HIFU or radiofrequency; a set-back chin to filler that adds projection. Chin exercises do not target the fat. A doctor checks which applies first, and results vary.",
+    concerns: ["face-contouring", "face-lifting"],
+    treatments: ["fat-freezing", "microwave-contouring", "hifu", "radiofrequency", "dermal-fillers"],
+    technology: ["coolsculpting", "cooltech", "onda-face", "ultracel-q", "lifthera"],
+    related: ["masseter-toxin", "fat-freezing-aftercare", "chin-filler-before-and-after"],
+    faqs: [
+      {
+        q: "Can a double chin go away on its own?",
+        a: "If it is mainly fat that grew with your weight, it may reduce as you lose weight. Fullness from loose skin or the shape of your chin does not change with weight.",
+      },
+      {
+        q: "Why do I have a double chin when I am slim?",
+        a: "Your genes influence where fat is stored, and a small or set-back chin or loose skin can make the area look full at any weight. A doctor can tell which applies to you.",
+      },
+      {
+        q: "Do double chin exercises work?",
+        a: "They may help posture and muscle tone, but exercising the area does not burn the fat under the chin in particular.",
+      },
+      {
+        q: "Is fat freezing or HIFU better for a double chin?",
+        a: "They treat different things. Fat freezing is for a pinchable pocket of fat, and HIFU is for loose skin. Many double chins involve both, and a doctor decides which to treat first.",
+      },
+      {
+        q: "Can a double chin come back after treatment?",
+        a: "It can. Fat freezing reduces the treated fat cells, but the ones that remain can still enlarge if you gain weight, and skin keeps ageing, so tightening usually needs maintenance over time. Results vary between individuals, and a doctor will go through what to expect for you.",
+      },
+    ],
   },
   {
     slug: "alma-titanium-lifting",
@@ -178,9 +296,9 @@ const authored: Post[] = [
   {
     slug: "wegovy-vs-mounjaro",
     title: "Wegovy vs Mounjaro: which is better for you?",
-    seoTitle: "Wegovy vs Mounjaro: What the Trial Shows | Kaiteki",
+    seoTitle: "Wegovy vs Mounjaro: How They Differ | Kaiteki",
     description:
-      "Wegovy and Mounjaro compared on how they work, the SURMOUNT-5 head-to-head data, side effects, switching, and availability in Malaysia.",
+      "Wegovy and Mounjaro compared on how they work, dosing, side effects, switching and availability in Malaysia, and how a doctor helps you choose between them.",
     category: "Weight & Wellness",
     image: "https://cdn.kaiteki.my/blog/wegovy-vs-mounjaro/wegovy-vs-mounjaro.png",
     imageAlt:
@@ -189,7 +307,7 @@ const authored: Post[] = [
     publishedAt: "2026-05-26",
     readingMinutes: 7,
     leadAnswer:
-      "Both are once-weekly prescription injections for weight management. In SURMOUNT-5, the one large head-to-head trial, tirzepatide (Mounjaro) produced greater average weight loss than semaglutide (Wegovy). Averages are not individuals: suitability depends on your medical history, tolerance and a doctor's assessment.",
+      "Both are once-weekly prescription injections for weight management. Wegovy (semaglutide) acts on one gut-hormone pathway, GLP-1, while Mounjaro (tirzepatide) acts on two, GLP-1 and GIP, which may mean more weight loss for some people. Results vary, so suitability depends on your medical history, tolerance and a doctor's assessment.",
     concerns: ["body-slimming"],
     legacyPath: "/wegovy-vs-mounjaro-which-is-better-for-you/",
   },
@@ -293,6 +411,64 @@ const authored: Post[] = [
     ],
   },
   {
+    // kt132 · masseter botox (720/mo MY, SD 17; jaw botox 260). ⚑Y: "Botox" is
+    // the searched keyword only and never appears in copy; prescription-medicine
+    // framing. Every clinical fact is taken from the reviewed clinic data:
+    // treatments.ts botulinum-toxin (avoidIf, sessionSteps, risks, postCare,
+    // durationDowntime) and concerns.ts face-contouring (Muscle tab, clench
+    // test, treatment card, risks, FAQ). The "about two weeks to settle" onset
+    // matches the kt129 CNY post. No brand named (technology.ts lists Botox,
+    // but the row flag rules the brand out).
+    // Checked for coverage, not cited: drnazeliaclinic.my masseter guide,
+    // cliqueclinic.com/blog/masseter-botox, drjaneclinic.com/masseter-btx,
+    // regenxclinic.com masseter price page (all December 2026).
+    slug: "masseter-toxin",
+    title: "Jaw-slimming toxin (masseter): who it suits and who it doesn't",
+    seoTitle: "Masseter Toxin for Jaw Slimming: Who It Suits | Kaiteki",
+    description:
+      "How a muscle-relaxing injection into the masseter may slim a wide jaw, who it suits and who it does not, how the change develops, and the risks to know first.",
+    category: "Device & Injectables",
+    image:
+      "https://cdn.kaiteki.my/blog/masseter-toxin/masseter-toxin-cover.png",
+    imageAlt:
+      "Line illustration of a woman resting her fingertips below the jaw, with the jaw muscle on each side shaded",
+    author: "dr-jeremy-low",
+    reviewedBy: "dr-yeong-bin",
+    publishedAt: "2026-12-06",
+    readingMinutes: 6,
+    leadAnswer:
+      "A muscle-relaxing injection into the masseter, the chewing muscle at the back of the jaw, may gradually slim the lower face when that muscle is what makes it wide. It does not help width from fat, loose skin or bone. Botulinum toxin is a prescription medicine, so a doctor examines your jaw first, and the effect is temporary.",
+    concerns: ["face-contouring", "face-lifting"],
+    treatments: ["botulinum-toxin", "fat-freezing", "hifu", "dermal-fillers"],
+    related: ["double-chin", "chin-filler-before-and-after"],
+    faqs: [
+      {
+        q: "Will a masseter injection change my face shape?",
+        a: "It can, where the muscle is genuinely adding width at the back of the jaw. The muscle works less forcefully and gradually reduces in bulk over weeks, which may soften the outline from the front. If fat, loose skin or bone is the main cause, it will not.",
+      },
+      {
+        q: "How long before I notice a difference?",
+        a: "The muscle starts to work less within days to about two weeks. Any change in width develops gradually over the weeks after that, and how much you see varies between people. The doctor reviews you before anything further is decided.",
+      },
+      {
+        q: "How long does it last?",
+        a: "The effect is temporary. Over the following months nerve signalling gradually returns and the muscle resumes its usual activity, so treatment is a repeating cycle. How often depends on the dose and how you respond, and it is decided at review rather than on a fixed schedule.",
+      },
+      {
+        q: "Will it make my face sag?",
+        a: "The injection does not loosen skin. Where loose skin is already part of the picture, though, reducing the bulk of the muscle underneath may make that laxity more noticeable, which is one reason the doctor checks the skin along the jaw first.",
+      },
+      {
+        q: "Will it affect eating?",
+        a: "Some people find chewing tough or chewy food more tiring for a while, or feel a mild ache. This is usually temporary. Difficulty swallowing, speaking or breathing is rare but needs urgent medical attention: contact the clinic or seek care at once.",
+      },
+      {
+        q: "Can it help with teeth grinding?",
+        a: "It may reduce how forcefully the jaw muscle clenches while the effect lasts, which some people find eases a tight or aching jaw. It does not stop the habit or protect teeth on its own, so any dental cause is assessed alongside it, usually with your dentist. Mention a sore jaw on waking, headaches or worn teeth at the consultation.",
+      },
+    ],
+  },
+  {
     slug: "lip-filler-malaysia-types-cost-what-to-expect",
     title: "Lip fillers in Malaysia: types, what the cost depends on, and what to expect",
     seoTitle: "Lip Fillers Malaysia: Types, Cost & What to Expect | Kaiteki",
@@ -345,6 +521,65 @@ const authored: Post[] = [
     ],
   },
   {
+    // kt126 · milia seed (1,600/mo, SD 12 on 16 Dec 2026; also milia 4,400/39, milia face
+    // 1,000/20, milia seeds removal 260/12, syringoma vs milia 140/12).
+    // Gap analysis: docs/24-content-plan-research/december-gap/kt126-milia-seeds.md.
+    // Sources checked: DermNet NZ, "Milium" (keratin cyst, primary/secondary types,
+    // look-alikes, de-roofing, diathermy, cryotherapy, laser, retinoids, course) and
+    // "Syringoma" (site, depth, course, recurrence); Cleveland Clinic, "Milia" (newborns,
+    // do not squeeze, when to see a provider). Darkening, dermatoscope and consultation
+    // copy kept to the signed /concerns/skin-tags-moles page.
+    // For the reviewer to confirm: healing timings (pinpoint scab, one to two weeks) come
+    // from general practice and published clinic pages, not from a Kaiteki protocol.
+    // Not confirmed by the client: whether Kaiteki offers milia removal. The copy says so
+    // neutrally and the resurfacing laser is named only to separate it from milia removal,
+    // so `treatments` is left out on purpose.
+    // Author Dr Teresa Tan and reviewer Dr Chang Chee Seong are both proposed; reviewedBy
+    // is set only after a real review.
+    slug: "milia-seeds",
+    image: "https://cdn.kaiteki.my/blog/milia-seeds/milia-seeds-cover.png",
+    imageAlt:
+      "Line illustration of a woman with small round white bumps under both eyes, the area shaded pink",
+    title: "Milia seeds: why the tiny white bumps form and how a doctor removes them",
+    seoTitle: "Milia Seeds: Causes and How Doctors Remove Them | Kaiteki",
+    description:
+      "What a milia seed is, why milia form around the eyes, how to tell them from syringoma and whiteheads, why not to pop them, and how a doctor removes them.",
+    category: "Skin Concerns",
+    author: "dr-teresa-tan",
+    publishedAt: "2026-12-16",
+    readingMinutes: 8,
+    leadAnswer:
+      "Milia seeds are tiny, firm white cysts that form when keratin, a skin protein, gets trapped under the surface. They are harmless and have no opening, so squeezing does not work. Once the diagnosis is clear, a doctor usually opens the skin over each one with a sterile needle and lifts the plug out.",
+    concerns: ["skin-tags-moles"],
+    related: ["skin-bumps", "darkening-after-laser", "after-facial-laser-aftercare"],
+    faqs: [
+      {
+        q: "How do I get rid of milia?",
+        a: "Start by having a doctor confirm that the bumps are milia. They can be left alone, as some clear over weeks to months. If they bother you, a doctor can open the skin over each one with a sterile needle and lift out the keratin. Do not squeeze or pick at them yourself.",
+      },
+      {
+        q: "Can a pimple patch remove milia?",
+        a: "No. A pimple patch draws fluid from an open or inflamed spot. A milium is a dry, solid plug under closed skin, so the patch has nothing to draw out.",
+      },
+      {
+        q: "Can skincare or eye cream cause milia?",
+        a: "Rich, heavy creams may add to milia in some people, especially around the eyes. If new bumps keep appearing where you apply one, try a lighter product. Milia also form without any product involved.",
+      },
+      {
+        q: "Does salicylic acid or retinol work on milia?",
+        a: "They may help dead skin shed more evenly, but they rarely clear a milium that has already formed. Many are too irritating for the eyelids. Retinoids are not used in pregnancy. Ask a doctor before using either near your eyes.",
+      },
+      {
+        q: "Will a Hydrafacial remove milia?",
+        a: "No. A Hydrafacial cleans the skin's surface and open pores, while a milium sits under closed skin. It may suit congested skin, but it is not a treatment for milia.",
+      },
+      {
+        q: "Is milia removal painful?",
+        a: "Most people feel a brief prick at each spot. A numbing cream may be used first, particularly if there are several or they sit near the eyes. The area can feel slightly sore for a day or so.",
+      },
+    ],
+  },
+  {
     slug: "chin-filler-before-and-after",
     title: "Chin filler before and after: what changes, and when",
     seoTitle: "Chin Filler Before and After: What to Expect | Kaiteki",
@@ -372,7 +607,7 @@ const authored: Post[] = [
       },
       {
         q: "How long does chin filler last?",
-        a: "Hyaluronic acid chin fillers commonly last around a year, and some studies have followed results for 18 months. It varies with the product, the amount placed and how quickly your body breaks the gel down.",
+        a: "Hyaluronic acid chin fillers commonly last around a year. It varies with the product, the amount placed and how quickly your body breaks the gel down.",
       },
       {
         q: "Does chin filler look natural?",
@@ -385,6 +620,66 @@ const authored: Post[] = [
       {
         q: "Is chin filler painful?",
         a: "Most people describe a brief pinch or pressure. Numbing cream is applied first and many chin gels contain lidocaine. Some tenderness for a day or two afterwards is normal.",
+      },
+    ],
+  },
+  {
+    // kt147. EN "lifting facial treatment" (390/mo, SD 10) and "lifting facial" (590/mo, SD 25).
+    // Takes the dropped kt130 angle (jowls) as a section. Results pages read 2026-12-16; gap file:
+    // docs/24-content-plan-research/december-gap/kt147-lifting-facial-vs-hifu-vs-rf.md.
+    // Checked against: content/data/treatments.ts and technology.ts (device, maker, sessions,
+    // exclusions); Medical Device (Designated Medical Device) Order 2026, P.U.(A) 10/2026, on the
+    // MDA site (HIFU is item 2, in force 1 June 2026); Cleveland Clinic on non-surgical facelifts
+    // and gua sha (fluid, not lift); reviews of jowl anatomy on PubMed.
+    // "Kaiteki does not offer facelift surgery" follows the signed double-chin post.
+    // Proposed author: dr-jacqueline-tan. Proposed reviewer: dr-chin-wei-horng. Not yet
+    // reviewed by a doctor, so reviewedBy is left out.
+    slug: "lifting-facial-vs-hifu-vs-rf",
+    image: "https://cdn.kaiteki.my/blog/lifting-facial-vs-hifu-vs-rf/lifting-facial-vs-hifu-vs-rf-cover.png",
+    imageAlt:
+      "Line illustration of a woman in side profile, with the lower cheek and jawline shaded pink",
+    title: "Lifting facial vs HIFU vs RF: what each treatment can lift",
+    seoTitle: "Lifting Facial Treatment vs HIFU vs RF | Kaiteki",
+    description:
+      "What a lifting facial treatment can and cannot do, how HIFU and RF differ, which may suit jowls or a softer jawline, and when to ask a surgeon instead.",
+    category: "Treatments Explained",
+    author: "dr-jacqueline-tan",
+    publishedAt: "2026-12-16",
+    readingMinutes: 9,
+    leadAnswer:
+      "A lifting facial works on the skin surface. It can cleanse, hydrate and ease puffiness briefly, but it does not lift sagging tissue. HIFU focuses ultrasound at set depths, including the deeper support layer, while RF warms the skin more broadly. Both may gradually firm early to moderate laxity. Heavy sagging needs a surgical opinion.",
+    concerns: ["face-lifting", "face-contouring"],
+    treatments: ["facial-treatments", "hifu", "radiofrequency", "ultherapy"],
+    technology: ["hydrafacial", "silkpeel", "ultracel-q", "lifthera", "wonderface"],
+    related: [
+      "ultherapy-vs-hifu-difference-which-suits-you",
+      "radiofrequency-skin-tightening",
+      "double-chin",
+    ],
+    faqs: [
+      {
+        q: "What is a HIFU facial treatment?",
+        a: "It is a name some places use for HIFU on the face. HIFU is focused ultrasound sent below the skin to support firmness. It does not cleanse, exfoliate or hydrate, so it is not a facial in the usual sense and does not replace one.",
+      },
+      {
+        q: "Is HIFU better than RF for lifting?",
+        a: "Neither is better for everyone. HIFU targets a chosen depth and is often considered for a softening jawline. RF warms a broader area and is often considered for general looseness. A doctor decides by checking skin thickness, laxity and volume.",
+      },
+      {
+        q: "Can HIFU lift jowls?",
+        a: "It may firm early to moderate jowls when loose skin or descending tissue is the cause. It does not replace lost cheek volume or remove excess skin, so heavy jowls usually need a different plan or a surgical opinion.",
+      },
+      {
+        q: "How long does a HIFU facial treatment last?",
+        a: "It is not permanent. Any change builds over weeks to months, then fades as the skin keeps ageing. How long that takes varies with your age, skin and degree of laxity, so the doctor plans a review instead of promising a date.",
+      },
+      {
+        q: "Does facial massage lift the face?",
+        a: "Not in a lasting way. Massage can move fluid and ease puffiness, so the face may look slimmer for a short time. It does not tighten loose skin or move tissue that has descended.",
+      },
+      {
+        q: "Can I have a facial and HIFU or RF together?",
+        a: "They can be part of the same plan, because they work on different layers. The doctor decides the order and the gap between them, and will wait if your skin is red, broken or irritated.",
       },
     ],
   },
@@ -429,6 +724,70 @@ const authored: Post[] = [
       {
         q: "Is it safe for Asian skin?",
         a: "Radiofrequency heats tissue rather than targeting pigment, so it does not depend on colour contrast and is used across a wide range of skin tones. Settings still matter: burns and pigment change trace back to energy that was wrong for the skin.",
+      },
+    ],
+  },
+  {
+    // kt133 · Rewrite of the legacy blog.kaiteki.my/dull-skin/ post (Dr Jessie
+    // Lim, 2023), same slug, answer-first. Its verbatim entry was removed from
+    // blog-legacy.ts and "dull-skin" added to MOVED in
+    // scripts/blog-redirect-rules.mjs, so a re-run of the migration cannot bring
+    // it back; legacyPath keeps the blog-host 301. BM is the lead edition
+    // (kulit kusam 1,900/mo, SD 13); EN "dull skin" 1,600/mo, SD 16 (meaning of
+    // dull skin 210, maksud dull skin 170). GSC Sep-Dec 2026: impressions only,
+    // no clicks, mostly definitional ("dull skin meaning", "what is dull skin",
+    // "maksud dull skin"), so the lead answer defines first. Legacy cover dropped:
+    // it carries baked-in English text. Ubersuggest locId 2458, 2026-12-06.
+    // Sources checked (not cited on the page): Malaysian SERPs 2026-12-06 for
+    // "dull skin" (Healthline, Eucerin MY, Kiehl's MY, CeraVe, Premier Clinic,
+    // BMF MY), "kulit kusam" (DoctorOnCall, HelloDoktor, cliniccleo.com,
+    // hellosehat.com [ID], drchongclinic.com, estika.com) and 皮肤暗沉 / 皮秒 暗沉
+    // (Taiwan brand blogs, Zhihu, siamdermatology.com); NPRA cosmetic
+    // notification check (npra.gov.my); downtimes from content/data/treatments.ts
+    // (facial-treatments, skin-booster, pico-laser, vascular-pigment-laser).
+    slug: "dull-skin",
+    title: "Dull skin: what it means, what causes it, and what helps",
+    seoTitle: "Dull Skin: Meaning, Causes and What Helps | Kaiteki",
+    description:
+      "What dull skin means, the common causes in Malaysia's climate, what helps at home, and which clinic treatments a doctor may suggest once the cause is clear.",
+    category: "Skin Concerns",
+    image:
+      "https://cdn.kaiteki.my/blog/dull-skin/dull-skin-cover.png",
+    imageAlt:
+      "Line illustration of a man touching his temple with a tired expression, with the forehead and cheeks shaded",
+    author: "dr-teresa-tan",
+    reviewedBy: "dr-jacqueline-tan",
+    // Full rewrite (kt133) of the 2023 post by Dr Jessie Lim, so it carries the rewrite date
+    // and its own author; the legacy URL and its 301s are unchanged.
+    publishedAt: "2026-12-06",
+    readingMinutes: 5,
+    leadAnswer:
+      "Dull skin reflects light unevenly, so it looks flat, rough or tired instead of fresh. The usual causes are dead-cell build-up, dehydration, sun exposure, uneven pigment and redness, often together. Daily sunscreen and a gentle routine help most people. If dullness persists, a doctor matches any clinic treatment to the cause. Results vary between individuals.",
+    concerns: ["pigmentation", "vascular-lesions", "melasma"],
+    treatments: ["facial-treatments", "skin-booster", "pico-laser", "vascular-pigment-laser"],
+    technology: ["hydrafacial", "silkpeel", "profhilo", "rejuran"],
+    related: ["glowing-skin-before-chinese-new-year", "the-secret-behind-glowing-even-skin", "melasma-vs-pigmentation"],
+    legacyPath: "/dull-skin/",
+    faqs: [
+      {
+        q: "What is the main cause of dull skin?",
+        a: "There is rarely only one. Dead-cell build-up, dehydration from air-conditioning, daily sun exposure, uneven pigment and redness are the most common, and they often overlap. That is why the first step is working out which ones apply to you.",
+      },
+      {
+        q: "Is dull skin the same as dark skin?",
+        a: "No. Dull describes how skin reflects light, not its shade. Fair and deep skin tones can both look radiant or dull, and the aim is healthier, more even-looking skin in your own tone.",
+      },
+      {
+        q: "How long does it take to improve dull skin?",
+        a: "Give a simple, consistent routine several weeks before judging it. Clinic treatments such as skin boosters or Pico Laser work as a course, so any change builds gradually. Results vary between individuals.",
+      },
+      {
+        q: "Which clinic treatment is good for dull skin?",
+        a: "It depends on the cause. Facials suit build-up and congestion, skin boosters suit dehydration, Pico Laser may suit uneven pigment, and vascular laser may suit redness. A doctor assesses first, and sometimes no treatment is needed.",
+      },
+      {
+        q: "Can dull skin be a sign of a health problem?",
+        a: "Sometimes. Paleness with unusual tiredness or breathlessness can be a sign of anaemia, and yellowing of the skin or eyes needs prompt medical attention. See a GP for these before trying skincare.",
       },
     ],
   },
@@ -547,7 +906,7 @@ const authored: Post[] = [
       },
       {
         q: "Which lasts longer, Sculptra or Radiesse?",
-        a: "Both manufacturers publish figures from their own studies, but duration varies between people, because the material is cleared by the body and your tissue keeps ageing. Your doctor will explain what is realistic for you rather than quote a number.",
+        a: "Duration varies between people, because the material is cleared by the body and your tissue keeps ageing. Your doctor will explain what is realistic for you rather than quote a number.",
       },
       {
         q: "Can Sculptra and Radiesse be used together?",
@@ -565,6 +924,9 @@ const authored: Post[] = [
     // Sources: Davis & Callender, J Clin Aesthet Dermatol 2010 (PIH in skin of
     // colour); Mayo Clinic, laser resurfacing; The Star QuickCheck, 6 Mar 2026.
     slug: "after-facial-laser-aftercare",
+    image: "https://cdn.kaiteki.my/blog/after-facial-laser-aftercare/after-facial-laser-aftercare-cover.png",
+    imageAlt:
+      "Line illustration of a man gently patting moisturiser onto his cheek, with both cheeks shaded pink",
     title: "What to avoid after laser treatment on your face, and which rules are myths",
     seoTitle: "What to Avoid After Laser Treatment on Your Face | Kaiteki",
     description:
@@ -575,13 +937,13 @@ const authored: Post[] = [
     publishedAt: "2026-11-09",
     readingMinutes: 3,
     leadAnswer:
-      "After a facial laser treatment, the rules that matter are protecting your skin from sun and heat, pausing active skincare such as retinoids and acids, and leaving any fine crusts to fall off on their own. How long depends on the laser used. Avoiding soy sauce or dark foods has no evidence behind it.",
+      "After a facial laser treatment, the rules that matter are protecting your skin from sun and heat, pausing active skincare such as retinoids and acids, and leaving any fine crusts to fall off on their own. How long depends on the laser used. Avoiding soy sauce or dark foods is not necessary.",
     concerns: ["pigmentation", "melasma"],
     treatments: ["pico-laser", "resurfacing-laser"],
     faqs: [
       {
         q: "Can I eat soy sauce after a facial laser?",
-        a: "Yes. There is no evidence that soy sauce or other dark-coloured food darkens skin after laser.",
+        a: "Yes. Soy sauce and other dark-coloured food do not darken skin after laser.",
       },
       {
         q: "How long should I wear sunscreen after laser?",
@@ -597,6 +959,75 @@ const authored: Post[] = [
       },
     ],
   },  {
+    // kt125 · Cystic acne. BM lead on "jerawat batu" (2,900/mo, SD 14; cara
+    // hilangkan jerawat batu 210, jerawat batu di muka 140, punca jerawat batu 110,
+    // ubat jerawat batu 110; Ubersuggest MY, 2026-12-06). EN twin: "cystic acne"
+    // reads 0/mo in Ubersuggest MY; the demand sits on "pimples cysts" (3,600, SD 26)
+    // and "blind pimple" (590, SD 22). 中文 on 囊肿型痘痘 (170/mo, SD 59); 暗疮
+    // (390/mo) is left to /concerns/acne, which already holds it (GSC, 90 days:
+    // 208 impressions, position 5.8). One acne type, not the concern: the hub
+    // /concerns/acne keeps "jerawat", "jenis jerawat" and 暗疮.
+    // Results pages read 2026-12-06 (Firecrawl, Malaysia): BM led by Clinic Cleo
+    // (cliniccleo.com/jerawat-batu-punca-gejala-dan-cara-rawat-berkesan), then
+    // HelloDoktor, Alodokter, Siloam, DrPlus, HelloSehat; EN by Cleveland Clinic,
+    // Healthline, Medical News Today, WebMD; 中文 by Taiwanese brands and clinics
+    // (Paula's Choice TW, Dermayoung), Baidu Baike and Mayo Clinic zh-hans.
+    // Sources checked: Cleveland Clinic, "Cystic acne"; WebMD, "Cystic acne";
+    // Clinic Cleo and DrPlus jerawat batu pages; content/data/concerns.ts (acne:
+    // 8–12 week review, marks vs scars routing, PIH paragraph); treatments.ts
+    // avoidIf for facial-treatments and vascular-pigment-laser (inflamed acne,
+    // recent isotretinoin). Isotretinoin, antibiotics, hormonal treatment and
+    // intralesional steroid are described, not promoted (schedule flag ⚑Y); the
+    // steroid injection is not claimed as a Kaiteki service.
+    // Author dr-jen-meng, reviewer dr-chew-yuhhui (both proposed).
+    slug: "cystic-acne",
+    title: "Cystic acne: why it hurts and when to see a doctor",
+    seoTitle: "Cystic Acne: Why It Hurts & When to See a Doctor | Kaiteki",
+    description:
+      "Cystic acne forms deep, hard lumps that hurt and scar easily. Why it happens, why not to squeeze it, what a doctor may prescribe, and when to book a visit.",
+    category: "Skin Concerns",
+    image:
+      "https://cdn.kaiteki.my/blog/cystic-acne/cystic-acne-cover.png",
+    imageAlt:
+      "Line illustration of a young man with his fingertips near his jaw, with a small round area on the lower cheek shaded",
+    author: "dr-jen-meng",
+    reviewedBy: "dr-chew-yuhhui",
+    publishedAt: "2026-12-06",
+    readingMinutes: 7,
+    leadAnswer:
+      "Cystic acne hurts because the inflammation sits deep in the skin. The swelling is trapped with no way to drain, so it presses on the tissue and nerves around it. These deep lumps rarely respond to pharmacy products and scar more readily than ordinary pimples. See a doctor early, especially if lumps keep returning, hurt or leave marks.",
+    concerns: ["acne", "acne-scars"],
+    treatments: ["vascular-pigment-laser", "pico-laser", "microneedling", "facial-treatments", "resurfacing-laser"],
+    technology: ["pro-yellow"],
+    related: ["ice-pick-scars", "best-laser-for-acne-scars"],
+    faqs: [
+      {
+        q: "How do you get rid of cystic acne?",
+        a: "A single lump can settle on its own, but cystic acne that keeps coming back usually needs a doctor's assessment. A doctor may consider prescription creams, oral antibiotics or other medicines, depending on your skin. Do not squeeze it, and avoid home remedies that irritate the skin. Results vary between individuals.",
+      },
+      {
+        q: "Why does cystic acne hurt so much?",
+        a: "Because the inflammation is deep in the skin with no way out. The trapped swelling presses on the tissue and nerves around it.",
+      },
+      {
+        q: "Will cystic acne go away on its own?",
+        a: "A single lump sometimes settles on its own over a few weeks, but cystic acne that keeps coming back usually needs a doctor's treatment. The longer it continues, the higher the chance of scarring.",
+      },
+      {
+        q: "Can I pop a cystic pimple?",
+        a: "No. There is usually nothing near the surface to release, and squeezing pushes the inflammation deeper and raises the chance of a scar.",
+      },
+      {
+        q: "Does toothpaste help cystic acne?",
+        a: "No. It does not reach a deep lump and can irritate the skin. If deep lumps keep coming back, see a doctor.",
+      },
+      {
+        q: "Does cystic acne always leave a scar?",
+        a: "Not always, but the chance is higher than with ordinary pimples, particularly if a lump is squeezed. Treating it early can help lower that chance.",
+      },
+    ],
+  },
+  {
     // kt106 · Melasma vs pigmentation. BM lead "jeragat vs pigmentasi" (head term
     // jeragat 5,400/mo; docs/03d §3, docs/19 melasma.md); 中文 黄褐斑 vs 色斑 /
     // 黄褐斑和晒斑的区别 (docs/18 §5.1, docs/19 melasma.md); EN "melasma vs
@@ -607,6 +1038,9 @@ const authored: Post[] = [
     // Aesthet Dermatol 2010 (PIH in skin of colour); AAD, Melasma overview.
     // Author dr-lim-xiao-chien, reviewer dr-jacqueline-tan (both proposed).
     slug: "melasma-vs-pigmentation",
+    image: "https://cdn.kaiteki.my/blog/melasma-vs-pigmentation/melasma-vs-pigmentation-cover.png",
+    imageAlt:
+      "Line illustration of a woman checking her cheek in a hand mirror, with a few soft patches on her upper cheek shaded pink",
     title: "Melasma vs pigmentation: how to tell them apart, and why it matters",
     seoTitle: "Melasma vs Pigmentation: How to Tell Them Apart | Kaiteki",
     description: "Melasma, sun spots and post-inflammatory marks look alike but behave differently. How to tell melasma from other pigmentation, and why it matters before laser.",
@@ -639,6 +1073,64 @@ const authored: Post[] = [
     ],
   },
   {
+    // kt185 · nctf vs rejuran (docs/content-schedule.md). Keywords, results page and
+    // gaps: docs/24-content-plan-research/december-gap/kt185-nctf-vs-rejuran.md.
+    // EN nctf vs rejuran (10/mo); serves the "which one" side of nctf skin booster
+    // (590) and rejuran skin booster (590). "What is NCTF" stays with /technology/nctf.
+    // Product facts come from content/data/technology.ts (nctf, rejuran, profhilo) and
+    // treatments.ts (skin-booster). Checked 2026-12-16: Fillmed's NCTF 135 HA page
+    // (60 ingredients, 5 mg/ml HA, three sessions three weeks apart, contraindications).
+    // Byline proposed: author Dr Lucas Chew, reviewer Dr Joaan Kong. Neither has read
+    // it yet; add reviewedBy only once the review is done. For the reviewer: the
+    // skin-type table, and the ingredient-source wording (Fillmed's page does not state
+    // the origin of NCTF's ingredients, so the post makes no animal-free or halal claim).
+    // Cover and in-body illustration still to come.
+    slug: "nctf-vs-rejuran",
+    image: "https://cdn.kaiteki.my/blog/nctf-vs-rejuran/nctf-vs-rejuran-cover.png",
+    imageAlt:
+      "Line illustration of a woman resting both hands along her jaw, with the cheeks and under-eye areas shaded pink",
+    title: "NCTF 135HA vs Rejuran: which skin booster suits which skin",
+    seoTitle: "NCTF vs Rejuran: Which Skin Booster Suits You? | Kaiteki",
+    description:
+      "NCTF vs Rejuran compared: hyaluronic acid with nutrients, or salmon polynucleotide. Which skin each suits, who should avoid them, and when neither is right.",
+    category: "Device & Injectables",
+    author: "dr-lucas-chew",
+    publishedAt: "2026-12-16",
+    readingMinutes: 6,
+    leadAnswer:
+      "NCTF 135HA is usually considered for dull, dehydrated skin: it is light hyaluronic acid with vitamins and amino acids. Rejuran is usually considered for sensitive, rough or easily irritated skin: it is a salmon-derived polynucleotide directed at repair. Neither adds volume, and a doctor decides whether one, both or neither fits your skin.",
+    concerns: ["aging", "fine-lines-wrinkles"],
+    treatments: ["skin-booster"],
+    technology: ["nctf", "rejuran", "profhilo"],
+    related: ["skin-booster-vs-microneedling", "dull-skin"],
+    faqs: [
+      {
+        q: "Which is better, NCTF or Rejuran?",
+        a: "Neither is better overall, because they do different jobs. NCTF 135HA is usually considered for dull or dehydrated skin, and Rejuran for sensitive skin, an irritated barrier or rough texture. A doctor examines your skin before suggesting either.",
+      },
+      {
+        q: "Is NCTF a polynucleotide or salmon DNA?",
+        a: "No. NCTF 135HA is a hyaluronic acid solution whose formula includes five nucleosides, which are single building blocks of DNA. Rejuran is the polynucleotide: long, purified DNA chains from salmon.",
+      },
+      {
+        q: "Is NCTF or Rejuran a filler?",
+        a: "Neither is used as a filler. Both are skin boosters aimed at skin quality, and neither is designed to restore volume, fill deep folds or change the shape of the face.",
+      },
+      {
+        q: "NCTF or Rejuran for under the eyes?",
+        a: "Either may be considered for fine lines around the eyes. NCTF 135HA is indicated for that area, and the Rejuran range has an eye-area version. Hollows, puffiness and pigment have other causes, so the doctor checks what you are seeing first.",
+      },
+      {
+        q: "How many sessions of NCTF or Rejuran are needed?",
+        a: "Fillmed's standard protocol for NCTF 135HA is three sessions, three weeks apart. Rejuran is also planned as several sessions a few weeks apart. Your doctor sets the number for your skin, and maintenance visits are commonly part of the plan.",
+      },
+      {
+        q: "Are NCTF and Rejuran halal?",
+        a: "A clinic cannot rule on that; it is a question for a religious authority. What we can tell you is that Rejuran's polynucleotides come from salmon. For NCTF 135HA, which has 60 ingredients, ask at your consultation for the manufacturer's ingredient information before you decide.",
+      },
+    ],
+  },
+  {
     // kt107 · darkening after laser (docs/content-schedule.md). 中文 lead on
     // 激光反黑怎么办 (also 打斑后反黑; docs/18 §6 Q4, docs/19 acne.md, pigmentation.md),
     // BM on "kulit gelap selepas laser" (laser kulit gelap), EN twin on "darkening
@@ -652,6 +1144,9 @@ const authored: Post[] = [
     // cancellations of cosmetic notifications for mercury/hydroquinone/tretinoin.
     // Bodies: content/blog/darkening-after-laser.mdx, content/blog/zh/…, content/blog/ms/….
     slug: "darkening-after-laser",
+    image: "https://cdn.kaiteki.my/blog/darkening-after-laser/darkening-after-laser-cover.png",
+    imageAlt:
+      "Line illustration of a woman resting her fingertips against her cheek, with one area of the cheek shaded pink",
     title: "Darkening after laser treatment: why it happens on Asian skin and what to do",
     seoTitle: "Darkening After Laser Treatment: What to Do | Kaiteki",
     description: "Skin turning darker after a laser is usually post-inflammatory hyperpigmentation. Why it happens on Asian skin, how to tell it from melasma, and what to do now.",
@@ -695,6 +1190,9 @@ const authored: Post[] = [
     // radiofrequency pages and the fine-lines-wrinkles concern page ("support placed
     // above the fold"). Author dr-yvonne-chuah, reviewer dr-lucas-chew, both proposed.
     slug: "nasolabial-folds",
+    image: "https://cdn.kaiteki.my/blog/nasolabial-folds/nasolabial-folds-cover.png",
+    imageAlt:
+      "Line illustration of a woman holding a hand mirror and touching her cheek, with the folds from her nose to the corners of her mouth shaded pink",
     title: "Nasolabial folds: why they deepen and the non-surgical options a doctor considers",
     seoTitle: "Nasolabial Folds Treatment: Causes & Options | Kaiteki",
     description: "Why nasolabial folds deepen, how a doctor finds the cause, and which non-surgical options are considered for each, with the filler risks in this area.",
@@ -740,6 +1238,9 @@ const authored: Post[] = [
     // compression garment, stable weight, review ~2 months) and "your doctor's instructions".
     // Author Dr Calvin Tan, reviewer Dr Tim Chua, both proposed.
     slug: "fat-freezing-aftercare",
+    image: "https://cdn.kaiteki.my/blog/fat-freezing-aftercare/fat-freezing-aftercare-cover.png",
+    imageAlt:
+      "Line illustration of a woman in a sports top resting one hand on her lower abdomen, which is shaded pink",
     title: "Fat freezing aftercare: what is normal, what helps and when to call your doctor",
     seoTitle: "Fat Freezing Side Effects & Aftercare | Kaiteki",
     description: "What is normal after fat freezing, from redness and numbness to delayed pain, what helps, the rare paradoxical fat growth, and when to call your doctor.",
@@ -773,6 +1274,70 @@ const authored: Post[] = [
     ],
   },
   {
+    // kt128 · eye-bags. BM leads: "eyebag" 3,600/mo, SD 11; "cara hilangkan eyebag"
+    // 480/mo; "eyebag cause" 260 (Ubersuggest, MY, ms, 2026-12-06). EN twin: "eye
+    // bags treatment" 590/mo, SD 25; "how to remove eye bags" 390 (MY, en). 中文:
+    // 眼袋怎么消除 leads the title, 眼袋和卧蚕的区别 is the comparison table's smile-roll
+    // row (Ubersuggest has no zh volume for MY). Spoke of /concerns/dark-eye-circles
+    // and /treatments/panda-eye-treatment: it answers "bag, circle or hollow, and
+    // which option", and does not target their dark-circle queries.
+    // GSC (Sep-Dec 2026): legacy blog.kaiteki.my/cara-hilangkan-eyebag/ still holds
+    // "cara hilangkan eyebag" at ~12.7, and config/blog-host-redirects.json sends it to
+    // /blog; retarget it here once the BM edition is signed. "eye bag treatment
+    // malaysia" lands on /concerns/dark-eye-circles at ~14, which is the mismatch this
+    // post fixes.
+    // Sources checked: Mayo Clinic, "Bags under eyes: diagnosis and treatment"
+    // (zh-hans, updated 2026-08-20: home care, allergy, blepharoplasty through the
+    // inside of the lower lid, its side effects). Treatment facts kept to the signed
+    // /concerns/dark-eye-circles and the treatments.ts entries for panda-eye-treatment,
+    // dermal-fillers, skin-booster, radiofrequency (Density eye tip) and double-eyelid
+    // (upper lid only: Kaiteki does not perform lower-eyelid surgery).
+    // No hero; the chin-and-tear-trough illustration was not reused because it
+    // shades the chin. Author Dr Chin Wei Horng, reviewer Dr Jessie Lim, both proposed.
+    slug: "eye-bags",
+    title: "Eye bags vs dark circles: causes, and what non-surgical treatment can and cannot do",
+    seoTitle: "Eye Bags Treatment: Causes & Non-Surgical Options | Kaiteki",
+    description:
+      "Eye bags vs dark circles: what causes puffiness and fat-pad bags, which non-surgical options a doctor may consider, and when eyelid surgery is the better route.",
+    category: "Skin Concerns",
+    image:
+      "https://cdn.kaiteki.my/blog/eye-bags/eye-bags-cover.png",
+    imageAlt:
+      "Line illustration of a woman in her forties with the area under both eyes shaded",
+    author: "dr-chin-wei-horng",
+    reviewedBy: "dr-jessie-lim",
+    publishedAt: "2026-12-06",
+    readingMinutes: 6,
+    leadAnswer:
+      "Eye bags are a bulge under the lower lid, from fluid, the fat that cushions the eye, or both; dark circles are a colour change from pigment, vessels or shadow. Home care can ease puffiness. Filler, skin boosters or radiofrequency may improve how some bags look but do not remove fat. A large fat-pad bag needs lower-eyelid surgery.",
+    concerns: ["dark-eye-circles"],
+    treatments: ["panda-eye-treatment", "dermal-fillers", "skin-booster", "radiofrequency", "vascular-pigment-laser"],
+    technology: ["deusaderm", "density"],
+    related: ["chin-filler-before-and-after", "nasolabial-folds"],
+    faqs: [
+      {
+        q: "Can eye bags be removed without surgery?",
+        a: "Puffiness from fluid can ease with home care. Non-surgical treatment can improve the look of some bags by softening the hollow beneath them or improving the skin, but it does not remove fat. A large fat-pad bag needs lower-eyelid surgery.",
+      },
+      {
+        q: "What is the difference between eye bags and dark circles?",
+        a: "An eye bag is a bulge or swelling under the lower lid. A dark circle is a colour change from pigment, visible blood vessels or a shadow. Many people have both, and each is treated differently.",
+      },
+      {
+        q: "Can filler make eye bags worse?",
+        a: "It can. Where the area tends to hold fluid, or the bag is mainly fat, filler may make it look puffier. That is why a doctor checks what is behind your eye bags before suggesting any injectable.",
+      },
+      {
+        q: "Do eye creams get rid of eye bags?",
+        a: "No. Creams with caffeine may reduce puffiness for a few hours, and a good moisturiser helps dry lid skin, but no cream moves fat that has pushed forward.",
+      },
+      {
+        q: "Why are my eye bags worse in the morning?",
+        a: "Fluid collects under the eyes while you lie flat overnight, more so after a salty dinner, alcohol or short sleep. It usually eases as you move around. A bulge that stays all day is more likely fat.",
+      },
+    ],
+  },
+  {
     // kt110 · 水光针和微针的区别 (中文 lead, docs/18 §6 Q9; autocomplete hl=zh-CN gl=my
     // "水光针和微针" → "水光针和微针的区别", no volume). BM: "skin booster vs
     // microneedling" (autocomplete hl=ms gl=my) plus the dermapen framing from
@@ -786,6 +1351,9 @@ const authored: Post[] = [
     // /treatments/microneedling pages (durationDowntime, afterSession, avoidIf).
     // Author Dr Jeremy Low, reviewer Dr Chang Chee Seong, both proposed.
     slug: "skin-booster-vs-microneedling",
+    image: "https://cdn.kaiteki.my/blog/skin-booster-vs-microneedling/skin-booster-vs-microneedling-cover.png",
+    imageAlt:
+      "Line illustration of a man touching his jaw, with his cheeks shaded pink and finely stippled",
     title: "Skin booster vs microneedling: how they differ and which suits your skin",
     seoTitle: "Skin Booster vs Microneedling: How They Differ | Kaiteki",
     description: "Skin booster vs microneedling: one injects a hydrating or regenerative material, the other uses RF energy. How each works, recovery, and who should avoid them.",
@@ -815,6 +1383,110 @@ const authored: Post[] = [
       {
         q: "Is dermapen the same as RF microneedling?",
         a: "No. A dermapen is plain microneedling with needles only. RF microneedling also delivers radiofrequency energy through the needles at a set depth.",
+      },
+    ],
+  },
+  {
+    // kt158 · "thermage vs ultherapy" (170/mo, SD 11; "ultherapy versus thermage"
+    // 140/mo, SD 8; Ubersuggest MY, 2026-12-16). Gap file:
+    // docs/24-content-plan-research/december-gap/kt158-thermage-vs-ultherapy.md.
+    // Kaiteki does NOT offer Thermage (owner, 2026-12-16, correcting an earlier
+    // message the same day). The post compares it and says so plainly; never
+    // invite a booking for it. Proposed reviewer: dr-hong-peiyi. No reviewedBy until a
+    // doctor has read it; the fat-loss FAQ needs that check most.
+    // Sources checked: FDA 510(k) K170758 (Thermage FLX, Solta Medical: 6.78 MHz
+    // monopolar, disposable tip, return pad, surface cooling, wrinkles incl. upper
+    // and lower eyelids); thermage.com and thermage.com/hcp (pacemaker and implanted
+    // device contraindication, side effects); ultherapy.com (Merz Aesthetics; brow,
+    // under the chin, neck); technology.ts (ultherapy-system, oligio, density, xerf);
+    // treatments.ts (ultherapy, radiofrequency, k-premium-lifting). The page itself
+    // cites no studies (client rule).
+    slug: "thermage-vs-ultherapy",
+    image: "https://cdn.kaiteki.my/blog/thermage-vs-ultherapy/thermage-vs-ultherapy-cover.png",
+    imageAlt:
+      "Line illustration of a woman in her fifties touching her chin, with the cheek and jawline shaded pink",
+    title: "Thermage vs Ultherapy: how they differ, and where Oligio and Density fit",
+    seoTitle: "Thermage vs Ultherapy: How They Differ | Kaiteki",
+    description: "Thermage vs Ultherapy compared: radiofrequency or ultrasound, which skin layer each heats, who each suits or does not, and where Oligio and Density fit.",
+    category: "Device & Injectables",
+    author: "dr-jade",
+    publishedAt: "2026-12-16",
+    readingMinutes: 8,
+    leadAnswer: "Thermage uses monopolar radiofrequency to warm a broad area of the dermis, so it is considered for loose or crepey skin. Ultherapy focuses ultrasound at set depths down to the SMAS, with on-screen imaging, so it is considered for a softening jawline, brow or neck. A doctor checks which layer has loosened first.",
+    concerns: ["face-lifting", "aging"],
+    treatments: ["ultherapy", "radiofrequency", "k-premium-lifting"],
+    technology: ["ultherapy-system", "oligio", "density", "xerf"],
+    related: [
+      "xerf-vs-oligio-vs-density",
+      "ultherapy-vs-hifu-difference-which-suits-you",
+      "radiofrequency-skin-tightening",
+      "ultherapy-prime-vs-ultherapy",
+    ],
+    faqs: [
+      {
+        q: "Is Thermage the same as Ultherapy?",
+        a: "No. Thermage is a radiofrequency device from Solta Medical that heats the dermis. Ultherapy is a focused ultrasound device from Merz Aesthetics that can also reach the SMAS, with live imaging. They are sometimes considered for the same face, but for different layers.",
+      },
+      {
+        q: "Which is more painful, Thermage or Ultherapy?",
+        a: "It varies from person to person. Radiofrequency is usually described as bursts of heat, and Ultherapy as deep prickling that is stronger over bone. Ask about comfort measures before the session, and speak up during it so the settings can be adjusted.",
+      },
+      {
+        q: "Is Thermage or Ultherapy used around the eyes?",
+        a: "Radiofrequency can be used on eyelid skin, but only with a tip made for the eye area and with eye protection. Ultherapy is used around the brow, not on the eyelid itself. Puffiness or a heavy lid that blocks vision needs a different assessment.",
+      },
+      {
+        q: "What is the difference between Thermage and HIFU?",
+        a: "Thermage uses radiofrequency and heats a broad area of the dermis. HIFU uses focused ultrasound and heats small points at set depths. Ultherapy belongs to the focused ultrasound group, with imaging added, while many HIFU devices work without it.",
+      },
+      {
+        q: "Can Thermage cause fat loss in the face?",
+        a: "It is possible, though not the aim: Thermage targets skin, not fat. Too much heat in the wrong place can affect the fat underneath, which is why the settings and the person performing it matter. If your face is already thin or hollow, tell the doctor before any heat-based treatment.",
+      },
+      {
+        q: "Ultherapy or Oligio X: how are they different?",
+        a: "Ultherapy is focused ultrasound placed at chosen depths, the deepest at the SMAS. Oligio X is monopolar radiofrequency that warms the dermis. A doctor may suggest one, both or neither, depending on whether the skin or the deeper support has loosened.",
+      },
+    ],
+  },
+  {
+    slug: "xerf-vs-oligio-vs-density",
+    title: "XERF vs Oligio vs Density: how to choose between the three RF devices",
+    seoTitle: "XERF vs Oligio vs Density: How to Choose | Kaiteki",
+    description: "XERF, Oligio X and Density are all needle-free RF skin tightening devices. How they differ in energy and cooling, and how a doctor picks between them.",
+    category: "Device & Injectables",
+    image: "https://cdn.kaiteki.my/blog/xerf-vs-oligio-vs-density/xerf-vs-oligio-vs-density-cover.png",
+    imageAlt:
+      "Line illustration of a woman touching her jaw, with the lower cheek, jawline and upper neck shaded pink",
+    author: "dr-chew-yuhhui",
+    reviewedBy: "dr-chloe-wan",
+    publishedAt: "2026-11-20",
+    readingMinutes: 9,
+    leadAnswer: "XERF, Oligio X and Density all warm the deeper skin with radiofrequency, without needles, for early to moderate laxity. Oligio X uses one frequency, XERF blends two, and Density pairs monopolar with bipolar RF in each shot. There is no clear winner: the choice depends on your skin, the area and comfort, after a doctor's assessment.",
+    concerns: ["face-lifting", "aging"],
+    treatments: ["radiofrequency", "hifu"],
+    technology: ["xerf", "oligio"],
+    related: ["dermapen-vs-rf-microneedling", "sculptra-vs-radiesse"],
+    faqs: [
+      {
+        q: "Which is the most painful: XERF, Oligio or Density?",
+        a: "Comfort varies a lot between people. Most describe deep warmth rather than sharp pain. Numbing cream and adjusted settings can help, so tell your doctor if a pass feels too hot.",
+      },
+      {
+        q: "Is RF the same as HIFU?",
+        a: "No. RF uses electrical energy that turns into heat in the skin. HIFU focuses ultrasound energy at set depths. They are sometimes used in the same plan, and a doctor decides which, if either, fits your concern.",
+      },
+      {
+        q: "How many sessions of XERF, Oligio or Density do I need?",
+        a: "Some plans are one session and others a short course, followed by maintenance. Your doctor sets the plan after assessing your skin.",
+      },
+      {
+        q: "Is Density the same as Thermage?",
+        a: "No. Both use RF at 6.78 MHz, but Thermage delivers monopolar RF only, while Density pairs monopolar and bipolar RF within each shot. They are separate devices from different manufacturers.",
+      },
+      {
+        q: "Can I switch from one device to another for my next session?",
+        a: "Yes, if your doctor thinks another platform suits your skin or the area better. Tell them which device you had before, the settings if you know them, and how it felt.",
       },
     ],
   },
@@ -850,6 +1522,32 @@ const legacyLinks: Record<string, Pick<Post, "concerns" | "treatments" | "techno
   "8-facts-about-botox": { concerns: ["fine-lines-wrinkles"], treatments: ["botulinum-toxin"] },
   "birthmark-removal": { concerns: ["birthmark"] },
   "double-eyelid-suture": { treatments: ["double-eyelid"] },
+  // kt112 (Nov 2026): ten archive posts held "pico" impressions (GSC Aug-Nov)
+  // and none linked to /treatments/pico-laser. A treatment tag gives each one a
+  // next-steps link to the treatment page. Treatment tags only: a concern or
+  // technology tag would put the post straight onto that page's Read next row,
+  // and on the pico page itself five newer authored posts fill all three slots.
+  // So the archive wording, which predates the MAB house style, is never
+  // surfaced on a signed page.
+  "pico-laser": { treatments: ["pico-laser"] },
+  "pico-laser-side-effects": { treatments: ["pico-laser"] },
+  "picosure-laser": { treatments: ["pico-laser"] },
+  "picosure-laser-vs-picolaser-which-is-right-for-you": { treatments: ["pico-laser"] },
+  "picosure-vs-picoway": { treatments: ["pico-laser"] },
+  "pico-laser-vs-carbon-laser": { treatments: ["pico-laser"] },
+  "pico-laser-vs-co2-laser": { treatments: ["pico-laser"] },
+  "fotona-laser-vs-pico-laser": { treatments: ["pico-laser"] },
+  "fotona-starwalker-pqx-vs-pico-laser": { treatments: ["pico-laser"] },
+  "pigmentation-laser-how-many-sessions": { treatments: ["pico-laser"] },
+  // kt114: the one archive hair post that is educational only. The PRP,
+  // transplant and "hair necessities" posts make outcome claims (docs/02 §8)
+  // and stay untagged until they are rewritten.
+  "hair-anatomy": { concerns: ["hair-loss"] },
+  // 2026-11-28: the two archive Deusaderm posts, both corrected on 2026-11-27
+  // (porcine, no unsupported claims) and both about the under-eye use, give
+  // /treatments/panda-eye-treatment its Read next row and link back to it.
+  deusaderm: { treatments: ["panda-eye-treatment"] },
+  "deusaderm-collagen-boosting-injectable": { treatments: ["panda-eye-treatment"] },
 };
 
 export const posts: Post[] = [

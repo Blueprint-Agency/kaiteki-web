@@ -365,6 +365,24 @@ export const doctors: Doctor[] = [
     seoDescription:
       "Dr Hong Peiyi (MD), Kaiteki aesthetic physician with a family medicine background and a focus on women's health. Book a free WhatsApp consultation.",
   },
+  {
+    slug: "dr-yeoh-yu-jing",
+    fullName: "Dr Yeoh Yu Jing",
+    credentials: "MD, MAC",
+    mmc: "MMC 86679",
+    role: "Aesthetic Physician",
+    photo: "https://cdn.kaiteki.my/images/doctors/dr-yeoh-yu-jing.jpg",
+    branches: [],
+    bio: [
+      "\"Beauty beyond the surface. Confidence beyond appearance.\"",
+      "Dr Yu Jing is a graduate of Lincoln University College. She completed her housemanship at Hospital Pulau Pinang before serving as a Medical Officer in a community health clinic in Kota Kinabalu, Sabah. She is also MAC-certified and continues to develop her knowledge and skills in the field of aesthetic medicine.",
+      "With a special interest in skin health, facial rejuvenation and non-surgical aesthetic treatments, she believes that true beauty is not defined by appearance alone, but is also reflected in confidence, self-care and character.",
+      "For Dr Yu Jing, aesthetic medicine is not about changing who you are, but enhancing what makes you uniquely you.",
+    ],
+    seoTitle: "Dr Yeoh Yu Jing, Aesthetic Physician, Kaiteki Clinic",
+    seoDescription:
+      "Dr Yeoh Yu Jing (MD, MAC), Kaiteki aesthetic physician with an interest in skin health and facial rejuvenation. Book a free WhatsApp consultation.",
+  },
 ];
 
 export function doctorBySlug(slug: string) {

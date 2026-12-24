@@ -13,6 +13,8 @@ import type { Faq } from "@/lib/types";
 import { homeZh } from "./home.zh";
 import { homeMs } from "./home.ms";
 
+type BestSeller = { title: string; sub?: string };
+
 export type HomeCopy = {
   meta: { title: string; description: string };
   hero: {
@@ -38,6 +40,16 @@ export type HomeCopy = {
     most: string;
     where: string;
     seals: [subject: string, noun: string][];
+  };
+  /** "Top 5 best sellers": five cards linking to device, injectable and product
+   *  pages. `items` is in rank order and must stay in step with the card list
+   *  in components/BestSellers.tsx (titles and sublines only; brand names are
+   *  never translated). */
+  bestSellers: {
+    h2: string;
+    sub: string;
+    learnMore: string;
+    items: [BestSeller, BestSeller, BestSeller, BestSeller, BestSeller];
   };
   concerns: {
     h2: string;
@@ -91,6 +103,8 @@ export type HomeCopy = {
     yearsLabel: string;
     link: string;
     alsoOnRecord: string;
+    /** The award showcase row and its full-size viewer. */
+    showcase: { larger: string; prev: string; next: string; close: string };
   };
   reviews: {
     heading: string;
@@ -123,27 +137,21 @@ export type HomeCopy = {
     viewProducts: string;
     waMessage: string;
   };
-  /** Hero campaign banners, in carousel order. Labels must be unique (they key
-   *  the slides). Clear the slides in HomePage when the campaign ends. */
-  campaign: {
-    slides: { label: string; alt: string }[];
-    waMessage: string;
-  };
 };
 
 const en: HomeCopy = {
   meta: {
     title: "Kaiteki: Japanese-Inspired Aesthetic Clinic in Malaysia",
     description:
-      "9 branches, {n} doctors, one standard of aesthetic care across KL, Selangor, Johor and Sabah. Your concern is assessed first, then the right treatment follows.",
+      "10 branches, {n} doctors, one standard of aesthetic care across KL, Selangor, Johor and Sabah. Your concern is assessed first, then the right treatment follows.",
   },
   hero: {
     kicker: "Skin · Aesthetic · Laser",
     h1: { pre: "Japanese-inspired skin & ", em: "aesthetic care", post: "." },
-    sub: "A calm, considered approach to your skin. Nine branches across Malaysia, {n} doctors, and every treatment starts with an assessment.",
+    sub: "A calm, considered approach to your skin. Ten branches across Malaysia, {n} doctors, and every treatment starts with an assessment.",
     cta: "Book a Free Consultation",
     explore: "Explore treatments",
-    branchesLine: "9 branches across KL, Selangor, Johor & Sabah:",
+    branchesLine: "10 branches across KL, Selangor, Johor & Sabah:",
     findNearest: "find your nearest",
     imageAlt: "A smiling woman with calm, healthy-looking skin, resting her hands beneath her chin",
     spotCta: "Doctor-assessed options",
@@ -164,6 +172,18 @@ const en: HomeCopy = {
       ["Onda", "machines"],
       ["Oligio X", "machines"],
       ["lifting", "devices"],
+    ],
+  },
+  bestSellers: {
+    h2: "Top 5 best sellers",
+    sub: "Five places to start, with a doctor assessing every treatment first.",
+    learnMore: "Learn more",
+    items: [
+      { title: "Deusaderm Panda Eye Treatment" },
+      { title: "K Premium Lifting", sub: "Ultherapy + Oligio X non-surgical lifting" },
+      { title: "Onda Face", sub: "Microwave face firming" },
+      { title: "Juvelook Advance Skin Booster" },
+      { title: "Kaiteki® DoubleBlock UV Sunscreen", sub: "SPF 50 facial sunscreen" },
     ],
   },
   concerns: {
@@ -211,7 +231,7 @@ const en: HomeCopy = {
   },
   doctors: {
     h2: "Meet the doctors behind your care",
-    body: "20 LCP-certified, MMC-registered physicians across nine branches. We name the doctor on every treatment page because we’d rather you trust credentials than testimonials.",
+    body: "20 LCP-certified, MMC-registered physicians across ten branches. We name the doctor on every treatment page because we’d rather you trust credentials than testimonials.",
     teamLabel: "Medical team",
     teamValue: "{n} aesthetic physicians",
     credLabel: "Credentials",
@@ -234,7 +254,7 @@ const en: HomeCopy = {
         body: "Every plan is assessed and carried out by an MMC-registered doctor, never handed to a salesperson.",
       },
       {
-        title: "Nine branches, one standard",
+        title: "Ten branches, one standard",
         body: "Across KL, Selangor, Johor and Sabah: the same doctors and the same protocols at each.",
       },
       {
@@ -252,6 +272,7 @@ const en: HomeCopy = {
     yearsLabel: "Years",
     link: "Meet the doctors who earned them",
     alsoOnRecord: "Also on record",
+    showcase: { larger: "View larger", prev: "Previous image", next: "Next image", close: "Close" },
   },
   reviews: {
     heading: "What our patients say",
@@ -264,7 +285,7 @@ const en: HomeCopy = {
   },
   branches: {
     h2: "Find your nearest branch",
-    sub: "Nine locations across KL, Selangor, Johor and Sabah. Same doctors, same protocols at every one.",
+    sub: "Ten locations across KL, Selangor, Johor and Sabah. Same doctors, same protocols at every one.",
     all: "All locations",
     allTab: "All branches",
   },
@@ -272,7 +293,7 @@ const en: HomeCopy = {
     kicker: "Free consultation · No obligation",
     h2: { pre: "Not sure ", em: "where to start?" },
     body: "Talk to a doctor first. Message us on WhatsApp for a free consultation. We’ll help you find the right branch and the right plan, no obligation.",
-    branchesLine: "9 branches across KL, Selangor, Johor & Sabah",
+    branchesLine: "10 branches across KL, Selangor, Johor & Sabah",
   },
   faq: {
     h2: "Frequently asked questions",
@@ -295,7 +316,7 @@ const en: HomeCopy = {
       },
       {
         q: "How do I know which branch to visit?",
-        a: "You can visit any of our nine branches across KL, Selangor, Johor and Sabah. All branches offer the same treatments, follow the same protocols, and are staffed by registered doctors. Choose the one closest to you, or message us on WhatsApp and we'll suggest the nearest branch with the earliest availability.",
+        a: "You can visit any of our ten branches across KL, Selangor, Johor and Sabah. All branches offer the same treatments, follow the same protocols, and are staffed by registered doctors. Choose the one closest to you, or message us on WhatsApp and we'll suggest the nearest branch with the earliest availability.",
       },
       {
         q: "How much do treatments cost?",
@@ -326,19 +347,6 @@ const en: HomeCopy = {
     enquire: "Enquire on WhatsApp",
     viewProducts: "View products",
     waMessage: "I'd like to know more about the Skincare Mix & Match RM699 promotion.",
-  },
-  campaign: {
-    slides: [
-      {
-        label: "7th Anniversary promotion, part 1",
-        alt: "Kaiteki 7th Anniversary Sale, Positive Face Project, 1 to 30 November. Treatment bundles: Happy Face Reset (39% off), Bye Bye Angry Face, Dull Out Glow On (48% off), BB Face Lift (save RM2,500) and Tired Face Quickfix. Plus a free limited-edition travel perfume, complimentary consultation, free goodie bag and up to RM5,000 in cash credits. Terms and conditions apply.",
-      },
-      {
-        label: "7th Anniversary promotion, part 2",
-        alt: "Kaiteki 7th Anniversary Sale, Positive Face Project, 1 to 30 November. Treatment bundles: Face Sculpt & Slim, Clear Skin Glow (49% off), Sick/Fatigue No More, Blooming Scalp (save RM1,600) and purchase-with-purchase deals at 50% off. Plus a free limited-edition travel perfume, complimentary consultation, free goodie bag and up to RM5,000 in cash credits. Terms and conditions apply.",
-      },
-    ],
-    waMessage: "Hi Kaiteki, I'd like to know more about the 7th Anniversary Positive Face Project promotion.",
   },
 };
 

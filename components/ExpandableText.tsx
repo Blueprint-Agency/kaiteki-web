@@ -45,7 +45,7 @@ export function ExpandableText({
           type="button"
           onClick={() => setOpen((v) => !v)}
           aria-expanded={open}
-          className="mt-1.5 font-medium text-accent transition-colors hover:text-espresso"
+          className="mt-1.5 inline-flex min-h-[28px] items-center font-medium text-accent sm:min-h-0 transition-colors hover:text-espresso"
         >
           {open ? labels.less : labels.more}
         </button>

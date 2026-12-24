@@ -211,7 +211,7 @@ export function HeroSlider({
         // a banner is only ~225px tall and the bar would cover its bottom row.
         <div className="pointer-events-none z-30 flex justify-center py-3 lg:absolute lg:inset-x-0 lg:bottom-5 lg:py-0">
           <div
-            className="pointer-events-auto flex items-center gap-2 rounded-full bg-surface/80 px-1.5 py-1 shadow-sm ring-1 ring-espresso/10 backdrop-blur"
+            className="pointer-events-auto flex items-center gap-0 rounded-full sm:gap-2 bg-surface/80 px-1.5 py-1 shadow-sm ring-1 ring-espresso/10 backdrop-blur"
             onPointerEnter={(e) => setHovered(e.pointerType === "mouse")}
             onPointerLeave={() => setHovered(false)}
           >
@@ -220,9 +220,9 @@ export function HeroSlider({
               type="button"
               onClick={() => go(active - 1, -1)}
               aria-label="Previous slide"
-              className="flex size-7 items-center justify-center rounded-full text-espresso/70 transition-colors hover:bg-espresso/10 hover:text-espresso"
+              className="flex size-[40px] items-center justify-center rounded-full text-espresso/70 transition-colors hover:bg-espresso/10 hover:text-espresso sm:size-7"
             >
-              <ArrowLeft size={14} />
+              <ArrowLeft size={14} className="size-[18px] sm:size-3.5" />
             </button>
             {slides.map((s, i) => (
               <button
@@ -231,18 +231,25 @@ export function HeroSlider({
                 onClick={() => go(i)}
                 aria-label={`Show ${s.label}`}
                 aria-current={i === active}
-                className={`h-2 rounded-full transition-[width,background-color] duration-300 ${
-                  i === active ? "w-7 bg-accent" : "w-2 bg-espresso/25 hover:bg-espresso/45"
-                }`}
-              />
+                // Phone: 24px-tall hit area around the small dot; from `sm` the
+                // button is just the dot, as before.
+                className="group flex h-[24px] items-center justify-center px-[9px] sm:h-auto sm:p-0"
+              >
+                <span
+                  aria-hidden
+                  className={`block h-2 rounded-full transition-[width,background-color] duration-300 ${
+                    i === active ? "w-7 bg-accent" : "w-2 bg-espresso/25 group-hover:bg-espresso/45"
+                  }`}
+                />
+              </button>
             ))}
             <button
               type="button"
               onClick={() => go(active + 1, 1)}
               aria-label="Next slide"
-              className="flex size-7 items-center justify-center rounded-full text-espresso/70 transition-colors hover:bg-espresso/10 hover:text-espresso"
+              className="flex size-[40px] items-center justify-center rounded-full text-espresso/70 transition-colors hover:bg-espresso/10 hover:text-espresso sm:size-7"
             >
-              <ArrowRight size={14} />
+              <ArrowRight size={14} className="size-[18px] sm:size-3.5" />
             </button>
           </div>
         </div>

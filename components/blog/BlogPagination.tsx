@@ -14,7 +14,7 @@ export function pageWindow(page: number, total: number): (number | null)[] {
 }
 
 const cell =
-  "inline-flex h-10 min-w-10 items-center justify-center rounded-full px-3 text-sm font-medium transition-colors";
+  "inline-flex h-[36px] min-w-[36px] items-center justify-center rounded-full px-3 text-sm font-medium transition-colors sm:h-10 sm:min-w-10";
 const idle = "border border-hairline bg-surface text-ink-700 hover:border-mocha";
 const current = "border border-espresso bg-espresso text-ink-on-dark";
 const disabled = "border border-hairline text-ink-500 opacity-50";
@@ -61,13 +61,13 @@ export function BlogPagination({
   return (
     <nav aria-label={label} className="mt-12 flex flex-wrap items-center justify-center gap-2">
       {page > 1 ? (
-        item(page - 1, <><ArrowLeft size={16} /> <span className="ml-1.5 hidden sm:inline">Previous</span></>, `${cell} ${idle}`, {
+        item(page - 1, <><ArrowLeft size={16} className="size-[18px] sm:size-4" /> <span className="ml-1.5 hidden sm:inline">Previous</span></>, `${cell} ${idle}`, {
           rel: "prev",
           "aria-label": "Previous page",
         })
       ) : (
         <span className={`${cell} ${disabled}`} aria-hidden>
-          <ArrowLeft size={16} /> <span className="ml-1.5 hidden sm:inline">Previous</span>
+          <ArrowLeft size={16} className="size-[18px] sm:size-4" /> <span className="ml-1.5 hidden sm:inline">Previous</span>
         </span>
       )}
 
@@ -92,13 +92,13 @@ export function BlogPagination({
       </ol>
 
       {page < total ? (
-        item(page + 1, <><span className="mr-1.5 hidden sm:inline">Next</span> <ArrowRight size={16} /></>, `${cell} ${idle}`, {
+        item(page + 1, <><span className="mr-1.5 hidden sm:inline">Next</span> <ArrowRight size={16} className="size-[18px] sm:size-4" /></>, `${cell} ${idle}`, {
           rel: "next",
           "aria-label": "Next page",
         })
       ) : (
         <span className={`${cell} ${disabled}`} aria-hidden>
-          <span className="mr-1.5 hidden sm:inline">Next</span> <ArrowRight size={16} />
+          <span className="mr-1.5 hidden sm:inline">Next</span> <ArrowRight size={16} className="size-[18px] sm:size-4" />
         </span>
       )}
     </nav>

@@ -99,7 +99,7 @@ export function BlogListing({
           <FeaturedPostCard post={featured} />
         </div>
         <section className="mt-14">
-          <h2 className="h-section !text-[1.75rem] sm:!text-[2rem]">More reading</h2>
+          <h2 className="h-section !text-[1.375rem] sm:!text-[2rem]">More reading</h2>
           {grid}
         </section>
       </>

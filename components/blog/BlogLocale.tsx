@@ -130,7 +130,7 @@ export function BlogLocaleHub({ locale }: { locale: NonDefaultLocale }) {
       />
       <Container className="py-10 sm:py-12">
         <Breadcrumbs home={{ label: ui.home, href: localePath(locale, "/") }} items={[{ label: ui.blog }]} />
-        <h1 className="mt-7 font-display text-[2.1rem] font-medium leading-[1.12] tracking-tight text-espresso sm:text-[2.75rem]">
+        <h1 className="mt-7 font-display text-[1.75rem] font-medium leading-[1.12] tracking-tight text-espresso sm:text-[2.75rem]">
           {ui.blog}
         </h1>
         <p className="mt-4 max-w-2xl text-lg leading-relaxed text-ink-700">{ui.indexIntro}</p>
@@ -229,7 +229,7 @@ export async function BlogLocalePost({ locale, slug }: { locale: NonDefaultLocal
 
             <header className="mt-7">
               <MetaLine locale={locale} post={post} />
-              <h1 className="mt-4 font-display text-[2.1rem] font-medium leading-[1.2] tracking-tight text-espresso sm:text-[2.75rem]">
+              <h1 className="mt-4 font-display text-[1.75rem] font-medium leading-[1.2] tracking-tight text-espresso sm:text-[2.75rem]">
                 {post.title}
               </h1>
               {review && (
@@ -271,7 +271,7 @@ export async function BlogLocalePost({ locale, slug }: { locale: NonDefaultLocal
               <ArticleToc headings={headings} label={ui.onThisPage} />
             </div>
 
-            <div className="prose mt-10 text-[1.0625rem]">
+            <div className="prose mt-10 text-[1rem] sm:text-[1.0625rem]">
               <Body />
             </div>
 
@@ -305,7 +305,7 @@ export async function BlogLocalePost({ locale, slug }: { locale: NonDefaultLocal
                       <li key={l.href}>
                         <Link
                           href={l.href}
-                          className="inline-flex items-center gap-1.5 rounded-full border border-hairline bg-tint px-4 py-2 text-sm font-medium text-ink-700 transition-colors hover:border-mocha"
+                          className="inline-flex min-h-[36px] items-center gap-1.5 rounded-full border border-hairline bg-tint px-4 py-2 text-sm sm:min-h-0 font-medium text-ink-700 transition-colors hover:border-mocha"
                         >
                           {l.label} <ArrowRight size={14} className="text-accent" />
                         </Link>
@@ -338,7 +338,7 @@ export async function BlogLocalePost({ locale, slug }: { locale: NonDefaultLocal
 
         {related.length > 0 && (
           <section className="mt-16 border-t border-hairline pt-10">
-            <h2 className="h-section !text-[1.75rem] sm:!text-[2rem]">{ui.keepReading}</h2>
+            <h2 className="h-section !text-[1.375rem] sm:!text-[2rem]">{ui.keepReading}</h2>
             <div className="mt-7 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {related.map((p) => (
                 <LocaleCard key={p.slug} locale={locale} post={p} />

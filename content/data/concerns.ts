@@ -262,7 +262,7 @@ export const concerns: Concern[] = [
       },
       "exosome-therapy": {
         why: "Used alongside other treatments, not instead of them",
-        body: "A regenerative approach applied after energy-based treatment to support skin recovery. The evidence base is still developing.",
+        body: "A regenerative approach applied after energy-based treatment to support skin recovery.",
       },
       "facial-treatments": {
         why: "For congestion, cleansing and ongoing maintenance",
@@ -640,7 +640,7 @@ export const concerns: Concern[] = [
       },
       "exosome-therapy": {
         why: "To support the skin after scar treatment, as an adjunct",
-        body: "A regenerative approach applied after energy-based treatment to support skin recovery. The evidence base is still developing.",
+        body: "A regenerative approach applied after energy-based treatment to support skin recovery.",
       },
     },
 
@@ -1432,7 +1432,7 @@ export const concerns: Concern[] = [
         },
         {
           lead: "Sun protection is not optional",
-          body: "Daily broad-spectrum sunscreen is the part of treatment with the strongest evidence behind it, and stopping it is the most common reason patches come back.",
+          body: "Daily broad-spectrum sunscreen is the most important part of treatment, and stopping it is the most common reason patches come back.",
         },
         {
           lead: "What treatment cannot do",
@@ -1530,8 +1530,15 @@ export const concerns: Concern[] = [
     seoDescription:
       "Skin tags are harmless and quick to remove; moles are examined first, so nothing that needs testing is lasered away. Book a free consultation at Kaiteki.",
 
-    // ── 01 · no banner yet: the card image is an AI-generated illustrative
-    // photograph (Higgsfield), not a patient and not a result.
+    // ── 01 · banner cropped from the card image, an AI-generated illustrative
+    // photograph (Higgsfield), not a patient and not a result. Subject is
+    // already hard left with an empty wall on the right, so the headline
+    // sits on the wall. Uploaded by hand (`manual` in config/concern-media.json).
+    banner: {
+      src: "https://cdn.kaiteki.my/concerns/skin-tags-moles/banner.jpg",
+      sm: "https://cdn.kaiteki.my/concerns/skin-tags-moles/banner-mobile.jpg",
+      alt: "Illustrative image: a woman in a linen shirt checking the skin on her neck in a hand mirror",
+    },
 
     // ── 02 · process facts, no time-to-result (R-01).
     facts: [
@@ -2434,7 +2441,7 @@ export const concerns: Concern[] = [
       },
       {
         q: "Can lines and wrinkles be prevented?",
-        a: "Not entirely, since everyone's face ages and movement is part of living in it. What is well established is that daily broad-spectrum sunscreen slows the process considerably, particularly in a country with year-round equatorial UV, and that not smoking makes a visible difference around the mouth.",
+        a: "Not entirely, since everyone's face ages and movement is part of living in it. Daily broad-spectrum sunscreen slows the process considerably, particularly in a country with year-round equatorial UV, and not smoking makes a visible difference around the mouth.",
       },
       {
         q: "Will muscle-relaxing injection make my face look frozen?",
@@ -2454,7 +2461,7 @@ export const concerns: Concern[] = [
       },
       {
         q: "Does skincare actually help?",
-        a: "It helps with skin quality, which is a real part of how lines read, and a sensible routine supports any in-clinic plan. Well-formulated retinoids and antioxidants have reasonable support behind them.",
+        a: "It helps with skin quality, which is a real part of how lines read, and a sensible routine supports any in-clinic plan. Well-formulated retinoids and antioxidants are a sensible place to start.",
       },
       {
         q: "What if I don't like the result?",
@@ -2496,18 +2503,27 @@ export const concerns: Concern[] = [
       "vascular-pigment-laser",
       "radiofrequency",
       "dermal-fillers",
+      "panda-eye-treatment",
     ],
     reviewedBy: "dr-lim-xiao-chien",
     lastReviewed: "2026-06-14",
-    seoTitle: "Dark Eye Circle Treatment Assessment in Malaysia | Kaiteki",
+    // kt113 (Nov 2026): the page already ranks at positions 2-7 for every head
+    // query (GSC, Aug-Nov, MY) and loses the click, CTR 0.1-0.8%. A ranking fix
+    // would be wasted, so the title drops "Assessment" for the searcher's own
+    // words and the description leads with the two mirror checks, the one thing
+    // on this page a searcher cannot get from the AI answer above it.
+    seoTitle: "Dark Eye Circles Treatment in Malaysia: Which Type? | Kaiteki",
     seoDescription:
-      "Dark eye circles can be pigment, vascular or structural in cause. A doctor assesses yours before recommending treatment. Book a free consultation with Kaiteki.",
-    // ── 01 · Pexels (pexels.com/photo/24428508), skin close-up faded into the
-    // page on the right; uploaded by hand (`manual` in config/concern-media.json).
+      "Pigment, blood vessels or a shadow? Two mirror checks show which dark circles you have and which treatment suits each. Free consultation with a Kaiteki doctor.",
+    // ── 01 · Pexels (pexels.com/photo/5308665), subject shifted hard left with
+    // the photo's right edge faded into the page colour; uploaded by hand
+    // (`manual` in config/concern-media.json). Replaced the magnified eye
+    // close-up (pexels 24428508, banner-skin.jpg, kept in R2) on 2026-11-18
+    // because it read as jarring at banner size.
     banner: {
-      src: "https://cdn.kaiteki.my/concerns/dark-eye-circles/banner-skin.jpg",
-      sm: "https://cdn.kaiteki.my/concerns/dark-eye-circles/banner-skin-mobile.jpg",
-      alt: "Illustrative photograph: close-up of an eye with visible dark shadowing in the skin beneath it",
+      src: "https://cdn.kaiteki.my/concerns/dark-eye-circles/banner-calm.jpg",
+      sm: "https://cdn.kaiteki.my/concerns/dark-eye-circles/banner-calm-mobile.jpg",
+      alt: "Illustrative photograph: a woman with a towel wrapped round her hair, eyes closed, pressing a clear gel patch under one eye",
     },
 
     // ── 02 · process facts. No claim about sleep fixing it, and no timeframe.
@@ -2540,8 +2556,11 @@ export const concerns: Concern[] = [
     sections: [
       {
         heading: "What are dark eye circles?",
+        // kt113: one sentence became a snippet-length answer, restated from this
+        // page's facts, causes and FAQ. No new claim.
         body: [
           "Dark circles are not a single condition.",
+          "Under-eye skin is the thinnest on the body, so whatever lies beneath it shows through more readily than anywhere else on the face. The same darkness can come from pigment in the skin, from vessels below it, or from a shadow cast by the contour of the lid and cheek. Tiredness makes each of these more visible, but it is rarely the cause on its own.",
         ],
       },
     ],
@@ -2675,6 +2694,13 @@ export const concerns: Concern[] = [
       "dermal-fillers": {
         why: "For the hollow that casts the shadow",
         body: "Small volumes placed deeply to soften a groove between lid and cheek.",
+      },
+      // 2026-11-28: the collagen route for a hollow, now its own treatment page
+      // with a card here. It replaces the treatmentsNote that named the page in
+      // prose while it was a technology page; this line restates that note.
+      "panda-eye-treatment": {
+        why: "For a hollow where filler is a poor fit",
+        body: "Injectable collagen with no hyaluronic acid, which a doctor may discuss where the area already tends to look puffy.",
       },
     },
 
@@ -3888,11 +3914,11 @@ export const concerns: Concern[] = [
     faqs: [
       {
         q: "Can skin ageing be prevented?",
-        a: "Not the intrinsic part, which is driven by genetics and time and happens to everyone. The extrinsic part is a different matter: cumulative UV exposure accounts for a large share of what people describe as ageing skin, and daily broad-spectrum sunscreen is by a distance the most evidenced thing you can do about it.",
+        a: "Not the intrinsic part, which is driven by genetics and time and happens to everyone. The extrinsic part is a different matter: cumulative UV exposure accounts for a large share of what people describe as ageing skin, and daily broad-spectrum sunscreen is the single most useful thing you can do about it.",
       },
       {
         q: "Does skincare make a real difference?",
-        a: "For skin quality, yes: sunscreen, well-formulated retinoids and antioxidants have reasonable evidence behind them and support any in-clinic plan. What skincare cannot do is restore lost volume, lift descended tissue or rebuild collagen at depth, so expectations should match the mechanism.",
+        a: "For skin quality, yes: sunscreen, well-formulated retinoids and antioxidants support any in-clinic plan. What skincare cannot do is restore lost volume, lift descended tissue or rebuild collagen at depth, so expectations should match the mechanism.",
       },
       {
         q: "How soon will I see a difference?",
@@ -4239,9 +4265,12 @@ export const concerns: Concern[] = [
     treatments: ["exosome-therapy"],
     reviewedBy: "dr-tim-chua",
     lastReviewed: "2026-06-06",
-    seoTitle: "Hair Loss Treatment & Assessment in Malaysia | Kaiteki",
+    // kt114 (Nov 2026): Malaysian searchers say "hair fall" ("hair fall treatment
+    // malaysia", 159 MY impressions at pos 20.7, GSC Aug-Nov), a phrase the page
+    // never used.
+    seoTitle: "Hair Loss & Hair Fall Treatment in Malaysia | Kaiteki",
     seoDescription:
-      "Hair loss has several patterns and causes, and a doctor identifies yours before any treatment. Book a free hair loss consultation with Kaiteki today.",
+      "Hair fall, thinning or patches? A doctor finds the cause first, with blood tests where needed, before any treatment. Book a free hair loss consultation at Kaiteki.",
     // ── 01 · Pexels (pexels.com/photo/9755382), mirrored and faded into the
     // page on the right; uploaded by hand (`manual` in config/concern-media.json).
     banner: {
@@ -4283,6 +4312,8 @@ export const concerns: Concern[] = [
         heading: "What counts as hair loss?",
         body: [
           "Each follicle moves through a repeating cycle: an active growing phase lasting years, a short transitional phase, and a resting phase after which the hair sheds and the follicle can begin again. Hair loss becomes a concern when the balance shifts, and the reason it has shifted matters more than the shedding itself.",
+          // kt114: the searcher's word, restated from this page's facts and FAQ.
+          "In Malaysia it is often called hair fall. Losing some hair every day is normal; what is worth having checked is more shedding than is usual for you, sustained over weeks, a parting or hairline that looks different from a year or two ago, or a patch where hair has gone.",
         ],
       },
     ],
@@ -4411,9 +4442,8 @@ export const concerns: Concern[] = [
     treatmentWhy: {
       "exosome-therapy": {
         why: "For supporting the scalp alongside medical treatment",
-        body: "A regenerative preparation applied to the scalp to support the follicular environment. The evidence base is still developing, and it is offered as an adjunct to medical management rather than as a treatment for hair loss in its own right.",
-      },
-    },
+        body: "A regenerative preparation applied to the scalp to support the follicular environment. It is offered as an adjunct to medical management rather than as a treatment for hair loss in its own right.",
+      },    },
 
     // ── results
     results: [
@@ -4486,10 +4516,6 @@ export const concerns: Concern[] = [
         {
           lead: "Common and usually temporary",
           body: "Scalp tenderness, redness, mild swelling and itching after in-clinic treatment, usually settling within a few days. Some people notice a brief increase in shedding early in a course, which your doctor should warn you about in advance.",
-        },
-        {
-          lead: "The evidence base is still developing",
-          body: "Regenerative treatments for hair are an active area of research rather than settled practice.",
         },
         {
           lead: "Treating the wrong thing",
@@ -5229,12 +5255,15 @@ export const concerns: Concern[] = [
     seoDescription:
       "Thread veins, spider veins and persistent redness have several causes. A doctor assesses the type before any treatment. Book a free consultation today.",
 
-    // ── 01 · Pexels (pexels.com/photo/1138531), skin close-up faded into the
-    // page on the right; uploaded by hand (`manual` in config/concern-media.json).
+    // ── 01 · Pexels (pexels.com/photo/8669724), portrait placed hard left with
+    // its right edge faded into the page colour; the mobile crop fills the
+    // width. Uploaded by hand (`manual` in config/concern-media.json).
+    // Replaced the magnified cheek close-up (pexels 1138531, banner-skin.jpg,
+    // kept in R2) on 2026-11-20 because it read as jarring at banner size.
     banner: {
-      src: "https://cdn.kaiteki.my/concerns/vascular-lesions/banner-skin.jpg",
-      sm: "https://cdn.kaiteki.my/concerns/vascular-lesions/banner-skin-mobile.jpg",
-      alt: "Illustrative photograph: close-up of the lower face in profile with visible redness across the cheek",
+      src: "https://cdn.kaiteki.my/concerns/vascular-lesions/banner-calm.jpg",
+      sm: "https://cdn.kaiteki.my/concerns/vascular-lesions/banner-calm-mobile.jpg",
+      alt: "Illustrative photograph: a smiling woman in a lilac shirt resting both hands on her cheeks",
     },
 
     // ── 02 · process facts. Nothing about clearance or how quickly anything
@@ -5538,10 +5567,13 @@ export const concerns: Concern[] = [
 
     // ── 01 · Pexels (pexels.com/photo/5000223), recropped with the wall
     // extended right so the copy sits on plain white. Uploaded by hand
-    // (`manual` in config/concern-media.json).
+    // (`manual` in config/concern-media.json). Colour-corrected 2026-11-20
+    // (banner-warm): the wall read cool green-grey (216,227,230) beside the
+    // other banners, so R/G/B were scaled 1.083/1.009/0.965 to bring it to a
+    // warm off-white (233,229,222). The uncorrected pair stays in R2.
     banner: {
-      src: "https://cdn.kaiteki.my/concerns/excessive-sweating/banner.jpg",
-      sm: "https://cdn.kaiteki.my/concerns/excessive-sweating/banner-mobile.jpg",
+      src: "https://cdn.kaiteki.my/concerns/excessive-sweating/banner-warm.jpg",
+      sm: "https://cdn.kaiteki.my/concerns/excessive-sweating/banner-warm-mobile.jpg",
       alt: "Illustrative photograph: a woman in a sports top dabbing her face with a white towel, against a white brick wall",
     },
 

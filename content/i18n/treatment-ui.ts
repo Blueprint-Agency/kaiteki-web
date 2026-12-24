@@ -47,10 +47,6 @@ export type TreatmentUi = {
   bottomHeading: string;
   bottomBody: string; // "{name}"
   bottomCta: string;
-  /** Derived fact-rail labels, for treatments without authored facts. */
-  factSession: string;
-  factSessions: string;
-  factDowntime: string;
   imageAlt: string; // "{name}"
   cardAlt: string; // "{name}"
 };
@@ -101,9 +97,6 @@ const en: TreatmentUi = {
   bottomBody:
     "The consultation is free, takes about 20 to 30 minutes, and there is no obligation to book treatment afterwards. A doctor will examine your skin and tell you whether {name} is appropriate, and if it isn’t, what would be.",
   bottomCta: "Ask about this treatment",
-  factSession: "Typical session time",
-  factSessions: "Typical sessions",
-  factDowntime: "Downtime",
   imageAlt: "{name} treatment at Kaiteki Skin Aesthetic Clinic Malaysia",
   cardAlt: "{name} treatment at Kaiteki Skin Aesthetic Clinic",
 };
@@ -149,9 +142,6 @@ const zh: TreatmentUi = {
   bottomBody:
     "咨询免费，约20至30分钟，之后也不必一定要做疗程。医生会检查你的皮肤，告诉你{name}是否适合；如果不适合，什么才适合。",
   bottomCta: "WhatsApp 询问这项疗程",
-  factSession: "一般疗程时间",
-  factSessions: "一般疗程次数",
-  factDowntime: "恢复期",
   imageAlt: "Kaiteki 皮肤医美诊所的{name}疗程",
   cardAlt: "Kaiteki 皮肤医美诊所的{name}疗程",
 };
@@ -202,9 +192,6 @@ const ms: TreatmentUi = {
   bottomBody:
     "Konsultasi adalah percuma, mengambil masa kira-kira 20 hingga 30 minit, dan tiada paksaan untuk membuat rawatan selepas itu. Doktor akan memeriksa kulit anda dan memberitahu sama ada {name} sesuai, dan jika tidak, apa yang sesuai.",
   bottomCta: "Tanya tentang rawatan ini",
-  factSession: "Tempoh sesi biasa",
-  factSessions: "Bilangan sesi biasa",
-  factDowntime: "Downtime",
   imageAlt: "Rawatan {name} di Kaiteki Skin Aesthetic Clinic",
   cardAlt: "Rawatan {name} di Kaiteki Skin Aesthetic Clinic",
 };

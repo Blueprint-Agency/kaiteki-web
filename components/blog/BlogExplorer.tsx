@@ -114,7 +114,7 @@ function score(post: IndexedPost, words: string[]): number {
 const newest = (a: IndexedPost, b: IndexedPost) => (a.publishedAt < b.publishedAt ? 1 : -1);
 
 const control =
-  "w-full appearance-none rounded-full border border-hairline bg-surface py-2.5 text-sm text-espresso outline-none transition-colors focus:border-mocha";
+  "min-h-[40px] w-full appearance-none rounded-full border border-hairline bg-surface py-2.5 text-sm sm:min-h-0 text-espresso outline-none transition-colors focus:border-mocha";
 
 function Select({
   label,
@@ -273,7 +273,7 @@ export function BlogExplorer({
         ref={rowRef}
         // Sticky from sm only: on a phone the search plus a 2×2 of menus would
         // hold a fifth of the screen for the whole scroll.
-        className="z-30 -mx-5 border-b border-hairline bg-page px-5 pb-4 pt-3 sm:sticky sm:top-[68px] sm:mx-0 sm:px-0"
+        className="z-30 -mx-5 border-b border-hairline bg-page px-5 pb-4 pt-3 sm:sticky sm:top-[var(--header-h)] sm:mx-0 sm:px-0"
       >
         <div className="flex flex-col gap-3 lg:flex-row lg:items-center">
           <div className="relative flex-1">
@@ -288,16 +288,16 @@ export function BlogExplorer({
               onFocus={() => !index && loadIndex().catch(() => {})}
               placeholder={scope ? `Search ${scope.toLowerCase()}…` : "Search articles, treatments, concerns…"}
               aria-label="Search the blog"
-              className={`${control} pl-11 pr-10 placeholder:text-ink-500 [&::-webkit-search-cancel-button]:hidden`}
+              className={`${control} pl-11 pr-[44px] sm:pr-10 placeholder:text-ink-500 [&::-webkit-search-cancel-button]:hidden`}
             />
             {state.q && (
               <button
                 type="button"
                 onClick={() => update({ q: "" })}
                 aria-label="Clear search"
-                className="absolute right-3 top-1/2 -translate-y-1/2 text-ink-500 hover:text-espresso"
+                className="absolute right-1 top-1/2 grid size-[40px] -translate-y-1/2 place-items-center text-ink-500 hover:text-espresso sm:right-3 sm:size-auto"
               >
-                <X size={16} />
+                <X size={16} className="size-[18px] sm:size-4" />
               </button>
             )}
           </div>
@@ -347,7 +347,7 @@ export function BlogExplorer({
             <button
               type="button"
               onClick={() => update({ ...EMPTY })}
-              className="font-medium text-accent underline decoration-mocha/40 underline-offset-[3px] hover:text-espresso"
+              className="inline-flex min-h-[32px] shrink-0 items-center font-medium text-accent underline decoration-mocha/40 underline-offset-[3px] hover:text-espresso sm:min-h-0"
             >
               Clear all
             </button>
@@ -360,7 +360,11 @@ export function BlogExplorer({
       ) : !index ? (
         <div className="py-16 text-center text-ink-700">
           {failed ? (
-            <button type="button" onClick={fetchIndex} className="font-medium text-accent underline">
+            <button
+              type="button"
+              onClick={fetchIndex}
+              className="inline-flex min-h-[40px] items-center font-medium text-accent underline sm:min-h-0"
+            >
               Search could not load. Try again
             </button>
           ) : (

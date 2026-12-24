@@ -24,7 +24,7 @@ import { PAGE_WA } from "@/lib/wa";
 const PATH = "/anniversary/2026";
 const TITLE = "Kaiteki | 7 Years of Confidence";
 const DESCRIPTION =
-  "Celebrate Kaiteki's 7th anniversary. Discover our Positive Face Project and visit one of nine branches across Malaysia.";
+  "Celebrate Kaiteki's 7th anniversary. Discover our Positive Face Project and visit one of ten branches across Malaysia.";
 const SHARE_IMAGE = "https://cdn.kaiteki.my/images/promos/anniversary-2026-1.jpg";
 
 export function anniversary2026Meta() {
@@ -35,9 +35,11 @@ const si = (i: number): CSSProperties => ({ "--i": i } as CSSProperties);
 
 // Non-WhatsApp buttons. Espresso, so the green stays reserved for WhatsApp.
 const BTN =
-  "inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-semibold transition-colors active:scale-[0.98]";
-const BTN_SOLID = `${BTN} bg-espresso text-ink-on-dark hover:bg-ink-700`;
-const BTN_OUTLINE = `${BTN} border border-espresso text-espresso hover:bg-espresso hover:text-ink-on-dark`;
+  "inline-flex items-center justify-center rounded-full px-6 py-3 font-semibold transition-colors active:scale-[0.98] sm:min-h-0 sm:text-sm";
+// Phone: the solid one is the section's main action (44px, 15px label); the
+// outline one is secondary (40px, 14px). From `sm` both go back to a 14px label.
+const BTN_SOLID = `${BTN} min-h-[44px] text-base bg-espresso text-ink-on-dark hover:bg-ink-700`;
+const BTN_OUTLINE = `${BTN} min-h-[40px] text-[0.875rem] border border-espresso text-espresso hover:bg-espresso hover:text-ink-on-dark`;
 
 export function Anniversary2026() {
   return (
@@ -92,11 +94,11 @@ function Hero() {
 /** The large "7" with "Years of Kaiteki" beneath it, set in an arch. */
 function SevenMark() {
   return (
-    <div className="relative mx-auto w-full max-w-[300px] sm:max-w-[380px] lg:mr-0 lg:max-w-[420px]">
+    <div className="relative mx-auto w-full max-w-[240px] sm:max-w-[380px] lg:mr-0 lg:max-w-[420px]">
       <div className="hero-arch relative aspect-[4/5] overflow-hidden rounded-t-full rounded-b-[10px] bg-[radial-gradient(circle_at_50%_40%,#f9eee9_0%,#e9d2ca_50%,#c6aa93_100%)] ring-1 ring-hairline">
         <Dandelion />
         <div aria-hidden className="absolute inset-0 flex items-center justify-center pt-[4%]">
-          <span className="relative font-display text-[clamp(11rem,28vw,20rem)] font-[340] leading-none text-white/80 [text-shadow:0_6px_30px_rgb(118_91_78/0.35)]">
+          <span className="relative font-display text-[clamp(8.5rem,28vw,20rem)] font-[340] leading-none text-white/80 [text-shadow:0_6px_30px_rgb(118_91_78/0.35)]">
             7
             <Sparkle size={34} className="absolute -right-6 top-8 text-white" />
           </span>
@@ -133,10 +135,10 @@ function Theme() {
       <Container className="reveal grid items-center gap-10 py-16 sm:py-24 lg:grid-cols-2 lg:gap-14">
         <div
           aria-hidden
-          className="relative flex min-h-[240px] items-center justify-center overflow-hidden rounded-[10px] bg-[linear-gradient(145deg,#d9bdb5,#f8ede4)] p-8 text-center sm:min-h-[340px] lg:min-h-[410px]"
+          className="relative flex min-h-[180px] items-center justify-center overflow-hidden rounded-[10px] bg-[linear-gradient(145deg,#d9bdb5,#f8ede4)] p-8 text-center sm:min-h-[340px] lg:min-h-[410px]"
         >
           <Dandelion className="opacity-70" />
-          <p className="relative font-display text-[clamp(2.2rem,1.5rem+2.6vw,3.25rem)] font-[380] italic leading-[1.1] text-white [text-shadow:0_2px_18px_rgb(118_91_78/0.3)]">
+          <p className="relative font-display text-[clamp(1.75rem,1.2rem+2.6vw,3.25rem)] font-[380] italic leading-[1.1] text-white [text-shadow:0_2px_18px_rgb(118_91_78/0.3)]">
             The Positive
             <br />
             Face Project
@@ -248,14 +250,14 @@ function Branches() {
             Find your <span className="h-em">Kaiteki.</span>
           </h2>
           <p className="mt-4 text-lg leading-relaxed text-ink-700">
-            Nine branches across Kuala Lumpur, Selangor, Johor and Sabah.
+            Ten branches across Kuala Lumpur, Selangor, Johor and Sabah.
           </p>
         </div>
         <ul className="mt-10 grid grid-cols-2 gap-3 lg:grid-cols-3">
           {branches.map((b) => (
             <li
               key={b.slug}
-              // Two columns below lg leave the ninth card alone; centre it.
+              // Two columns below lg leave an odd last card alone; centre it.
               className="reveal flex flex-col items-center rounded-[10px] border border-hairline bg-surface px-3 py-5 text-center sm:items-start sm:p-6 sm:text-left max-lg:last:odd:col-span-2 max-lg:last:odd:mx-auto max-lg:last:odd:w-[calc(50%-0.375rem)]"
             >
               <p className="kicker !tracking-[0.1em] sm:!tracking-[0.16em]">{b.region}</p>

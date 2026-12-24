@@ -35,7 +35,7 @@ const en: ConcernsHubCopy = {
     "Tell us the concern. Each guide below is reviewed by a doctor and explains what they look for, what options exist, and what to realistically expect.",
   approachHeading: "How we approach your concern",
   approachBody:
-    "Every concern is different, and so is every person’s skin. At Kaiteki, treatment always starts with a doctor’s assessment. We look at your skin type, history and goals before recommending any option. This applies at all nine branches, with the same standard of care.",
+    "Every concern is different, and so is every person’s skin. At Kaiteki, treatment always starts with a doctor’s assessment. We look at your skin type, history and goals before recommending any option. This applies at all ten branches, with the same standard of care.",
   explorer: { all: "All concerns", tabs: { Skin: "Skin", "Face & Eyes": "Face & Eyes", "Hair & Body": "Hair & Body" }, explore: "Explore options" },
   cardAlt: "{name}, skin concern treated at Kaiteki Skin Aesthetic Clinic",
 };
@@ -50,7 +50,7 @@ const zh: ConcernsHubCopy = {
   intro: "告诉我们你的困扰。以下每一篇指南都由医生审阅，说明医生会看什么、有哪些选择，以及可以实际期待什么。",
   approachHeading: "我们如何处理你的皮肤问题",
   approachBody:
-    "每一种皮肤问题都不同，每个人的皮肤也不同。在 Kaiteki，疗程一定从医生评估开始。我们会先了解你的肤质、过往状况和期望，才建议任何选择。全马9间分店都是同一个标准。",
+    "每一种皮肤问题都不同，每个人的皮肤也不同。在 Kaiteki，疗程一定从医生评估开始。我们会先了解你的肤质、过往状况和期望，才建议任何选择。全马10间分店都是同一个标准。",
   explorer: { all: "所有皮肤问题", tabs: { Skin: "皮肤", "Face & Eyes": "脸部与眼部", "Hair & Body": "头发与身体" }, explore: "了解处理方式" },
   cardAlt: "{name}，Kaiteki 皮肤医美诊所处理的皮肤问题",
   picker: {
@@ -74,7 +74,7 @@ const ms: ConcernsHubCopy = {
     "Beritahu kami masalahnya. Setiap panduan di bawah disemak oleh doktor dan menerangkan apa yang doktor perhatikan, pilihan yang ada, dan apa yang boleh dijangka secara realistik.",
   approachHeading: "Cara kami menangani masalah kulit anda",
   approachBody:
-    "Setiap masalah kulit berbeza, begitu juga kulit setiap orang. Di Kaiteki, rawatan sentiasa bermula dengan penilaian doktor. Kami melihat jenis kulit, sejarah dan matlamat anda sebelum mencadangkan sebarang pilihan. Ini terpakai di kesemua sembilan cawangan, dengan standard penjagaan yang sama.",
+    "Setiap masalah kulit berbeza, begitu juga kulit setiap orang. Di Kaiteki, rawatan sentiasa bermula dengan penilaian doktor. Kami melihat jenis kulit, sejarah dan matlamat anda sebelum mencadangkan sebarang pilihan. Ini terpakai di kesemua sepuluh cawangan, dengan standard penjagaan yang sama.",
   explorer: { all: "Semua masalah kulit", tabs: { Skin: "Kulit", "Face & Eyes": "Muka & Mata", "Hair & Body": "Rambut & Badan" }, explore: "Lihat pilihan rawatan" },
   cardAlt: "{name}, masalah kulit yang dirawat di Kaiteki Skin Aesthetic Clinic",
   picker: {

@@ -91,7 +91,8 @@ export interface Treatment {
   // optional: a block renders only when its data exists, so switching a block
   // off is a data edit, not a code edit. Block IDs match the spec.
 
-  /** T-02 fact strip. Exactly three PROCESS facts — never a time-to-result. */
+  /** @deprecated No longer rendered: the fact strip was removed site-wide
+   *  (2026-11). Kept only until the data is stripped from content/; then delete. */
   facts?: { value: string; label: string }[];
   /** T-03 jump nav. No longer rendered: the horizontal bar retired with the
    *  heading gutter (docs/14 §"The contents rail"), and the sticky contents
@@ -133,8 +134,10 @@ export interface Treatment {
     cannotDo: string[];
     disclose: string;
   };
-  /** T-13 cost factors. Factors only — no figures, no ranges, no "from RM". */
-  costFactors?: { intro: string; factors: string[]; outro?: string };
+  /** T-13 cost factors. Factors only — no figures, no ranges, no "from RM".
+   *  `heading` replaces the shared "What affects the number of sessions, and
+   *  the cost" where a page has a price query worth naming in its H2 (kt112). */
+  costFactors?: { heading?: string; intro: string; factors: string[]; outro?: string };
   /** T-14 manufacturer images (Full only). Labelled in four places or omitted
    *  entirely — never shipped half-labelled (rule R-07). */
   manufacturerImages?: { src: string; alt: string; caption: string }[];
@@ -164,6 +167,12 @@ export interface Treatment {
 
 export type TechType = "device" | "injectable";
 
+/** A technology page section. `links` render under its copy as contextual
+ *  routes to related pages: `href` is fixed, `label` is translated copy. */
+export interface TechSection extends Section {
+  links?: { label: string; href: string }[];
+}
+
 /** A device or injectable that powers one or more treatments. Its link to a
  *  treatment is the ONLY authored edge (many-to-many); concerns are derived. */
 export interface Technology {
@@ -183,7 +192,7 @@ export interface Technology {
   /** One compliant, factual sentence. */
   summary: string;
   /** Optional rich body — carried over for the 3 converted pages. */
-  sections?: Section[];
+  sections?: TechSection[];
   faqs?: Faq[];
   /**
    * 40-60 word answer-first capsule, as treatment and concern pages carry
@@ -193,12 +202,8 @@ export interface Technology {
    * sameness problem in miniature (docs/16 R4).
    */
   leadAnswer?: string;
-  /**
-   * Up to three extractable facts for the rail — depth reached, energy type,
-   * session length, how long it lasts. Deliberately different per page: this
-   * is one of the two places a technology page can carry something only it can
-   * say (docs/16 R4).
-   */
+  /** @deprecated No longer rendered: the fact strip was removed site-wide
+   *  (2026-11). Kept only until the data is stripped from content/; then delete. */
   facts?: { value: string; label: string }[];
   /**
    * "What affects the cost" — factors only. **Never a figure, a range or a
@@ -208,6 +213,20 @@ export interface Technology {
   costFactors?: { intro: string; factors: string[]; outro?: string };
   /** Optional device-brand logo (existing /images/tech logos). */
   device?: string;
+  /**
+   * The clinic's own before/after photographs of this product, under the
+   * conditions of ADR-0001 §3 (captioned, disclaimed, never schema). Unlike a
+   * treatment page these are credited to the product, because the clinic
+   * filed them by it (docs/adr/0001-before-after-imagery.md §7).
+   */
+  results?: Concern["results"];
+  /**
+   * Visual blocks rendered after `sections`, in order, each with its own h2 and
+   * anchor (components/tech-blocks.tsx). For pages that read better scanned than
+   * read: icon cards, a timeline, chips, a callout, paired checklists, or a
+   * named diagram. Content stays here; the component only lays it out.
+   */
+  blocks?: TechBlock[];
   reviewedBy?: string;
   lastReviewed?: string;
   /** SEO-optimized <title>, 50–60 chars, brand baked in (docs/10). */
@@ -215,6 +234,58 @@ export interface Technology {
   /** SEO meta description, 140–160 chars (docs/10). */
   seoDescription?: string;
 }
+
+/** Icon names a technology block may use (components/tech-blocks.tsx maps them). */
+export type TechIcon =
+  | "droplet" | "sparkle" | "layers" | "syringe" | "beaker" | "heart" | "eye" | "clock"
+  | "shield" | "check" | "x" | "sun" | "tone" | "waves" | "texture" | "calendar" | "search" | "chat";
+
+/** One visual block on a technology page. `heading` is the h2 and the anchor. */
+export type TechBlock =
+  | {
+      kind: "cards";
+      heading: string;
+      intro?: string;
+      items: { icon: TechIcon; eyebrow: string; title: string; body: string; highlight?: string }[];
+    }
+  | {
+      kind: "diagram";
+      heading: string;
+      intro?: string;
+      /** A named, hand-drawn SVG. `ecm-scaffold`: the dermal framework, intact,
+       *  thinned with age, and with booster particles settling into the gaps. */
+      diagram: "ecm-scaffold";
+      panels: { title: string; body: string }[];
+      caption: string;
+    }
+  | {
+      kind: "steps";
+      heading: string;
+      intro?: string;
+      items: { icon: TechIcon; title: string; body: string; tag?: string }[];
+      note?: string;
+    }
+  | {
+      kind: "chips";
+      heading: string;
+      intro?: string;
+      items: { icon: TechIcon; label: string }[];
+      note?: string;
+    }
+  | {
+      kind: "callout";
+      heading: string;
+      badge: string;
+      points: string[];
+      note: string;
+    }
+  | {
+      kind: "checklists";
+      heading: string;
+      intro?: string;
+      columns: { title: string; tone: "avoid" | "neutral"; items: string[] }[];
+      note?: string;
+    };
 
 /** A bold lead-in bullet: `lead` renders semibold, `body` plain after it. */
 export interface LeadIn {
@@ -300,8 +371,8 @@ export interface Concern {
   /** From config/concerns.json. `lite` omits block 10 and targets 8 FAQs. */
   depth?: "full" | "lite";
 
-  /** C-02 fact strip. Exactly three neutral PROCESS facts — never a
-   *  time-to-result, which would be an outcome claim (rule R-01). */
+  /** @deprecated No longer rendered: the fact strip was removed site-wide
+   *  (2026-11). Kept only until the data is stripped from content/; then delete. */
   facts?: { value: string; label: string }[];
   /** C-02b jump nav. Max 7; `id` must match a rendered block anchor (R-13). */
   jumpNav?: { id: string; label: string }[];
@@ -410,8 +481,9 @@ export interface Branch {
   city: string;
   state: string;
   region: Region;
-  /** Photo under https://cdn.kaiteki.my/images/branches/. */
-  photo: string;
+  /** Photo under https://cdn.kaiteki.my/images/branches/. Unset for a new branch
+   *  the clinic has not photographed yet: the logo stands in (BranchPhotoFallback). */
+  photo?: string;
   /** Extra branch photos (storefront, interior) shown after `photo` in the
    *  swipeable cover gallery. */
   photos?: string[];
@@ -440,6 +512,10 @@ export interface Branch {
   parking?: string;
   /** 1–2 sentence branch-specific intro (unique per branch; beats a templated line). */
   gettingHere?: string;
+  /** Optional branch-specific section under "Find us": its own H2 and a few
+   *  paragraphs, for a branch whose page needs local copy beyond the template
+   *  (kt115). Facts already in this file only, nothing inferred. */
+  about?: { heading: string; body: string[] };
   /** Geo coordinates — enable schema `geo` + map pack. Client data (docs/05 §9);
    *  left undefined until verified so no wrong coordinates ship. */
   lat?: number;
@@ -520,6 +596,46 @@ export interface Product {
   highlights?: string[];
   /** Concern slugs this product relates to — drives internal cross-linking. */
   concerns?: string[];
+  /** Rich detail-page content. Only products that carry it get a
+   *  `/products/[slug]` page: the route's generateStaticParams lists exactly
+   *  the products with this field and every other slug 404s, so a catalogue
+   *  card never gets a thin page (docs/02 §8.3, §8.8). */
+  page?: ProductPage;
+}
+
+/** A section of a product detail page: a heading, prose paragraphs and an
+ *  optional rule-divided list. */
+export interface ProductSection {
+  heading: string;
+  body: string[];
+  list?: string[];
+}
+
+/** The authored content of a `/products/[slug]` page. Product facts only: no
+ *  efficacy or outcome claims, no ingredient, test result or rating that the
+ *  product record does not carry. Translated per locale as
+ *  content/i18n/products/<locale>.json → <slug>.page. */
+export interface ProductPage {
+  /** <title>, brand baked in. */
+  seoTitle: string;
+  /** Meta description, 140–160 chars. */
+  seoDescription: string;
+  /** Answer-first capsule under the hero (rendered with LeadAnswer). */
+  leadAnswer: string;
+  /** What it is, then who it suits: rendered in that order and anchored
+   *  #what-it-is and #who-it-suits. */
+  sections: ProductSection[];
+  howToUse: {
+    heading: string;
+    intro: string;
+    steps: { title: string; body: string }[];
+    /** Closing paragraph under the steps. */
+    note: string;
+  };
+  /** How it fits around clinic treatments; the product's `concerns` render as
+   *  cards beneath it. */
+  withTreatments: { heading: string; body: string[]; concernsHeading: string };
+  faqs: Faq[];
 }
 
 /**

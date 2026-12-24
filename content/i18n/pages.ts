@@ -31,17 +31,70 @@ export type LocalePageEntry =
 // doctor has read yet. Their signed date covers the earlier text only. The new
 // strings are the ones added in the commit that published them; send those to
 // each page's reviewer, and correct any line they change.
+// 2026-11-17 (kt111-kt115): the same arrangement, not yet approved by the owner
+// for this batch. /treatments/pico-laser, /treatments/laser-hair-removal,
+// /concerns/dark-eye-circles, /concerns/hair-loss and
+// /locations/pelangi-johor-bahru carry 中文 and BM strings drafted by Claude
+// (33 per locale, plus the Pelangi `about` and meta in locations.ts) that no
+// doctor has read. Their signed dates cover the earlier text only.
+// 2026-11-27: five new device pages (picocare, density, deusaderm,
+// belotero-revive, nctf) are drafts, each naming the doctor who reads them; the
+// ECM skin booster joins them the same day. The parent treatment pages are
+// already signed, and their 中文 and BM strings for the new products were
+// drafted by Claude and not yet read: on /treatments/pico-laser,
+// /treatments/radiofrequency, /treatments/skin-booster and
+// /treatments/bio-stimulator, the variantModule heading, intro and new cards,
+// the device-count fact, the radiofrequency leadAnswer, the pico FAQ "Is Pico
+// laser the same as PicoSure?", and the new avoidIf items on skin-booster and
+// bio-stimulator; on /technology/potenza, the corrected manufacturer lines
+// (Jeisys Medical, not Cynosure Lutronic). Send those to each page's reviewer.
+// 2026-11-28: /treatments/k-premium-lifting (Kaiteki's Ultherapy + Oligio X
+// plan) is a draft naming Dr Chew, who reviewed both device pages. It was
+// drafted the same day as /technology/k-premium-lifting, then simplified and
+// moved to the treatment template before anything went live, so no redirect.
+// Its English page carries no reviewer byline until Dr Chew has read it. Those
+// two device pages are signed, so they gain only navigation, in English, 中文
+// and BM: one link label to the plan (under "How Oligio X heats the skin from
+// the inside" and "Which layers does Ultherapy treat, and at what depths?").
+// The combining FAQs drafted for them were held back so no signed page shows a
+// review date over medical copy its doctor has not read; they can return once
+// Dr Chew signs the plan. Send the two labels to Dr Chew.
+// 2026-11-28: /technology/onda-face is a draft for Dr Tim Chua, who reviewed
+// onda-coolwaves. That signed page gains one string drafted by Claude and not
+// yet read: the link label under "Onda for Body or Onda for Face" pointing to
+// the new page. Send it to him with the draft.
 export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntry>> = {
   zh: {
-    // Blog (kt105, 2026-11-09): drafts until the reviewer signs. The hub is
-    // signed by Dr Chew like the other hubs once its first post is signed.
-    "/blog": { status: "draft", doctor: "dr-chew-yuhhui" },
-    "/blog/after-facial-laser-aftercare": { status: "draft" },
-    "/blog/melasma-vs-pigmentation": { status: "draft" },
-    "/blog/darkening-after-laser": { status: "draft" },
-    "/blog/nasolabial-folds": { status: "draft" },
-    "/blog/fat-freezing-aftercare": { status: "draft" },
-    "/blog/skin-booster-vs-microneedling": { status: "draft" },
+    // Blog (kt105-kt110): each post signed by its reviewer, the hub by Dr Chew
+    // like the other hubs, all reported read by the owner on 2026-11-10.
+    "/blog": { status: "signed", date: "2026-11-10", doctor: "dr-chew-yuhhui" },
+    "/blog/after-facial-laser-aftercare": { status: "signed", date: "2026-11-10" },
+    "/blog/melasma-vs-pigmentation": { status: "signed", date: "2026-11-10" },
+    "/blog/darkening-after-laser": { status: "signed", date: "2026-11-10" },
+    "/blog/nasolabial-folds": { status: "signed", date: "2026-11-10" },
+    "/blog/fat-freezing-aftercare": { status: "signed", date: "2026-11-10" },
+    "/blog/skin-booster-vs-microneedling": { status: "signed", date: "2026-11-10" },
+    // kt102 and kt104: drafted 2026-11-20 from the signed English posts and
+    // reported signed by the owner the same day.
+    "/blog/ice-pick-scars": { status: "signed", date: "2026-11-20" },
+    "/blog/sculptra-vs-radiesse": { status: "signed", date: "2026-11-20" },
+    // December batch (kt125–kt133), drafted by Claude 2026-12-06. Published 2026-12-07 on the
+    // owner's instruction before any doctor read the translation: the signed date marks
+    // publication, not a reading. Send each post to its English reviewer and correct any
+    // line they change.
+    "/blog/glowing-skin-before-chinese-new-year": { status: "signed", date: "2026-12-07" },
+    "/blog/double-chin": { status: "signed", date: "2026-12-07" },
+    "/blog/masseter-toxin": { status: "signed", date: "2026-12-07" },
+    "/blog/dull-skin": { status: "signed", date: "2026-12-07" },
+    "/blog/eye-bags": { status: "signed", date: "2026-12-07" },
+    "/blog/cystic-acne": { status: "signed", date: "2026-12-07" },
+    // December comparison batch (kt126, kt147, kt158, kt185), drafted by Claude 2026-12-16.
+    // Published the same day on the owner's instruction: the signed date marks publication. No
+    // signed review file had been received; correct any line a doctor changes.
+    "/blog/milia-seeds": { status: "signed", date: "2026-12-16" },
+    "/blog/thermage-vs-ultherapy": { status: "signed", date: "2026-12-16" },
+    "/blog/lifting-facial-vs-hifu-vs-rf": { status: "signed", date: "2026-12-16" },
+    "/blog/nctf-vs-rejuran": { status: "signed", date: "2026-12-16" },
     "/": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/concerns": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/treatments": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
@@ -49,10 +102,14 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     "/technology/alma": { status: "signed", date: "2026-10-28" },
     "/technology/art-filler": { status: "signed", date: "2026-10-28" },
     "/technology/belotero": { status: "signed", date: "2026-10-28" },
+    "/technology/belotero-revive": { status: "draft", doctor: "dr-jeremy-low" },
     "/technology/btl-exilis": { status: "signed", date: "2026-10-28" },
     "/technology/coolsculpting": { status: "signed", date: "2026-10-28" },
     "/technology/cooltech": { status: "signed", date: "2026-10-28" },
+    "/technology/density": { status: "draft", doctor: "dr-hong-peiyi" },
     "/technology/dermav": { status: "signed", date: "2026-10-28" },
+    "/technology/deusaderm": { status: "draft", doctor: "dr-jacqueline-tan" },
+    "/technology/ecm-skin-booster": { status: "draft", doctor: "dr-hong-peiyi" },
     "/technology/ellanse": { status: "signed", date: "2026-10-28" },
     "/technology/fotona-pqx": { status: "signed", date: "2026-10-28" },
     "/technology/fotona-sp-dynamis": { status: "signed", date: "2026-10-28" },
@@ -64,8 +121,11 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     "/technology/lifthera": { status: "signed", date: "2026-10-28" },
     "/technology/m22-ipl": { status: "signed", date: "2026-10-28" },
     "/technology/morpheus8": { status: "signed", date: "2026-10-28" },
+    "/technology/nctf": { status: "draft", doctor: "dr-joaan-kong" },
     "/technology/oligio": { status: "signed", date: "2026-10-28" },
     "/technology/onda-coolwaves": { status: "signed", date: "2026-10-28" },
+    "/technology/onda-face": { status: "draft", doctor: "dr-tim-chua" },
+    "/technology/picocare": { status: "draft", doctor: "dr-calvin-tan" },
     "/technology/picosure": { status: "signed", date: "2026-10-28" },
     "/technology/plinest": { status: "signed", date: "2026-10-28" },
     "/technology/potenza": { status: "signed", date: "2026-10-28" },
@@ -88,6 +148,8 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     "/locations/bukit-jalil": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/locations/four-seasons-kl": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/locations/petaling-jaya": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
+    // Tenth branch. Sign-off reported by the owner, 2026-12-16.
+    "/locations/kota-damansara": { status: "signed", date: "2026-12-16", doctor: "dr-chew-yuhhui" },
     "/locations/kota-kemuning": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/locations/southkey-johor-bahru": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/locations/pelangi-johor-bahru": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
@@ -114,6 +176,7 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     "/doctors/dr-chloe-wan": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/doctors/dr-say-wei-xian": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/doctors/dr-hong-peiyi": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
+    "/doctors/dr-yeoh-yu-jing": { status: "draft", doctor: "dr-chew-yuhhui" },
     "/our-story": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/products": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/privacy": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
@@ -126,10 +189,21 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     "/treatments/fat-freezing": { status: "signed", date: "2026-10-28" },
     "/treatments/fotona-4d": { status: "signed", date: "2026-10-28" },
     "/treatments/hifu": { status: "signed", date: "2026-10-28" },
+    "/treatments/k-premium-lifting": { status: "draft", doctor: "dr-chew-yuhhui" },
     "/treatments/laser-hair-removal": { status: "signed", date: "2026-10-28" },
     "/treatments/microneedling": { status: "signed", date: "2026-10-28" },
     "/treatments/microwave-contouring": { status: "signed", date: "2026-10-28" },
     "/treatments/muscle-stimulation": { status: "signed", date: "2026-10-28" },
+    // 2026-11-28: Deusaderm for panda eyes, the under-eye use of
+    // /technology/deusaderm, a draft for that page's doctor. Written the same
+    // day as /technology/deusaderm-panda-eye and moved to the treatment type
+    // before it went live, so no redirect. Also drafted by Claude and not yet
+    // read: the sentence and link in the parent's under-eye section, which now
+    // point here, and the new treatment card ("For a hollow where filler is a
+    // poor fit") on the signed /concerns/dark-eye-circles, which replaces the
+    // treatmentsNote drafted earlier that day (English, 中文 and BM). Send those
+    // to each page's reviewer.
+    "/treatments/panda-eye-treatment": { status: "draft", doctor: "dr-jacqueline-tan" },
     "/treatments/pico-laser": { status: "signed", date: "2026-10-28" },
     "/treatments/radiofrequency": { status: "signed", date: "2026-10-28" },
     "/treatments/resurfacing-laser": { status: "signed", date: "2026-10-28" },
@@ -154,17 +228,44 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     "/concerns/pigmentation": { status: "signed", date: "2026-10-28" },
     "/concerns/tattoo-removal": { status: "signed", date: "2026-10-28" },
     "/concerns/vascular-lesions": { status: "signed", date: "2026-10-28" },
+    // 2026-11-28: the first product detail page. The 中文 and BM copy is drafted
+    // by Claude from the English (content/i18n/products/<locale>.json → page) and
+    // no doctor has read it, so it is a draft: it renders in dev and on staging
+    // and 404s in production until Dr Chew signs it. Products have no English
+    // reviewer, hence the named doctor.
+    "/products/doubleblock-uv-sunscreen": { status: "draft", doctor: "dr-chew-yuhhui" },
   },
   ms: {
-    // Blog (kt105, 2026-11-09): drafts until the reviewer signs. The hub is
-    // signed by Dr Chew like the other hubs once its first post is signed.
-    "/blog": { status: "draft", doctor: "dr-chew-yuhhui" },
-    "/blog/after-facial-laser-aftercare": { status: "draft" },
-    "/blog/melasma-vs-pigmentation": { status: "draft" },
-    "/blog/darkening-after-laser": { status: "draft" },
-    "/blog/nasolabial-folds": { status: "draft" },
-    "/blog/fat-freezing-aftercare": { status: "draft" },
-    "/blog/skin-booster-vs-microneedling": { status: "draft" },
+    // Blog (kt105-kt110): each post signed by its reviewer, the hub by Dr Chew
+    // like the other hubs, all reported read by the owner on 2026-11-10.
+    "/blog": { status: "signed", date: "2026-11-10", doctor: "dr-chew-yuhhui" },
+    "/blog/after-facial-laser-aftercare": { status: "signed", date: "2026-11-10" },
+    "/blog/melasma-vs-pigmentation": { status: "signed", date: "2026-11-10" },
+    "/blog/darkening-after-laser": { status: "signed", date: "2026-11-10" },
+    "/blog/nasolabial-folds": { status: "signed", date: "2026-11-10" },
+    "/blog/fat-freezing-aftercare": { status: "signed", date: "2026-11-10" },
+    "/blog/skin-booster-vs-microneedling": { status: "signed", date: "2026-11-10" },
+    // kt102 and kt104: drafted 2026-11-20 from the signed English posts and
+    // reported signed by the owner the same day.
+    "/blog/ice-pick-scars": { status: "signed", date: "2026-11-20" },
+    "/blog/sculptra-vs-radiesse": { status: "signed", date: "2026-11-20" },
+    // December batch (kt125–kt133), drafted by Claude 2026-12-06. Published 2026-12-07 on the
+    // owner's instruction before any doctor read the translation: the signed date marks
+    // publication, not a reading. Send each post to its English reviewer and correct any
+    // line they change.
+    "/blog/glowing-skin-before-chinese-new-year": { status: "signed", date: "2026-12-07" },
+    "/blog/double-chin": { status: "signed", date: "2026-12-07" },
+    "/blog/masseter-toxin": { status: "signed", date: "2026-12-07" },
+    "/blog/dull-skin": { status: "signed", date: "2026-12-07" },
+    "/blog/eye-bags": { status: "signed", date: "2026-12-07" },
+    "/blog/cystic-acne": { status: "signed", date: "2026-12-07" },
+    // December comparison batch (kt126, kt147, kt158, kt185), drafted by Claude 2026-12-16.
+    // Published the same day on the owner's instruction: the signed date marks publication. No
+    // signed review file had been received; correct any line a doctor changes.
+    "/blog/milia-seeds": { status: "signed", date: "2026-12-16" },
+    "/blog/thermage-vs-ultherapy": { status: "signed", date: "2026-12-16" },
+    "/blog/lifting-facial-vs-hifu-vs-rf": { status: "signed", date: "2026-12-16" },
+    "/blog/nctf-vs-rejuran": { status: "signed", date: "2026-12-16" },
     "/": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/concerns": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/treatments": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
@@ -172,10 +273,14 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     "/technology/alma": { status: "signed", date: "2026-10-28" },
     "/technology/art-filler": { status: "signed", date: "2026-10-28" },
     "/technology/belotero": { status: "signed", date: "2026-10-28" },
+    "/technology/belotero-revive": { status: "draft", doctor: "dr-jeremy-low" },
     "/technology/btl-exilis": { status: "signed", date: "2026-10-28" },
     "/technology/coolsculpting": { status: "signed", date: "2026-10-28" },
     "/technology/cooltech": { status: "signed", date: "2026-10-28" },
+    "/technology/density": { status: "draft", doctor: "dr-hong-peiyi" },
     "/technology/dermav": { status: "signed", date: "2026-10-28" },
+    "/technology/deusaderm": { status: "draft", doctor: "dr-jacqueline-tan" },
+    "/technology/ecm-skin-booster": { status: "draft", doctor: "dr-hong-peiyi" },
     "/technology/ellanse": { status: "signed", date: "2026-10-28" },
     "/technology/fotona-pqx": { status: "signed", date: "2026-10-28" },
     "/technology/fotona-sp-dynamis": { status: "signed", date: "2026-10-28" },
@@ -187,8 +292,11 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     "/technology/lifthera": { status: "signed", date: "2026-10-28" },
     "/technology/m22-ipl": { status: "signed", date: "2026-10-28" },
     "/technology/morpheus8": { status: "signed", date: "2026-10-28" },
+    "/technology/nctf": { status: "draft", doctor: "dr-joaan-kong" },
     "/technology/oligio": { status: "signed", date: "2026-10-28" },
     "/technology/onda-coolwaves": { status: "signed", date: "2026-10-28" },
+    "/technology/onda-face": { status: "draft", doctor: "dr-tim-chua" },
+    "/technology/picocare": { status: "draft", doctor: "dr-calvin-tan" },
     "/technology/picosure": { status: "signed", date: "2026-10-28" },
     "/technology/plinest": { status: "signed", date: "2026-10-28" },
     "/technology/potenza": { status: "signed", date: "2026-10-28" },
@@ -211,6 +319,7 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     "/locations/bukit-jalil": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/locations/four-seasons-kl": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/locations/petaling-jaya": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
+    "/locations/kota-damansara": { status: "signed", date: "2026-12-16", doctor: "dr-chew-yuhhui" },
     "/locations/kota-kemuning": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/locations/southkey-johor-bahru": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/locations/pelangi-johor-bahru": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
@@ -237,6 +346,7 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     "/doctors/dr-chloe-wan": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/doctors/dr-say-wei-xian": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/doctors/dr-hong-peiyi": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
+    "/doctors/dr-yeoh-yu-jing": { status: "draft", doctor: "dr-chew-yuhhui" },
     "/our-story": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/products": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/privacy": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
@@ -249,10 +359,21 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     "/treatments/fat-freezing": { status: "signed", date: "2026-10-28" },
     "/treatments/fotona-4d": { status: "signed", date: "2026-10-28" },
     "/treatments/hifu": { status: "signed", date: "2026-10-28" },
+    "/treatments/k-premium-lifting": { status: "draft", doctor: "dr-chew-yuhhui" },
     "/treatments/laser-hair-removal": { status: "signed", date: "2026-10-28" },
     "/treatments/microneedling": { status: "signed", date: "2026-10-28" },
     "/treatments/microwave-contouring": { status: "signed", date: "2026-10-28" },
     "/treatments/muscle-stimulation": { status: "signed", date: "2026-10-28" },
+    // 2026-11-28: Deusaderm for panda eyes, the under-eye use of
+    // /technology/deusaderm, a draft for that page's doctor. Written the same
+    // day as /technology/deusaderm-panda-eye and moved to the treatment type
+    // before it went live, so no redirect. Also drafted by Claude and not yet
+    // read: the sentence and link in the parent's under-eye section, which now
+    // point here, and the new treatment card ("For a hollow where filler is a
+    // poor fit") on the signed /concerns/dark-eye-circles, which replaces the
+    // treatmentsNote drafted earlier that day (English, 中文 and BM). Send those
+    // to each page's reviewer.
+    "/treatments/panda-eye-treatment": { status: "draft", doctor: "dr-jacqueline-tan" },
     "/treatments/pico-laser": { status: "signed", date: "2026-10-28" },
     "/treatments/radiofrequency": { status: "signed", date: "2026-10-28" },
     "/treatments/resurfacing-laser": { status: "signed", date: "2026-10-28" },
@@ -277,5 +398,7 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     "/concerns/pigmentation": { status: "signed", date: "2026-10-28" },
     "/concerns/tattoo-removal": { status: "signed", date: "2026-10-28" },
     "/concerns/vascular-lesions": { status: "signed", date: "2026-10-28" },
+    // 2026-11-28: product detail page, a draft as in zh above.
+    "/products/doubleblock-uv-sunscreen": { status: "draft", doctor: "dr-chew-yuhhui" },
   },
 };

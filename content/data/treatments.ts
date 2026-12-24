@@ -17,10 +17,11 @@ import type { Treatment } from "@/lib/types";
 export const treatments: Treatment[] = [
   // ── Reference implementation of the v2 treatment template (config/treatments.json,
   // archetype ED, depth "full"). Copy authored in the Pico Laser page preview,
-  // 30 Jul 2026, pending Dr Chew Yuhhui's clinical sign-off. Two deliberate
-  // departures from that document, both because the source it cited is a 404:
-  // Picocare is absent from T-07 and T-15, and the fact strip says two platforms,
-  // not three. Restore both together if /technology/picocare ships.
+  // 30 Jul 2026, pending Dr Chew Yuhhui's clinical sign-off. Picocare was held
+  // out of T-07, T-15 and the fact strip until /technology/picocare shipped.
+  // Restored 27 Nov 2026 with that page: T-07 and the fact strip name it, the
+  // T-15 devices block lists it from its technology entry, and one T-16 answer
+  // mentions it.
   {
     slug: "pico-laser",
     durationDowntime: "20-40 min · Minimal downtime (1-2 days)",
@@ -43,7 +44,7 @@ export const treatments: Treatment[] = [
     // T-02 — process facts only. A time-to-result here would be an outcome
     // claim (R-01) and is medically wrong for melasma regardless.
     facts: [
-      { value: "2 pico platforms", label: "Matched to your skin type and pigment" },
+      { value: "3 pico platforms", label: "Matched to your skin type and pigment" },
       { value: "20–40 minutes", label: "Typical facial pigment appointment, including preparation" },
       { value: "Assessment first", label: "Your first visit is a doctor consultation, not a treatment" },
     ],
@@ -91,7 +92,7 @@ export const treatments: Treatment[] = [
     variantModule: {
       heading: "Which pico device, and why it matters",
       intro:
-        "Both platforms fire picosecond pulses, but their primary wavelengths differ, and wavelength changes how strongly melanin absorbs the pulse. That is a difference in energy delivery, not a ranking.",
+        "All three platforms fire picosecond pulses, but their primary wavelengths and handpieces differ, and wavelength changes how strongly melanin absorbs the pulse. That is a difference in energy delivery, not a ranking.",
       items: [
         {
           eyebrow: "755nm · Cynosure",
@@ -106,6 +107,13 @@ export const treatments: Treatment[] = [
           body: "Built around the longer 1064nm Nd:YAG wavelength, which interacts less with surface melanin and travels deeper. Often chosen where skin tone or pigment depth makes a 755nm pass less appropriate.",
           href: "/technology/fotona-pqx",
           hrefLabel: "About Fotona PQX",
+        },
+        {
+          eyebrow: "1064nm · Wontech",
+          title: "PicoCare",
+          body: "Like Fotona PQX, built around the 1064nm Nd:YAG wavelength, which interacts less with surface melanin. Where it differs is delivery: a HEXA micro-lens array for acne scar and texture passes, and optional 595nm and 660nm handpieces for tattoo colours the core wavelengths reach poorly.",
+          href: "/technology/picocare",
+          hrefLabel: "About PicoCare",
         },
       ],
     },
@@ -200,8 +208,10 @@ export const treatments: Treatment[] = [
     },
 
     // T-13 — factors only, no figures (R-03). A list so it can become a price
-    // table later without a rebuild.
+    // table later without a rebuild. The heading names the price query
+    // ("pico laser price malaysia", 110/mo, docs/03d §6) without giving a price.
     costFactors: {
+      heading: "Pico laser price in Malaysia: what affects it",
       intro:
         "Kaiteki does not quote prices online; the figure you get at consultation reflects your assessed plan. What moves it:",
       factors: [
@@ -227,9 +237,12 @@ export const treatments: Treatment[] = [
     reviewedBy: "dr-chew-yuhhui",
     lastReviewed: "2026-06-20",
     // Title drops "Tattoo" so /concerns/tattoo-removal owns tattoo queries (OV-00c).
-    seoTitle: "Pico Laser Treatment Malaysia | Pigmentation | Kaiteki",
+    // kt112 (Nov 2026): "pico laser for pigmentation" sits at pos 2.7 with 825 MY
+    // impressions and a 0.12% CTR, and "dark spot removal laser malaysia" at 17.9,
+    // so the title leads with the pigment intent the page already ranks for.
+    seoTitle: "Pico Laser Malaysia for Pigmentation & Dark Spots | Kaiteki",
     seoDescription:
-      "Pico laser at Kaiteki uses picosecond pulses for pigmentation, uneven tone and tattoo ink. A doctor assesses which device and settings suit your skin.",
+      "Pico laser for pigmentation, dark spots and uneven tone at Kaiteki: which device suits your skin, sessions, downtime, risks and what affects the price.",
     sections: [
       {
         // T-04 — para 2 is what earns the snippet / AI-answer citation.
@@ -251,14 +264,29 @@ export const treatments: Treatment[] = [
     // T-16 — 10 at Full depth, 40–55 words each, no restating a block above. Required mix: device
     // comparison, pain, session count, post-session timeline, expectations,
     // local skin tones, cost-without-a-price, then practical.
+    // kt112 (Nov 2026): four added to reach the Full-depth ten, filling the
+    // device, interval, recurrence and skin-tone slots the mix asked for. Every
+    // fact is restated from the signed PicoSure and Fotona PQX pages or from
+    // this page's own risks block: no new claim, no figure. Goes to Dr Chew
+    // Yuhhui in the offline review round, so `lastReviewed` is unchanged.
+    // 2026-11-27: the first answer now also names PicoCare, from a page still
+    // awaiting Dr Calvin Tan's review, so that line goes to both doctors.
     faqs: [
       {
+        q: "Is Pico laser the same as PicoSure?",
+        a: "No. PicoSure is one pico laser, a 755nm device made by Cynosure. “Pico” describes the pulse length, so other devices count too, such as Fotona PQX and PicoCare at 1064nm and 532nm. Kaiteki uses all three, and the doctor chooses the wavelength that suits your pigment and skin tone.",
+      },
+      {
         q: "Does Pico laser hurt?",
-        a: "Picosecond pulses are generally reported as more tolerable than older longer-pulse lasers, and settings can be adjusted during the session.",
+        a: "Most people describe brief snapping or hot-pinprick sensations rather than continuous pain, and picosecond pulses are generally reported as more tolerable than older longer-pulse lasers. Topical numbing can be applied for sensitive areas or tattoo work, and settings can be adjusted during the session.",
       },
       {
         q: "How many sessions will I need?",
         a: "Surface sun spots generally need fewer sessions than dermal pigment or a dense tattoo. Facial pigment is commonly planned as several sessions a few weeks apart.",
+      },
+      {
+        q: "How long should I wait between Pico laser sessions?",
+        a: "Facial pigment sessions are commonly spaced a few weeks apart, so the skin has time to clear the pigment fragments broken up at the last visit. Tattoo sessions are usually spaced further apart to allow full healing. Your doctor sets the interval for your skin and reviews it at each visit.",
       },
       {
         q: "Will I see a difference after one session?",
@@ -269,12 +297,20 @@ export const treatments: Treatment[] = [
         a: "Sometimes, with caution. Over-aggressive treatment can worsen melasma, so it is usually managed as an ongoing plan of sun protection, topical care and conservative in-clinic settings. A doctor decides whether any laser suits your melasma at all.",
       },
       {
+        q: "Is Pico laser safe for Malaysian skin tones?",
+        a: "Pico lasers are used across a wide range of skin tones, but no setting is free of risk. Skin with more melanin is more prone to darkening after treatment, so a doctor may choose a 1064nm wavelength, lower energy, longer intervals or a test patch first. Recently tanned skin is usually treated later.",
+      },
+      {
+        q: "Will the pigment come back after Pico laser?",
+        a: "It depends on the pigment. Without daily sun protection, new sun spots can form where old ones cleared, and melasma is a long-term condition that fluctuates with sun, hormones and skincare. That is why sunscreen and, for some people, maintenance sessions are part of a realistic plan.",
+      },
+      {
         q: "How much does Pico laser cost in Malaysia?",
-        a: "Kaiteki does not quote prices online. Pricing is given at consultation for your assessed plan.",
+        a: "Kaiteki does not quote prices online. The figure is given at consultation for your assessed plan, and it depends on the type and depth of the pigment, the size of the area, the device and settings chosen, and whether pico work is combined with other treatments.",
       },
       {
         q: "Can I wear makeup or go back to work afterwards?",
-        a: "Makeup can go back on once redness settles, over intact skin only and never over crusting.",
+        a: "Most people go back to their day straight away. Makeup can go back on once redness settles, over intact skin only and never over crusting, and the treated area needs daily sunscreen and real sun avoidance until your doctor says otherwise.",
       },
     ],
   },
@@ -735,6 +771,224 @@ export const treatments: Treatment[] = [
     reviewedBy: "dr-jamie-gan",
     lastReviewed: "2026-06-18",
   },
+  {
+    // Kaiteki's own name for a plan that pairs two devices with pages of their
+    // own (/technology/ultherapy-system, /technology/oligio, which list this
+    // page through their `treatments` edge). Moved here from
+    // /technology/k-premium-lifting on 2026-11-28, before it went live: it is a
+    // treatment plan, not a device. Copy simplified the same day (shorter
+    // sentences, each hedge stated once). Device facts (depths, frequency,
+    // cooling, contraindications, recovery) are reused from those two pages and
+    // the RF and Ultherapy treatment pages; nothing here is new about either
+    // device. Combination evidence, checked 2026-11-28 and described by design
+    // only, never by outcome percentage:
+    //  - Kwon HH et al., J Cosmet Laser Ther 2018;20(7-8):449-453,
+    //    doi:10.1080/14764172.2018.1427870 (22 patients, monopolar RF then
+    //    focused ultrasound in one session, 20-week follow-up, no control).
+    //  - Khong SJML et al., Malays J Med Sci 2024;31(1):114-123,
+    //    doi:10.21315/mjms2024.31.1.10 (retrospective, 56 patients, Jeisys
+    //    HIFU + monopolar RF, no control).
+    //  - Choi WJ et al., Dermatol Surg 2025;51(9S):S49-S53,
+    //    doi:10.1097/DSS.0000000000004794 (split-face, 24 patients, same-day
+    //    Classys Volnewmer RF and Shurink Universe HIFU in both orders, day 90).
+    // Not cited on the page: Wang R et al., J Cosmet Dermatol 2025;24(10):e70455,
+    // doi:10.1111/jocd.70455 (MFU + microneedle RF, a different kind of RF).
+    // None tested Ultherapy with Oligio X (Kwon's device brands are not in the
+    // abstract, so the page does not say they were "other devices"). Order,
+    // spacing and session length are left to the doctor: the client has not
+    // described a protocol. The "K" is the package name only: no country or
+    // ranking claim.
+    slug: "k-premium-lifting",
+    durationDowntime: "Varies by plan · Back to normal the same day for most",
+    name: "K Premium Lifting",
+    category: "Lifting & Tightening",
+    // No photography of the combined plan exists. Ultherapy's earlier hero
+    // (an ultrasound handpiece on the jaw) stands in, so the two cards that sit
+    // side by side on the hub do not share one photograph.
+    image: "https://cdn.kaiteki.my/treatments/ultherapy/hero.jpg",
+    imageAlt: "A practitioner holds an ultrasound handpiece along a patient's jaw, with the device's screen behind",
+    summary:
+      "Kaiteki's non-surgical lifting plan pairing Ultherapy ultrasound for deeper layers with Oligio X radiofrequency for the skin above.",
+    leadAnswer:
+      "K Premium Lifting is Kaiteki's non-surgical lifting plan using two devices on one face. Ultherapy's micro-focused ultrasound treats deeper layers, including the SMAS. Oligio X's monopolar radiofrequency heats the skin layer above. One doctor plans both. No published study has tested this pairing, so the case rests on the different depths each reaches.",
+    related: ["ultherapy", "radiofrequency", "hifu", "dermal-fillers"],
+    // Reviewer assigned: dr-chew-yuhhui, who reviewed both device pages (and
+    // the locale drafts in content/i18n/pages.ts name her). No byline until she
+    // has read this page: then set reviewedBy and lastReviewed, and delete the
+    // check:links exemption for the reviewer.
+    reviewedBy: "",
+    lastReviewed: "",
+    seoTitle: "K Premium Lifting: Ultherapy + Oligio X Malaysia | Kaiteki",
+    seoDescription:
+      "K Premium Lifting pairs Ultherapy ultrasound with Oligio X radiofrequency for non-surgical lifting in Malaysia. Who it suits, the evidence, recovery and risks.",
+    typicalSessions: "Ultherapy often once; Oligio X often 2–3 sessions",
+    facts: [
+      { value: "Ultherapy + Oligio X", label: "Two devices, planned together by one doctor" },
+      { value: "Two depths", label: "Ultrasound down to the SMAS, radiofrequency in the dermis above" },
+      { value: "Assessment first", label: "Your first visit is a doctor consultation, not a treatment" },
+    ],
+
+    // T-07 — what each device does, linked to its own page. Never a ranking.
+    variantModule: {
+      heading: "What does each device do?",
+      intro: "Each device works at a different depth.",
+      items: [
+        {
+          eyebrow: "Micro-focused ultrasound · Merz Aesthetics",
+          title: "Ultherapy",
+          body: "Places points of heat at about 1.5, 3.0 or 4.5 mm, the deepest at the SMAS. The doctor checks each layer on screen first.",
+          href: "/technology/ultherapy-system",
+          hrefLabel: "About the Ultherapy System",
+        },
+        {
+          eyebrow: "Monopolar radiofrequency · Wontech",
+          title: "Oligio X",
+          body: "Sends 6.78 MHz current through a tip that cools the surface, warming the dermis shot by shot.",
+          href: "/technology/oligio",
+          hrefLabel: "About Oligio X",
+        },
+      ],
+    },
+
+    ctaMid: {
+      heading: "Not sure whether you need one device or both?",
+      body: "A doctor can see where your sagging sits and tell you if one device would be enough.",
+    },
+
+    // T-09 — the two device pages' contraindications, merged.
+    avoidIf: [
+      { lead: "Pregnancy or breastfeeding.", body: "" },
+      { lead: "A pacemaker, defibrillator or other implanted electronic device.", body: "" },
+      { lead: "Metal implants, or recently placed fillers or threads,", body: "in the treatment area." },
+      { lead: "Infection, open wounds or inflamed acne", body: "in the treatment area." },
+      { lead: "A tendency to keloid scarring.", body: "" },
+      { lead: "A bleeding disorder, blood thinners or certain autoimmune conditions.", body: "" },
+      { lead: "Recent retinoids or peels,", body: "which affect timing." },
+    ],
+    bringToConsult:
+      "Tell your doctor about any implants, fillers or threads in your face, and the medicines you take.",
+
+    // T-10 — step 1 states the first visit is not a treatment.
+    sessionSteps: [
+      {
+        title: "Consultation and assessment",
+        body: "Your first visit is a consultation, not a treatment. A doctor checks where your sagging sits and whether you need both devices.",
+      },
+      {
+        title: "Mapping the face",
+        body: "Ultrasound and radiofrequency areas are marked separately, and the doctor sets the order. Numbing cream is available.",
+      },
+      {
+        title: "Oligio X",
+        body: "The cooled tip moves across the face shot by shot. Most people feel short bursts of warmth.",
+      },
+      {
+        title: "Ultherapy",
+        body: "The doctor checks each layer on screen, then delivers lines of focused points. Expect brief, deep prickling, stronger over bone.",
+      },
+      {
+        title: "Review",
+        body: "A review a few months later checks how your skin has responded, and whether more RF sessions would help.",
+      },
+    ],
+
+    // T-11 — physical recovery only, never a timeframe to a result.
+    afterSession: {
+      intro: "Most people go back to normal activities the same day.",
+      bands: [
+        { title: "The first hours", body: "Redness and warmth usually settle within hours." },
+        {
+          title: "Days to a few weeks",
+          body: "Tenderness, slight swelling or a firm feeling under the skin can last days to a few weeks.",
+        },
+      ],
+      aftercare: "Wear sunscreen daily, and avoid saunas and strong heat for the short period your doctor advises.",
+    },
+
+    // T-12 — the pigment note is reviewed text from the Ultherapy and RF pages.
+    risks: {
+      intro: "A combined plan carries the risks of both devices.",
+      common:
+        "Short-lived redness, warmth and swelling; tenderness or a firm feeling under the skin; bruising or welts along the ultrasound lines; temporary numbness or tingling.",
+      lessCommon:
+        "Temporary nerve effects, such as localised muscle weakness, from the ultrasound. Blistering or a burn from the radiofrequency.",
+      pigmentNote:
+        "Neither device targets skin pigment, so both are used across skin tones, including Asian skin. The radiofrequency can, less commonly, cause a pigment change.",
+      cannotDo: [
+        "It does not replace lost volume. A hollow face usually needs fillers or bio-stimulators.",
+        "It does not remove fat, such as fullness under the chin that is mainly fat.",
+        "It does not cut, lift or remove skin. For advanced sagging, surgery is the honest comparison.",
+      ],
+      disclose: "Your doctor goes through these risks and your medical history before anything is booked.",
+    },
+
+    // T-13 — factors only, no figures (settled 2026-09-20).
+    costFactors: {
+      heading: "What affects the price of K Premium Lifting?",
+      intro:
+        "The price is set at consultation, once your plan is mapped. What moves it:",
+      factors: [
+        "Which areas get ultrasound or radiofrequency, and how much each needs.",
+        "The number of ultrasound lines and radiofrequency shots.",
+        "Whether it is done in one visit or several.",
+        "Whether extra RF sessions or later maintenance are part of the plan.",
+      ],
+    },
+
+    relatedReasons: {
+      ultherapy: "Ultherapy alone, where the deeper layer is the main problem.",
+      radiofrequency: "Radiofrequency alone, Oligio X included, where the skin layer is the main problem.",
+      hifu: "Focused ultrasound on devices without on-screen imaging.",
+      "dermal-fillers": "Fillers replace lost volume, which energy devices do not.",
+    },
+
+    sections: [
+      {
+        heading: "What is K Premium Lifting?",
+        body: [
+          "K Premium Lifting is Kaiteki's name for a treatment plan, not a separate machine or a manufacturer's protocol. It uses two devices the clinic already has: the Ultherapy System from Merz Aesthetics and Oligio X from Wontech.",
+        ],
+      },
+      {
+        heading: "Why combine ultrasound and radiofrequency?",
+        body: [
+          "Sagging often involves more than one layer, and each device reaches a different one. Ultherapy heats deep, as far as the SMAS, the support layer a facelift works on. Oligio X heats the dermis, the skin layer above.",
+          "Using both is about reaching more layers, not extra strength. There is no evidence that two devices give a faster or bigger change than one.",
+        ],
+      },
+      {
+        heading: "Who is K Premium Lifting for?",
+        body: [
+          "K Premium Lifting is generally considered for mild to moderate sagging in both the deeper support and the skin above it. It suits people with reasonable skin quality who want an option without incisions. A doctor decides at consultation.",
+        ],
+        list: [
+          "Early jowls and a softer jawline",
+          "Loose skin under the chin and on the upper neck",
+          "Sagging around the nose-to-mouth folds",
+          "A heavier brow line, assessed individually",
+          "Loss of firmness across the cheeks",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Is K Premium Lifting a non-surgical facelift?",
+        a: "No. Ultherapy reaches the SMAS, the layer a facelift works on, but any change is gradual and partial, not comparable to surgery.",
+      },
+      {
+        q: "Are Ultherapy and Oligio X done on the same day?",
+        a: "They can be, or they can be spread across visits. Ultherapy is usually one session, while Oligio X is often two to three sessions a few weeks apart. Your doctor decides based on your skin, the areas and your comfort.",
+      },
+      {
+        q: "How soon will I see a change, and how long does it last?",
+        a: "Any change builds slowly as collagen remodels, usually over two to six months after the ultrasound, and it varies between people. It does not stop the skin from ageing, so maintenance is considered over time.",
+      },
+      {
+        q: "Can fillers or other injectables be part of the same plan?",
+        a: "Yes, where lost volume is part of the picture. Recent fillers or threads in the ultrasound's path must be taken into account, so your doctor sets the order and spacing.",
+      },
+    ],
+  },
   { slug: "fotona-4d", durationDowntime: "30-60 min · No downtime", name: "Fotona Laser", category: "Lasers", image: "https://cdn.kaiteki.my/treatments/fotona-4d/hero.jpg", procedureImages: [{ src: "https://cdn.kaiteki.my/treatments/fotona-4d/procedure-01.jpg", caption: "A doctor holds the laser handpiece above the patient's cheek during a session." }, { src: "https://cdn.kaiteki.my/treatments/fotona-4d/procedure-02.jpg", caption: "A doctor steadies the patient's face while guiding the laser handpiece." }, { src: "https://cdn.kaiteki.my/treatments/fotona-4d/procedure-03.jpg", caption: "A practitioner works inside the mouth area with a laser handpiece." }], device: "Fotona", summary: "A multi-application Nd:YAG/Er:YAG laser platform, most often used at Kaiteki for its Fotona 4D facial-firming protocol.", leadAnswer: "Fotona Laser is Kaiteki's Fotona SP Dynamis / TimeWalker platform, an Nd:YAG and Er:YAG laser system with several application modes. Its main facial protocol, Fotona 4D, combines four modes — one delivered from inside the mouth — for facial firmness and skin-quality concerns. A doctor decides which modes, if any, suit you.", related: ["hifu", "ultherapy"], reviewedBy: "dr-jen-meng", lastReviewed: "2026-06-15", seoTitle: "Fotona 4D Laser Skin Tightening Malaysia | Kaiteki", seoDescription: "Fotona 4D is a multi-mode laser used for facial firming and skin quality, doctor-assessed at Kaiteki clinics in Malaysia. Book a free consultation on WhatsApp.",
     // docs/15 item 3.6 (2026-10-11): the v2 block set, applied under docs/16 R1.
     // Two prose sections kept; the rest became typed blocks and were deleted.
@@ -930,7 +1184,7 @@ export const treatments: Treatment[] = [
     ],
     summary: "Radiofrequency energy used to support skin-firmness and texture concerns.",
     leadAnswer:
-      "Radiofrequency (RF) treatments use controlled energy, delivered from the skin surface with no needles, to warm the deeper layers of the skin. Kaiteki runs four RF platforms, and a doctor examines your skin before choosing one.",
+      "Radiofrequency (RF) treatments use controlled energy, delivered from the skin surface with no needles, to warm the deeper layers of the skin. Kaiteki runs five RF platforms, and a doctor examines your skin before choosing one.",
     related: ["microneedling", "hifu"],
     reviewedBy: "dr-chloe-wan",
     lastReviewed: "2026-06-12",
@@ -945,7 +1199,7 @@ export const treatments: Treatment[] = [
     // `lastReviewed` is unchanged.
     typicalSessions: "About 2 to 3, then maintenance",
     facts: [
-      { value: "4 RF platforms", label: "BTL Exilis, Oligio X, Wonderface and XERF, matched to your skin" },
+      { value: "5 RF platforms", label: "BTL Exilis, Density, Oligio X, Wonderface and XERF, matched to your skin" },
       { value: "30–60 minutes", label: "Typical session, depending on the areas treated" },
       { value: "Assessment first", label: "Your first visit is a doctor consultation, not a treatment" },
     ],
@@ -966,9 +1220,9 @@ export const treatments: Treatment[] = [
 
     // T-07 — the devices paragraph of "How it works", as the variant module (R1).
     variantModule: {
-      heading: "BTL Exilis, Oligio X, Wonderface or XERF: which RF platform, and why",
+      heading: "BTL Exilis, Density, Oligio X, Wonderface or XERF: which RF platform, and why",
       intro:
-        "The four platforms differ in how deep the energy reaches and how the surface is cooled.",
+        "The five platforms differ in how deep the energy reaches and how the surface is cooled.",
       items: [
         {
           eyebrow: "Monopolar · embedded cooling",
@@ -976,6 +1230,13 @@ export const treatments: Treatment[] = [
           body: "Monopolar delivery with embedded surface cooling lets the device keep working at a depth that reaches subcutaneous fat, which is why it is used for body-contour concerns as well as facial firmness.",
           href: "/technology/btl-exilis",
           hrefLabel: "About BTL Exilis",
+        },
+        {
+          eyebrow: "Sequential monopolar + bipolar · cryogen cooling",
+          title: "Density",
+          body: "A Korean 6.78 MHz platform whose dual-mode tips deliver monopolar and then bipolar RF in each shot, heating a deeper and a shallower layer in sequence, with a small tip for the eyelids.",
+          href: "/technology/density",
+          hrefLabel: "About Density",
         },
         {
           eyebrow: "Monopolar 6.78 MHz · contact cooling",
@@ -1192,7 +1453,7 @@ export const treatments: Treatment[] = [
           hrefLabel: "About Sylfirm X",
         },
         {
-          eyebrow: "Monopolar and bipolar · Cynosure Lutronic",
+          eyebrow: "Monopolar and bipolar · Jeisys, South Korea",
           title: "Potenza",
           body: "Adjustable needle depth with monopolar and bipolar RF modes, generally considered for acne scarring, enlarged pores and oily texture.",
           href: "/technology/potenza",
@@ -1542,6 +1803,10 @@ export const treatments: Treatment[] = [
     // named reviewer: this page's own sections and the five product pages
     // (Rejuran, Profhilo, Plinest, Juvelook, Hydrodeluxe). Where the products
     // differ, the block says which one it means rather than averaging them.
+    // 2026-11-27: Belotero Revive, NCTF 135HA and the ECM booster joined the
+    // module, and their contraindications and the Revive skin-type note were
+    // added to T-09 and T-12. Those three pages await their reviewers, so these
+    // lines go to Dr Jeremy Low, Dr Joaan Kong and Dr Hong Peiyi with them.
     // The re-arrangement goes to Dr Chew in the offline review round, which is
     // why `lastReviewed` is unchanged.
 
@@ -1571,7 +1836,7 @@ export const treatments: Treatment[] = [
       },
     ],
 
-    // T-07 — the five products, told apart by what is in them. Material and
+    // T-07 — the eight products, told apart by what is in them. Material and
     // manufacturer are the facts already on each product page (docs/15 2.0).
     variantModule: {
       heading: "Which skin booster, and what is in it",
@@ -1613,10 +1878,31 @@ export const treatments: Treatment[] = [
           href: "/technology/juvelook",
           hrefLabel: "About Juvelook",
         },
+        {
+          eyebrow: "Cross-linked HA + glycerol · Merz (Anteis), Switzerland",
+          title: "Belotero Revive",
+          body: "A cross-linked hyaluronic acid gel with added glycerol, from the Belotero family, used for dry skin and superficial fine lines rather than volume.",
+          href: "/technology/belotero-revive",
+          hrefLabel: "About Belotero Revive",
+        },
+        {
+          eyebrow: "HA + vitamins & amino acids · Fillmed, France",
+          title: "NCTF 135HA",
+          body: "A light hyaluronic acid solution carrying vitamins, amino acids, minerals and coenzymes, used for dull, dehydrated skin and superficial fine lines on the face, neck and décolletage.",
+          href: "/technology/nctf",
+          hrefLabel: "About NCTF 135HA",
+        },
+        {
+          eyebrow: "Human acellular dermal matrix · Essalia",
+          title: "ECM Skin Booster",
+          body: "Purified human dermal matrix that supplies collagen and elastin, the skin's structural framework, rather than only hydrating. The published evidence is still early.",
+          href: "/technology/ecm-skin-booster",
+          hrefLabel: "About the ECM Skin Booster",
+        },
       ],
     },
 
-    // T-09 — the union of the five product pages' contraindications, each
+    // T-09 — the union of the eight product pages' contraindications, each
     // tied to the product it applies to where it is product-specific.
     avoidIf: [
       { lead: "Pregnancy or breastfeeding.", body: "Treatment is deferred." },
@@ -1639,6 +1925,18 @@ export const treatments: Treatment[] = [
       {
         lead: "Nodules or granulomatous reactions to a previous filler or biostimulator,",
         body: "which is a consideration for collagen-stimulating products such as Juvelook.",
+      },
+      {
+        lead: "Being under 18,",
+        body: "which the Belotero Revive and NCTF 135HA instructions exclude.",
+      },
+      {
+        lead: "A non-dissolving filler already in the area, or a recent peel, laser or dermabrasion,",
+        body: "for Belotero Revive in particular, which is not injected over a permanent filler and waits at least two weeks for treated skin to heal fully.",
+      },
+      {
+        lead: "Severe allergies, anaphylaxis or a past streptococcal illness,",
+        body: "or a past reaction to a tissue-derived product, which matters for the human-derived ECM booster.",
       },
     ],
 
@@ -1684,14 +1982,14 @@ export const treatments: Treatment[] = [
         "Gentle skincare and sun protection, and a short break from heat, strenuous exercise and pressure on the treated area before resuming actives and makeup.",
     },
 
-    // T-12 — not energy-based, so no pigment note: skin tone is not a
-    // limiting factor the way it is with lasers (every product page says so).
+    // T-12 — not energy-based, so no laser-style pigment note. The exception is
+    // Belotero Revive, whose instructions name skin type, so lessCommon says so.
     risks: {
       intro: "",
       common:
         "Bumps at the injection points, swelling, redness, bruising, tenderness and small palpable lumps, which typically settle over a short period.",
       lessCommon:
-        "Infection, prolonged swelling, nodules and hypersensitivity reactions. Persistent nodules or granuloma formation are a recognised consideration with collagen-stimulating products. Vascular complications are rare but recognised with any facial injection.",
+        "Infection, prolonged swelling, nodules and hypersensitivity reactions. Persistent nodules or granuloma formation are a recognised consideration with collagen-stimulating products. Vascular complications are rare but recognised with any facial injection. The Belotero Revive instructions also note no clinical data in the deepest skin tones (Fitzpatrick V and VI) and a higher likelihood of itching, swelling and redness in patients of Asian background.",
       cannotDo: [
         "It does not add volume or change the shape of the face.",
         "It does not work in a single session. Skin boosters are used as a course, and any change develops gradually.",
@@ -1962,7 +2260,7 @@ export const treatments: Treatment[] = [
 
     // T-07 — the former "Types of bio-stimulator" section (R1).
     variantModule: {
-      heading: "Sculptra, Radiesse or Ellansé: which material, and why",
+      heading: "Sculptra, Radiesse, Ellansé or Deusaderm: which material, and why",
       intro:
         "Each product uses a different base material, which changes how it behaves and how long it takes to resorb.",
       items: [
@@ -1988,9 +2286,11 @@ export const treatments: Treatment[] = [
           hrefLabel: "About Ellansé",
         },
         {
-          eyebrow: "Collagen-based",
+          eyebrow: "Porcine collagen · Sunmax",
           title: "Deusaderm",
-          body: "A collagen-based injectable intended to support skin quality, structure and elasticity.",
+          body: "Purified collagen itself rather than a synthetic particle, so it gives some support when placed before being absorbed over months. It contains no hyaluronic acid and is considered for the under-eye area.",
+          href: "/technology/deusaderm",
+          hrefLabel: "About Deusaderm",
         },
       ],
     },
@@ -2000,7 +2300,8 @@ export const treatments: Treatment[] = [
       body: "A doctor can tell you which your concern calls for, or whether it needs neither.",
     },
 
-    // T-09 — this page and the three product pages.
+    // T-09 — this page and the four product pages. The Deusaderm item
+    // (2026-11-27) goes to Dr Jacqueline Tan with that page.
     avoidIf: [
       { lead: "Pregnancy or breastfeeding.", body: "Treatment is deferred." },
       { lead: "Active infection or inflammation", body: "in the treatment area." },
@@ -2010,6 +2311,10 @@ export const treatments: Treatment[] = [
       {
         lead: "Previous permanent or semi-permanent implants",
         body: "in the same area.",
+      },
+      {
+        lead: "An allergy to collagen, pork-derived products or lidocaine,",
+        body: "for Deusaderm, which is porcine collagen with lidocaine. If a porcine product is not acceptable to you, non-animal options can be discussed.",
       },
     ],
 
@@ -2113,6 +2418,206 @@ export const treatments: Treatment[] = [
       {
         q: "How many sessions will I need?",
         a: "Usually a short course spaced several weeks apart, sometimes with periodic maintenance afterwards.",
+      },
+    ],
+  },
+  // ── 2026-11-28: the under-eye use of Deusaderm, a client best seller with its
+  // own search ("panda eye treatment"). Written the same day as
+  // /technology/deusaderm-panda-eye and moved here before going live: it is a
+  // treatment for one concern using one product, not a technology. Same verified
+  // facts as /technology/deusaderm; no new study, figure or claim. Copy
+  // simplified on the move (plain words, each caveat stated once). No under-eye
+  // photography exists, so the hero is a copy of the Deusaderm product cover,
+  // uploaded under the treatments/ media prefix (Q-14) on 2026-11-28.
+  // Reviewer assigned: dr-jacqueline-tan, as for /technology/deusaderm. Until she
+  // has read this page, `reviewedBy` and `lastReviewed` stay empty, so no byline,
+  // schema reviewer or doctor-profile listing claims a review that has not
+  // happened. Then set both and delete the check:links exemption.
+  {
+    slug: "panda-eye-treatment",
+    durationDowntime: "Brief injection · Bruising can last a week or more",
+    name: "Deusaderm Panda Eye Treatment",
+    category: "Injectables",
+    image: "https://cdn.kaiteki.my/treatments/panda-eye-treatment/hero.png",
+    imageAlt: "A box of Deusaderm collagen injectable from Sunmax, the product used in this treatment",
+    summary:
+      "Deusaderm collagen under the eyes, considered for dark circles caused mainly by hollowing and thin skin, not pigment or blood vessels.",
+    leadAnswer:
+      "Deusaderm panda eye treatment injects small amounts of cross-linked, pig-derived collagen under the eyes. It aims to soften a hollow that casts a shadow, often where the skin is thin. It does not treat brown pigment or visible blood vessels, so a doctor first checks what is causing your dark circles.",
+    related: ["dermal-fillers", "skin-booster", "vascular-pigment-laser"],
+    reviewedBy: "",
+    lastReviewed: "",
+    seoTitle: "Panda Eye Treatment Malaysia: Deusaderm Collagen | Kaiteki",
+    seoDescription:
+      "Deusaderm panda eye treatment in Malaysia: collagen for dark circles caused by under-eye hollows. How doctors assess them, the risks and who should avoid it.",
+    typicalSessions: "One session, then a review",
+    facts: [
+      { value: "Hollowing and thin skin", label: "Dark circles it is considered for" },
+      { value: "Collagen, no hyaluronic acid", label: "What is injected" },
+      { value: "Cannot be dissolved", label: "Reversibility" },
+    ],
+
+    // T-07 — the one choice this page exists to explain, with the product page
+    // and the alternative linked. Former FAQ, promoted so the body says it once.
+    variantModule: {
+      heading: "Deusaderm or hyaluronic acid filler under the eyes?",
+      intro: "Both can be considered for an under-eye hollow. Neither is better for everyone.",
+      items: [
+        {
+          eyebrow: "Porcine collagen · Sunmax",
+          title: "Deusaderm",
+          body: "A white gel with no hyaluronic acid, which holds water. Doctors consider it where puffiness, an overfilled look or the bluish tint of a clear gel is a concern. It cannot be dissolved.",
+          href: "/technology/deusaderm",
+          hrefLabel: "About Deusaderm",
+        },
+        {
+          eyebrow: "Hyaluronic acid",
+          title: "Hyaluronic acid filler",
+          body: "A clear gel that can be dissolved with hyaluronidase if needed, which matters in this area.",
+          href: "/treatments/dermal-fillers",
+          hrefLabel: "About dermal fillers",
+        },
+      ],
+    },
+
+    ctaMid: {
+      heading: "Not sure Deusaderm suits your dark circles?",
+      body: "A doctor can check what is causing yours and which treatment fits, if any.",
+    },
+
+    // T-09 — safety-critical; every item carried over from the device page.
+    avoidIf: [
+      { lead: "Pregnancy or breastfeeding.", body: "" },
+      { lead: "Infection, inflammation or a skin condition", body: "around the eyes." },
+      { lead: "An allergy to collagen, pork-derived products or lidocaine,", body: "or a past reaction to a collagen filler." },
+      {
+        lead: "Autoimmune disease, keloid scarring or a bleeding disorder,",
+        body: "or taking blood thinners, immunosuppressants or steroids.",
+      },
+      { lead: "A permanent implant or earlier filler under the eyes", body: "not yet assessed." },
+      { lead: "Dark circles that are mainly pigment or visible vessels,", body: "which collagen does not treat." },
+    ],
+    bringToConsult:
+      "Come without eye makeup if you can. Bring a daylight photo, since overhead lights deepen under-eye shadows, and any record of past under-eye filler.",
+
+    // T-10 — step 1 states the first visit is a consultation.
+    sessionSteps: [
+      {
+        title: "Consultation and assessment",
+        body: "Your first visit is a consultation. The doctor checks which kind of dark circles you have.",
+      },
+      {
+        title: "History and consent",
+        body: "Your medication, past treatments and the risks are discussed before you decide.",
+      },
+      { title: "Numbing", body: "A numbing cream may be applied, and the gel itself contains lidocaine." },
+      {
+        title: "Small, careful placement",
+        body: "Small amounts, with a fine needle or a blunt cannula. The injecting itself is brief.",
+      },
+      {
+        title: "Review",
+        body: "The collagen is absorbed over months, so a further session may follow rather than more product at once.",
+      },
+    ],
+
+    // T-11 — injection site, the first days, the following week.
+    afterSession: {
+      intro: "Most people return to normal activity the same day.",
+      bands: [
+        {
+          title: "The first days",
+          body: "Swelling, tenderness and bruising are common, and show more under the eyes.",
+        },
+        {
+          title: "The following week",
+          body: "Bruising can last a week or more, so leave time before any important event.",
+        },
+      ],
+      aftercare:
+        "Aftercare usually means cold compresses and not rubbing the area. Contact the clinic straight away about sudden pain, skin turning pale or any change in your vision.",
+    },
+
+    // T-12
+    risks: {
+      intro: "",
+      common: "Bruising, swelling and tenderness, and redness, itching or flaking at the injection points.",
+      lessCommon:
+        "Small lumps (nodules), and allergic reaction or infection, as with any animal-derived implant. Rarely, serious vascular complications, which are gravest around the eye.",
+      cannotDo: [
+        "It does not lighten pigment or treat visible blood vessels.",
+        "It cannot be dissolved if a lump or uneven result appears.",
+        "It is not permanent: the collagen is absorbed over months.",
+      ],
+      disclose: "Your doctor explains the risks, and which symptoms to report, before anything is booked.",
+    },
+
+    // T-13 — factors only, no figures (settled 2026-09-20).
+    costFactors: {
+      heading: "Panda eye treatment cost in Malaysia: what affects it",
+      intro: "Pricing follows your assessment, because it depends on what the doctor finds:",
+      factors: [
+        "Whether your dark circles are mainly a hollow, or also need treatment for pigment or vessels.",
+        "How much collagen your doctor judges right for you.",
+        "Whether the plan is staged, with a review and a further session.",
+        "Whether existing under-eye filler must be assessed or dissolved first.",
+      ],
+    },
+
+    relatedReasons: {
+      "dermal-fillers": "The other option for an under-eye hollow, and it can be dissolved if needed.",
+      "skin-booster": "For thin, crepey skin where skin quality, not a hollow, is the main concern.",
+      "vascular-pigment-laser": "For brown pigment or visible vessels, which collagen does not treat.",
+    },
+
+    sections: [
+      {
+        heading: "Which type of panda eyes is Deusaderm for?",
+        body: [
+          "Deusaderm is considered for panda eyes that are mainly a shadow from a hollow under the eye, often with thin, crepey skin over it. Collagen placed beneath it aims to soften that shadow.",
+          "Most dark circles have more than one cause, especially from the mid-thirties, so collagen is often one part of a plan. The usual routes are:",
+        ],
+        list: [
+          "A hollow under the eye: Deusaderm or hyaluronic acid filler may be considered.",
+          "Thin, crepey skin over a hollow: Deusaderm or a skin booster may be discussed.",
+          "Brown pigment that stays when the skin is stretched: usually pigment laser and sun protection, not collagen.",
+          "A blue or purple tint from vessels: usually vascular laser or skin-quality treatment.",
+          "Puffiness, or swelling that comes and goes: checked first, as a medical question.",
+          "A shadow from the shape of the eye socket: no injectable changes bone, and concealer may do more.",
+        ],
+      },
+      {
+        heading: "What does the doctor check before injecting under the eyes?",
+        body: [
+          "The doctor looks at the area in different light and angles, and gently stretches the skin. Darkness that fades when light shines straight on it is likely a shadow from a hollow. A brown tone that stays is more likely pigment.",
+          "The doctor also asks whether the area tends to look puffy, and about any eyelid surgery or eye condition.",
+        ],
+      },
+      {
+        heading: "Why is under-eye collagen placed so cautiously?",
+        body: [
+          "Under-eye skin is the thinnest on the body. Anything placed beneath it can show as an outline, a lump or a change in colour.",
+          "So the doctor places small amounts, at a depth chosen for your anatomy, and may stage treatment with a review in between.",
+          "Collagen also cannot be dissolved, and rare vascular complications are most serious around the eye. So the doctor would rather place less and review.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "Will Deusaderm clear my panda eyes completely?",
+        a: "It is unlikely. Collagen is aimed only at the hollow, and most dark circles have more than one cause. Any improvement is usually partial.",
+      },
+      {
+        q: "Can I have Deusaderm if I've had under-eye filler before?",
+        a: "Possibly, once the doctor has assessed what is already there. If hyaluronic acid filler there needs dissolving, that is done first, in a separate procedure.",
+      },
+      {
+        q: "What if I avoid pork-derived products?",
+        a: "Deusaderm is made from pig collagen, so tell your doctor. Non-animal options, such as hyaluronic acid filler, can be discussed instead.",
+      },
+      {
+        q: "Can Deusaderm help dark circles that run in the family?",
+        a: "It depends on what is inherited. A family tendency to hollowing may be assessed for Deusaderm. Inherited brown pigment is not something collagen lightens.",
       },
     ],
   },
@@ -2552,7 +3057,6 @@ export const treatments: Treatment[] = [
     category: "Lasers",
     image: "https://cdn.kaiteki.my/treatments/resurfacing-laser/hero.jpg",
     procedureImages: [
-      { src: "https://cdn.kaiteki.my/treatments/resurfacing-laser/procedure-01.jpg", caption: "A doctor guides the laser handpiece close to the patient's skin." },
       { src: "https://cdn.kaiteki.my/treatments/resurfacing-laser/procedure-02.jpg", caption: "A doctor holds the patient's face steady while applying the laser handpiece." },
       { src: "https://cdn.kaiteki.my/treatments/resurfacing-laser/procedure-03.jpg", caption: "A practitioner moves the laser handpiece along the patient's jawline." },
     ],
@@ -3190,8 +3694,10 @@ export const treatments: Treatment[] = [
     reviewedBy: "dr-lucas-chew",
     lastReviewed: "2026-07-13",
     seoTitle: "Laser Hair Removal Malaysia | IPL & RF Treatment | Kaiteki",
+    // kt111 (Nov 2026): names what searchers compare (IPL, skin tone, sessions)
+    // rather than restating the title.
     seoDescription:
-      "Laser hair removal in Malaysia using IPL and radiofrequency over a course of sessions. Book a free consultation with a Kaiteki doctor to assess suitability.",
+      "Laser hair removal in Malaysia on the Alma IPL and radiofrequency platform: who it suits, why it takes a course, shaving between visits and what affects cost.",
     // docs/15 item 3.6 (2026-10-11): the v2 block set, applied under docs/16 R1.
     // Two prose sections kept; the rest became typed blocks and were deleted.
     // Block copy is restructured from reviewed text only: this page, the Alma page,
@@ -3224,15 +3730,28 @@ export const treatments: Treatment[] = [
     bringToConsult:
       "Hormonal causes of excess hair may need investigating alongside treatment.",
 
-    // T-10 — step 1 states the first visit is not a treatment.
+    // T-10 — step 1 states the first visit is not a treatment. kt111 (Nov 2026):
+    // two steps became the template's five, restated from the signed Alma page.
     sessionSteps: [
       {
         title: "Consultation and assessment",
         body: "Your first visit is a consultation, not a treatment. The treatment area, hair type and skin tone are assessed, and a test area may be considered first.",
       },
       {
+        title: "Shave beforehand",
+        body: "You will usually be asked to shave shortly before the appointment rather than wax or pluck, so the hair above the skin is short while the follicle below stays intact.",
+      },
+      {
+        title: "Preparation",
+        body: "The area is cleansed, gel is applied where required and eye protection is fitted.",
+      },
+      {
         title: "The treatment",
-        body: "The area is cleansed and the cooled applicator is moved over it in repeated passes, building warmth gradually.",
+        body: "The cooled applicator is moved over the area in repeated passes, building warmth gradually. Most people describe spreading warmth rather than the snap of a stamping device. A small area such as the underarms may take only a few minutes; full legs or a back take considerably longer.",
+      },
+      {
+        title: "Afterwards",
+        body: "Sun protection on exposed areas, and for the first day no heat such as hot baths, saunas or vigorous exercise, and no deodorant or fragranced products on freshly treated skin.",
       },
     ],
 
@@ -3297,6 +3816,9 @@ export const treatments: Treatment[] = [
         body: [
           "Laser Hair Removal is a treatment intended to reduce unwanted hair by targeting the hair follicle with light or energy-based technology.",
           "It is generally considered for areas such as the underarms, legs, arms or face.",
+          // kt111: the page ranks for "ipl laser hair removal" (pos 5.1), so it
+          // says plainly which of the two it is. Restated from the Alma page.
+          "Strictly, the Alma platform used at Kaiteki is not a single-wavelength laser. Its applicators deliver broadband light (IPL), shaped towards the wavelengths melanin absorbs most strongly, alongside radiofrequency heating. “Laser hair removal” is the name most people search for, so it is the name used here.",
         ],
       },
       {
@@ -3323,6 +3845,167 @@ export const treatments: Treatment[] = [
       {
         q: "Can I shave between laser hair removal sessions?",
         a: "Yes. Shaving is fine, but waxing, plucking, threading and depilatory creams are normally avoided between sessions, because they remove the follicle contents the light needs to target.",
+      },
+      // kt111 (Nov 2026): two added, restated from the signed Alma page.
+      {
+        q: "Is this laser or IPL hair removal?",
+        a: "It is IPL combined with radiofrequency. The light is absorbed by pigment in the follicle, while the radiofrequency heats the surrounding tissue, so the follicle can reach the temperature it needs with less light energy. Which combination suits your hair and skin is decided by your doctor at consultation.",
+      },
+      {
+        q: "Does laser hair removal hurt?",
+        a: "Most people describe spreading warmth rather than the repeated snap of a stamped pulse, because the applicator is glided over the area and heat builds gradually. The applicator tip is cooled throughout. Comfort still varies between people and between body areas, and your doctor explains what to expect first.",
+      },
+    ],
+  },
+  // ── kt103 (20 Nov 2026). Owner confirmed it is offered; the client (Dr Chew,
+  // 20 Nov) confirmed PDO threads and that all doctors perform it. A PRP page
+  // built alongside it was withdrawn the same day: the clinic does not offer PRP. Built to the
+  // v2 block set from general clinical knowledge and Kaiteki's own archive posts
+  // (/blog/nose-thread-lift: absorbable PDO threads, local anaesthetic, a short
+  // procedure). No duration, figure or outcome is promised. Signed off by the owner on 2026-11-20 for the
+  // named reviewers (treatment pages print `reviewedBy` with no gate of their
+  // own).
+  {
+    slug: "nose-thread-lift",
+    durationDowntime: "15-30 min · Swelling for a few days",
+    name: "Nose Thread Lift",
+    category: "Lifting & Tightening",
+    summary: "Absorbable threads placed along the nose to add definition to the bridge and tip, without surgery.",
+    leadAnswer:
+      "A nose thread lift places fine absorbable threads under the skin of the nose, usually along the bridge and into the tip, to add height and definition without surgery. It is done under local anaesthetic, and the threads are gradually absorbed. It cannot change the bone, reduce a hump or narrow the nostrils, so the nose is assessed first.",
+    related: ["dermal-fillers", "botulinum-toxin"],
+    reviewedBy: "dr-chin-wei-horng",
+    lastReviewed: "2026-11-20",
+    seoTitle: "Nose Thread Lift Malaysia | Non-Surgical Nose | Kaiteki",
+    seoDescription:
+      "Nose thread lift in Malaysia: how absorbable threads add bridge and tip definition, what it cannot change, recovery and side effects. Free consultation on WhatsApp.",
+    typicalSessions: "One procedure, then a review",
+    facts: [
+      { value: "Absorbable PDO threads", label: "Placed under the skin of the bridge and tip" },
+      { value: "Local anaesthetic", label: "You stay awake; the nose is numbed" },
+      { value: "Assessment first", label: "Your first visit is a consultation, not a treatment" },
+    ],
+    ctaMid: {
+      heading: "Not sure whether threads can do what you want for your nose?",
+      body: "A doctor can tell you what threads can and cannot change for your nose, and whether another option suits better.",
+    },
+    avoidIf: [
+      { lead: "Pregnancy or breastfeeding.", body: "Treatment is deferred." },
+      { lead: "Active infection, acne or broken skin", body: "on or around the nose." },
+      { lead: "A nasal implant or previous nose surgery,", body: "which changes what can be placed and where, so it is assessed first." },
+      { lead: "Bleeding disorders or blood-thinning medication,", body: "which your doctor goes through with you." },
+      { lead: "A history of keloid scarring or poor wound healing.", body: "" },
+    ],
+    bringToConsult:
+      "Bring photos of the nose you are hoping for, and tell the doctor about any previous filler, threads or surgery on the nose.",
+    sessionSteps: [
+      {
+        title: "Consultation and assessment",
+        body: "Your first visit is a consultation, not a treatment. The doctor looks at your nose from the front and side, talks through what you want to change, and tells you whether threads can do it.",
+      },
+      {
+        title: "Planning and marking",
+        body: "If you go ahead, the entry points and the path of each thread are marked on the nose with you, checking the bridge and tip from several angles.",
+      },
+      {
+        title: "Local anaesthetic",
+        body: "The area is cleansed and numbed with local anaesthetic. You stay awake throughout.",
+      },
+      {
+        title: "Placing the threads",
+        body: "Each thread is passed under the skin through a fine cannula or needle, usually along the bridge and into the tip. The doctor checks the shape as the threads go in.",
+      },
+      {
+        title: "Review",
+        body: "A review appointment checks how the nose is settling. The early shape changes as swelling goes down.",
+      },
+    ],
+    afterSession: {
+      intro: "Most people go back to everyday activities soon afterwards, with some swelling for the first days.",
+      bands: [
+        {
+          title: "The first days",
+          body: "Swelling, tenderness and sometimes bruising around the nose and between the eyes are expected and usually settle within days to a couple of weeks.",
+        },
+        {
+          title: "The first weeks",
+          body: "The nose can feel firm or tight while it settles. Avoid pressing, rubbing or massaging it, and avoid heavy glasses resting on the bridge for the period your doctor advises.",
+        },
+      ],
+      aftercare:
+        "Keep the entry points clean, sleep on your back for the first nights if you can, and avoid strenuous exercise, saunas and facial treatments on the nose for the period your doctor sets.",
+    },
+    risks: {
+      intro:
+        "Every procedure that places material under the skin carries risks. The doctor goes through them before you consent.",
+      common: "Swelling, tenderness, bruising and a feeling of firmness or tightness while the nose settles.",
+      lessCommon:
+        "Infection, a thread becoming visible or working its way out through the skin, asymmetry, and thread movement. Rarely, problems with blood supply to the skin of the nose, which is why the procedure is done by a doctor.",
+      cannotDo: [
+        "It cannot reduce a hump or change the bone and cartilage of the nose.",
+        "It cannot narrow wide nostrils or a broad nasal base.",
+        "It is not permanent: the threads are absorbed, and how long the change holds differs between individuals.",
+        "It is not a replacement for surgical rhinoplasty where surgery is what the nose needs.",
+      ],
+      disclose: "Tell your doctor about every medication you take and any previous treatment on your nose.",
+    },
+    costFactors: {
+      heading: "Nose thread lift price in Malaysia: what affects it",
+      intro:
+        "The cost is set at consultation, once the doctor knows what your nose needs. What moves it:",
+      factors: [
+        "The number of threads needed for the bridge and the tip.",
+        "Whether the bridge, the tip or both are treated.",
+        "Whether threads are combined with another treatment in the same plan.",
+      ],
+    },
+    relatedReasons: {
+      "dermal-fillers":
+        "Fillers add volume, for example along the nose bridge, rather than lifting the tip with threads; some plans consider one, the other or both.",
+      "botulinum-toxin":
+        "Used for muscle-driven lines and features, not for nose shape; sometimes asked about in the same consultation.",
+    },
+    sections: [
+      {
+        heading: "What is a nose thread lift?",
+        body: [
+          "A nose thread lift is a non-surgical nose procedure. At Kaiteki the threads are made of polydioxanone (PDO), an absorbable medical material, and are placed under the skin of the nose. Along the bridge they add height and a straighter line; placed into the tip they can give it more lift and definition.",
+          "There is no incision and no general anaesthetic. The threads are absorbed by the body over time, and the support they give comes partly from the threads themselves and partly from the tissue that forms around them as they dissolve.",
+        ],
+        list: [
+          "A low or flat nose bridge",
+          "A tip that lacks definition or droops slightly",
+          "People who want a change without nose surgery",
+        ],
+      },
+      {
+        heading: "Nose thread lift or rhinoplasty?",
+        body: [
+          "Surgical rhinoplasty reshapes the bone and cartilage of the nose under general anaesthetic, with a longer recovery, and its change is permanent. A thread lift works only on the soft tissue: it can add height and definition, but it cannot remove a hump, straighten a deviated nose or narrow the nostrils, and its change is temporary.",
+          "Which suits you depends on what you want changed. If the answer is something threads cannot reach, the doctor will say so rather than place them anyway.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        q: "How long does a nose thread lift last?",
+        a: "It is not permanent. The threads are absorbed over months, and how long the change holds differs between individuals, so no specific duration can be promised.",
+      },
+      {
+        q: "Is a nose thread lift painful?",
+        a: "The nose is numbed with local anaesthetic, so most people feel pressure rather than pain during the procedure. Tenderness and swelling afterwards are common and usually settle within days.",
+      },
+      {
+        q: "How long does the swelling last after a nose thread lift?",
+        a: "Swelling and tenderness are usually most noticeable in the first few days and settle over days to a couple of weeks. The early shape is not the final one while swelling goes down.",
+      },
+      {
+        q: "What are the side effects of a nose thread lift?",
+        a: "Swelling, tenderness and bruising are common. Less often, infection, asymmetry or a thread becoming visible or working its way out can happen. Rarely, problems with the skin's blood supply occur, which is why it is a doctor-performed procedure.",
+      },
+      {
+        q: "Can a nose thread lift make my nose smaller?",
+        a: "No. Threads can add height and definition to the bridge and tip, but they cannot reduce a hump or narrow the nostrils. Those changes need surgery.",
       },
     ],
   },

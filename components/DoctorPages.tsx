@@ -175,7 +175,9 @@ export function DoctorProfile({ locale, d }: { locale: Locale; d: Doctor }) {
       <div className="mt-10 grid gap-10 lg:grid-cols-[22rem_1fr] lg:gap-16">
         {/* Left rail — portrait + verifiable facts + CTA, sticky on desktop */}
         <aside className="mx-auto w-full max-w-sm lg:mx-0 lg:sticky lg:top-24 lg:max-h-[calc(100dvh-7rem)] lg:self-start lg:overflow-y-auto">
-          <div className="relative aspect-[4/5] w-full overflow-hidden rounded-2xl border border-hairline bg-tint">
+          {/* Full-width 4:5 ran ~450px tall on a phone; three-quarters keeps the
+              portrait dominant without a whole screen of scrolling. */}
+          <div className="relative mx-auto aspect-[4/5] w-3/4 overflow-hidden rounded-2xl border border-hairline bg-tint sm:w-full">
             <Image
               src={d.photo}
               alt={fmt(k.photoAlt, { name: d.fullName, credentials: d.credentials })}
@@ -232,7 +234,7 @@ export function DoctorProfile({ locale, d }: { locale: Locale; d: Doctor }) {
               <li key={p.href}>
                 <Link
                   href={p.href}
-                  className="inline-block rounded-full border border-hairline px-4 py-1.5 text-sm text-ink-700 transition-colors hover:border-accent hover:text-accent"
+                  className="inline-flex min-h-[36px] items-center rounded-full border border-hairline px-4 py-1.5 text-sm text-ink-700 sm:inline-block sm:min-h-0 transition-colors hover:border-accent hover:text-accent"
                 >
                   {p.name}
                 </Link>
@@ -245,7 +247,7 @@ export function DoctorProfile({ locale, d }: { locale: Locale; d: Doctor }) {
       <div className="mt-14 border-t border-hairline pt-6">
         <Link
           href={lhref(locale, "/doctors")}
-          className="inline-flex items-center gap-1.5 text-sm font-medium text-accent transition-colors hover:text-espresso"
+          className="inline-flex min-h-[28px] items-center gap-1.5 text-sm font-medium text-accent transition-colors hover:text-espresso sm:min-h-0"
         >
           <ArrowRight size={16} className="rotate-180" /> {k.allDoctors}
         </Link>

@@ -236,6 +236,110 @@ export const technology: Technology[] = [
       "Fotona StarWalker PQX is a 1064nm/532nm picosecond laser used at Kaiteki for pigment and tattoo concerns. Book a free consultation to check your suitability.",
   },
   {
+    slug: "picocare",
+    name: "PicoCare",
+    group: "Lasers",
+    type: "device",
+    treatments: ["pico-laser"],
+    image: "https://cdn.kaiteki.my/images/technology/picocare-v2.png",
+    imageAlt: "The Wontech PicoCare 450 picosecond laser",
+    summary:
+      "A Korean 1064nm/532nm picosecond Nd:YAG laser, with optional 595nm and 660nm handpieces and a micro-lens array, used within Pico laser treatment for pigment, tattoo ink and acne scarring.",
+    leadAnswer:
+      "PicoCare 450 is a picosecond Nd:YAG laser from Wontech, South Korea, used within Kaiteki's Pico laser treatment. It fires 1064nm or 532nm pulses of around 450 picoseconds, and can be fitted with a HEXA micro-lens array and 595nm and 660nm handpieces for acne scarring and tattoo colours. Which options suit you is decided at consultation.",
+    facts: [
+      { value: "Around 450 picoseconds", label: "Pulse duration" },
+      { value: "Wontech, South Korea", label: "Manufacturer" },
+      { value: "1064, 532, 595 and 660nm", label: "Wavelength options" },
+    ],
+    sections: [
+      {
+        heading: "What is PicoCare 450, and who makes it?",
+        body: [
+          "PicoCare is a picosecond Nd:YAG laser made by Wontech, a manufacturer headquartered in Daejeon, South Korea, and at Kaiteki it is one of the devices within our Pico laser treatment. Wontech also makes the Oligio X radiofrequency platform used at Kaiteki. The PicoCare 450 model is named for its pulse duration of around 450 picoseconds, short enough that pigment and ink are broken up mainly by a photoacoustic shockwave rather than by sustained heating of the surrounding skin.",
+          "PicoCare devices have held US FDA 510(k) clearance since June 2017 for tattoo removal: the 1064nm wavelength for dark inks in all skin types (Fitzpatrick I to VI), and the 532nm wavelength for lighter inks such as red and yellow in skin types I to III. Clearance is a regulatory finding that a device is substantially equivalent to one already on the market, not an approval of any cosmetic outcome, and uses such as pigment or scar work rest on clinical practice and published studies rather than on that clearance. Whether PicoCare suits your concern is decided by a doctor after examining your skin at consultation.",
+        ],
+      },
+      {
+        heading: "How do PicoCare's wavelengths and HEXA lens array divide the work?",
+        body: [
+          "The core of the system is an Nd:YAG source at 1064nm, which travels relatively deep and is absorbed comparatively little by melanin at the surface, plus a frequency-doubled 532nm output that superficial pigment and red, orange and yellow inks absorb more strongly. Wontech also offers dye handpieces that convert the laser's output to 595nm and 660nm, intended for tattoo colours that the two core wavelengths absorb poorly. The US clearances cover the 1064nm and 532nm outputs only.",
+          "For scar and texture work, the HEXA MLA (micro-lens array) handpiece splits the beam into a grid of tightly focused points. Each point concentrates energy into a microscopic zone inside the skin while the surface between the points is left largely intact, whereas full-beam handpieces spread the energy evenly for pigment and ink. Spot sizes run from about 2 to 10mm, and the wavelength, handpiece, spot size and fluence are chosen by the treating doctor for your skin and concern. Changes develop gradually over a course and vary between individuals.",
+        ],
+      },
+      {
+        heading: "Which pigment, ink and scar concerns is PicoCare considered for?",
+        body: [
+          "Within Kaiteki's Pico laser treatment, PicoCare is commonly considered for the concerns below. It is not suitable for everyone, and a consultation establishes whether it is appropriate for you and which wavelength or handpiece is the sensible starting point.",
+        ],
+        list: [
+          "Sun spots, freckles and other benign pigmented lesions, using the 532nm or 1064nm full beam",
+          "Dermal pigment such as naevus of Ota and Hori's naevus, as assessed by your doctor",
+          "Melasma, approached cautiously and only within a wider plan",
+          "Dark tattoo inks, plus colours the core wavelengths miss, using the dye handpieces",
+          "Atrophic acne scarring and uneven texture, using the HEXA micro-lens array",
+          "Dull, uneven tone and enlarged-looking pores",
+        ],
+      },
+      {
+        heading: "When is PicoCare the wrong tool, and when should treatment wait?",
+        body: [
+          "Not every dark mark is pigment a laser should chase. Melasma is driven by hormones, heat and sun, and aggressive laser settings can make it darker, sometimes weeks later, so it usually needs sun protection and topical treatment first, with laser used cautiously if at all. Deep, tethered acne scars often need other treatments alongside or instead of a micro-lens array pass, and a mole or patch that has changed in size, shape or colour needs a medical examination before any laser is considered.",
+          "PicoCare may not be suitable during pregnancy or breastfeeding, on recently tanned or sunburnt skin, over active infection, cold sores, eczema or open wounds in the area, with a history of keloid scarring, or while you are taking photosensitising medication including oral isotretinoin. Because the 532nm wavelength is absorbed strongly by melanin and its US clearance is limited to lighter skin types, your doctor may avoid it on deeper skin. Please share your full medical, medication and treatment history at consultation, including previous lasers, peels or injectables in the area.",
+        ],
+      },
+      {
+        heading: "What happens in a PicoCare session, and why can MLA passes leave pinpoint marks?",
+        body: [
+          "The first visit is a doctor consultation and skin assessment, not a treatment. If PicoCare is appropriate, the doctor chooses the wavelength and handpiece and may treat a small test area first, particularly for dermal pigment, melasma or deeper skin tones. On the day, the skin is cleansed, eye protection is fitted, and topical numbing cream may be applied, more often for tattoo work or micro-lens array passes than for a light pigment pass.",
+          "A full-beam pass feels like brief snaps or hot pinpricks, and treated spots can turn grey or darker for several days before they flake away, usually within one to two weeks. A micro-lens array pass behaves differently: the focused points can leave a pattern of tiny red or purple dots (petechiae), along with redness that lasted around four days on average in the 2023 trial. A facial session is usually a short appointment, often around 20 to 40 minutes including preparation. Courses are typically several sessions a few weeks apart, with tattoo sessions spaced further apart; your doctor sets the interval.",
+          "Daily broad-spectrum sunscreen and genuine sun avoidance between sessions are important, because sun exposure is one of the main reasons pigment returns or darkens after laser. Keep skincare gentle, let crusts and flakes shed on their own, and pause retinoids and acids until your doctor says you can resume them. You will be given aftercare instructions for the area and handpiece used.",
+        ],
+      },
+      {
+        heading: "What side effects were seen with PicoCare, and how often did pigment darken?",
+        body: [
+          "As with any medical laser, PicoCare carries risks, and these are explained at consultation before treatment is arranged. Temporary effects can include redness, swelling, itching, pinpoint bleeding spots, crusting, and either darkening (post-inflammatory hyperpigmentation) or lightening of the treated skin. In both trials above, darkening occurred less often on the PicoCare side than with the comparison laser, in one of 20 patients in the sun spot trial and one of 31 in the acne scar trial, but it still occurred, and melasma and deeper skin tones carry more risk. Blistering, infection and scarring are uncommon. Risk is reduced, though never removed, when the wavelength and settings are matched to your skin and the treatment is performed by a trained doctor.",
+        ],
+      },
+    ],
+    costFactors: {
+      intro:
+        "Pricing is discussed at consultation rather than quoted online, so any figure reflects your assessed plan rather than a generic package. What moves it:",
+      factors: [
+        "Which handpiece the plan needs: a full-beam pass for pigment, the micro-lens array for scarring, or a dye handpiece for particular tattoo colours.",
+        "How deep the pigment sits, and how your skin clears it between visits.",
+        "The size of the area.",
+        "For acne scarring, how many sessions the course runs to.",
+        "For tattoos, the ink colours, density and layering.",
+        "Whether PicoCare is combined with other steps in your plan.",
+      ],
+    },
+    faqs: [
+      {
+        q: "How is PicoCare different from Fotona PQX at Kaiteki?",
+        a: "Both are built around a 1064nm/532nm Nd:YAG source, so they share the same core wavelengths and the lower melanin absorption that 1064nm brings. The differences are in delivery. Fotona PQX also offers Q-switched pulses, structured pulse control and Fotona's FracTAT® tattoo method, while PicoCare can be fitted with 595nm and 660nm dye handpieces and Wontech's HEXA micro-lens array. Your doctor chooses between them for your concern rather than by brand.",
+      },
+      {
+        q: "How does PicoCare compare with PicoSure?",
+        a: "PicoSure's main wavelength is 755nm, which melanin absorbs strongly, while PicoCare is led by 1064nm, which interacts less with surface melanin and reaches deeper. That is why a doctor may lean towards a 1064nm platform for deeper skin tones or deeper pigment, and towards 755nm for certain ink colours. Neither is better in general: the choice depends on your pigment, your skin type and the doctor's assessment.",
+      },
+      {
+        q: "Is PicoCare cleared by the US FDA?",
+        a: "Yes. PicoCare devices were first given US FDA 510(k) clearance in 2017 for tattoo removal: 1064nm for dark inks in all skin types, and 532nm for lighter inks such as red and yellow in skin types I to III. Clearance means the FDA found the device substantially equivalent to one already on the market. It is not an approval of a cosmetic result, and it does not cover every use a doctor may consider, such as acne scar work.",
+      },
+      {
+        q: "Which PicoCare wavelength is used on deeper Malaysian skin tones?",
+        a: "Usually 1064nm. It is absorbed less by melanin in the upper skin, and its US clearance for tattoo removal covers all Fitzpatrick skin types, whereas the 532nm clearance is limited to types I to III. Even at 1064nm, deeper skin carries a higher risk of pigment change, so conservative settings and a test area are common. Your doctor assesses your skin type and pigment history at consultation before choosing settings.",
+      },
+    ],
+    // Reviewer assigned: dr-calvin-tan. No byline until they have read this page
+    // (written 2026-11-27); then set reviewedBy and lastReviewed.
+    seoTitle: "PicoCare 450 Picosecond Laser in Malaysia | Kaiteki",
+    seoDescription:
+      "PicoCare 450 is a 1064nm/532nm picosecond laser by Wontech, used at Kaiteki for pigment, tattoo ink and acne scars. Book a free consultation today.",
+  },
+  {
     slug: "fotona-sp-dynamis",
     name: "Fotona SP Dynamis / TimeWalker",
     group: "Lasers",
@@ -1003,7 +1107,7 @@ export const technology: Technology[] = [
       name: "Ultherapy System",
       group: "Lifting & Tightening",
       type: "device",
-      treatments: ["ultherapy"],
+      treatments: ["ultherapy", "k-premium-lifting"],
       image: "https://cdn.kaiteki.my/images/technology/ultherapy-system.jpg",
       device: "Ultherapy",
       summary:
@@ -1036,6 +1140,7 @@ export const technology: Technology[] = [
             "Merz describes DeepSEE transducers that treat at three depths (approximately 1.5 mm in the superficial dermis, 3.0 mm in the deeper dermis and 4.5 mm at the level of the SMAS fascia), so the doctor can choose the layer rather than treating one fixed plane. The SMAS (superficial muscular aponeurotic system) is the deeper support layer of the face: the same layer a surgical facelift addresses, though focused ultrasound reaches it without incisions.",
             "The manufacturer states that the system visualises tissue to a depth of around 8 mm, which is what lets the doctor confirm the plane on screen before each line is delivered.",
           ],
+          links: [{ label: "K Premium Lifting: Ultherapy paired with Oligio X radiofrequency", href: "/treatments/k-premium-lifting" }],
         },
         {
           heading: "Is Ultherapy a non-surgical facelift?",
@@ -1217,11 +1322,110 @@ export const technology: Technology[] = [
         "XERF is a multifrequency monopolar RF platform used at Kaiteki for skin firmness and laxity, with no needles or numbing cream. Book a free consultation.",
     },
   {
+    slug: "density",
+    name: "Density",
+    group: "Lifting & Tightening",
+    type: "device",
+    treatments: ["radiofrequency"],
+    image: "https://cdn.kaiteki.my/images/technology/density-v2.png",
+    imageAlt: "The Jeisys Density radiofrequency device",
+    summary:
+      "A Korean 6.78 MHz radiofrequency platform that can deliver monopolar and then bipolar energy within a single shot, with cryogen cooling, used within RF treatment for mild to moderate laxity.",
+    leadAnswer:
+      "Density is a radiofrequency platform from Jeisys Medical in South Korea, used at Kaiteki within our radiofrequency treatment. With its dual-mode tips, each 6.78 MHz shot delivers monopolar RF, which reaches deeper, followed by bipolar RF, which stays in the upper skin layers, while cryogen cooling protects the surface.",
+    facts: [
+      { value: "Monopolar + bipolar, 6.78 MHz", label: "Energy" },
+      { value: "Jeisys Medical, South Korea", label: "Manufacturer" },
+      { value: "Eye, face and body tips", label: "Treatment tips" },
+    ],
+    sections: [
+      {
+        heading: "What Density is, and where it comes from",
+        body: [
+          "Density is a radiofrequency (RF) skin-tightening platform made by Jeisys Medical, a Seoul-based manufacturer whose Ultracel Q HIFU platform is also used at Kaiteki. Here it is one of the platforms used within our radiofrequency treatment, and it works over intact skin with no needles. The current version is Density Noir, and the same system is also sold as Denza. In the United States, Density, Denza and Density Noir hold FDA 510(k) clearance as a radiofrequency device for dermatologic procedures, under clearances issued in 2023 and 2025; that is a regulatory clearance of the device, not an approval of any cosmetic outcome. Jeisys also lists certification by Korea's Ministry of Food and Drug Safety.",
+        ],
+      },
+      {
+        heading: "Monopolar, then bipolar: how one Density shot heats two layers",
+        body: [
+          "Density runs at 6.78 MHz and can deliver RF in two ways. In monopolar mode, current passes from the treatment tip through the tissue to a return pad placed on the body, which lets heat build deeper in the skin. In bipolar mode, current flows between electrodes a short distance apart on the tip itself, so the heat stays in the upper layers. With the tips Jeisys labels High tips, each shot delivers a monopolar pulse followed by a bipolar pulse, an approach the manufacturer calls Sequential Heating Technology; its Classic tips deliver monopolar RF alone. The aim is to warm a deeper and a shallower layer within the same shot, rather than settling on one depth.",
+          "That controlled heat makes existing collagen contract slightly and then prompts a slower remodelling response over the following months, which is where any gradual firming comes from. A cryogen cooling system cools the skin surface while heat builds beneath it, with five cooling levels listed by Jeisys, so the epidermis is protected while the dermis reaches a useful temperature. The device also reads tissue impedance in real time and calibrates each shot to it. The tip, energy level, cooling level and number of shots are chosen by the treating doctor for your skin.",
+        ],
+      },
+      {
+        heading: "Lower face, eyelids or body: where Density is considered",
+        body: [
+          "Density is mainly used for early to moderate loss of firmness on the face. A small eye tip, about half a centimetre square, is designed for the thinner skin around the eyes, and a larger tip covers selected body areas. It is not suitable for everyone, and a consultation determines whether it is appropriate for you.",
+        ],
+        list: [
+          "Mild to moderate laxity of the lower face and jawline",
+          "Softening around the nasolabial folds where loose skin is part of the cause",
+          "Crepey or loosening skin on the upper and lower eyelids, using the eye tip",
+          "Fine lines and rougher texture that accompany early laxity",
+          "Loose skin on selected body areas, assessed individually",
+        ],
+      },
+      {
+        heading: "Fat, volume or heavy sagging: when Density is the wrong tool",
+        body: [
+          "Loose skin is only one reason a jawline softens. Fat under the chin, volume loss in the cheeks, chin projection and bone structure can all blur the contour, and RF tightens skin rather than removing fat or replacing volume. Around the eyes, heavy upper-lid hooding or under-eye bags caused by fat are a different problem from crepey skin, and an eye tip is not the tool for them. Marked sagging is generally beyond any surface RF device, and your doctor will tell you if surgery is the more honest conversation.",
+          "Because monopolar current travels through the body to the return pad, a pacemaker, defibrillator or other implanted electronic device rules Density out, and metal implants near the treatment area need assessment. It is also avoided during pregnancy, over active infection or inflamed skin, and with a history of keloid scarring. Tell the doctor about recent fillers, threads, retinoids or peels, because they affect timing and settings.",
+        ],
+      },
+      {
+        heading: "Inside a Density session: the return pad, the shots and the day after",
+        body: [
+          "The first visit is a consultation, not a treatment. If Density is appropriate, the skin is cleansed, the areas are mapped, and a return pad is placed on the body to complete the monopolar circuit. The doctor then works across each area shot by shot with the tip suited to it. Most people feel each shot as a brief burst of deep heat while the tip cools the surface. Numbing cream is often not needed, but it can be applied where comfort is a concern; in the published reports discomfort ranged from mild to moderate, and settings can be adjusted during the session.",
+          "The published Density studies each used a single session, and many plans follow that pattern, with any repeat usually considered six to twelve months later rather than within weeks. Redness is expected and mild swelling is common, both usually short-lived, and most people return to normal activities the same day. Avoid saunas, hot yoga and long midday sun for a day or two, and keep up daily sun protection to protect the collagen the treatment is building.",
+        ],
+      },
+      {
+        heading: "How often does Density cause redness or swelling?",
+        body: [
+          "As with any medical procedure, Density carries risks, which are explained during consultation. In the 2026 Bangkok study, almost all participants had temporary redness, about six in ten had temporary swelling, and mild pain during treatment was also reported; all of these were minor and settled on their own. Less commonly, RF can cause blistering, a burn or a change in pigmentation, which is why the cooling level, energy settings and choice of tip matter, and why treatment is performed by a trained doctor who matches them to your skin.",
+        ],
+      },
+    ],
+    costFactors: {
+      intro:
+        "Kaiteki does not quote prices online, because the plan sets the cost and the plan follows the assessment. What moves it:",
+      factors: [
+        "Which areas are treated, and how many shots each one needs.",
+        "Whether the eyes or body areas are added to the face, since each uses its own tip.",
+        "How much laxity there is.",
+        "Whether Density is part of a combined plan, and whether maintenance is planned.",
+      ],
+    },
+    faqs: [
+      {
+        q: "How is Density different from Oligio X and XERF at Kaiteki?",
+        a: "All three are surface RF platforms without needles that cool the skin while heating the dermis. Oligio X delivers monopolar RF at a single 6.78 MHz frequency, and XERF blends 6.78 MHz with 2 MHz. Density also runs at 6.78 MHz, but with its dual-mode tips each shot delivers monopolar and then bipolar RF, so a deeper and a shallower layer are heated in sequence. No study has compared the three directly, and your doctor chooses after assessing your skin.",
+      },
+      {
+        q: "Is Density the same as Density Noir or Denza?",
+        a: "They are names for the same Jeisys Medical platform. Density Noir is the current version and the name used in the most recent published studies, and Denza is another name the system is sold under. In the United States all three names are covered by the FDA 510(k) clearances issued in 2023 and 2025. Clinics may have different versions, so ask at consultation if it matters to you.",
+      },
+      {
+        q: "Can Density be used on the eyelids?",
+        a: "Density has a small eye tip, about half a centimetre square, designed for the thinner skin of the upper and lower eyelids. The published evidence for it so far is a case series of three patients followed for five months, so it is still early. It is considered for loose, crepey eyelid skin; heavy hooding or eye bags caused by fat usually need a different approach. Your doctor assesses this at consultation.",
+      },
+      {
+        q: "Is one Density session enough?",
+        a: "The published Density studies each used one session and assessed change over the following months, because collagen remodels gradually. Many plans are a single session with maintenance considered months later, while others combine Density with other treatments. How long any effect lasts varies with age, skin quality, sun exposure and lifestyle, and your doctor sets the plan after assessing your skin.",
+      },
+    ],
+    // Reviewer assigned: dr-hong-peiyi. No byline until they have read this page
+    // (written 2026-11-27); then set reviewedBy and lastReviewed.
+    seoTitle: "Density Monopolar + Bipolar RF Tightening Malaysia | Kaiteki",
+    seoDescription:
+      "Density is a Korean RF platform that delivers monopolar then bipolar energy in each shot, used at Kaiteki for mild to moderate skin laxity. Book a consultation.",
+  },
+  {
     slug: "oligio",
     name: "Oligio X",
     group: "Lifting & Tightening",
     type: "device",
-    treatments: ["radiofrequency"],
+    treatments: ["radiofrequency", "k-premium-lifting"],
     image: "https://cdn.kaiteki.my/treatments/radiofrequency/image-oligio.jpg",
     summary:
       "A Korean 6.78 MHz monopolar radiofrequency platform with contact cooling of the skin surface, used within RF treatment for mild to moderate facial laxity.",
@@ -1245,13 +1449,7 @@ export const technology: Technology[] = [
           "Oligio X delivers RF energy at 6.78 MHz through a disposable tip placed on the skin. As the current meets the natural resistance of the tissue, it is converted to heat in the dermis. That controlled warmth makes existing collagen contract slightly and then prompts a slower remodelling response over the following months, which is where any gradual firming comes from.",
           "The tip cools the skin surface on contact while the heat builds beneath it, so the epidermis is protected and the dermis can reach a useful temperature. The device also monitors contact and tissue impedance through the tip, which helps the energy go in evenly from shot to shot. Energy level, the number of shots and the passes over each area are chosen by the treating doctor for your skin.",
         ],
-      },
-      {
-        heading: "What the published Oligio studies looked at",
-        body: [
-          "Oligio X builds on the original Oligio, which has device-specific clinical data, not only general RF theory. A 2022 study in Dermatology and Therapy treated 30 Thai patients with skin types III to V and mild to moderate lower-face laxity with a single Oligio session, and blinded dermatologists graded progressive improvement at one, three and six months, with no serious adverse events reported. A 2024 Korean study of 20 women reported improvement in jawline and nasolabial sagging after one session that remained through 24 weeks.",
-          "These are small studies in carefully selected patients, and they describe mild to moderate laxity rather than marked sagging. They are useful for knowing what the device was tested on, not a prediction of what any one person will see.",
-        ],
+        links: [{ label: "K Premium Lifting: Oligio X paired with Ultherapy ultrasound", href: "/treatments/k-premium-lifting" }],
       },
       {
         heading: "Which concerns is Oligio X considered for?",
@@ -1555,7 +1753,7 @@ export const technology: Technology[] = [
     summary:
       "A radiofrequency microneedling device combining monopolar and bipolar modes at two frequencies, used for scarring, pore and texture concerns.",
     leadAnswer:
-      "Potenza is a radiofrequency microneedling device from Cynosure Lutronic, and its distinguishing feature is configurability: it offers monopolar and bipolar modes at two frequencies, so scarred areas, pore-dense zones and finer skin can be treated at different settings within one session.",
+      "Potenza is a radiofrequency microneedling device made by Jeisys Medical in South Korea and distributed by Cynosure Lutronic, and its distinguishing feature is configurability: it offers monopolar and bipolar modes at two frequencies, so scarred areas, pore-dense zones and finer skin can be treated at different settings within one session.",
     facts: [
       { value: "Monopolar and bipolar", label: "RF modes" },
       { value: "Two frequencies", label: "Configurability" },
@@ -1565,7 +1763,7 @@ export const technology: Technology[] = [
       {
         heading: "What is Potenza?",
         body: [
-          "Potenza is a radiofrequency (RF) microneedling device from Cynosure Lutronic. Like other devices in this category it passes very fine needles through the skin surface and releases radiofrequency energy from them at a chosen depth, and at Kaiteki it is used within our microneedling treatment.",
+          "Potenza is a radiofrequency (RF) microneedling device made by Jeisys Medical in South Korea, the manufacturer that holds its US FDA clearances, and distributed by Cynosure Lutronic. Like other devices in this category it passes very fine needles through the skin surface and releases radiofrequency energy from them at a chosen depth, and at Kaiteki it is used within our microneedling treatment.",
           "Its distinguishing feature is configurability. Most RF microneedling devices deliver one type of radiofrequency; Potenza offers four combinations (monopolar or bipolar radiofrequency, each delivered at 1MHz or 2MHz) in a single platform, alongside a range of interchangeable tips and adjustable needle depth. Whether it is the right device for you depends on your concern, skin type and medical history, which a doctor assesses at an in-person consultation.",
         ],
       },
@@ -2145,6 +2343,7 @@ export const technology: Technology[] = [
           "Onda for Body is used for localised fat and skin firmness, while Onda for Face uses a gentler approach for the face and jawline.",
           "Onda is not a weight-loss treatment; it addresses localised areas rather than overall body weight.",
         ],
+        links: [{ label: "Onda Face: the face handpiece in detail", href: "/technology/onda-face" }],
       },
       {
         heading: "Why do implants and medical devices matter before Onda?",
@@ -2205,6 +2404,153 @@ export const technology: Technology[] = [
     seoTitle: "Onda & Onda Pro Coolwaves Treatment Malaysia | Kaiteki",
     seoDescription:
       "Kaiteki has Onda and Onda Pro, microwave-based Coolwaves devices for localised fat, cellulite appearance and facial firmness. Book a free consultation.",
+  },
+  {
+    slug: "onda-face",
+    name: "Onda Face",
+    group: "Body & Slimming",
+    type: "device",
+    treatments: ["microwave-contouring"],
+    // No face-handpiece photography yet: the Onda Coolwaves cover, which shows
+    // the original Onda unit, not the Pocket handpiece. The alt says only that.
+    image: "https://cdn.kaiteki.my/images/technology/onda-coolwaves.jpg",
+    imageAlt: "The DEKA Onda microwave platform with its handpieces on articulated arms, under the Onda logo",
+    device: "Onda",
+    summary:
+      "The face handpiece of DEKA's Onda Pro microwave platform, used for jawline firmness and for fat or loose skin under the chin.",
+    leadAnswer:
+      "Onda Face is a microwave treatment used for loss of firmness along the jawline and lower face, and for fat or loose skin under the chin. It is DEKA's Onda Pro with a small face handpiece, Pocket, which focuses heat about 3 mm deep in the skin, under a cooled surface.",
+    facts: [
+      { value: "About 3 mm (Pocket handpiece)", label: "Focal depth; body handpieces reach 7 to 12 mm" },
+      { value: "2.45 GHz microwave, contact-cooled", label: "Energy" },
+      { value: "Jawline, lower face, under the chin", label: "Where it is used" },
+    ],
+    sections: [
+      {
+        heading: "How is Onda Face different from Onda for the body?",
+        body: [
+          "Onda Face uses the same microwave energy and cooling as body Onda, but a much shallower handpiece. It is DEKA's Onda Pro fitted with a small face handpiece called Pocket. Kaiteki has both the Onda Pro and the original Onda.",
+          "The body handpieces focus heat 7 to 12 mm deep, in the fat layer. The device's advisory board (2024) rules them out on the face and neck, except for one zone under the chin.",
+          "The Pocket focuses about 3 mm deep, in the skin's collagen layer, so Onda Face is used mainly for firmness. The heat is intended to start slow collagen remodelling over months. DEKA also lists it for fat under the chin.",
+        ],
+        links: [{ label: "Onda Coolwaves for the body", href: "/technology/onda-coolwaves" }],
+      },
+      {
+        heading: "Can Onda Face help a double chin?",
+        body: [
+          "Onda Face may help when the fullness comes from a modest pad of fat, loose skin, or both. It cannot change the jaw or chin bone.",
+          "A double chin is usually a mix of the three things below. Fullness from weight gain tends to follow your weight. Your doctor checks what is behind yours, then chooses the Pocket or the Shallow handpiece.",
+        ],
+        list: [
+          "Fat under the chin: only fat in front of the thin neck muscle (platysma) is treated",
+          "Loose skin: the layer the Pocket's heat is aimed at",
+          "Bone structure: a small or set-back chin can look full at any weight",
+        ],
+      },
+      {
+        heading: "Jawline, jowls or chin: who is Onda Face for?",
+        body: [
+          "Onda Face is considered for early to moderate changes in the lower face, in people who prefer to avoid needles. A consultation decides whether it suits you.",
+        ],
+        list: [
+          "Early softening along the jawline",
+          "Mild jowls caused mainly by loose skin, not heavy tissue",
+          "Loose skin or a modest pad of fat under the chin, the area with the most published data",
+        ],
+      },
+      {
+        heading: "Who should not have Onda Face?",
+        body: [
+          "Onda Face is not used on a slim or hollow face, for heavy sagging and deep jowls, or with the medical conditions below. Your doctor will say if restoring volume or surgery is the more honest discussion.",
+          "A tendency to keloid scars and some medicines, such as recent retinoids or steroids, need assessment first. Mention any fillers, threads or botulinum toxin in the lower face. The advisory board notes heat could reduce the effect of fillers and toxin, so treatments are spaced around them.",
+        ],
+        list: [
+          "Pregnancy and breastfeeding, until 10 months after delivery",
+          "A pacemaker or other heart implant, or a deep brain or sacral nerve stimulator",
+          "Heart failure, a clotting disorder, or serious kidney or liver disease",
+          "Cancer now or in the past five years",
+          "Active infection or inflamed skin in the area",
+          "Reduced feeling in the area, since the doctor relies on you to report heat",
+        ],
+      },
+      {
+        heading: "What happens in an Onda Face session, and after?",
+        body: [
+          "Your first visit is a consultation, not a treatment. After a session, most people go back to work the same day.",
+        ],
+        list: [
+          "Make-up is removed, the areas are mapped, and a thin layer of oil is applied.",
+          "The doctor glides the cooled Pocket over each area in continuous passes.",
+          "Treating under the chin took about 10 minutes in the studies; the full jawline takes longer.",
+          "Redness and warmth usually settle within hours to a few days. The chin area may feel tender or swollen for a few days.",
+          "Use daily sun protection and follow your doctor's aftercare.",
+        ],
+      },
+      {
+        heading: "What can go wrong when microwaves heat facial tissue?",
+        body: [
+          "The main risk is overheating one spot, which can cause a blister or a burn. Keeping the handpiece moving, using comfortable settings and stopping when the skin gets too hot lower that risk. Your doctor explains all risks at consultation.",
+          "Used incorrectly, the device can cause uneven fat loss or asymmetry, so the areas are mapped first.",
+          "The under-chin studies reported no side effects, but were too small to show rare ones. The advisory board lists these effects, which usually settle within days:",
+        ],
+        list: [
+          "Redness, warmth, tenderness and swelling",
+          "Itching or temporary numbness",
+          "Bruising",
+          "Small firm lumps (nodules) under the skin",
+        ],
+      },
+      {
+        heading: "Onda Face, Ultherapy or Oligio X: which suits which problem?",
+        body: [
+          "All three are used for loss of firmness without needles, but each heats a different layer. As a rough guide, deeper laxity is usually discussed with focused ultrasound, and fat or loose skin under the chin with Onda Face.",
+          "Some plans combine them; your doctor decides after examining you. No study has compared Onda with Oligio X, and the 2026 microwave study did not test Ultherapy itself.",
+        ],
+        list: [
+          "Ultherapy System: focused ultrasound down to about 4.5 mm (the SMAS support layer), with on-screen imaging",
+          "Oligio X: monopolar radiofrequency that heats the dermis through a cooled tip",
+          "Onda Face: microwaves that heat a band about 3 mm deep",
+        ],
+        links: [
+          { label: "The Ultherapy System and its imaging", href: "/technology/ultherapy-system" },
+          { label: "Oligio X monopolar radiofrequency", href: "/technology/oligio" },
+        ],
+      },
+    ],
+    costFactors: {
+      intro:
+        "Kaiteki does not quote prices online; the cost follows your doctor's plan. What changes it:",
+      factors: [
+        "The areas treated: the jawline and lower face, under the chin, or both.",
+        "How many sessions you need.",
+        "Whether Onda Face is combined with another treatment, such as focused ultrasound for deeper laxity.",
+        "Whether maintenance sessions are planned.",
+      ],
+    },
+    faqs: [
+      {
+        q: "How many Onda Face sessions are needed for a double chin?",
+        a: "There is no fixed number; the published studies used two to six. Your doctor sets the course after examining you and reviews your response before adding more.",
+      },
+      {
+        q: "Does Onda Face hurt?",
+        a: "Most people feel warmth under a cool surface rather than pain, but comfort varies. Your feedback guides the power, so say if a spot feels too hot.",
+      },
+      {
+        q: "When might I notice a change, and how long does it last?",
+        a: "Any firming builds over weeks to months as collagen remodels. There is no long-term data on how long it lasts, and skin keeps ageing, so plans often include maintenance. Results vary between people.",
+      },
+      {
+        q: "Is Onda Face suitable for darker or Asian skin?",
+        a: "Skin tone matters less than with some lasers, because microwaves do not target pigment. A burn can still leave a pigment change, so settings are matched to your skin. Face data are limited: the Pocket study included skin types II to IV.",
+      },
+    ],
+    // Reviewer assigned: dr-tim-chua, who reviewed onda-coolwaves. No byline
+    // until they have read this page (written 2026-11-28); then set reviewedBy
+    // and lastReviewed.
+    seoTitle: "Onda Face Tightening & Double Chin Malaysia | Kaiteki",
+    seoDescription:
+      "Onda Face uses microwave heat, focused about 3 mm deep, for jawline tightening and a double chin. See how it works, the risks and who it suits in Malaysia.",
   },
   {
     slug: "schwarzy",
@@ -2866,6 +3212,398 @@ export const technology: Technology[] = [
       "Hydrodeluxe is a non-crosslinked hyaluronic acid injectable used in Kaiteki's skin-booster treatment for hydration and skin quality. Book a free consultation.",
   },
   {
+    // ECM boosters are the newest skin-booster category Kaiteki offers (client
+    // brief, 2026-11-21). The material is human-derived, so the page states that
+    // plainly and never calls it "safe": published safety data is thin, and the
+    // copy says so. Other brands are named as what a reader may see in
+    // context; Kaiteki uses Essalia (client, 2026-11-22).
+    slug: "ecm-skin-booster",
+    name: "ECM Skin Booster",
+    group: "Injectables",
+    type: "injectable",
+    treatments: ["skin-booster"],
+    // Illustrative model photograph (Higgsfield gpt_image_2_6), not a Kaiteki
+    // patient and not a treatment result; the alt text says what it shows, nothing more.
+    image: "https://cdn.kaiteki.my/images/technology/ecm-skin-booster-v2.jpg",
+    imageAlt: "A smiling woman with clear, natural skin rests a hand on her cheek in a bright clinic room",
+    summary:
+      "Essalia, the ECM skin booster used at Kaiteki: purified human dermal matrix that supplies collagen and elastin, the skin's structural framework.",
+    leadAnswer:
+      "An ECM skin booster is an injectable made from human acellular dermal matrix: donated skin tissue with every cell and all genetic material removed, leaving the collagen and elastin framework. Kaiteki uses Essalia. It aims to supply the skin's structural scaffold directly, rather than only hydrating like hyaluronic acid. Evidence is still early.",
+    facts: [
+      { value: "Human acellular dermal matrix", label: "Material" },
+      { value: "Essalia (Juveacell)", label: "Product used" },
+      { value: "Skin booster", label: "Used within" },
+    ],
+    results: [
+      {
+        src: "https://cdn.kaiteki.my/images/technology/ecm-skin-booster-before-after-01.jpg",
+        nativeWidth: 864,
+        ratio: "1/1",
+        caption: "Before and after ECM skin booster (Essalia) treatment at Kaiteki",
+      },
+    ],
+    blocks: [
+      {
+        kind: "cards",
+        heading: "Three kinds of skin booster, three different jobs",
+        intro: "Most boosters either add water or support repair. An ECM booster puts back structure.",
+        items: [
+          {
+            icon: "droplet",
+            eyebrow: "Hyaluronic acid",
+            title: "Holds water",
+            body: "Draws moisture into the skin for hydration and glow. Profhilo is one example.",
+          },
+          {
+            icon: "sparkle",
+            eyebrow: "Polynucleotide",
+            title: "Supports repair",
+            body: "DNA fragments directed at the skin's own repair environment. Rejuran is one example.",
+          },
+          {
+            icon: "layers",
+            eyebrow: "Extracellular matrix",
+            title: "Supplies structure",
+            body: "Supplies collagen and elastin, the skin's structural scaffold, directly.",
+            highlight: "Essalia",
+          },
+        ],
+      },
+      {
+        kind: "diagram",
+        heading: "What an ECM booster puts back",
+        intro: "Think of your skin as a house. Collagen and elastin are the pillars and beams that hold everything up.",
+        diagram: "ecm-scaffold",
+        panels: [
+          { title: "A full frame", body: "Dense collagen and springy elastin keep skin firm and smooth." },
+          { title: "Thinning with time", body: "Age and sun break the frame down: finer lines, rougher texture, less bounce." },
+          { title: "Structure added back", body: "ECM particles supply collagen and elastin into the gaps." },
+        ],
+        caption: "Illustrative only. How your skin responds is assessed by a doctor and varies between individuals.",
+      },
+      {
+        kind: "steps",
+        heading: "From donated tissue to a fine injectable",
+        intro: "Yes, it comes from human skin. Here is how it is made.",
+        items: [
+          { icon: "heart", title: "Donated tissue", body: "Skin donated through regulated tissue banks." },
+          { icon: "beaker", title: "Cells removed", body: "Every cell and all genetic material is taken out, a step called decellularisation." },
+          { icon: "layers", title: "Framework kept", body: "What remains is a purified collagen and elastin rich scaffold." },
+          { icon: "syringe", title: "Made injectable", body: "Milled into fine particles: a powder mixed with saline, or a ready-made gel." },
+        ],
+        note: "The same material has been used for years in breast and nerve reconstruction. If you have religious or ethical considerations about a human-derived product, tell your doctor; there are other boosters.",
+      },
+      {
+        kind: "chips",
+        heading: "Who it's considered for",
+        intro: "For skin quality and structure, not volume. Suitability is decided at consultation.",
+        items: [
+          { icon: "waves", label: "Fine lines from early skin thinning" },
+          { icon: "texture", label: "Rough texture and enlarged-looking pores" },
+          { icon: "tone", label: "Loss of elasticity and skin density" },
+          { icon: "eye", label: "Crepey, thin skin under the eyes" },
+          { icon: "calendar", label: "Long-term skin quality, alongside other boosters" },
+        ],
+      },
+      {
+        kind: "steps",
+        heading: "Your appointment, step by step",
+        items: [
+          { icon: "chat", title: "Consultation first", body: "A doctor examines your skin and decides whether Essalia suits you.", tag: "First visit" },
+          { icon: "clock", title: "Numbing cream", body: "Applied and left to work while the product is prepared." },
+          { icon: "syringe", title: "Small, shallow injections", body: "Placed across the assessed area by the doctor." },
+          { icon: "sun", title: "Small bumps settle", body: "Usually within a day or two. Gentle skincare, no makeup that day, daily sunscreen.", tag: "1 to 2 days" },
+          { icon: "calendar", title: "A short course", body: "Several sessions a few weeks apart, set by your doctor for your skin." },
+        ],
+      },
+      {
+        kind: "checklists",
+        heading: "Who should wait, and the possible side effects",
+        columns: [
+          {
+            title: "Wait or avoid if",
+            tone: "avoid",
+            items: [
+              "Pregnant or breastfeeding",
+              "Infection, an acne flare or inflammation where it would be injected",
+              "An autoimmune condition",
+              "A bleeding disorder or blood-thinning medication",
+              "A tendency to keloid or raised scars",
+              "A past reaction to an injectable or tissue-derived product",
+            ],
+          },
+          {
+            title: "Possible side effects",
+            tone: "neutral",
+            items: [
+              "Redness, swelling, bruising or tenderness",
+              "Small bumps or nodules",
+              "Infection or inflammation",
+              "Allergic or immune reactions, less common",
+            ],
+          },
+        ],
+        note: "Published safety data on ECM injectables is still thin, so these are the general risks of injecting into the skin. Your doctor goes through them before anything is booked.",
+      },
+    ],
+    costFactors: {
+      intro:
+        "Pricing is discussed at consultation rather than quoted online, so any figure reflects your assessed plan rather than a generic package. What moves it:",
+      factors: [
+          "The area being treated: a full face and the under-eye area alone differ.",
+        "How many sessions your skin is likely to need.",
+        "Whether the ECM booster is combined with another skin booster in the same plan.",
+      ],
+    },
+    faqs: [
+      {
+        q: "Which ECM product does Kaiteki use?",
+        a: "Kaiteki uses Essalia, which is the name Juveacell is known by in Malaysia. Other ECM boosters you may come across include Elravie Re2O (often written Re20) and CellREDM. They share the same basic material but differ in processing, particle form and preparation. Whether Essalia suits you, and how much is used, is decided by the doctor after examining your skin.",
+      },
+      {
+        q: "Is an ECM skin booster safe if it comes from human tissue?",
+        a: "The tissue comes from regulated tissue banks and is processed to remove all cells and genetic material before it is made into an injectable, and the same kind of material has a long history as a surgical graft. That said, published safety data on the injectable form is still limited, and like any injection it carries risks such as swelling, bumps, infection and, less commonly, allergic or immune reactions. Your doctor will go through these with you.",
+      },
+      {
+        q: "How is an ECM booster different from Profhilo or Rejuran?",
+        a: "Profhilo is a hyaluronic acid booster, chosen mainly for hydration. Rejuran is a polynucleotide booster, directed at the skin's own repair environment. An ECM booster supplies structural collagen and elastin directly. They are different categories rather than better or worse versions of one another, and they are sometimes used together in a plan. Which fits your skin is assessed by a doctor in person.",
+      },
+      {
+        q: "How many sessions will I need, and when will I see a change?",
+        a: "Change, where it happens, builds gradually over weeks rather than straight after the session, and a series of sessions is usually involved. The number and spacing depend on your skin and on the product used, so your doctor sets them at consultation rather than in advance.",
+      },
+      {
+        q: "Can an ECM booster be combined with other skin boosters?",
+        a: "Yes, it is often used alongside other skin boosters as part of a longer-term skin quality plan, for example pairing structural support with hydration. Your doctor decides the order and spacing so that each treatment has time to settle before the next.",
+      },
+    ],
+    reviewedBy: "dr-hong-peiyi",
+    lastReviewed: "2026-11-21",
+    seoTitle: "Essalia ECM Skin Booster (Juveacell) Malaysia | Kaiteki",
+    seoDescription:
+      "Essalia is the ECM skin booster Kaiteki uses: purified human dermal matrix for skin texture, density and elasticity. How it works, risks, who it suits.",
+  },
+  {
+    // Composition, indication, schedule, contraindications and aftercare are
+    // from the Merz IFU (international MN67107, 2021; Australian, 2023). The
+    // gel's listed composition has no lidocaine, so the page says so: the
+    // legacy blog claimed otherwise. Studies are described by design only,
+    // never by outcome percentage, and Merz funding is stated plainly.
+    slug: "belotero-revive",
+    name: "Belotero Revive",
+    group: "Injectables",
+    type: "injectable",
+    treatments: ["skin-booster"],
+    image: "https://cdn.kaiteki.my/images/technology/belotero-revive-v2.png",
+    imageAlt: "A box of Belotero Revive from Merz Aesthetics",
+    summary:
+      "A Merz Aesthetics injectable combining cross-linked hyaluronic acid with glycerol, used within skin-booster treatment for dry facial skin and superficial fine lines rather than for volume.",
+    leadAnswer:
+      "Belotero Revive is the skin-quality gel in Merz Aesthetics' Belotero range. It pairs 20 mg/ml of cross-linked hyaluronic acid with 17.5 mg/ml of glycerol, a water-binding humectant, and the manufacturer indicates it for dehydration and superficial fine lines on facial skin with early sun damage. It is not designed to add volume.",
+    facts: [
+      { value: "Cross-linked HA + glycerol", label: "Material" },
+      { value: "Merz (Anteis), Switzerland", label: "Manufacturer" },
+      { value: "1 to 3 sessions, 4+ weeks apart", label: "Manufacturer's course" },
+    ],
+    sections: [
+      {
+        heading: "Belotero Revive: the skin-quality gel in the Belotero range",
+        body: [
+          "Belotero Revive is an injectable hyaluronic acid (HA) gel from Merz Aesthetics, manufactured in Geneva, Switzerland, by Anteis SA, a Merz subsidiary. Launched in Europe and Latin America in 2019, it carries the Belotero name but has a different purpose from the rest of the range: the manufacturer indicates it for facial skin showing early sun damage, with dehydration and superficial fine lines, not for adding volume or contour. It is CE-marked as a medical device, which is a regulatory conformity marking rather than an endorsement of any cosmetic result.",
+          "Its formulation is what sets it apart from other HA skin boosters. Each millilitre contains 20 mg of cross-linked sodium hyaluronate and 17.5 mg of glycerol in a phosphate buffer, and the HA is of non-animal origin, produced by bacterial fermentation. Published studies refer to it as CPM-HA20G: CPM for the Cohesive Polydensified Matrix cross-linking technology behind the Belotero range, HA20 for the hyaluronic acid concentration and G for glycerol. Whether it suits you, and the quantity and technique used, is decided by the treating doctor after an in-person assessment.",
+        ],
+      },
+      {
+        heading: "Hyaluronic acid plus glycerol: what each part is for",
+        body: [
+          "Both ingredients bind water, in different ways. Hyaluronic acid holds water within the gel, and cross-linking it, here with the agent BDDE, slows how quickly the body breaks it down compared with plain HA. Glycerol is a small humectant molecule, familiar from moisturisers, that draws water in. Merz's own laboratory research, largely in cell and skin models rather than in patients, reports that the glycerol adds to the hydration effect and shows antioxidant activity. That is early, manufacturer-led science, not a promised outcome.",
+          "The manufacturer's instructions place the gel in the mid to deep dermis. Rather than one deposit, the doctor distributes small amounts across the area, by a series of fine punctures, short threads or a blunt cannula, then massages gently so the gel spreads evenly. Quantity, depth and spacing are chosen by the treating doctor for your skin. Changes, where they occur, develop gradually and vary between individuals.",
+        ],
+      },
+      {
+        heading: "Revive or a Belotero filler: which job is each built for?",
+        body: [
+          "Belotero Revive and the Belotero fillers (Balance, Soft, Intense and Volume) share a manufacturer and a cross-linking technology, and Merz lists Revive within its Belotero filler range. What separates them is the job. The fillers are made and placed to correct something specific: an etched line, a fold, the lips, or volume in the cheeks and chin. Revive adds glycerol, is described in studies as slightly cross-linked and low in viscoelasticity, and is spread as many small deposits through the skin of an area rather than shaped into a feature.",
+          "That is why Kaiteki uses Revive within skin-booster treatment and the other Belotero gels within dermal-filler treatment. Neither is a weaker or stronger version of the other: if what you want is contour or lost volume replaced, Revive is the wrong tool, and if what you want is hydration and finer surface texture, a structural filler is. The manufacturer allows Revive and other Belotero gels in the same session in different areas of the face, a decision your doctor makes.",
+          "Revive is a facial product: its instructions exclude the area between the brows and the nose, and there is no clinical data for the hands. It is not suitable for everyone, and a consultation determines whether it is appropriate for you. Concerns it is typically directed at include:",
+        ],
+        list: [
+          "Dry or very dry facial skin that feels tight or looks dull",
+          "Superficial fine lines linked to dryness rather than expression",
+          "Early loss of skin elasticity and firmness",
+          "Rough surface texture from accumulated sun exposure",
+          "Skin quality on the cheeks, the area most published studies treated",
+        ],
+      },
+      {
+        heading: "Who should not have Belotero Revive, and does skin type matter?",
+        body: [
+          "Revive is not used during pregnancy or breastfeeding, under the age of 18, with a general infection or an active autoimmune disease, or where there is inflammation or infection at the intended site. Tell your doctor about any allergy to hyaluronic acid, glycerol or BDDE; a history of streptococcal illness, severe allergies or anaphylaxis; a tendency to keloid or hypertrophic scars; cold sores; blood-thinning medication, anti-inflammatory painkillers or supplements such as vitamin E or ginkgo; and any non-dissolving filler already in the area, since Revive is not injected over one. A recent peel, laser or dermabrasion must have healed fully, and at least two weeks must have passed.",
+          "Because Revive works through injected gel rather than light or heat, the pigment concerns that limit some lasers do not apply in the same way, but the manufacturer's instructions are specific about skin type. They state there is no clinical data in Fitzpatrick skin types V and VI, the deepest skin tones; that darker skin is more prone to post-inflammatory hyperpigmentation and raised scarring after injection procedures generally; and that patients of Asian background should be told of a higher likelihood of reactions such as itching, swelling and redness. Your doctor weighs this for your skin at consultation.",
+        ],
+      },
+      {
+        heading: "What happens at a Belotero Revive session, and what to avoid afterwards?",
+        body: [
+          "Revive is used within Kaiteki's skin-booster treatment, so the visit starts with a doctor consultation and skin assessment, including whether a hydrating HA booster suits your concern or another category would make more sense. Revive's listed composition contains no lidocaine, unlike some gels in the Belotero filler range, so a topical anaesthetic cream is commonly applied and left to work first.",
+          "The doctor then places small amounts of gel across the assessed area and massages it gently to spread evenly. Including numbing time, a visit commonly takes under an hour. The manufacturer describes one to three sessions at least four weeks apart, repeated no sooner than six months later if continued; your doctor sets the actual plan for your skin, and it is not a promised course.",
+          "Small bumps, redness, swelling, tenderness and pinpoint bruising at the injection points are common and, according to the manufacturer, usually settle within a few days.",
+          "The manufacturer's aftercare is more specific than most: no make-up or skincare on the area for at least 12 hours; no sauna, steam room, peel, prolonged sun or UV exposure, or extreme heat or cold for two weeks; no alcohol for 24 hours before and after; and no pressure, rubbing or strenuous exercise straight afterwards. Your doctor may adjust this for you, so follow their instructions.",
+        ],
+      },
+      {
+        heading: "What can go wrong after Belotero Revive, and what needs urgent care?",
+        body: [
+          "As with any injectable procedure, Belotero Revive carries risks, which are explained during consultation. The manufacturer lists injection-site reactions such as swelling, small lumps, bruising, redness, tenderness, itching and needle marks, usually mild to moderate and settling within a few days; report any that last more than a week. Less common effects include inflammatory nodules, infection, pigment change, a bluish tinge where gel sits too superficially, and allergic reactions. Vascular occlusion, gel blocking a blood vessel, is rare but recognised with any facial injection: sudden or unusual pain, skin turning pale or any change in vision needs urgent attention. Because Revive is hyaluronic acid, the enzyme hyaluronidase is one of the tools a doctor can use if a complication calls for it.",
+        ],
+      },
+    ],
+    costFactors: {
+      intro:
+        "Pricing is discussed at consultation rather than quoted online, so any figure reflects your assessed plan rather than a generic package. What moves it:",
+      factors: [
+        "The area being treated: the cheeks alone or a wider area of the face.",
+        "The quantity of gel your doctor judges appropriate.",
+        "Whether your plan is a single session or a course of up to three.",
+        "Whether Revive is combined in the same plan with another treatment, such as a filler in a different area.",
+      ],
+    },
+    faqs: [
+      {
+        q: "How is Belotero Revive different from Belotero fillers such as Balance or Volume?",
+        a: "They share a manufacturer and a cross-linked hyaluronic acid technology, but they are built for different jobs. Balance, Soft, Intense and Volume are fillers placed to soften a particular line, shape the lips or restore volume. Revive adds glycerol and is spread in small amounts through the skin for hydration and superficial fine lines, which is why Kaiteki uses it within skin-booster treatment rather than dermal fillers. Your doctor decides which, if either, fits your concern.",
+      },
+      {
+        q: "Belotero Revive or Profhilo: what is the difference?",
+        a: "Both are hyaluronic acid skin boosters, but the formulations differ. Profhilo uses IBSA's NAHYCO hybrid complexes of high and low molecular weight HA with no chemical cross-linker; Belotero Revive is a cross-linked HA gel with added glycerol. A small split-face study of 24 women compared the two and found no significant differences in the skin measurements it tracked. Neither is presented here as superior: which one a doctor selects depends on your skin and history, assessed in person.",
+      },
+      {
+        q: "Has Belotero Revive been studied in Asian skin?",
+        a: "Some data exists, but it is limited. Published studies include 20 Korean women followed for 24 weeks and a split-face study of 30 participants in Bangkok, both small. The manufacturer's instructions state there is no clinical data in the deepest skin tones (Fitzpatrick V and VI), and ask that patients of Asian background be told of a higher likelihood of reactions such as itching, swelling and redness. Your doctor takes your skin type into account at consultation.",
+      },
+      {
+        q: "How many Belotero Revive sessions are usual, and how long does it last?",
+        a: "The manufacturer describes one to three sessions at least four weeks apart, with the course repeated no sooner than six months later if it is continued. Any change is temporary, because hyaluronic acid is gradually broken down by the body, and how long it lasts varies between individuals. Your doctor sets the number and spacing for your skin and response rather than fixing them in advance.",
+      },
+    ],
+    // Reviewer assigned: dr-jeremy-low. No byline until they have read this page
+    // (written 2026-11-27); then set reviewedBy and lastReviewed.
+    seoTitle: "Belotero Revive Skin Booster Treatment Malaysia | Kaiteki",
+    seoDescription:
+      "Belotero Revive pairs cross-linked hyaluronic acid with glycerol for dry skin and fine lines. How it differs from Belotero fillers, who it suits and its risks.",
+  },
+  {
+    // NCTF 135HA (Laboratoires Fillmed, Paris). Composition, indications,
+    // contraindications and aftercare are from Fillmed's Summary of Safety and
+    // Clinical Performance (SSCP-NCTF-NCL, patient part rev. 25 Nov 2025). Named
+    // "NCTF 135HA", not "Filorga NCTF": the injectable has been Fillmed's since
+    // the 2015 split, and the Filorga brand on shop shelves is a separate company.
+    slug: "nctf",
+    name: "NCTF 135HA",
+    group: "Injectables",
+    type: "injectable",
+    treatments: ["skin-booster"],
+    image: "https://cdn.kaiteki.my/images/technology/nctf-v2.png",
+    imageAlt: "A box of NCTF 135HA vials from Laboratoires Fillmed",
+    summary:
+      "A French injectable that combines non-crosslinked hyaluronic acid with a solution of vitamins, amino acids, minerals, coenzymes and nucleosides, used within skin-booster treatment for skin hydration and radiance.",
+    leadAnswer:
+      "NCTF 135HA is an injectable from Laboratoires Fillmed in Paris, the medical business that separated from Filorga. It carries a light dose of non-crosslinked hyaluronic acid, 5 mg per ml, in a polyrevitalising solution of vitamins, amino acids, minerals, coenzymes and nucleosides, and is used for skin quality and radiance rather than contour.",
+    facts: [
+      { value: "Non-crosslinked HA, 5 mg/ml", label: "Material" },
+      { value: "Laboratoires Fillmed, France", label: "Manufacturer" },
+      { value: "60 ingredients in total", label: "Formula" },
+    ],
+    sections: [
+      {
+        heading: "NCTF 135HA, Fillmed and the Filorga name",
+        body: [
+          "NCTF 135HA is an injectable made by Laboratoires Fillmed, a French manufacturer based in Paris. NCTF, short for New Cellular Treatment Factor, was developed by Laboratoires Filorga, the company Dr Michel Tordjman founded in 1978. In 2015 its medical business was separated from its skincare business, and that medical business, Fillmed, has made and marketed the injectable since. The Filorga creams and serums sold in shops, including those labelled NCEF, now belong to a different company and are not this injectable.",
+          "Fillmed's safety summary describes NCTF 135HA as a sterile solution in 3 ml vials: non-crosslinked (also called free) hyaluronic acid at 5 mg per ml, carried in a polyrevitalising solution of 12 vitamins, 24 amino acids, 6 coenzymes, 6 minerals, 5 nucleosides and the antioxidant glutathione, with a few further components. Fillmed counts 60 ingredients in all. At Kaiteki it is one of the products a doctor may consider within our skin-booster treatment, and whether it suits you, the quantity and the technique are decided after an in-person assessment.",
+        ],
+      },
+      {
+        heading: "How the polyrevitalising formula is meant to work",
+        body: [
+          "According to the manufacturer, the hyaluronic acid binds water in the dermis, which supports hydration and softens superficial lines, while the polyrevitalising solution is intended to give fibroblasts, the cells that make collagen and other structural proteins, a favourable environment to work in. Vitamins C and E and glutathione are included for their antioxidant role. Because the hyaluronic acid is not cross-linked, it does not form a gel that holds a shape, and the body gradually breaks it down.",
+          "Two details set it apart from the other boosters you may be comparing. Its 5 mg per ml of hyaluronic acid is a light concentration: Profhilo, by comparison, contains 64 mg in 2 ml. And its nucleosides are single building blocks of DNA, not the long purified DNA chains in polynucleotide boosters such as Rejuran or Plinest, so it belongs to a different category from those.",
+          "The solution is placed in the dermis as many small, superficial injections, often called micro-papules, which then diffuse into the surrounding skin. Fillmed lists fine needles, cannulas and mesotherapy devices as ways of delivering it. Which is used, the amount and the areas are set by the treating doctor, and any change develops gradually and varies between individuals.",
+        ],
+      },
+      {
+        heading: "Dull, dehydrated or tired-looking skin: where NCTF 135HA fits",
+        body: [
+          "Fillmed's stated purpose is cosmetic: revitalising and hydrating tired or dull skin, making it look more even and radiant, softening superficial wrinkles, and supporting density and elasticity in mature skin. It is indicated for the face, including the area around the eyes, the neck and the décolletage, in adults over 18.",
+          "It is not suitable for everyone, and a consultation determines whether it is appropriate for you. Concerns it is typically directed at include:",
+        ],
+        list: [
+          "Dull, tired-looking skin that has lost its radiance",
+          "Dehydrated skin on the face",
+          "Superficial fine lines, including around the eyes",
+          "Skin that looks uneven in texture",
+          "Thinner, less firm skin with age",
+          "Fine lines and crepey texture on the neck and décolletage",
+        ],
+      },
+      {
+        heading: "Not for volume or deep lines: when NCTF 135HA is the wrong choice",
+        body: [
+          "In Europe, NCTF 135HA has carried the CE mark since 2007 and is certified as a Class III product under the EU Medical Device Regulation, in the group of injectables used for dermal filling. That is a regulatory certification, not an approval of any cosmetic outcome, and it does not make NCTF 135HA a contour filler: at 5 mg per ml of non-crosslinked hyaluronic acid it is not designed to restore lost volume, fill deep folds or reshape a feature. Lines caused mainly by muscle movement, or marked sagging, also call for a different approach, and your doctor will say so rather than substitute one for the other.",
+          "Fillmed lists these contraindications: a skin condition or alteration in the area to be treated, a history of autoimmune disease or current immunotherapy, a known allergy to any of its ingredients, being under 18, and pregnancy or breastfeeding. It is not injected into moles or active acne lesions, or at the same session as a medium or deep chemical peel or dermabrasion. Tell your doctor if you take blood thinners or aspirin, which raise the chance of bruising, if you have had a permanent filler in the area, or if you are prone to cold sores. Because the formula has so many components, bring a list of any known allergies to your consultation.",
+        ],
+      },
+      {
+        heading: "Three sessions, three weeks apart: the visit and the first 48 hours",
+        body: [
+          "NCTF 135HA is used within Kaiteki's skin-booster treatment, so a visit begins with a doctor consultation and skin assessment, including whether a hydrating HA booster, a polynucleotide or a collagen-stimulating product would be the more sensible choice for your concern. If NCTF 135HA is appropriate, the skin is cleansed and a numbing cream may be applied; the manufacturer notes that numbing products can themselves cause redness or sensitivity in some people.",
+          "The doctor then places many small injections across the assessed areas. Fillmed's standard protocol is three sessions spaced three weeks apart, with repeat courses during the year to maintain any change, but the number of sessions and their spacing are set by your doctor for your skin rather than fixed in advance. The hyaluronic acid is gradually broken down by the body, so nothing about it is permanent.",
+          "Small raised papules at the injection points are expected straight afterwards as the solution settles into the skin. Redness, mild swelling, tenderness or small bruises can follow, and the manufacturer describes these as usually clearing within a few hours to a few days.",
+          "Fillmed's aftercare advice is to avoid make-up for 12 hours, and to avoid prolonged sun or UV exposure, very cold temperatures, saunas and steam rooms for at least 48 hours. Your doctor will give you aftercare specific to your skin, and that takes precedence over general advice found online.",
+        ],
+      },
+      {
+        heading: "What side effects have been reported with NCTF 135HA?",
+        body: [
+          "As with any injectable procedure, NCTF 135HA carries risks, which are explained during consultation. The expected effects are redness or mild inflammation, slight swelling, small bruises, pinpoint bleeding and brief discomfort at the injection points; in the 2023 trial the most frequent events were bruising and redness. Less common reactions include infection, including a flare of cold sores, persistent lumps or nodules and allergic reactions, and granulomas or skin discolouration have been reported rarely. Injection into a blood vessel must be avoided, as with any facial injectable. Serious effects are uncommon when the product is appropriately selected and administered by a trained doctor.",
+        ],
+      },
+    ],
+    costFactors: {
+      intro:
+        "Pricing is discussed at consultation rather than quoted online, so any figure reflects your assessed plan rather than a generic package. What moves it:",
+      factors: [
+        "The number of areas being addressed: face, eye area, neck and décolletage all differ.",
+        "The quantity of product your doctor judges appropriate.",
+        "How many sessions the initial course needs.",
+        "Whether repeat courses form part of your plan over time.",
+      ],
+    },
+    faqs: [
+      {
+        q: "How is NCTF 135HA different from Profhilo or Hydrodeluxe at Kaiteki?",
+        a: "All three contain non-crosslinked hyaluronic acid, but they are built differently. Profhilo uses IBSA's NAHYCO hybrid complexes, with 64 mg of HA in 2 ml; Hydrodeluxe adds calcium hydroxyapatite and the amino acids glycine and L-proline to its HA hydrogel; NCTF 135HA uses a lighter 5 mg of HA per ml in a solution of vitamins, amino acids, minerals, coenzymes and nucleosides. None is presented here as superior: which one, if any, suits you is decided by your doctor in person.",
+      },
+      {
+        q: "Does NCTF 135HA contain DNA, like Rejuran or Plinest?",
+        a: "Not in the same form. Its formula includes five nucleosides, which are single building blocks of DNA, whereas Rejuran and Plinest are polynucleotide products made of long purified DNA chains derived from fish. That places NCTF 135HA in a different category. Its ingredient list is broad, so share any known allergies at consultation, and your doctor will explain which category, if any, fits your skin.",
+      },
+      {
+        q: "Is NCTF 135HA the same as Filorga skincare?",
+        a: "No. NCTF was developed by Laboratoires Filorga, but the injectable is now made by Laboratoires Fillmed, the medical business that separated from Filorga's skincare business in 2015. The Filorga creams and serums sold in shops, some labelled NCEF, belong to a different company and are not injected. If you are unsure what a clinic is offering, it is reasonable to ask which product will be used.",
+      },
+      {
+        q: "How many NCTF 135HA sessions are usually needed?",
+        a: "Fillmed's standard protocol is three sessions spaced three weeks apart, and it suggests repeating the course during the year to maintain any change. That is the manufacturer's outline rather than a fixed plan: your doctor sets the number and spacing for your skin, the areas treated and how you respond. The hyaluronic acid is gradually broken down by the body, so no change is permanent.",
+      },
+    ],
+    // Reviewer assigned: dr-joaan-kong. No byline until they have read this page
+    // (written 2026-11-27); then set reviewedBy and lastReviewed.
+    seoTitle: "NCTF 135HA Polyrevitalising Skin Booster Malaysia | Kaiteki",
+    seoDescription:
+      "NCTF 135HA by Fillmed pairs non-crosslinked hyaluronic acid with vitamins and amino acids, used in Kaiteki's skin-booster treatment. Book a free consultation.",
+  },
+  {
     // Botox is a prescription medicine, not a device or cosmetic. Copy stays
     // factual and mechanism-level: no efficacy, longevity or outcome claims, no
     // pricing, no "packages", and every line defers dose and suitability to an
@@ -3275,6 +4013,113 @@ export const technology: Technology[] = [
       seoDescription:
         "Radiesse is a calcium hydroxylapatite injectable used within Kaiteki's bio-stimulator treatment for support and collagen. Book a free consultation.",
     },
+  {
+    slug: "deusaderm",
+    name: "Deusaderm",
+    group: "Injectables",
+    type: "injectable",
+    // bio-stimulator first: TechnologyExplorer files an injectable under its
+    // first treatment. panda-eye-treatment is its under-eye use (2026-11-28).
+    treatments: ["bio-stimulator", "panda-eye-treatment"],
+    image: "https://cdn.kaiteki.my/images/technology/deusaderm-v2.png",
+    imageAlt: "A box of Deusaderm collagen injectable from Sunmax",
+    summary:
+      "A cross-linked porcine collagen injectable from Taiwan, used within bio-stimulator treatment, including around the under-eye area.",
+    leadAnswer:
+      "Deusaderm is an injectable gel of cross-linked type I collagen, purified from pig skin by Sunmax Biotechnology in Taiwan; the version supplied in Malaysia also contains lidocaine. Rather than prompting collagen with a synthetic particle, it places collagen itself, giving some support when injected before being absorbed over months. It contains no hyaluronic acid.",
+    facts: [
+      { value: "Porcine type I collagen", label: "Material" },
+      { value: "Sunmax, Taiwan", label: "Manufacturer" },
+      { value: "Bio-stimulator", label: "Used within" },
+    ],
+    sections: [
+      {
+        heading: "What is Deusaderm made of, and who makes it?",
+        body: [
+          "Deusaderm is an injectable collagen gel made by Sunmax Biotechnology, a medical-device manufacturer based in Tainan, Taiwan. The manufacturer lists its contents as cross-linked type I atelocollagen at 35 mg/mL in phosphate-buffered saline, purified from the skin of specific-pathogen-free (SPF) pigs. Atelocollagen is collagen with the end segments of the molecule removed, the parts most associated with allergic reactions. The gel is white and opaque rather than clear, and it contains no hyaluronic acid. In Malaysia it is regulated as a medical device: the manufacturer lists a Medical Device Authority (MDA) registration for Deusaderm LIDO, the version that also contains lidocaine, a local anaesthetic, at 3 mg/mL.",
+          "That makes it different in kind from the other bio-stimulators Kaiteki uses. Sculptra, Radiesse and Ellansé are synthetic particles that prompt a collagen response as they are resorbed; Deusaderm places purified collagen itself. Sunmax's first injectable collagen received a Taiwan Food and Drug Administration licence in 2006. Whether Deusaderm suits your concern, or whether a filler or a different bio-stimulator would fit better, is decided by your doctor at an in-person consultation.",
+        ],
+      },
+      {
+        heading: "What does cross-linked collagen do once it is injected?",
+        body: [
+          "Collagen on its own is broken down quickly by the body's enzymes. Cross-linking bonds the collagen fibres together so the gel resists that breakdown for longer, and the manufacturer describes it forming a soft, fibrous network that stays at the injection site and fills the depression it is placed in. Over the following months it is absorbed into the surrounding connective tissue or broken down by enzymes, so it is biodegradable and temporary, and the manufacturer notes that how long it stays depends on the area and the injection technique.",
+          "Sunmax also describes the product as supporting the skin's own collagen over time, which is why Kaiteki groups it with its bio-stimulators. The published studies measured wrinkle grading and instrument readings of the skin rather than new collagen formation directly, so treat that as the manufacturer's account of the mechanism. The depth, the amount and whether a fine needle or a blunt cannula is used are decided by the treating doctor after examining you, and Kaiteki does not publish volumes. Results vary between individuals.",
+        ],
+      },
+      {
+        heading: "Why is Deusaderm considered for the under-eye area and overfilled faces?",
+        body: [
+          "Hyaluronic acid binds water. In some people, particularly under the eyes where fluid tends to collect, a hyaluronic acid filler can contribute to puffiness or an overfilled look, and a clear gel placed too close to the surface can show a bluish tint known as the Tyndall effect. Deusaderm contains no hyaluronic acid and is white and opaque, and the Tyndall effect was not observed in the 2024 trial. Those properties, rather than any promised outcome, are why doctors consider it in these areas.",
+          "Within Kaiteki's bio-stimulator treatment, Deusaderm is commonly considered for the concerns below. Under-eye darkness has several causes, including pigment, visible blood vessels and hollowing, and an injectable addresses only some of them, so the cause is assessed first. How that assessment works, and how Deusaderm is placed in the thin skin under the eyes, is set out on the Deusaderm Panda Eye Treatment page. It is not suitable for everyone, and a consultation determines whether it is appropriate for you.",
+        ],
+        list: [
+          "Hollowness along the tear trough and lower eyelid",
+          "Dark circles linked to thin skin and hollowing, sometimes called panda eyes",
+          "Crepey, lax skin around the eyes",
+          "Concern about looking overfilled after repeated hyaluronic acid filler",
+          "Fine wrinkles and established facial folds, the use the manufacturer lists",
+          "Mild, localised volume loss where a lighter correction is preferred",
+        ],
+        links: [{ label: "Deusaderm for panda eyes: the under-eye treatment in detail", href: "/treatments/panda-eye-treatment" }],
+      },
+      {
+        heading: "Who should avoid Deusaderm, and why does its pig-derived collagen matter?",
+        body: [
+          "Because Deusaderm is animal-derived, tell your doctor about any allergy to collagen or pork-derived products, any previous reaction to a collagen filler, and any allergy to lidocaine or similar local anaesthetics. Older bovine collagen fillers required an allergy skin test before treatment; the authors of the 2024 trial state that one is not needed for this porcine formulation, but your doctor will still take an allergy history. If a porcine product is not acceptable to you for religious, dietary or personal reasons, say so: non-animal options, such as hyaluronic acid fillers or synthetic bio-stimulators, can be discussed instead.",
+          "Deusaderm is not used in pregnancy or while breastfeeding, or where there is infection, inflammation or a skin condition in the treatment area. A history of severe allergic reactions, autoimmune disease, keloid scarring, bleeding disorders or blood-thinning medication, immunosuppressant or steroid medication, and permanent implants or previous filler in the same area are all relevant; these mirror the exclusions of the 2024 trial. Its authors also cite an earlier report advising against injecting cross-linked porcine collagen into the lips because of a high rate of nodules, and call for further safety study in other facial areas. Please share your full medical history, medication list and any past injectable treatment at consultation.",
+        ],
+      },
+      {
+        heading: "What happens during a Deusaderm session, and what is the first week like?",
+        body: [
+          "The visit starts with a doctor consultation and assessment: what is causing the concern, what has been injected before, and whether collagen, a filler or neither is the right answer. If Deusaderm is appropriate, the skin is cleansed and a topical anaesthetic may be applied, and the lidocaine in the gel adds to comfort as it is injected. The doctor places the product with a fine needle or a blunt cannula at the depth chosen for your anatomy. The injecting itself is brief: most of the appointment is assessment and aftercare.",
+          "Swelling, redness, tenderness and bruising are common in the first days, and they tend to show more under the eyes than elsewhere on the face, so allow a margin before any event that matters to you. Your doctor will explain aftercare, which commonly includes cold compresses, not pressing or massaging the area, and avoiding heat and strenuous exercise for a short period. Most people return to normal activity the same day, though this varies.",
+          "Because the collagen is absorbed over months, some plans include a review and a further session rather than one larger treatment, and the authors of the under-eye study noted that regular treatment may be needed to maintain a change. Your doctor will set out what to expect for your case. Raise anything unexpected with the clinic promptly rather than waiting for the review.",
+        ],
+      },
+      {
+        heading: "What side effects were recorded, and why can Deusaderm not be dissolved?",
+        body: [
+          "As with any injectable procedure, Deusaderm carries risks, which are explained during consultation. In the 2024 trial the effects recorded were mostly at the injection site: swelling, pain, tenderness, bruising, small lumps (nodules), redness, itching and skin flaking. Most device-related effects resolved within a month, and no serious adverse events were reported. Allergic reaction and infection are possible with any animal-derived implant, and rare but serious vascular complications are recognised for facial injectables in general, including around the eyes.",
+          "Unlike hyaluronic acid filler, collagen has no dissolving agent: hyaluronidase, the enzyme used to dissolve hyaluronic acid, does not break it down, so a lump or an unwanted result cannot be reversed on demand. That is why careful assessment and conservative placement matter. Your doctor will explain which symptoms to report and how quickly.",
+        ],
+      },
+    ],
+    costFactors: {
+      intro:
+        "Pricing is discussed at consultation rather than quoted online, so any figure reflects your assessed plan rather than a generic package. What moves it:",
+      factors: [
+        "The area being treated: the under-eye area alone, or other areas of the face as well.",
+        "The quantity your doctor judges appropriate.",
+        "Whether your plan includes a review and a further session.",
+        "Whether existing filler in the area needs to be assessed or dissolved first, which is a separate procedure.",
+      ],
+    },
+    faqs: [
+      {
+        q: "How is Deusaderm different from Sculptra?",
+        a: "The material is different in kind. Sculptra is poly-L-lactic acid, a synthetic powder reconstituted before use and intended to work gradually by prompting your own collagen over a course of sessions. Deusaderm is purified porcine collagen supplied as a ready-to-inject gel, so it gives some support when it is placed before being absorbed over months. Neither can be dissolved. Which suits your concern, if either, is decided by your doctor at consultation.",
+      },
+      {
+        q: "Is Deusaderm a hyaluronic acid filler?",
+        a: "No. It contains no hyaluronic acid, which binds water, and its gel is white rather than clear. That is why doctors consider it where puffiness, or a bluish tint from a clear gel, is a concern. The trade-off is that hyaluronidase, the enzyme that can dissolve hyaluronic acid filler, does not work on collagen. Your doctor will explain which category fits your concern at consultation.",
+      },
+      {
+        q: "Is Deusaderm made from pig collagen?",
+        a: "Yes. The manufacturer states that the collagen is purified from the skin of specific-pathogen-free pigs raised at an accredited agricultural research institute in Taiwan, and processed to remove the parts of the collagen molecule most associated with allergic reactions. If a porcine product is not acceptable to you for religious, dietary or personal reasons, tell your doctor: non-animal alternatives can be discussed.",
+      },
+      {
+        q: "How long does Deusaderm last?",
+        a: "It is temporary. The collagen is biodegradable and is absorbed over several months, and the manufacturer notes that how long it stays depends on the area treated and the technique. In the 2024 trial, wrinkle scores drifted back gradually over the year. Duration varies between individuals and is not guaranteed, so your doctor will discuss review and any repeat treatment at consultation.",
+      },
+    ],
+    // Reviewer assigned: dr-jacqueline-tan. No byline until they have read this
+    // page (written 2026-11-27); then set reviewedBy and lastReviewed.
+    seoTitle: "Deusaderm Collagen Injectable Treatment Malaysia | Kaiteki",
+    seoDescription:
+      "Deusaderm is a porcine collagen injectable from Taiwan, used in Kaiteki's bio-stimulator treatment, including under the eyes. Book a free consultation.",
+  },
   {
     slug: "juvederm",
     name: "Juvederm",

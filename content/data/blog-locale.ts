@@ -18,8 +18,57 @@ import type { Post } from "@/lib/types";
 export const localePosts: Record<NonDefaultLocale, Post[]> = {
   zh: [
     {
+      // kt129 · 过年前医美 (中文 SERP: Malaysian clinic promos only; no Ubersuggest
+      // volume). Secondary: 新年前肌肤管理. See the English entry for sources.
+      slug: "glowing-skin-before-chinese-new-year",
+      image:
+        "https://cdn.kaiteki.my/blog/glowing-skin-before-chinese-new-year/glowing-skin-before-chinese-new-year-cover.png",
+      imageAlt:
+        "线条插图：一名女子将保湿霜轻按在脸颊上，两颊和额头以粉色标示",
+      title: "过年前医美怎么安排？新年前六周的肌肤管理时间表",
+      seoTitle: "过年前医美怎么安排？新年前6周肌肤管理时间表 | Kaiteki",
+      description:
+        "以为过年前一两周再做医美就来得及？从2027年农历新年往回倒数六周：居家护理怎么做，皮秒激光、水光针和Facial最迟何时做，以及哪些疗程最好留到年后。",
+      category: "Skincare",
+      author: "dr-jade",
+      reviewedBy: "dr-lucas-chew",
+      publishedAt: "2026-12-06",
+      readingMinutes: 5,
+      leadAnswer:
+        "最好在农历新年前约六周开始准备，2027年的大年初一是2月6日。居家护理以每天防晒、温和洁面和保湿为主，最后两周不要换新产品。诊所疗程按恢复期安排：激光和水光针疗程先做，Facial 放最后，约在年前一周。效果因人而异。",
+      concerns: ["pigmentation"],
+      treatments: ["skin-booster", "pico-laser", "facial-treatments", "vascular-pigment-laser"],
+      technology: ["rejuran", "profhilo", "hydrafacial", "silkpeel"],
+      related: ["after-facial-laser-aftercare", "skin-booster-vs-microneedling", "melasma-vs-pigmentation"],
+      faqs: [
+        {
+          q: "过年前一周还能做什么让皮肤有光泽？",
+          a: "维持皮肤已经习惯的护理：防晒、温和洁面和保湿，再加上睡眠和喝水。年前约一周做一次没有恢复期的 Facial，可以清洁皮肤表面。这时才开始做激光或注射就太迟了。",
+        },
+        {
+          q: "过年前多久做激光比较好？",
+          a: "皮秒激光的最后一次最好在年前约三周，让脱屑有时间消退。较强的换肤激光建议留到年后再做。",
+        },
+        {
+          q: "过年前可以打水光针吗？",
+          a: "可以，只要时间来得及。小鼓包通常一两天内消退，但瘀青可能更久，所以最后一次最好在年前约两周。水光针是以疗程进行的，要提早开始。",
+        },
+        {
+          q: "过年前可以换新的精华液吗？",
+          a: "离过年至少还有四周才换。一次只加一样，先做局部测试。最后两周不要用任何新产品。",
+        },
+        {
+          q: "过年前一天可以做 Facial 吗？",
+          a: "最好在年前约一周做。清理毛孔后可能会有些泛红或冒痘，一周的时间足够让它平复。",
+        },
+      ],
+    },
+    {
       // kt105 · 激光后注意事项 (also 医美恢复期, 激光祛斑多久恢复; docs/18 §6 Q7).
       slug: "after-facial-laser-aftercare",
+      image: "https://cdn.kaiteki.my/blog/after-facial-laser-aftercare/after-facial-laser-aftercare-cover.png",
+      imageAlt:
+        "线条插图：一名男子轻拍脸颊涂抹保湿霜，两颊以粉色标示",
       category: "Treatments Explained",
       author: "dr-say-wei-xian",
       reviewedBy: "dr-hong-peiyi",
@@ -32,17 +81,66 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       description:
         "做完脸部激光后要避免什么？防晒、避热、暂停酸类和A醇、不抠痂是关键；酱油和深色食物会变黑则没有根据。另附需要联系医生的情况。",
       leadAnswer:
-        "做完脸部激光后，真正重要的是做好防晒与避热、暂停A醇和果酸等活性护肤品，以及让细小的痂自然脱落。恢复期长短取决于激光类型。吃酱油或深色食物会让皮肤变黑的说法，并没有科学根据。",
+        "做完脸部激光后，真正重要的是做好防晒与避热、暂停A醇和果酸等活性护肤品，以及让细小的痂自然脱落。恢复期长短取决于激光类型。吃酱油或深色食物并不会让皮肤变黑，不必忌口。",
       faqs: [
-        { q: "激光后可以吃酱油吗？", a: "可以。目前没有证据显示酱油或其他深色食物会让激光后的皮肤变黑。" },
+        { q: "激光后可以吃酱油吗？", a: "可以。酱油或其他深色食物不会让激光后的皮肤变黑。" },
         { q: "激光后要防晒多久？", a: "每天都要，皮肤恢复后也要继续，因为日晒是色斑复发的主要原因。" },
         { q: "激光后什么时候可以化妆？", a: "泛红消退、皮肤没有伤口时就可以。医生会根据你的疗程告诉你。" },
         { q: "激光后可以运动吗？", a: "轻度活动通常没问题。剧烈运动和高温环境，请在医生指定的时间内避免。" },
       ],
     },
     {
+      // kt127 · 双下巴怎么消除 / 消除双下巴 (no zh volume from Ubersuggest for MY).
+      // See the English entry in content/data/blog.ts for keywords and sources.
+      // Onda Face is named but not linked: /zh/technology/onda-face is still a draft.
+      slug: "double-chin",
+      image:
+        "https://cdn.kaiteki.my/blog/double-chin/double-chin-cover.png",
+      imageAlt:
+        "线条插图：一名女子的侧脸，下巴下方以粉色标示",
+      title: "双下巴怎么消除？不开刀的方法，要先看成因",
+      seoTitle: "双下巴怎么消除？不开刀的改善方法 | Kaiteki",
+      description:
+        "双下巴怎么消除？先分清是脂肪、皮肤松弛还是下巴形状，再看冷冻溶脂、微波塑形、HIFU 或玻尿酸是否适合，以及下巴运动和按摩能做到什么。",
+      category: "Skin Concerns",
+      author: "dr-lim-xiao-chien",
+      reviewedBy: "dr-william-yap",
+      publishedAt: "2026-12-06",
+      readingMinutes: 5,
+      leadAnswer:
+        "不开刀改善双下巴，要先看成因：一团脂肪可能靠减重、冷冻溶脂或微波塑形改善；皮肤松弛可考虑 HIFU 或射频；下巴后缩可用玻尿酸增加立体感。下巴运动无法针对那里的脂肪。医生会先检查再建议，效果因人而异。",
+      concerns: ["face-contouring", "face-lifting"],
+      treatments: ["fat-freezing", "microwave-contouring", "hifu", "radiofrequency", "dermal-fillers"],
+      technology: ["coolsculpting", "cooltech", "ultracel-q", "lifthera"],
+      faqs: [
+        {
+          q: "双下巴会自己消失吗？",
+          a: "如果主要是随着体重增加的脂肪，减重后可能会变小。皮肤松弛或下巴形状造成的饱满，不会因为体重改变而消失。",
+        },
+        {
+          q: "为什么我很瘦还有双下巴？",
+          a: "脂肪长在哪里受基因影响，下巴短小后缩或皮肤松弛，也会让这个部位在任何体重下都显得饱满。医生可以判断你属于哪一种。",
+        },
+        {
+          q: "瘦双下巴的运动有用吗？",
+          a: "可能有助改善姿势和肌肉张力，但运动这个部位并不会专门燃烧下巴底下的脂肪。",
+        },
+        {
+          q: "冷冻溶脂和 HIFU，哪个比较适合双下巴？",
+          a: "两者处理的问题不同。冷冻溶脂针对可以捏起的一团脂肪，HIFU 针对皮肤松弛。很多双下巴两者都有，医生会决定先处理哪一个。",
+        },
+        {
+          q: "双下巴改善后会复发吗？",
+          a: "有可能。冷冻溶脂会减少治疗部位的脂肪细胞，但剩下的脂肪细胞在体重增加时仍会变大；皮肤也会继续老化，所以紧致效果通常需要定期维持。效果因人而异，医生会为你说明可以期待什么。",
+        },
+      ],
+    },
+    {
       // kt106, see the English entry in content/data/blog.ts for sources.
       slug: "melasma-vs-pigmentation",
+      image: "https://cdn.kaiteki.my/blog/melasma-vs-pigmentation/melasma-vs-pigmentation-cover.png",
+      imageAlt:
+        "线条插图：一名女子用手镜查看脸颊，上脸颊几处色斑以粉色标示",
       title: "黄褐斑和色斑有什么区别？一次分清黄褐斑、晒斑和痘印",
       seoTitle: "黄褐斑和色斑有什么区别？| Kaiteki",
       description: "黄褐斑、晒斑和痘印看起来很像，处理方式却不同。教你从分布和变化分辨黄褐斑与其他色斑，以及为什么做激光前要先分清楚。",
@@ -74,8 +172,58 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       ],
     },
     {
+      // kt126 · 脂肪粒怎么去除 (Ubersuggest MY returns no zh volume; head term 脂肪粒, medical
+      // term 粟丘疹). See the English entry for sources and open points. Author and reviewer
+      // (Dr Chang Chee Seong) proposed; reviewedBy waits for a real review.
+      slug: "milia-seeds",
+      image: "https://cdn.kaiteki.my/blog/milia-seeds/milia-seeds-cover.png",
+      imageAlt:
+        "线条插图：一名女子双眼下方有几颗白色小圆粒，该区域以粉色标示",
+      title: "脂肪粒怎么去除？为什么会长，医生又是怎么处理的",
+      seoTitle: "脂肪粒怎么去除？成因、分辨方法与医生的做法 | Kaiteki",
+      description:
+        "脂肪粒怎么去除？先弄清楚它为什么会长，怎么和汗管瘤、闭口粉刺区分，为什么不要自己挑，医生一般用什么方法处理，以及去除后皮肤怎么恢复、怎么减少反黑。",
+      category: "Skin Concerns",
+      author: "dr-teresa-tan",
+      publishedAt: "2026-12-16",
+      readingMinutes: 6,
+      leadAnswer:
+        "脂肪粒是角蛋白困在皮肤浅层形成的小囊肿，对健康没有影响。它没有开口，所以挤不出来，也不应该自己挑。医生确认是脂肪粒后，通常用无菌针在上方开一个小口，把内容物取出；数量多时可能考虑激光。有些脂肪粒也会自己消退。",
+      concerns: ["skin-tags-moles"],
+      related: ["darkening-after-laser", "after-facial-laser-aftercare", "eye-bags"],
+      faqs: [
+        {
+          q: "脂肪粒怎么去除？",
+          a: "先让医生确认是不是脂肪粒。不处理也可以，有些会在几周到几个月内自己消退。如果介意，医生可以用无菌针在每一颗上方开小口，把里面的角蛋白取出。不要自己挤或挑。",
+        },
+        {
+          q: "痘痘贴可以去脂肪粒吗？",
+          a: "不可以。痘痘贴吸的是破口或发炎痘痘的液体，而脂肪粒是干的、实心的，又在完整的皮肤下面，没有东西可以吸出来。",
+        },
+        {
+          q: "脂肪粒是眼霜太油造成的吗？",
+          a: "不一定。厚重的眼霜对某些人可能有影响，尤其是眼周。如果涂的位置一直长新的，可以换清爽一点的产品。不过没有用眼霜的人也会长脂肪粒。",
+        },
+        {
+          q: "水杨酸或A醇对脂肪粒有用吗？",
+          a: "它们可能帮助老废细胞较均匀地脱落，但很少能让已经形成的脂肪粒消失，很多对眼皮也太刺激。维A类产品（包括A醇和A酸）在怀孕期间不使用。要用在眼周之前，请先问医生。",
+        },
+        {
+          q: "做 Hydrafacial 可以去脂肪粒吗？",
+          a: "不可以。Hydrafacial 清洁的是皮肤表面和有开口的毛孔，脂肪粒则在完整的皮肤下面。它可能适合毛孔容易堵塞的皮肤，但不是用来处理脂肪粒的。",
+        },
+        {
+          q: "去除脂肪粒会痛吗？",
+          a: "多数人会觉得每一颗有短暂的刺痛。数量较多或靠近眼睛时，医生可能会先敷麻药。之后一天左右，该部位碰到时可能有点痛。",
+        },
+      ],
+    },
+    {
       // kt107, see the English entry in content/data/blog.ts for sources.
       slug: "darkening-after-laser",
+      image: "https://cdn.kaiteki.my/blog/darkening-after-laser/darkening-after-laser-cover.png",
+      imageAlt:
+        "线条插图：一名女子指尖轻贴脸颊，脸颊上一块区域以粉色标示",
       title: "激光反黑怎么办？亚洲肤色为什么会反黑，以及现在该做什么",
       seoTitle: "激光反黑怎么办？原因与处理方法 | Kaiteki",
       description: "打完激光反黑怎么办？了解亚洲肤色为何容易反黑、如何分辨反黑与黄褐斑，以及现在该做和不该做的事，什么情况要尽快找医生。",
@@ -108,8 +256,61 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       ],
     },
     {
+      // kt132 · 打咬肌 / 瘦脸针 (Ubersuggest has no 中文 volume for Malaysia;
+      // GSC shows 咬肌, 咬肌肉毒, 打咬肌 landing on /zh/treatments/botulinum-toxin).
+      // ⚑Y: no brand name in copy; 肉毒杆菌素 / 肌肉放松针 only. See the English
+      // entry in content/data/blog.ts for sources.
+      slug: "masseter-toxin",
+      image:
+        "https://cdn.kaiteki.my/blog/masseter-toxin/masseter-toxin-cover.png",
+      imageAlt:
+        "线条插图：一名女子以指尖轻触下颚下方，两侧咬肌以粉色标示",
+      title: "打咬肌瘦脸针：哪些人适合，哪些人不适合",
+      seoTitle: "打咬肌瘦脸针：谁适合、谁不适合 | Kaiteki",
+      description:
+        "打咬肌瘦脸针是把肉毒杆菌素注射进咬肌，可能有助于改善肌肉造成的脸宽，但对其他原因无效。了解哪些人适合、哪些人不适合、变化多久出现、为什么效果是暂时的，以及注射前要知道的风险。",
+      category: "Device & Injectables",
+      author: "dr-jeremy-low",
+      reviewedBy: "dr-yeong-bin",
+      publishedAt: "2026-12-06",
+      readingMinutes: 6,
+      leadAnswer:
+        "把肉毒杆菌素注射进咬肌，也就是下颚后方负责咀嚼的肌肉，可能让下半脸慢慢变窄，但前提是脸宽来自这块肌肉。脂肪、皮肤松弛或骨架造成的宽，它帮不上忙。肉毒杆菌素是处方药，医生会先检查你的下颚，而且效果是暂时的。",
+      concerns: ["face-contouring", "face-lifting"],
+      treatments: ["botulinum-toxin", "fat-freezing", "hifu", "dermal-fillers"],
+      faqs: [
+        {
+          q: "打咬肌会改变脸型吗？",
+          a: "如果下颚后方的宽确实来自咬肌，有可能。肌肉收缩没那么用力，体积会在几周内慢慢缩小，从正面看轮廓可能变得柔和。如果主要原因是脂肪、皮肤松弛或骨架，就不会改变。",
+        },
+        {
+          q: "打咬肌多久见效？",
+          a: "肌肉在几天至约两周内开始放松。宽度的变化要在之后几周慢慢出现，看到多少变化因人而异。医生会在复诊时检查，再决定下一步。",
+        },
+        {
+          q: "打咬肌效果维持多久？",
+          a: "效果是暂时的。神经讯号会在之后几个月慢慢恢复，肌肉也会回到原本的活动程度，所以这是循环疗程。多久打一次取决于剂量和你的反应，由医生在复诊时决定，而不是固定时间表。",
+        },
+        {
+          q: "打咬肌会让脸变松吗？",
+          a: "注射本身不会让皮肤变松。但如果原本就有皮肤松弛，底下的肌肉变小后，松弛可能会更明显，这也是医生会先检查下颚皮肤的原因之一。",
+        },
+        {
+          q: "打咬肌会影响吃东西吗？",
+          a: "有些人一段时间内咬较硬或有嚼劲的食物会比较累，或有轻微酸痛，通常是暂时的。如果出现吞咽、说话或呼吸困难，请立即联系诊所或就医。",
+        },
+        {
+          q: "打咬肌可以改善磨牙吗？",
+          a: "在效果持续期间，它可能减轻咬肌咬紧的力度，有些人觉得下颚的紧绷或酸痛因此缓解。但它本身不能戒掉磨牙习惯，也不能保护牙齿，所以牙科原因要同时评估，通常会请你的牙医一起看。早上下颚酸痛、常头痛或牙齿磨损，请在咨询时提出。",
+        },
+      ],
+    },
+    {
       // kt108, see the English entry in content/data/blog.ts for sources.
       slug: "nasolabial-folds",
+      image: "https://cdn.kaiteki.my/blog/nasolabial-folds/nasolabial-folds-cover.png",
+      imageAlt:
+        "线条插图：一名女子拿着手镜、轻触脸颊，从鼻翼到嘴角的法令纹以粉色标示",
       title: "法令纹可以消除吗？成因与非手术改善选择",
       seoTitle: "法令纹怎么消除？成因与非手术改善选择 | Kaiteki",
       description: "法令纹可以消除吗？了解法令纹变深的成因、医生如何判断，以及填充、胶原蛋白再生针与提拉仪器各适合哪种情况，还有这个部位的填充风险。",
@@ -142,8 +343,100 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       ],
     },
     {
+      // kt128, see the English entry in content/data/blog.ts for sources. 中文 lead:
+      // 眼袋怎么消除; 眼袋和卧蚕的区别 is the 卧蚕 row of the comparison table.
+      slug: "eye-bags",
+      image:
+        "https://cdn.kaiteki.my/blog/eye-bags/eye-bags-cover.png",
+      imageAlt:
+        "线条插图：一名四十多岁的女子，双眼下方以粉色标示",
+      title: "眼袋怎么消除？先分清眼袋、黑眼圈、泪沟和卧蚕，再看非手术选择",
+      seoTitle: "眼袋怎么消除？成因与非手术改善选择 | Kaiteki",
+      description: "眼袋怎么消除？先分清浮肿、脂肪型眼袋、泪沟和卧蚕的区别，了解居家改善方法、医生可能考虑的非手术选择，以及什么情况需要下眼睑手术。",
+      category: "Skin Concerns",
+      author: "dr-chin-wei-horng",
+      reviewedBy: "dr-jessie-lim",
+      publishedAt: "2026-12-06",
+      readingMinutes: 6,
+      leadAnswer: "眼袋通常是水分造成的浮肿、眼周脂肪凸出形成的鼓包，或两者兼有，下方的泪沟还会让它显得更大；黑眼圈则是色素、血管或阴影造成的颜色变化。居家护理可以减轻浮肿；填充、水光针或射频可能改善部分眼袋的外观，但不能去除脂肪。明显的脂肪型眼袋需要下眼睑手术。",
+      concerns: ["dark-eye-circles"],
+      treatments: ["panda-eye-treatment", "dermal-fillers", "skin-booster", "radiofrequency", "vascular-pigment-laser"],
+      technology: ["deusaderm", "density"],
+      faqs: [
+        {
+          q: "不开刀可以消除眼袋吗？",
+          a: "水分造成的浮肿可以靠居家护理减轻。非手术疗程可以改善下方的凹陷或皮肤，让部分眼袋看起来没那么明显，但不能去除脂肪。明显的脂肪型眼袋需要下眼睑手术。",
+        },
+        {
+          q: "眼袋和黑眼圈有什么区别？",
+          a: "眼袋是下眼睑下方的鼓起或浮肿；黑眼圈是颜色变化，来自色素、透出来的血管或阴影。很多人两者都有，处理方法也不同。",
+        },
+        {
+          q: "打填充会让眼袋更明显吗？",
+          a: "有可能。如果这个部位容易积水，或眼袋主要是脂肪，填充可能让它看起来更肿。所以医生会先判断眼袋背后的原因，才考虑任何注射。",
+        },
+        {
+          q: "眼霜可以消除眼袋吗？",
+          a: "不能。含咖啡因的眼霜可能让浮肿在几个小时内减轻，好的保湿也能照顾干燥的眼皮，但没有任何眼霜能让凸出的脂肪归位。",
+        },
+        {
+          q: "为什么早上眼袋特别明显？",
+          a: "整晚平躺时，水分会积在眼下，晚餐吃得咸、喝了酒或睡眠不足时更明显，起床活动后通常会慢慢消退。整天都在的鼓包，比较可能是脂肪。",
+        },
+      ],
+    },
+    {
+      // kt147, see the English entry in content/data/blog.ts for sources. Keyword: HIFU 和射频的区别
+      // (no volume data for Chinese). 提拉紧致 stays with /zh/concerns/face-lifting.
+      // Not yet reviewed by a doctor (proposed: dr-chin-wei-horng).
+      slug: "lifting-facial-vs-hifu-vs-rf",
+      image: "https://cdn.kaiteki.my/blog/lifting-facial-vs-hifu-vs-rf/lifting-facial-vs-hifu-vs-rf-cover.png",
+      imageAlt:
+        "线条插图：一名女子的侧脸，脸颊下方到下颚线以粉色标示",
+      title: "HIFU 和射频的区别，以及提拉 Facial 能做到什么",
+      seoTitle: "HIFU 和射频的区别？提拉 Facial 能提拉吗 | Kaiteki",
+      description: "提拉 Facial、HIFU 和射频的区别在哪里？一张表比较作用深度、可能改善的问题、次数和恢复期，并说明嘴边肉的成因，以及什么时候该听外科意见。",
+      category: "Treatments Explained",
+      author: "dr-jacqueline-tan",
+      publishedAt: "2026-12-16",
+      readingMinutes: 7,
+      leadAnswer: "HIFU 和射频的区别在于深度和范围：HIFU 把超声波聚焦在选定的深度，包括较深的支撑层；射频则较大范围地加热皮肤。两者都可能慢慢改善早期至中度的松弛。提拉 Facial 作用在皮肤表层，可以清洁、补水和暂时减轻浮肿，但不能提起下垂的组织。明显下垂需要听外科意见。",
+      concerns: ["face-lifting", "face-contouring"],
+      treatments: ["facial-treatments", "hifu", "radiofrequency", "ultherapy"],
+      technology: ["hydrafacial", "silkpeel", "ultracel-q", "lifthera"],
+      faqs: [
+        {
+          q: "HIFU Facial 是什么？",
+          a: "这是有些地方对脸部 HIFU 的叫法。HIFU 是送到皮肤底下的聚焦超声波，用来帮助维持紧致度。它不清洁、不去角质，也不补水，所以不是一般所说的 Facial，也不能代替 Facial。",
+        },
+        {
+          q: "HIFU 和射频哪个好？",
+          a: "没有哪一个对所有人都更好。HIFU 针对选定的深度，常考虑用于开始模糊的下颚线；射频加热范围较广，常考虑用于整体变松的皮肤。医生会检查皮肤厚度、松弛程度和容量后再决定。",
+        },
+        {
+          q: "HIFU 可以改善嘴边肉吗？",
+          a: "如果成因是皮肤松弛或组织开始下移，HIFU 可能帮助改善早期至中度的嘴边肉。它不能补回脸颊流失的容量，也不能去掉多余的皮肤，所以明显的嘴边肉通常需要别的计划，或听外科意见。",
+        },
+        {
+          q: "HIFU 效果可以维持多久？",
+          a: "效果不是永久的。变化会在几周到几个月里慢慢出现，之后随着皮肤继续老化而减退。维持多久因年龄、肤质和松弛程度而异，所以医生会安排复诊，而不是承诺一个日期。",
+        },
+        {
+          q: "脸部按摩可以提拉吗？",
+          a: "不能持久地提拉。按摩可以推动水分、减轻浮肿，脸可能暂时看起来小一点，但不会让松弛的皮肤变紧，也不会把下移的组织推回原位。",
+        },
+        {
+          q: "Facial 可以和 HIFU 或射频一起做吗？",
+          a: "可以安排在同一个计划里，因为作用的层次不同。先后次序和相隔时间由医生决定；如果皮肤泛红、破损或受刺激，就要先等它恢复。",
+        },
+      ],
+    },
+    {
       // kt109, see the English entry in content/data/blog.ts for sources.
       slug: "fat-freezing-aftercare",
+      image: "https://cdn.kaiteki.my/blog/fat-freezing-aftercare/fat-freezing-aftercare-cover.png",
+      imageAlt:
+        "线条插图：一名穿运动上衣的女子把一只手放在下腹，下腹以粉色标示",
       title: "冷冻溶脂后注意事项：哪些反应正常，什么时候要找医生",
       seoTitle: "冷冻溶脂后注意事项与后遗症 | Kaiteki",
       description: "冷冻溶脂后泛红、麻木、肿痛正常吗？整理恢复期的正常反应、护理方式、罕见的反常性脂肪增生，以及需要联系医生的情况。",
@@ -176,8 +469,109 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       ],
     },
     {
+      // kt133 · 中文 on 皮肤暗沉 (no Ubersuggest volume for Malaysia; docs/20:
+      // 皮秒 暗沉 returns in autocomplete, 水光针 暗沉 empty). SERP 2026-12-06:
+      // Taiwan brand blogs (traditional script, whitening product pitches),
+      // Zhihu, a 2016 people.cn page; kaiteki.my/zh/treatments/pico-laser is #2
+      // for 皮秒 暗沉. No whitening wording (⚑Y). See the English entry for sources.
+      slug: "dull-skin",
+      image:
+        "https://cdn.kaiteki.my/blog/dull-skin/dull-skin-cover.png",
+      imageAlt:
+        "线条插图：一名神情疲倦的男子以指尖轻触太阳穴，额头和两颊以粉色标示",
+      title: "皮肤暗沉怎么办？原因、居家护理与诊所疗程",
+      seoTitle: "皮肤暗沉怎么办？原因与诊所疗程 | Kaiteki",
+      description:
+        "皮肤暗沉是什么意思？角质堆积、缺水、日晒、色素不均和泛红是常见原因。教你按原因在家护理，以及医生何时会建议面部护理、水光针或皮秒激光。",
+      category: "Skin Concerns",
+      author: "dr-teresa-tan",
+      reviewedBy: "dr-jacqueline-tan",
+      publishedAt: "2026-12-06",
+      readingMinutes: 5,
+      leadAnswer:
+        "皮肤暗沉是指皮肤反光不均匀，看起来平淡、粗糙或疲倦。常见原因是老废角质堆积、缺水、日晒、色素不均和泛红，而且常常同时存在。每天防晒和温和的护肤步骤对多数人有帮助；如果仍然暗沉，医生会按原因判断是否需要疗程、适合哪一种。效果因人而异。",
+      concerns: ["pigmentation", "vascular-lesions", "melasma"],
+      treatments: ["facial-treatments", "skin-booster", "pico-laser", "vascular-pigment-laser"],
+      technology: ["hydrafacial", "silkpeel", "profhilo", "rejuran"],
+      related: ["after-facial-laser-aftercare", "melasma-vs-pigmentation", "skin-booster-vs-microneedling"],
+      faqs: [
+        {
+          q: "皮肤暗沉最主要的原因是什么？",
+          a: "很少只有一个原因。老废角质堆积、冷气房造成的缺水、每天的日晒、色素不均和泛红最常见，而且常常重叠，所以第一步是找出哪几个适用于你。",
+        },
+        {
+          q: "皮肤暗沉和皮肤黑是一样的吗？",
+          a: "不一样。暗沉说的是皮肤反光的状态，不是肤色深浅。任何肤色都可能有光泽，也都可能暗沉，目标是在你原本的肤色下看起来更健康、更均匀。",
+        },
+        {
+          q: "改善皮肤暗沉需要多久？",
+          a: "简单的护肤步骤要坚持几个星期再判断效果。水光针或皮秒激光是以疗程安排的，变化会逐渐出现，效果因人而异。",
+        },
+        {
+          q: "皮肤暗沉适合做什么疗程？",
+          a: "要看原因。面部护理适合角质堆积和毛孔堵塞，水光针适合缺水，皮秒激光可能适合色素不均，血管激光可能适合泛红。医生会先评估，有时并不需要疗程。",
+        },
+        {
+          q: "皮肤暗沉会是健康问题的迹象吗？",
+          a: "有时会。脸色苍白又特别疲倦或气喘，可能是贫血的迹象；皮肤或眼白发黄则需要尽快就医。出现这些情况，请先看普通科医生，再考虑护肤。",
+        },
+      ],
+    },
+    {
+      // kt158, see the English entry in content/data/blog.ts for sources. 中文 on
+      // 超声刀和热玛吉的区别 (third Google suggestion for 超声刀, gl=my, 2026-12-16;
+      // no Ubersuggest MY volume; 超声刀 itself 170/mo, SD 8). 超声刀 is used loosely
+      // here for any HIFU, so the post says it means Ultherapy. Density and K Premium
+      // Lifting are draft in 中文: named, not linked.
+      slug: "thermage-vs-ultherapy",
+      image: "https://cdn.kaiteki.my/blog/thermage-vs-ultherapy/thermage-vs-ultherapy-cover.png",
+      imageAlt:
+        "线条插图：一名五十多岁的女子手指轻触下巴，脸颊和下颚线以粉色标示",
+      title: "超声刀和热玛吉的区别：作用层次、适合谁，Oligio 和 Density 又算哪一类",
+      seoTitle: "超声刀和热玛吉的区别：层次、感觉与适合谁 | Kaiteki",
+      description: "超声刀和热玛吉的区别在哪里？一个是带影像的微聚焦超声波，一个是单极射频。比较作用层次、疼痛感、恢复期、哪些人不适合，以及 Oligio 和 Density 属于哪一类。",
+      category: "Device & Injectables",
+      author: "dr-jade",
+      publishedAt: "2026-12-16",
+      readingMinutes: 6,
+      leadAnswer: "热玛吉用单极射频大范围加热真皮层，较常考虑用于皮肤松、起细皱；超声刀（Ultherapy）把微聚焦超声波放在选定深度，最深到 SMAS 筋膜层，并有实时影像，较常考虑用于下颚线、眉部和颈部松弛。哪一种适合，要由医生先看是哪一层松了。",
+      concerns: ["face-lifting", "aging"],
+      treatments: ["ultherapy", "radiofrequency"],
+      technology: ["ultherapy-system", "oligio", "xerf"],
+      related: ["double-chin", "nasolabial-folds", "sculptra-vs-radiesse"],
+      faqs: [
+        {
+          q: "超声刀和热玛吉可以一起做吗？",
+          a: "有些人会在同一个方案里用到超声刀和射频，因为两者到达的层次不同。是否有需要、同一天还是分开做，由医生评估后决定。只有一层松弛时，通常一种就够了。",
+        },
+        {
+          q: "超声刀和热玛吉哪个比较痛？",
+          a: "每个人的感受不同。射频多形容为一阵阵的热，超声刀则是深层刺痛，靠近骨头的位置较明显。疗程前先问清楚减轻不适的方法，过程中觉得太热或太痛，要马上告诉医生。",
+        },
+        {
+          q: "眼周松弛可以做热玛吉或超声刀吗？",
+          a: "射频可以用在眼皮皮肤，但必须使用眼部专用探头，并做好眼球保护。超声刀用在眉部周围，不会直接打在眼皮上。如果是眼袋浮肿，或眼皮下垂到遮住视线，需要另外评估。",
+        },
+        {
+          q: "超声刀和 HIFU 是一样的吗？",
+          a: "两者都是聚焦超声波。Ultherapy 内置实时影像，医生可以看到层次，而许多 HIFU 仪器没有这个功能。由于“超声刀”在本地有时泛指所有 HIFU，预约前最好问清楚仪器的全名。",
+        },
+        {
+          q: "热玛吉会让脸部脂肪流失吗？",
+          a: "有可能，但这不是疗程的目的：热玛吉针对的是皮肤，不是脂肪。不过热能过高或位置不对，有可能影响底下的脂肪，所以参数和操作的人很重要。如果脸本来就偏瘦或凹陷，做任何热能疗程前请先告诉医生。",
+        },
+        {
+          q: "超声刀和 Oligio X 有什么不同？",
+          a: "超声刀是聚焦超声波，可选择深度，最深到 SMAS 筋膜层；Oligio X 是单极射频，加热真皮层。医生会看松的是皮肤还是较深的支撑层，再建议其中一种、两种都用，或都不做。",
+        },
+      ],
+    },
+    {
       // kt110, see the English entry in content/data/blog.ts for sources.
       slug: "skin-booster-vs-microneedling",
+      image: "https://cdn.kaiteki.my/blog/skin-booster-vs-microneedling/skin-booster-vs-microneedling-cover.png",
+      imageAlt:
+        "线条插图：一名男子轻触下颌，两颊以带细点的粉色标示",
       title: "水光针和微针的区别：原理、恢复期与适合谁",
       seoTitle: "水光针和微针的区别：原理、恢复期与适合谁 | Kaiteki",
       description: "水光针和微针有什么区别？一个是注射保湿修复成分，一个是射频能量刺激更新。比较原理、适合的皮肤问题、恢复期和不适合的人。",
@@ -209,11 +603,199 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
         },
       ],
     },
+    {
+      // kt185, see the English entry in content/data/blog.ts for sources. 中文 on
+      // NCTF 水光针 (autocomplete: nctf 水光针, nctf 是什么, nctf 135ha 是什么; also
+      // 水光针种类, 水光针过敏), no measured volume. The China-market nicknames are
+      // left out, as docs/21 rejuran.md and docs/20 skin-booster.md decided.
+      // No link to /zh/technology/nctf: still a draft.
+      slug: "nctf-vs-rejuran",
+      image: "https://cdn.kaiteki.my/blog/nctf-vs-rejuran/nctf-vs-rejuran-cover.png",
+      imageAlt:
+        "线条插图：一名女子双手轻托下颚，两颊和眼下以粉色标示",
+      title: "NCTF 水光针和 Rejuran 的区别：哪种皮肤适合哪一种？",
+      seoTitle: "NCTF 水光针和 Rejuran 区别：哪种皮肤适合哪种 | Kaiteki",
+      description:
+        "NCTF 水光针和 Rejuran 有什么区别？一个是玻尿酸加营养成分，一个是三文鱼多核苷酸。比较各自适合的皮肤、疗程安排、鱼类过敏等禁忌，以及什么时候两种都不适合。",
+      category: "Device & Injectables",
+      author: "dr-lucas-chew",
+      publishedAt: "2026-12-16",
+      readingMinutes: 6,
+      leadAnswer:
+        "NCTF 135HA 通常在皮肤暗沉、缺水时考虑，它是低浓度玻尿酸，加上维生素和氨基酸。Rejuran 通常在皮肤敏感、粗糙或容易受刺激时考虑，它是来自三文鱼的多核苷酸，针对皮肤修复。两者都不会增加容量，适合其中一种、两种都用或都不用，由医生评估后决定。",
+      concerns: ["aging", "fine-lines-wrinkles"],
+      treatments: ["skin-booster"],
+      technology: ["rejuran", "profhilo"],
+      related: ["skin-booster-vs-microneedling", "dull-skin", "glowing-skin-before-chinese-new-year"],
+      faqs: [
+        {
+          q: "NCTF 和 Rejuran 哪个好？",
+          a: "没有哪一个整体上比较好，因为两者的作用不同。NCTF 135HA 通常在皮肤暗沉或缺水时考虑，Rejuran 则在皮肤敏感、屏障受刺激或纹理粗糙时考虑。医生会先检查皮肤，再给建议。",
+        },
+        {
+          q: "NCTF 135HA 是什么？是三文鱼 DNA 吗？",
+          a: "不是三文鱼 DNA。NCTF 135HA 是玻尿酸溶液，配方里的五种核苷是 DNA 的单个组成单位。Rejuran 才是多核苷酸，由来自三文鱼、经过纯化的长 DNA 链组成。",
+        },
+        {
+          q: "NCTF 和 Rejuran 是填充剂吗？",
+          a: "两者都不是当作填充剂使用。它们属于水光针，针对的是肤质，并不是为了恢复容量、填平深的皱褶或改变脸型而设计。",
+        },
+        {
+          q: "眼周细纹适合打 NCTF 还是 Rejuran？",
+          a: "两者都有可能。NCTF 135HA 适用于眼周，Rejuran 系列也有眼部版本。眼下凹陷、浮肿和色素是其他原因造成的，所以医生会先确认你看到的是哪一种。",
+        },
+        {
+          q: "NCTF 和 Rejuran 要打几次？",
+          a: "Fillmed 为 NCTF 135HA 定的标准方案是三次，每次相隔三个星期。Rejuran 同样是分几次进行，每次相隔几个星期。次数由医生按你的皮肤安排，之后通常也会谈到维持疗程。",
+        },
+        {
+          q: "NCTF 和 Rejuran 是清真（halal）的吗？",
+          a: "这一点诊所无法判定，应该请教宗教机构。我们能说明的是，Rejuran 的多核苷酸来自三文鱼。NCTF 135HA 有 60 种成分，决定之前，可以在咨询时要求查看厂方的成分资料。",
+        },
+      ],
+    },
+    {
+      // kt102, see the English entry in content/data/blog.ts for sources. 中文 on
+      // 冰锥型痘疤 (docs/19 acne-scars.md; autocomplete also 痘坑能修复吗, 痘坑类型,
+      // gl=my hl=zh-CN, 2026-11-20). Added 20 Nov when the blog went trilingual again.
+      slug: "ice-pick-scars",
+      title: "冰锥型痘疤：怎么分辨，哪些治疗能真正到达疤底",
+      seoTitle: "冰锥型痘疤：怎么分辨与治疗选择 | Kaiteki",
+      description: "冰锥型痘疤和毛孔怎么分？为什么单靠激光很少能改善？了解 TCA CROSS 和环钻切除，以及马来西亚肤色治疗痘坑时要注意的事。",
+      category: "Skin Concerns",
+      author: "dr-jen-meng",
+      reviewedBy: "dr-yeong-bin",
+      publishedAt: "2026-11-20",
+      readingMinutes: 5,
+      leadAnswer: "冰锥型痘疤是又窄又深的痘坑，宽度通常不到 2 毫米，笔直深入皮肤。激光和微针能改善疤痕周围的皮肤，但单靠它们很少能解决。针对它的治疗是逐个处理每一颗疤，例如 TCA CROSS 或环钻切除，之后再做换肤疗程。",
+      concerns: ["acne-scars", "acne"],
+      treatments: ["microneedling", "resurfacing-laser"],
+      technology: ["fractional-co2", "potenza"],
+      related: ["skin-booster-vs-microneedling"],
+      faqs: [
+        { q: "冰锥型痘疤可以完全消除吗？", a: "很少能。它往往可以改善，但无法完全消除，而且改善会随着胶原蛋白重塑，在几个月里慢慢出现。" },
+        { q: "皮秒激光可以改善冰锥型痘疤吗？", a: "皮秒激光主要处理疤痕周围的平面印记，单靠它无法到达冰锥型痘疤的深度。" },
+        { q: "冰锥型痘疤会随年龄变明显吗？", a: "会看起来更明显，因为皮肤流失容量和紧致度，虽然疤本身没有改变。" },
+        { q: "TCA CROSS 要做几次？", a: "通常分几次进行，每次相隔几周。次数要在医生检查每一颗疤之后才决定。" },
+      ],
+    },
+    {
+      // kt125, see the English entry in content/data/blog.ts for sources. 中文 on
+      // 囊肿型痘痘 (170/mo, SD 59, Ubersuggest MY): 暗疮 (390/mo) stays with
+      // /zh/concerns/acne, which already ranks for it, and 下巴长痘痘的原因 is
+      // kt131's. 囊肿型暗疮 and 硬痘 read 0 and 10. SERP: Taiwanese brands and
+      // clinics, Baidu Baike, Mayo Clinic zh-hans; no Malaysian page.
+      slug: "cystic-acne",
+      image:
+        "https://cdn.kaiteki.my/blog/cystic-acne/cystic-acne-cover.png",
+      imageAlt:
+        "线条插图：一名年轻男子的指尖靠近下颚，脸颊下方一小块圆形区域以粉色标示",
+      title: "囊肿型痘痘为什么会痛？什么时候该看医生",
+      seoTitle: "囊肿型痘痘为什么会痛？何时该看医生 | Kaiteki",
+      description: "囊肿型痘痘是长在皮肤深处的暗疮，所以又硬又痛，也较容易留疤。了解它为什么不能挤、医生可能开哪些处方药，以及什么情况该尽早看医生。",
+      category: "Skin Concerns",
+      author: "dr-jen-meng",
+      reviewedBy: "dr-chew-yuhhui",
+      publishedAt: "2026-12-06",
+      readingMinutes: 6,
+      leadAnswer: "囊肿型痘痘会痛，是因为发炎发生在皮肤深处，肿胀被困住、无处排出，压迫周围的组织和神经。这类深层痘痘很少靠药房产品就能改善，也比一般暗疮更容易留下痘疤。如果它反复出现、很痛或开始留印，应尽早看医生。",
+      concerns: ["acne", "acne-scars"],
+      treatments: ["vascular-pigment-laser", "pico-laser", "microneedling", "facial-treatments", "resurfacing-laser"],
+      technology: ["pro-yellow"],
+      related: ["ice-pick-scars", "melasma-vs-pigmentation"],
+      faqs: [
+        {
+          q: "囊肿型痘痘怎么消？",
+          a: "单独一颗有时会自己消退，但反复长的囊肿型痘痘通常需要医生评估。医生可能按你的情况考虑处方药膏、口服抗生素或其他药物。不要挤，也避免会刺激皮肤的偏方。效果因人而异。",
+        },
+        { q: "囊肿型痘痘为什么那么痛？", a: "因为发炎发生在皮肤深处，没有出口。被困住的肿胀会压迫周围的组织和神经。" },
+        { q: "囊肿型痘痘会自己消吗？", a: "单颗肿块有时会在几周内自行消退，但反复出现的囊肿型痘痘通常需要医生治疗。拖得越久，留疤的机会越高。" },
+        { q: "囊肿型痘痘可以挤吗？", a: "不可以。表面通常没有东西可以挤出来，挤压会把发炎推得更深，增加留疤的机会。" },
+        { q: "牙膏可以消囊肿型痘痘吗？", a: "不可以。牙膏到不了深层肿块，还可能刺激皮肤。如果深层肿块反复出现，请看医生。" },
+        { q: "囊肿型痘痘一定会留疤吗？", a: "不一定，但留疤的机会比一般痘痘高，挤过的尤其如此。及早治疗有助降低这个机会。" },
+      ],
+    },
+    {
+      // kt104, see the English entry in content/data/blog.ts for sources. 中文 on
+      // radiesse 和 sculptra (autocomplete returns it, gl=my hl=zh-CN, 2026-11-20).
+      // The street names 童颜针 and 微晶瓷 are kept out (docs/19 _treatment-names.md,
+      // docs/21 sculptra.md and radiesse.md).
+      slug: "sculptra-vs-radiesse",
+      title: "Radiesse 和 Sculptra 有什么区别？两种胶原蛋白刺激剂的原理与选择",
+      seoTitle: "Radiesse 和 Sculptra 的区别 | Kaiteki",
+      description: "Sculptra 和 Radiesse 都是胶原蛋白刺激剂，但材料、见效时间和适用部位不同。了解两者的原理，以及为什么两者都无法溶解。",
+      category: "Device & Injectables",
+      author: "dr-jamie-gan",
+      reviewedBy: "dr-chin-wei-horng",
+      publishedAt: "2026-11-20",
+      readingMinutes: 5,
+      leadAnswer: "Sculptra 和 Radiesse 都会促使皮肤自身生成胶原蛋白，但表现不同。Sculptra 的成分是聚左旋乳酸，需要一个疗程慢慢起作用；Radiesse 是凝胶中的羟基磷灰石钙，当天有一定支撑，之后同样慢慢起作用。两者都无法溶解，所以医生会谨慎规划。",
+      concerns: ["face-lifting", "aging"],
+      treatments: ["bio-stimulator", "dermal-fillers"],
+      technology: ["sculptra", "radiesse", "ellanse"],
+      related: ["nasolabial-folds"],
+      faqs: [
+        { q: "Sculptra 是填充剂吗？", a: "不算一般意义上的填充剂。它是胶原蛋白刺激剂，当天补充的容量很少，主要是随时间促使你自身生成胶原蛋白。" },
+        { q: "Sculptra 和 Radiesse 哪个维持比较久？", a: "维持时间因人而异，因为材料会被身体代谢，组织也在继续老化。医生会说明对你来说什么是合理的，而不是报一个数字。" },
+        { q: "Sculptra 和 Radiesse 可以一起用吗？", a: "有时可以，用在不同部位或方案的不同阶段。是否适合你，要在评估时决定。" },
+        { q: "Sculptra 和 Radiesse 适合亚洲肤色吗？", a: "两者靠生物反应起作用，不是靠光，所以肤色不像激光那样是限制因素。是否适合，取决于你的脸部结构、部位和病史。" },
+      ],
+    },
   ],
   ms: [
     {
+      // kt129 · BM edition on "kulit glowing" (170/mo, SD 9; kulit muka glowing
+      // 140, muka glowing 110). SERP: HelloDoktor, theAsianparent, lifestyle
+      // titles, no festive angle. See the English entry for sources.
+      slug: "glowing-skin-before-chinese-new-year",
+      image:
+        "https://cdn.kaiteki.my/blog/glowing-skin-before-chinese-new-year/glowing-skin-before-chinese-new-year-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang wanita menekan pelembap ke pipinya, dengan pipi dan dahi berlorek",
+      title: "Cara dapatkan kulit glowing sebelum Tahun Baru Cina: pelan enam minggu",
+      seoTitle: "Pelan Kulit Glowing Sebelum Tahun Baru Cina | Kaiteki",
+      description:
+        "Pelan enam minggu untuk kulit glowing sebelum Tahun Baru Cina 2027: penjagaan di rumah, dan bila perlu buat setiap rawatan klinik supaya kulit sempat pulih.",
+      category: "Skincare",
+      author: "dr-jade",
+      reviewedBy: "dr-lucas-chew",
+      publishedAt: "2026-12-06",
+      readingMinutes: 6,
+      leadAnswer:
+        "Mulakan kira-kira enam minggu sebelum Tahun Baru Cina, yang jatuh pada 6 Februari 2027. Di rumah, cukup dengan pelindung matahari setiap hari, pencuci yang lembut dan pelembap, dan jangan cuba produk baharu dalam dua minggu terakhir. Di klinik, ikut tempoh pemulihan: laser dan skin booster dahulu, facial paling akhir, kira-kira seminggu sebelum. Hasil berbeza bagi setiap individu.",
+      concerns: ["pigmentation"],
+      treatments: ["skin-booster", "pico-laser", "facial-treatments", "vascular-pigment-laser"],
+      technology: ["rejuran", "profhilo", "hydrafacial", "silkpeel"],
+      related: ["after-facial-laser-aftercare", "skin-booster-vs-microneedling", "melasma-vs-pigmentation"],
+      faqs: [
+        {
+          q: "Bagaimana nak dapatkan kulit glowing seminggu sebelum Tahun Baru Cina?",
+          a: "Kekalkan rutin yang kulit anda sudah biasa: pelindung matahari, pencuci lembut dan pelembap, tidur dan air. Facial tanpa tempoh pemulihan kira-kira seminggu sebelum boleh membersihkan permukaan kulit. Sudah terlambat untuk memulakan laser atau suntikan.",
+        },
+        {
+          q: "Berapa lama sebelum Tahun Baru Cina patut buat laser?",
+          a: "Untuk Pico Laser, sesi terakhir sebaiknya kira-kira tiga minggu sebelum, supaya kulit yang mengelupas sempat pulih. Laser resurfacing yang lebih kuat lebih sesuai dibuat selepas cuti.",
+        },
+        {
+          q: "Bolehkah buat skin booster sebelum Tahun Baru Cina?",
+          a: "Boleh, jika masa mencukupi. Benjolan kecil biasanya hilang dalam sehari dua, tetapi lebam mungkin lebih lama, jadi sesi terakhir sebaiknya kira-kira dua minggu sebelum. Skin booster dibuat sebagai kursus, jadi mulakan awal.",
+        },
+        {
+          q: "Patutkah saya cuba serum baharu sebelum Tahun Baru Cina?",
+          a: "Hanya jika masih ada sekurang-kurangnya empat minggu. Tambah satu produk pada satu masa dan buat ujian tampalan. Jangan cuba apa-apa yang baharu dalam dua minggu terakhir.",
+        },
+        {
+          q: "Selamatkah buat facial sehari sebelum Tahun Baru Cina?",
+          a: "Lebih baik buat kira-kira seminggu sebelum. Cabutan boleh meninggalkan sedikit kemerahan atau jerawat, dan seminggu memberi masa untuk ia reda.",
+        },
+      ],
+    },
+    {
       // kt105 · BM lead piece: pantang selepas laser muka (docs/18 §6 Q7).
       slug: "after-facial-laser-aftercare",
+      image: "https://cdn.kaiteki.my/blog/after-facial-laser-aftercare/after-facial-laser-aftercare-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang lelaki menepuk pelembap perlahan-lahan pada pipinya, dengan kedua-dua pipi diwarnakan merah jambu",
       category: "Treatments Explained",
       author: "dr-say-wei-xian",
       reviewedBy: "dr-hong-peiyi",
@@ -226,17 +808,66 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       description:
         "Pantang selepas laser muka yang benar-benar penting: matahari, haba, produk aktif dan kudis. Juga mitos kicap dan makanan, serta bila perlu hubungi doktor.",
       leadAnswer:
-        "Pantang selepas laser muka yang paling penting ialah melindungi kulit daripada matahari dan haba, berhenti sementara produk aktif seperti retinoid dan asid, dan tidak mengopek kudis halus. Tempoh pantang bergantung pada jenis laser. Kicap, telur dan makanan gelap tidak terbukti menggelapkan kulit selepas laser.",
+        "Pantang selepas laser muka yang paling penting ialah melindungi kulit daripada matahari dan haba, berhenti sementara produk aktif seperti retinoid dan asid, dan tidak mengopek kudis halus. Tempoh pantang bergantung pada jenis laser. Kicap, telur dan makanan gelap tidak menggelapkan kulit selepas laser.",
       faqs: [
-        { q: "Bolehkah saya makan kicap selepas laser muka?", a: "Boleh. Tiada bukti kicap atau makanan gelap menggelapkan kulit selepas laser." },
+        { q: "Bolehkah saya makan kicap selepas laser muka?", a: "Boleh. Kicap atau makanan gelap tidak menggelapkan kulit selepas laser." },
         { q: "Berapa lama perlu pakai pelindung matahari selepas laser?", a: "Setiap hari, dan teruskan selepas kulit pulih, kerana matahari ialah punca utama pigmentasi kembali." },
         { q: "Bila boleh pakai solekan semula selepas laser?", a: "Apabila kemerahan reda dan kulit tidak luka. Doktor akan beritahu untuk rawatan anda." },
         { q: "Bolehkah saya bersenam selepas laser muka?", a: "Aktiviti ringan biasanya boleh. Elak senaman berat dan haba untuk tempoh yang doktor tetapkan." },
       ],
     },
     {
+      // kt127 · BM lead "cara hilangkan double chin" (390–480/mo MY) with "dagu
+      // berlapis" (50/mo). See the English entry in content/data/blog.ts for sources.
+      // Onda Face is named but not linked: /ms/technology/onda-face is still a draft.
+      slug: "double-chin",
+      image:
+        "https://cdn.kaiteki.my/blog/double-chin/double-chin-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang wanita dari sisi, dengan kawasan bawah dagu berlorek",
+      title: "Cara hilangkan double chin (dagu berlapis) tanpa pembedahan",
+      seoTitle: "Cara Hilangkan Double Chin Tanpa Pembedahan | Kaiteki",
+      description:
+        "Cara hilangkan double chin (dagu berlapis) tanpa pembedahan: kenal pasti punca lemak, kulit kendur atau bentuk dagu, dan pilihan seperti fat freezing dan HIFU.",
+      category: "Skin Concerns",
+      author: "dr-lim-xiao-chien",
+      reviewedBy: "dr-william-yap",
+      publishedAt: "2026-12-06",
+      readingMinutes: 6,
+      leadAnswer:
+        "Cara mengurangkan double chin tanpa pembedahan bergantung pada puncanya. Poket lemak mungkin berkurang dengan penurunan berat badan, fat freezing atau kontur gelombang mikro; kulit kendur dengan HIFU atau radiofrekuensi; dagu yang ke belakang dengan filler. Senaman dagu tidak menyasarkan lemak itu. Doktor memeriksa dahulu, dan hasilnya berbeza.",
+      concerns: ["face-contouring", "face-lifting"],
+      treatments: ["fat-freezing", "microwave-contouring", "hifu", "radiofrequency", "dermal-fillers"],
+      technology: ["coolsculpting", "cooltech", "ultracel-q", "lifthera"],
+      faqs: [
+        {
+          q: "Bolehkah double chin hilang sendiri?",
+          a: "Jika kebanyakannya lemak yang bertambah bersama berat badan, ia mungkin berkurang apabila berat badan turun. Kepenuhan akibat kulit kendur atau bentuk dagu tidak berubah mengikut berat badan.",
+        },
+        {
+          q: "Kenapa saya ada dagu berlapis walaupun kurus?",
+          a: "Genetik mempengaruhi di mana lemak disimpan, dan dagu yang kecil atau ke belakang atau kulit kendur boleh membuatkan kawasan itu nampak penuh pada sebarang berat. Doktor boleh tentukan yang mana berkaitan dengan anda.",
+        },
+        {
+          q: "Adakah senaman double chin berkesan?",
+          a: "Ia mungkin membantu postur dan tonus otot, tetapi menyenamkan kawasan itu tidak membakar lemak di bawah dagu secara khusus.",
+        },
+        {
+          q: "Fat freezing atau HIFU, mana lebih sesuai untuk double chin?",
+          a: "Kedua-duanya merawat perkara berbeza. Fat freezing untuk poket lemak yang boleh dicubit, dan HIFU untuk kulit kendur. Banyak kes double chin melibatkan kedua-duanya, dan doktor menentukan yang mana dirawat dahulu.",
+        },
+        {
+          q: "Bolehkah double chin kembali selepas rawatan?",
+          a: "Boleh. Fat freezing mengurangkan sel lemak yang dirawat, tetapi sel lemak yang tinggal masih boleh membesar jika berat badan naik, dan kulit terus menua, jadi kesan pengetatan biasanya memerlukan sesi susulan. Hasilnya berbeza bagi setiap individu, dan doktor akan menerangkan apa yang boleh dijangka.",
+        },
+      ],
+    },
+    {
       // kt106, see the English entry in content/data/blog.ts for sources.
       slug: "melasma-vs-pigmentation",
+      image: "https://cdn.kaiteki.my/blog/melasma-vs-pigmentation/melasma-vs-pigmentation-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang wanita memeriksa pipinya dengan cermin tangan, dengan beberapa tompok lembut di pipi atas diwarnakan merah jambu",
       title: "Jeragat vs pigmentasi: apa bezanya, dan kenapa ia penting",
       seoTitle: "Jeragat vs Pigmentasi: Apa Bezanya? | Kaiteki",
       description: "Jeragat (melasma), tompok matahari dan tanda selepas jerawat nampak serupa tetapi berbeza. Cara membezakannya, dan kenapa ia penting sebelum rawatan laser.",
@@ -268,8 +899,59 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       ],
     },
     {
+      // kt126 · biji milia (210/mo, SD 15, Ubersuggest MY ms, 16 Dec 2026); also milia seed
+      // (1,600/13) and bintik putih di muka (140/15). See the English entry for sources and
+      // open points. Author and reviewer (Dr Chang Chee Seong) proposed; reviewedBy waits
+      // for a real review.
+      slug: "milia-seeds",
+      image: "https://cdn.kaiteki.my/blog/milia-seeds/milia-seeds-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang wanita dengan bintik putih kecil di bawah kedua-dua mata, kawasan itu diwarnakan merah jambu",
+      title: "Biji milia pada muka: punca, beza dengan bintik lain, dan cara doktor membuangnya",
+      seoTitle: "Biji Milia pada Muka: Punca & Cara Doktor Buang | Kaiteki",
+      description:
+        "Apa itu biji milia, puncanya, beza dengan syringoma dan whitehead, sebab ia tidak patut dipicit, dan cara doktor membuang milia seed di muka dan bawah mata.",
+      category: "Skin Concerns",
+      author: "dr-teresa-tan",
+      publishedAt: "2026-12-16",
+      readingMinutes: 8,
+      leadAnswer:
+        "Biji milia ialah sista kecil yang terbentuk apabila keratin, sejenis protein kulit, terperangkap di bawah permukaan. Ia tidak berbahaya dan tiada bukaan, jadi memicitnya tidak berkesan. Selepas memastikan jenisnya, doktor biasanya membuka kulit di atas setiap bintik dengan jarum steril lalu mengeluarkan isinya.",
+      concerns: ["skin-tags-moles"],
+      related: ["darkening-after-laser", "after-facial-laser-aftercare", "eye-bags"],
+      faqs: [
+        {
+          q: "Bagaimana cara hilangkan biji milia?",
+          a: "Mulakan dengan pemeriksaan doktor untuk memastikan ia memang milia. Ia boleh dibiarkan, kerana sesetengahnya hilang dalam beberapa minggu hingga bulan. Jika ia mengganggu anda, doktor boleh membuka kulit di atasnya dengan jarum steril dan mengeluarkan isinya. Jangan picit atau cucuk sendiri.",
+        },
+        {
+          q: "Bolehkah pimple patch membuang milia?",
+          a: "Tidak. Pimple patch menyerap cecair daripada jerawat yang terbuka atau meradang. Milia ialah isi yang kering dan padat di bawah kulit yang tertutup, jadi tiada apa yang boleh diserap.",
+        },
+        {
+          q: "Adakah krim mata menyebabkan milia?",
+          a: "Krim yang pekat mungkin menyumbang bagi sesetengah orang, terutamanya di sekeliling mata. Jika bintik baharu asyik muncul di tempat anda menyapunya, cuba produk yang lebih ringan. Milia juga boleh tumbuh tanpa apa-apa produk.",
+        },
+        {
+          q: "Bolehkah retinol atau asid salisilik menghilangkan milia?",
+          a: "Ia mungkin membantu sel kulit mati gugur dengan lebih sekata, tetapi jarang menghilangkan milia yang sudah terbentuk. Kebanyakannya terlalu kuat untuk kelopak mata. Retinoid tidak digunakan semasa hamil. Tanya doktor sebelum menggunakannya dekat mata.",
+        },
+        {
+          q: "Bolehkah Hydrafacial membuang milia?",
+          a: "Tidak. Hydrafacial membersihkan permukaan kulit dan liang yang terbuka, sedangkan milia berada di bawah kulit yang tertutup. Ia mungkin sesuai untuk kulit yang mudah tersumbat, tetapi bukan rawatan untuk milia.",
+        },
+        {
+          q: "Sakitkah buang biji milia?",
+          a: "Kebanyakan orang merasa cucukan yang sekejap pada setiap bintik. Krim kebas mungkin disapu dahulu, terutamanya jika bilangannya banyak atau dekat dengan mata. Kawasan itu mungkin sedikit pedih selama sehari dua.",
+        },
+      ],
+    },
+    {
       // kt107, see the English entry in content/data/blog.ts for sources.
       slug: "darkening-after-laser",
+      image: "https://cdn.kaiteki.my/blog/darkening-after-laser/darkening-after-laser-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang wanita meletakkan hujung jarinya pada pipi, dengan satu kawasan pipi diwarnakan merah jambu",
       title: "Kulit gelap selepas laser: kenapa ia berlaku pada kulit Asia dan apa perlu dibuat",
       seoTitle: "Kulit Gelap Selepas Laser: Punca & Apa Perlu Buat | Kaiteki",
       description: "Kulit menjadi gelap selepas laser biasanya hiperpigmentasi pasca-keradangan. Kenapa ia berlaku pada kulit Asia, beza dengan melasma, dan apa perlu dibuat.",
@@ -302,8 +984,61 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       ],
     },
     {
+      // kt132 · kecilkan rahang / otot rahang besar (Ubersuggest: no BM volume;
+      // the BM results page is "botox rahang" reels, which the ⚑Y flag rules
+      // out as copy). Toksin botulinum / suntikan pelemas otot only. See the
+      // English entry in content/data/blog.ts for sources.
+      slug: "masseter-toxin",
+      image:
+        "https://cdn.kaiteki.my/blog/masseter-toxin/masseter-toxin-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang wanita meletakkan hujung jari di bawah rahang, dengan otot rahang di kedua-dua belah berlorek",
+      title: "Suntikan kecilkan rahang (otot masseter): siapa sesuai dan siapa tidak",
+      seoTitle: "Suntikan Kecilkan Rahang: Siapa Sesuai & Tidak | Kaiteki",
+      description:
+        "Bagaimana suntikan pelemas otot pada otot masseter boleh membantu rahang yang lebar, siapa sesuai dan siapa tidak, bila perubahan berlaku, dan risikonya.",
+      category: "Device & Injectables",
+      author: "dr-jeremy-low",
+      reviewedBy: "dr-yeong-bin",
+      publishedAt: "2026-12-06",
+      readingMinutes: 6,
+      leadAnswer:
+        "Suntikan pelemas otot ke dalam masseter, iaitu otot mengunyah di belakang rahang, boleh membantu merampingkan muka bahagian bawah secara beransur-ansur jika otot itulah punca rahang lebar. Ia tidak membantu jika puncanya lemak, kulit kendur atau tulang. Toksin botulinum ialah ubat preskripsi, jadi doktor memeriksa rahang anda dahulu, dan kesannya sementara.",
+      concerns: ["face-contouring", "face-lifting"],
+      treatments: ["botulinum-toxin", "fat-freezing", "hifu", "dermal-fillers"],
+      faqs: [
+        {
+          q: "Adakah suntikan masseter mengubah bentuk muka saya?",
+          a: "Boleh, jika otot itu memang menambah kelebaran di belakang rahang. Otot bekerja dengan kurang kuat dan saiznya berkurang perlahan-lahan dalam beberapa minggu, yang boleh melembutkan garis muka dari depan. Jika puncanya kebanyakan lemak, kulit kendur atau tulang, ia tidak akan berubah.",
+        },
+        {
+          q: "Berapa lama sebelum saya nampak perbezaan?",
+          a: "Otot mula kurang aktif dalam beberapa hari hingga kira-kira dua minggu. Sebarang perubahan pada kelebaran berlaku perlahan-lahan dalam minggu-minggu selepas itu, dan berbeza antara individu. Doktor menilai semula anda sebelum langkah seterusnya diputuskan.",
+        },
+        {
+          q: "Berapa lama kesannya bertahan?",
+          a: "Kesannya sementara. Dalam beberapa bulan berikutnya, isyarat saraf kembali perlahan-lahan dan otot kembali aktif seperti biasa, jadi rawatan ialah kitaran berulang. Kekerapannya bergantung pada dos dan tindak balas anda, dan diputuskan semasa temu janji susulan, bukan mengikut jadual tetap.",
+        },
+        {
+          q: "Adakah ia menyebabkan muka kendur?",
+          a: "Suntikan itu sendiri tidak mengendurkan kulit. Tetapi jika kulit kendur sudah sedia ada, otot di bawahnya yang mengecil boleh menjadikan kekenduran itu lebih ketara, dan itulah salah satu sebab doktor memeriksa kulit di sepanjang rahang dahulu.",
+        },
+        {
+          q: "Adakah ia menjejaskan cara saya makan?",
+          a: "Sesetengah orang rasa mengunyah makanan yang keras atau liat lebih memenatkan untuk seketika, atau rasa lenguh sedikit. Biasanya ia sementara. Jika anda sukar menelan, bercakap atau bernafas, hubungi klinik atau dapatkan rawatan perubatan dengan segera.",
+        },
+        {
+          q: "Bolehkah ia membantu tabiat mengisar gigi?",
+          a: "Ia mungkin mengurangkan kekuatan otot rahang mengetap selagi kesannya ada, dan sesetengah orang mendapati rahang yang tegang atau lenguh terasa lebih lega. Ia tidak menghentikan tabiat itu atau melindungi gigi dengan sendirinya, jadi sebarang punca pergigian dinilai serentak, biasanya bersama doktor gigi anda. Beritahu semasa konsultasi jika anda bangun dengan rahang sakit, kerap sakit kepala atau gigi yang haus.",
+        },
+      ],
+    },
+    {
       // kt108, see the English entry in content/data/blog.ts for sources.
       slug: "nasolabial-folds",
+      image: "https://cdn.kaiteki.my/blog/nasolabial-folds/nasolabial-folds-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang wanita memegang cermin tangan dan menyentuh pipinya, dengan garis dari hidung ke hujung mulut diwarnakan merah jambu",
       title: "Cara hilangkan garis senyuman: punca dan pilihan rawatan tanpa pembedahan",
       seoTitle: "Cara Hilangkan Garis Senyuman: Punca & Rawatan | Kaiteki",
       description: "Kenapa garis senyuman semakin dalam, bagaimana doktor menentukan puncanya, dan pilihan rawatan tanpa pembedahan untuk setiap punca, termasuk risiko filler.",
@@ -336,8 +1071,102 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       ],
     },
     {
+      // kt128, the lead edition ("eyebag" 3,600/mo, "cara hilangkan eyebag" 480/mo);
+      // see the English entry in content/data/blog.ts for sources.
+      slug: "eye-bags",
+      image:
+        "https://cdn.kaiteki.my/blog/eye-bags/eye-bags-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang wanita dalam usia 40-an, dengan kawasan bawah kedua-dua mata berlorek",
+      title: "Cara hilangkan eyebag: punca, jenis dan apa yang rawatan tanpa pembedahan boleh buat",
+      seoTitle: "Cara Hilangkan Eyebag: Apa Rawatan Boleh Bantu? | Kaiteki",
+      description: "Eyebag, lingkaran gelap atau lekuk? Punca eyebag, ujian mudah di rumah, rawatan tanpa pembedahan yang mungkin membantu, dan bila pembedahan lebih sesuai.",
+      category: "Skin Concerns",
+      author: "dr-chin-wei-horng",
+      reviewedBy: "dr-jessie-lim",
+      publishedAt: "2026-12-06",
+      readingMinutes: 6,
+      leadAnswer: "Eyebag biasanya bengkak akibat cecair, kantung daripada lemak yang melapik mata, atau kedua-duanya, selalunya di atas lekuk yang membuatkannya nampak lebih besar; lingkaran gelap pula ialah perubahan warna akibat pigmen, salur darah atau bayang. Penjagaan di rumah boleh mengurangkan sembap. Filler, skin booster atau radiofrekuensi mungkin memperbaiki rupa sesetengah eyebag tetapi tidak membuang lemak. Kantung lemak yang besar memerlukan pembedahan kelopak mata bawah.",
+      concerns: ["dark-eye-circles"],
+      treatments: ["panda-eye-treatment", "dermal-fillers", "skin-booster", "radiofrequency", "vascular-pigment-laser"],
+      technology: ["deusaderm", "density"],
+      faqs: [
+        {
+          q: "Bolehkah eyebag dihilangkan tanpa pembedahan?",
+          a: "Sembap akibat cecair boleh berkurang dengan penjagaan di rumah. Rawatan tanpa pembedahan boleh memperbaiki rupa sesetengah eyebag dengan melembutkan lekuk di bawahnya atau memperbaiki kulit, tetapi ia tidak membuang lemak. Kantung lemak yang besar memerlukan pembedahan kelopak mata bawah.",
+        },
+        {
+          q: "Apa beza eyebag dengan lingkaran gelap?",
+          a: "Eyebag ialah kantung atau bengkak di bawah kelopak mata bawah. Lingkaran gelap ialah perubahan warna akibat pigmen, saluran darah yang kelihatan atau bayang. Ramai orang ada kedua-duanya, dan setiap satu dirawat dengan cara berbeza.",
+        },
+        {
+          q: "Bolehkah filler membuatkan eyebag lebih teruk?",
+          a: "Boleh. Jika kawasan itu mudah menakung cecair, atau kantung itu kebanyakannya lemak, filler mungkin membuatkannya nampak lebih sembap. Sebab itu doktor memeriksa punca eyebag anda dahulu sebelum mencadangkan sebarang suntikan.",
+        },
+        {
+          q: "Bolehkah krim mata menghilangkan eyebag?",
+          a: "Tidak. Krim yang mengandungi kafein mungkin mengurangkan sembap untuk beberapa jam, dan pelembap yang baik membantu kulit kelopak yang kering, tetapi tiada krim yang boleh mengalihkan lemak yang sudah tertolak ke depan.",
+        },
+        {
+          q: "Kenapa eyebag lebih teruk pada waktu pagi?",
+          a: "Cecair berkumpul di bawah mata semasa anda berbaring rata sepanjang malam, lebih-lebih lagi selepas makan malam yang masin, minum alkohol atau kurang tidur. Ia biasanya berkurang apabila anda mula bergerak. Kantung yang ada sepanjang hari lebih mungkin lemak.",
+        },
+      ],
+    },
+    {
+      // kt147, see the English entry in content/data/blog.ts for sources. Keyword: facial lifting
+      // ("facial lifting treatment" 390/mo in the Malay database). "Rawatan tegang muka" stays with
+      // /ms/concerns/face-lifting. Not yet reviewed by a doctor (proposed: dr-chin-wei-horng).
+      slug: "lifting-facial-vs-hifu-vs-rf",
+      image: "https://cdn.kaiteki.my/blog/lifting-facial-vs-hifu-vs-rf/lifting-facial-vs-hifu-vs-rf-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang wanita dari sisi, dengan bahagian bawah pipi dan garis rahang diwarnakan merah jambu",
+      title: "Facial lifting, HIFU atau RF: apa yang setiap satu boleh angkat",
+      seoTitle: "Rawatan Facial Lifting, HIFU atau RF: Apa Beza? | Kaiteki",
+      description:
+        "Apa yang rawatan facial lifting boleh buat, apa beza HIFU dan RF, yang mana mungkin sesuai untuk pipi jatuh, dan bila pandangan pakar bedah lebih wajar.",
+      category: "Treatments Explained",
+      author: "dr-jacqueline-tan",
+      publishedAt: "2026-12-16",
+      readingMinutes: 9,
+      leadAnswer:
+        "Facial lifting bekerja di permukaan kulit. Ia boleh membersihkan dan melembapkan kulit serta mengurangkan sembap sementara, tetapi tidak mengangkat tisu yang kendur. HIFU memfokuskan ultrabunyi pada kedalaman tertentu, manakala RF memanaskan kulit dengan lebih meluas. Kedua-duanya mungkin membantu kekenduran awal hingga sederhana secara beransur-ansur. Kekenduran yang teruk memerlukan pandangan pakar bedah.",
+      concerns: ["face-lifting", "face-contouring"],
+      treatments: ["facial-treatments", "hifu", "radiofrequency", "ultherapy"],
+      technology: ["hydrafacial", "silkpeel", "ultracel-q", "lifthera"],
+      faqs: [
+        {
+          q: "Apa itu facial HIFU?",
+          a: "Itu nama yang digunakan sesetengah tempat untuk HIFU pada muka. HIFU ialah ultrabunyi berfokus yang dihantar ke bawah kulit untuk menyokong ketegangan. Ia tidak membersihkan, mengeksfoliasi atau melembapkan kulit, jadi ia bukan facial biasa dan tidak menggantikannya.",
+        },
+        {
+          q: "HIFU atau RF, mana lebih bagus?",
+          a: "Tiada yang lebih bagus untuk semua orang. HIFU menyasarkan kedalaman tertentu dan sering dipertimbangkan untuk garis rahang yang mula kabur. RF memanaskan kawasan lebih luas dan sering dipertimbangkan untuk kulit yang longgar secara umum. Doktor memeriksa ketebalan kulit, kekenduran dan volum dahulu.",
+        },
+        {
+          q: "Bolehkah HIFU angkat pipi jatuh?",
+          a: "Ia mungkin membantu pipi jatuh tahap awal hingga sederhana apabila puncanya kulit kendur atau tisu yang mula turun. Ia tidak menggantikan volum pipi yang hilang atau membuang kulit berlebihan, jadi pipi jatuh yang teruk biasanya memerlukan pelan lain atau pandangan pakar bedah.",
+        },
+        {
+          q: "Berapa lama kesan HIFU bertahan?",
+          a: "Kesannya tidak kekal. Perubahan muncul dalam beberapa minggu hingga beberapa bulan, kemudian berkurangan apabila kulit terus menua. Tempohnya berbeza mengikut umur, kulit dan tahap kekenduran, jadi doktor merancang semakan dan bukan menjanjikan tarikh.",
+        },
+        {
+          q: "Adakah urutan muka boleh menegangkan muka?",
+          a: "Bukan secara berpanjangan. Urutan boleh menggerakkan cecair dan mengurangkan sembap, jadi muka mungkin nampak lebih kecil buat sementara. Ia tidak menegangkan kulit kendur atau mengalihkan tisu yang sudah turun.",
+        },
+        {
+          q: "Boleh buat facial dan HIFU atau RF bersama?",
+          a: "Boleh dirancang dalam pelan yang sama kerana lapisan yang dirawat berbeza. Doktor menentukan urutan dan jarak masa antara rawatan, dan akan menunggu jika kulit merah, luka atau terganggu.",
+        },
+      ],
+    },
+    {
       // kt109, see the English entry in content/data/blog.ts for sources.
       slug: "fat-freezing-aftercare",
+      image: "https://cdn.kaiteki.my/blog/fat-freezing-aftercare/fat-freezing-aftercare-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang wanita berbaju sukan meletakkan sebelah tangan pada perut bawahnya, yang diwarnakan merah jambu",
       title: "Selepas fat freezing: apa yang normal, apa yang membantu dan bila perlu jumpa doktor",
       seoTitle: "Selepas Fat Freezing: Kesan Sampingan & Penjagaan | Kaiteki",
       description: "Apa yang normal selepas rawatan fat freezing, daripada kemerahan dan kebas hingga sakit lewat, apa yang membantu, kesan jarang PAH, dan bila perlu jumpa doktor.",
@@ -370,8 +1199,108 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       ],
     },
     {
+      // kt133 · BM lead edition on "kulit kusam" (1,900/mo, SD 13; contoh kulit
+      // kusam 210, kulit kusam in english 260, skincare untuk kulit kusam 110).
+      // SERP 2026-12-06: DoctorOnCall, HelloDoktor, cliniccleo.com #3,
+      // hellosehat.com (Indonesian) #4, drchongclinic.com #7, all 7-10 cause
+      // listicles. No whitening wording (⚑Y). See the English entry for sources.
+      slug: "dull-skin",
+      image:
+        "https://cdn.kaiteki.my/blog/dull-skin/dull-skin-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang lelaki yang kelihatan letih menyentuh pelipisnya, dengan dahi dan pipi berlorek",
+      title: "Kulit kusam: punca dan cara membantu di rumah dan di klinik",
+      seoTitle: "Kulit Kusam: Punca dan Rawatan di Klinik | Kaiteki",
+      description:
+        "Maksud kulit kusam, puncanya dalam cuaca Malaysia, penjagaan di rumah yang membantu, dan rawatan klinik yang mungkin dicadangkan doktor selepas punca jelas.",
+      category: "Skin Concerns",
+      author: "dr-teresa-tan",
+      reviewedBy: "dr-jacqueline-tan",
+      publishedAt: "2026-12-06",
+      readingMinutes: 5,
+      leadAnswer:
+        "Kulit kusam ialah kulit yang memantulkan cahaya secara tidak sekata, jadi ia nampak hambar, kasar atau letih. Punca biasa ialah sel kulit mati yang terkumpul, kekurangan air, pendedahan matahari, pigmen tidak sekata dan kemerahan, selalunya serentak. Pelindung matahari setiap hari dan rutin yang lembut membantu kebanyakan orang. Jika berterusan, doktor menilai puncanya sebelum mencadangkan rawatan. Hasil berbeza bagi setiap individu.",
+      concerns: ["pigmentation", "vascular-lesions", "melasma"],
+      treatments: ["facial-treatments", "skin-booster", "pico-laser", "vascular-pigment-laser"],
+      technology: ["hydrafacial", "silkpeel", "profhilo", "rejuran"],
+      related: ["after-facial-laser-aftercare", "melasma-vs-pigmentation", "skin-booster-vs-microneedling"],
+      faqs: [
+        {
+          q: "Apakah punca utama kulit kusam?",
+          a: "Jarang hanya satu. Sel kulit mati yang terkumpul, kekurangan air akibat bilik berhawa dingin, pendedahan matahari setiap hari, pigmen tidak sekata dan kemerahan ialah yang paling biasa, dan selalunya bertindih. Sebab itu langkah pertama ialah mengenal pasti punca anda.",
+        },
+        {
+          q: "Adakah kulit kusam sama dengan kulit gelap?",
+          a: "Tidak. Kusam menggambarkan cara kulit memantulkan cahaya, bukan warnanya. Kulit apa-apa warna boleh nampak berseri atau kusam, dan tujuannya ialah kulit yang lebih sihat dan sekata dalam warna asal anda.",
+        },
+        {
+          q: "Berapa lama untuk kulit kusam bertambah baik?",
+          a: "Beri rutin yang ringkas dan konsisten beberapa minggu sebelum menilainya. Rawatan klinik seperti skin booster atau Pico Laser dibuat sebagai kursus, jadi sebarang perubahan berlaku secara beransur-ansur. Hasil berbeza bagi setiap individu.",
+        },
+        {
+          q: "Rawatan klinik apa yang sesuai untuk kulit kusam?",
+          a: "Bergantung pada punca. Facial sesuai untuk sel kulit mati dan pori tersumbat, skin booster untuk kulit kurang air, Pico Laser mungkin sesuai untuk pigmen tidak sekata, dan laser vaskular mungkin sesuai untuk kemerahan. Doktor menilai dahulu, dan kadangkala tiada rawatan diperlukan.",
+        },
+        {
+          q: "Bolehkah kulit kusam menjadi tanda masalah kesihatan?",
+          a: "Kadangkala. Pucat disertai rasa sangat letih atau sesak nafas boleh menjadi tanda anemia, dan kulit atau mata yang kekuningan perlu segera diperiksa doktor. Jumpa doktor am untuk keadaan ini sebelum mencuba penjagaan kulit.",
+        },
+      ],
+    },
+    {
+      // kt158, see the English entry in content/data/blog.ts for sources. BM on
+      // thermage vs ultherapy (170/mo, SD 8 in the BM set; kulit muka kendur 20/mo as
+      // support; "beza ..." wordings return no volume; Ubersuggest MY, 2026-12-16).
+      // Density and K Premium Lifting are draft in BM: named, not linked.
+      slug: "thermage-vs-ultherapy",
+      image: "https://cdn.kaiteki.my/blog/thermage-vs-ultherapy/thermage-vs-ultherapy-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang wanita berusia lima puluhan menyentuh dagunya, dengan pipi dan garis rahang diwarnakan merah jambu",
+      title: "Thermage vs Ultherapy: apa bezanya, dan di mana kedudukan Oligio dan Density",
+      seoTitle: "Thermage vs Ultherapy: Apa Bezanya | Kaiteki",
+      description: "Thermage vs Ultherapy: satu guna radiofrekuensi, satu lagi ultrabunyi berfokus. Beza lapisan, rasa, siapa yang tidak sesuai, dan kedudukan Oligio.",
+      category: "Device & Injectables",
+      author: "dr-jade",
+      publishedAt: "2026-12-16",
+      readingMinutes: 7,
+      leadAnswer: "Thermage menggunakan radiofrekuensi monopolar untuk memanaskan kawasan dermis yang luas, jadi ia dipertimbangkan untuk kulit longgar atau berkedut halus. Ultherapy memfokuskan ultrabunyi pada kedalaman tertentu hingga ke SMAS, dengan imej pada skrin, jadi ia dipertimbangkan untuk garis rahang, kening atau leher yang kendur. Doktor menilai lapisan yang kendur dahulu.",
+      concerns: ["face-lifting", "aging"],
+      treatments: ["ultherapy", "radiofrequency"],
+      technology: ["ultherapy-system", "oligio", "xerf"],
+      related: ["double-chin", "nasolabial-folds", "sculptra-vs-radiesse"],
+      faqs: [
+        {
+          q: "Adakah Thermage sama dengan Ultherapy?",
+          a: "Tidak. Thermage ialah peranti radiofrekuensi daripada Solta Medical yang memanaskan dermis. Ultherapy ialah peranti ultrabunyi berfokus daripada Merz Aesthetics yang boleh sampai ke SMAS, dengan imej secara langsung. Lapisan sasarannya berbeza.",
+        },
+        {
+          q: "Mana lebih sakit, Thermage atau Ultherapy?",
+          a: "Ia berbeza bagi setiap orang. Radiofrekuensi biasanya digambarkan sebagai haba yang datang sekejap-sekejap, manakala Ultherapy sebagai rasa mencucuk yang lebih kuat di kawasan bertulang. Tanya cara mengurangkan rasa tidak selesa sebelum sesi bermula. Semasa sesi, beritahu doktor jika terlalu panas atau sakit supaya tetapan boleh dilaraskan.",
+        },
+        {
+          q: "Bolehkah Thermage atau Ultherapy dibuat di sekitar mata?",
+          a: "Radiofrekuensi boleh digunakan pada kulit kelopak mata, tetapi hanya dengan hujung khas mata dan pelindung mata. Ultherapy digunakan di sekitar kening, bukan pada kelopak mata. Kelopak yang jatuh hingga menghalang penglihatan perlu dinilai secara berasingan.",
+        },
+        {
+          q: "Apa beza Thermage dan HIFU?",
+          a: "Thermage menggunakan radiofrekuensi dan memanaskan kawasan dermis yang luas. HIFU menggunakan ultrabunyi berfokus pada titik kecil di kedalaman tertentu. Ultherapy tergolong dalam kumpulan ultrabunyi berfokus, dengan tambahan imej yang tiada pada banyak mesin HIFU.",
+        },
+        {
+          q: "Bolehkah Thermage menyebabkan muka hilang lemak?",
+          a: "Mungkin, tetapi itu bukan tujuannya: Thermage disasarkan pada kulit, bukan lemak. Namun haba yang terlalu tinggi di tempat yang salah boleh menjejaskan lemak di bawahnya, sebab itu tetapan dan orang yang melakukannya penting. Jika muka anda sudah kurus atau cekung, beritahu doktor dahulu.",
+        },
+        {
+          q: "Ultherapy atau Oligio X, apa bezanya?",
+          a: "Ultherapy ialah ultrabunyi berfokus pada kedalaman yang dipilih, yang paling dalam pada SMAS. Oligio X ialah radiofrekuensi monopolar yang memanaskan dermis. Doktor mungkin mencadangkan salah satu, kedua-duanya atau tiada, bergantung pada lapisan yang kendur.",
+        },
+      ],
+    },
+    {
       // kt110, see the English entry in content/data/blog.ts for sources.
       slug: "skin-booster-vs-microneedling",
+      image: "https://cdn.kaiteki.my/blog/skin-booster-vs-microneedling/skin-booster-vs-microneedling-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang lelaki menyentuh rahangnya, dengan pipinya diwarnakan merah jambu bertitik halus",
       title: "Skin booster vs microneedling: apa bezanya, dan mana sesuai untuk kulit anda",
       seoTitle: "Skin Booster vs Microneedling: Apa Bezanya | Kaiteki",
       description: "Skin booster vs microneedling: satu menyuntik bahan pelembap atau pemulih, satu lagi guna tenaga RF. Cara kerja, pemulihan dan siapa yang tidak sesuai.",
@@ -401,6 +1330,145 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
           q: "Adakah Rejuran sesuai jika saya alah kepada ikan?",
           a: "Rejuran dan Plinest berasal daripada ikan, jadi alahan ikan atau makanan laut mesti dimaklumkan kepada doktor sebelum rawatan.",
         },
+      ],
+    },
+    {
+      // kt185, see the English entry in content/data/blog.ts for sources. BM on
+      // "nctf atau rejuran" (autocomplete, also "bagus nctf atau rejuran"; no volume)
+      // and "skin booster nctf untuk apa" (10/mo, SD 14); nctf skin booster is 170/mo,
+      // SD 40 in the ms set. "Halal" FAQ: autocomplete "nctf 135ha halal", "rejuran skin
+      // booster halal" (docs/24 N52): ingredient source only, never a ruling.
+      // No link to /ms/technology/nctf: still a draft.
+      slug: "nctf-vs-rejuran",
+      image: "https://cdn.kaiteki.my/blog/nctf-vs-rejuran/nctf-vs-rejuran-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang wanita memegang rahangnya dengan kedua-dua tangan, dengan pipi dan bawah mata diwarnakan merah jambu",
+      title: "NCTF atau Rejuran: skin booster mana sesuai untuk kulit anda?",
+      seoTitle: "NCTF atau Rejuran: Skin Booster Mana Sesuai? | Kaiteki",
+      description:
+        "NCTF atau Rejuran? Satu asid hialuronik bersama nutrien, satu lagi polinukleotida salmon. Kulit yang sesuai, siapa perlu elak, dan bila tiada satu pun sesuai.",
+      category: "Device & Injectables",
+      author: "dr-lucas-chew",
+      publishedAt: "2026-12-16",
+      readingMinutes: 6,
+      leadAnswer:
+        "NCTF 135HA biasanya dipertimbangkan untuk kulit kusam dan kurang lembap: ia asid hialuronik ringan bersama vitamin dan asid amino. Rejuran biasanya untuk kulit sensitif, kasar atau mudah terganggu: ia polinukleotida daripada ikan salmon yang ditujukan kepada pemulihan. Kedua-duanya tidak menambah volum, dan doktor menentukan sama ada satu, kedua-duanya atau tiada yang sesuai.",
+      concerns: ["aging", "fine-lines-wrinkles"],
+      treatments: ["skin-booster"],
+      technology: ["rejuran", "profhilo"],
+      related: ["skin-booster-vs-microneedling", "dull-skin", "glowing-skin-before-chinese-new-year"],
+      faqs: [
+        {
+          q: "Mana lebih bagus, NCTF atau Rejuran?",
+          a: "Tiada satu yang lebih bagus secara keseluruhan, kerana tujuannya berbeza. NCTF 135HA biasanya dipertimbangkan untuk kulit kusam atau kurang lembap, dan Rejuran untuk kulit sensitif, lapisan pelindung yang terganggu atau tekstur kasar. Doktor memeriksa kulit anda dahulu sebelum mencadangkan mana-mana.",
+        },
+        {
+          q: "Adakah NCTF sama dengan DNA salmon?",
+          a: "Tidak. NCTF 135HA ialah larutan asid hialuronik dengan lima nukleosida, iaitu unit binaan tunggal DNA. Rejuran ialah polinukleotida: rantai DNA panjang yang ditulenkan daripada ikan salmon.",
+        },
+        {
+          q: "Adakah NCTF atau Rejuran sejenis filler?",
+          a: "Kedua-duanya tidak digunakan sebagai filler. Ia skin booster untuk kualiti kulit, dan tidak direka untuk memulihkan volum, mengisi lipatan dalam atau mengubah bentuk muka.",
+        },
+        {
+          q: "NCTF atau Rejuran untuk bawah mata?",
+          a: "Salah satu mungkin dipertimbangkan untuk garis halus di sekitar mata. NCTF 135HA ditujukan juga untuk kawasan itu, dan rangkaian Rejuran ada versi untuk mata. Cengkung, sembap dan pigmen mempunyai punca lain, jadi doktor memeriksanya dahulu.",
+        },
+        {
+          q: "Berapa sesi NCTF atau Rejuran diperlukan?",
+          a: "Protokol standard Fillmed untuk NCTF 135HA ialah tiga sesi, berselang tiga minggu. Rejuran juga dirancang sebagai beberapa sesi berselang beberapa minggu. Doktor menetapkan bilangannya mengikut kulit anda, dan sesi penyelenggaraan biasanya turut dirancang.",
+        },
+        {
+          q: "Adakah NCTF dan Rejuran halal?",
+          a: "Klinik tidak boleh memutuskan perkara itu; ia soalan untuk pihak berkuasa agama. Yang boleh kami nyatakan, polinukleotida Rejuran berasal daripada ikan salmon. Untuk NCTF 135HA, yang mempunyai 60 bahan, minta maklumat bahan daripada pengeluar semasa konsultasi sebelum membuat keputusan.",
+        },
+      ],
+    },
+    {
+      // kt102, see the English entry in content/data/blog.ts for sources. BM on
+      // parut jerawat ice pick (docs/19 acne-scars.md; autocomplete returns it, and
+      // parut jerawat berlubang carries the demand, gl=my hl=ms, 2026-11-20).
+      slug: "ice-pick-scars",
+      title: "Parut jerawat ice pick: cara mengenal pasti dan rawatan yang sampai ke dasarnya",
+      seoTitle: "Parut Jerawat Ice Pick: Cara Kenal & Rawatan | Kaiteki",
+      description: "Cara membezakan parut jerawat ice pick daripada liang pori dan parut berlubang lain, kenapa laser sahaja jarang sampai, dan apa itu TCA CROSS serta punch excision.",
+      category: "Skin Concerns",
+      author: "dr-jen-meng",
+      reviewedBy: "dr-yeong-bin",
+      publishedAt: "2026-11-20",
+      readingMinutes: 6,
+      leadAnswer: "Parut jerawat ice pick ialah parut sempit dan dalam, biasanya kurang daripada 2mm lebar, yang menjunam terus ke dalam kulit. Laser dan microneedling membantu kulit di sekelilingnya tetapi jarang menyelesaikannya sendirian. Rawatan yang menyasarkannya merawat parut satu demi satu, seperti TCA CROSS atau punch excision, diikuti rawatan pelicin kulit.",
+      concerns: ["acne-scars", "acne"],
+      treatments: ["microneedling", "resurfacing-laser"],
+      technology: ["fractional-co2", "potenza"],
+      related: ["skin-booster-vs-microneedling"],
+      faqs: [
+        { q: "Bolehkah parut ice pick hilang sepenuhnya?", a: "Jarang sekali. Ia selalunya boleh diperbaiki tetapi tidak dihapuskan, dan perubahan berlaku dalam beberapa bulan apabila kolagen membentuk semula." },
+        { q: "Bolehkah pico laser merawat parut ice pick?", a: "Pico laser kebanyakannya untuk kesan rata di sekeliling parut. Ia tidak sampai ke kedalaman parut ice pick dengan sendirinya." },
+        { q: "Adakah parut ice pick bertambah teruk dengan usia?", a: "Ia boleh kelihatan lebih ketara apabila kulit kehilangan isi dan kekencangan, walaupun parut itu sendiri tidak berubah." },
+        { q: "Berapa sesi TCA CROSS yang diperlukan?", a: "Ia biasanya diulang dalam beberapa sesi dengan jarak beberapa minggu. Bilangannya ditetapkan selepas doktor memeriksa setiap parut." },
+      ],
+    },
+    {
+      // kt125 · BM lead piece on "jerawat batu" (2,900/mo, SD 14; cara hilangkan
+      // jerawat batu 210, jerawat batu di muka 140, punca jerawat batu 110,
+      // Ubersuggest MY). SERP: Clinic Cleo #1, then HelloDoktor and Indonesian
+      // health portals (Alodokter, Siloam, HelloSehat). See the English entry for
+      // sources. "jerawat tiada mata" and "jerawat berdenyut" (GSC queries on
+      // /ms/concerns/acne) are answered in the body.
+      slug: "cystic-acne",
+      image:
+        "https://cdn.kaiteki.my/blog/cystic-acne/cystic-acne-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang lelaki muda dengan hujung jari dekat rahang, dengan kawasan bulat kecil di pipi bawah berlorek",
+      title: "Jerawat batu: kenapa ia sakit dan bila perlu jumpa doktor",
+      seoTitle: "Jerawat Batu: Kenapa Sakit & Bila Jumpa Doktor | Kaiteki",
+      description: "Jerawat batu terbentuk jauh dalam kulit, jadi ia keras, sakit dan mudah berparut. Kenapa jangan picit, ubat yang doktor mungkin beri, dan bila jumpa doktor.",
+      category: "Skin Concerns",
+      author: "dr-jen-meng",
+      reviewedBy: "dr-chew-yuhhui",
+      publishedAt: "2026-12-06",
+      readingMinutes: 7,
+      leadAnswer: "Jerawat batu sakit kerana keradangannya berlaku jauh di dalam kulit. Bengkaknya terperangkap tanpa jalan keluar, lalu menekan tisu dan saraf di sekelilingnya. Ketulan dalam ini jarang pulih dengan produk farmasi dan lebih mudah meninggalkan parut berbanding jerawat biasa. Jumpa doktor awal, terutamanya jika ia kerap berulang, sakit atau meninggalkan bekas.",
+      concerns: ["acne", "acne-scars"],
+      treatments: ["vascular-pigment-laser", "pico-laser", "microneedling", "facial-treatments", "resurfacing-laser"],
+      technology: ["pro-yellow"],
+      related: ["ice-pick-scars", "melasma-vs-pigmentation"],
+      faqs: [
+        {
+          q: "Bagaimana cara hilangkan jerawat batu?",
+          a: "Satu ketulan boleh reda sendiri, tetapi jerawat batu yang berulang biasanya perlu dinilai doktor, yang mungkin mempertimbangkan krim preskripsi, antibiotik oral atau rawatan lain. Jangan picit, dan elakkan petua rumah yang boleh merengsakan kulit. Hasilnya berbeza bagi setiap individu.",
+        },
+        { q: "Kenapa jerawat batu sangat sakit?", a: "Kerana keradangannya berlaku jauh di dalam kulit tanpa jalan keluar. Bengkak yang terperangkap menekan tisu dan saraf di sekelilingnya." },
+        { q: "Bolehkah jerawat batu hilang sendiri?", a: "Kadangkala satu ketulan reda sendiri dalam beberapa minggu, tetapi jerawat batu yang kerap berulang biasanya memerlukan rawatan doktor. Lebih lama ia berterusan, lebih tinggi risiko parut." },
+        { q: "Bolehkah saya picit jerawat batu?", a: "Tidak. Biasanya tiada apa-apa dekat permukaan untuk dikeluarkan, dan memicit menolak keradangan lebih dalam serta meningkatkan risiko parut." },
+        { q: "Adakah ubat gigi boleh hilangkan jerawat batu?", a: "Tidak. Ubat gigi tidak sampai ke ketulan yang dalam dan boleh merengsakan kulit. Jika jerawat batu kerap berulang, jumpa doktor." },
+        { q: "Adakah jerawat batu sentiasa meninggalkan parut?", a: "Tidak semestinya, tetapi risikonya lebih tinggi berbanding jerawat biasa, terutamanya jika ketulan itu dipicit. Rawatan awal boleh membantu mengurangkan risiko itu." },
+      ],
+    },
+    {
+      // kt104, see the English entry in content/data/blog.ts for sources. BM keeps
+      // the English comparison query (sculptra vs radiesse returns under hl=ms;
+      // Malay forms such as "beza sculptra" are empty, gl=my, 2026-11-20).
+      slug: "sculptra-vs-radiesse",
+      title: "Sculptra vs Radiesse: apa beza dua perangsang kolagen ini",
+      seoTitle: "Sculptra vs Radiesse: Apa Bezanya? | Kaiteki",
+      description: "Sculptra dan Radiesse kedua-duanya perangsang kolagen, tetapi berbeza dari segi bahan, masa dan kawasan. Cara setiap satu berfungsi, dan kenapa kedua-duanya tidak boleh dilarutkan.",
+      category: "Device & Injectables",
+      author: "dr-jamie-gan",
+      reviewedBy: "dr-chin-wei-horng",
+      publishedAt: "2026-11-20",
+      readingMinutes: 5,
+      leadAnswer: "Sculptra dan Radiesse kedua-duanya merangsang kolagen kulit sendiri, tetapi bertindak secara berbeza. Sculptra, daripada asid poli-L-laktik, berfungsi secara beransur-ansur melalui beberapa sesi. Radiesse, kalsium hidroksiapatit dalam gel, memberi sedikit sokongan pada hari itu, kemudian berfungsi secara beransur-ansur. Kedua-duanya tidak boleh dilarutkan, jadi doktor merancangnya dengan teliti.",
+      concerns: ["face-lifting", "aging"],
+      treatments: ["bio-stimulator", "dermal-fillers"],
+      technology: ["sculptra", "radiesse", "ellanse"],
+      related: ["nasolabial-folds"],
+      faqs: [
+        { q: "Adakah Sculptra sejenis filler?", a: "Bukan dalam erti kata biasa. Ia perangsang kolagen: hanya sedikit isi pada hari itu, dan ia bekerja dengan merangsang kolagen anda sendiri dari semasa ke semasa." },
+        { q: "Mana tahan lebih lama, Sculptra atau Radiesse?", a: "Tempohnya berbeza antara individu, kerana bahan itu dikeluarkan oleh badan dan tisu anda terus menua. Doktor akan terangkan apa yang realistik untuk anda, bukan memberi satu angka." },
+        { q: "Bolehkah Sculptra dan Radiesse digunakan bersama?", a: "Kadangkala, di kawasan berbeza atau pada peringkat berbeza dalam pelan. Sama ada ia sesuai untuk anda diputuskan semasa penilaian." },
+        { q: "Adakah Sculptra dan Radiesse sesuai untuk kulit Asia?", a: "Kedua-duanya bekerja secara biologi, bukan dengan cahaya, jadi warna kulit bukan faktor pengehad seperti pada laser. Kesesuaian bergantung pada anatomi, kawasan dan sejarah perubatan anda." },
       ],
     },
   ],

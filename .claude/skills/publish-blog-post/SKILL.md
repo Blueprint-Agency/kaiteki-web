@@ -36,6 +36,8 @@ No contract? Say so, infer from two published posts, flag that you are guessing.
 
 **A3. Research.** The part worth spending time on. Everything else here is mechanical.
 
+- **Read the results page first, for each language.** Search the keyword as a reader in the site's country would, open the top three to five results, and note their format, whether an AI Overview, snippet or People Also Ask appears, what every result covers, what is stale, and what only this business can add. The contract's section on it (Kaiteki: `AUTHORING.md` §0) has the full list. It decides the post's shape, so show these notes with the draft.
+
 - **Web search** for primary sources: regulator positions, trial data, guidelines. Mandatory on YMYL topics (medical, financial, legal).
 - **`gsc`**, if connected. Highest value: find queries with impressions and no good landing page (that is your post), and avoid cannibalising a page that already ranks.
 - **`ubersuggest`**, if connected: volume, difficulty, related questions, what the SERP rewards.
@@ -72,8 +74,9 @@ Explicit instruction only. Keep it small: CI is faster and more capable than the
 3. **Run the validation script only.** Fix and re-run until clean. Do not run install, typecheck, lint or build: CI does all four in under a minute on a machine that can finish them, and a sandboxed build often cannot.
 4. **Commit.** Two files, one commit.
 5. **Push**, then deploy the preview if the project has one. Give the user the URL.
-6. **Open the PR with a command**, not an assumption: `gh pr create --base main --title "..." --body "..."`. If `gh` is missing, use the API; if that fails, give the compare URL and say plainly you could not open it. Body: what the post is, what you ran, what you could not verify.
-7. **Stop. Do not merge.** Merge belongs to the human, whose job is the one CI cannot do: deciding whether the claims are true and the copy is compliant. If they want it unattended, tell them to enable auto-merge themselves.
+6. **Open the PR with a command**, not an assumption: `gh pr create --base main --title "..." --body "..."`. If `gh` is missing, use the API; if that fails, give the compare URL and say plainly you could not open it. Body: what the post is, the **Results page** notes from A3, what you ran, what you could not verify.
+7. **Fresh review.** Start a subagent with only the schedule row, the PR body and the preview URL, never this conversation, and have it review the preview against the contract's review checklist (Kaiteki: `AUTHORING.md` §6). It posts its defects as a PR comment. Fix only what it names, re-review those parts, two rounds at most, and list anything still open in the PR body under **Open**.
+8. **Stop. Do not merge.** Merge belongs to the human, whose job is the one CI cannot do: deciding whether the claims are true and the copy is compliant. If they want it unattended, tell them to enable auto-merge themselves.
 
 Cannot push (no credentials)? Say so plainly and output the files as code blocks, one per file, labelled with its path, no prose around them.
 

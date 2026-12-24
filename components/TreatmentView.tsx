@@ -15,7 +15,6 @@ import { CardRow } from "@/components/CardRow";
 import { Figure, List, Item, ScrollTable } from "@/components/page-blocks";
 import {
   Section,
-  FactRail,
   RoutingModule,
   VariantModule,
   CtaMid,
@@ -39,7 +38,7 @@ import { waForTreatment, waLink } from "@/lib/wa";
 import { treatmentToc, treatmentSectionAnchors } from "@/lib/treatment-toc";
 import { TOC_MIN_HEADINGS } from "@/lib/toc";
 import type { Treatment } from "@/lib/types";
-import { treatmentUi, type TreatmentUi } from "@/content/i18n/treatment-ui";
+import { treatmentUi } from "@/content/i18n/treatment-ui";
 import { concernUi } from "@/content/i18n/concern-ui";
 import { chrome, fmt } from "@/content/i18n/chrome";
 import { term } from "@/content/i18n/terms";
@@ -84,16 +83,6 @@ function nextReview(iso: string, intl = "en-GB") {
   const d = new Date(iso);
   d.setFullYear(d.getFullYear() + 1);
   return dmy(d.toISOString(), intl);
-}
-
-/** T-02 fallback for treatments whose fact strip has not been authored yet. */
-function derivedFacts(t: Treatment, ui: TreatmentUi = treatmentUi.en) {
-  const [sessionTime, downtime] = (t.durationDowntime ?? "").split("·").map((s) => s.trim());
-  return [
-    sessionTime && { value: sessionTime, label: ui.factSession },
-    t.typicalSessions && { value: t.typicalSessions, label: ui.factSessions },
-    downtime && { value: downtime, label: ui.factDowntime },
-  ].filter(Boolean) as { value: string; label: string }[];
 }
 
 /* The chip row retired with the tail's concern list (2026-08). Every "browse
@@ -235,9 +224,6 @@ export function TreatmentView({
           </div>
         </Container>
       </header>
-
-      {/* T-02 — authored process facts, else the derived session/downtime tags. */}
-      <FactRail facts={t.facts ?? derivedFacts(t, ui)} />
 
       <Reading rail={rail}>
         {rail && (
@@ -473,7 +459,7 @@ export function TreatmentView({
                 third presentation of a list the page had already made. */}
             <Link
               href={link("/treatments")}
-              className="mt-9 inline-flex items-center gap-1.5 text-sm font-medium text-accent hover:text-espresso"
+              className="mt-9 inline-flex min-h-[28px] items-center gap-1.5 text-sm font-medium text-accent hover:text-espresso sm:min-h-0"
             >
               {ui.backToAll}
             </Link>

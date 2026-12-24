@@ -39,6 +39,7 @@ function fieldsFor(locale: Locale, b: Branch) {
       state: b.state,
       region: b.region,
       gettingHere: b.gettingHere,
+      about: b.about,
       parking: b.parking,
       serves: b.serves,
       hours: b.hours,
@@ -62,7 +63,7 @@ type Fields = ReturnType<typeof fieldsFor>;
 
 /**
  * Branch FAQ built from this branch's own fields, so the answers differ across
- * the nine pages instead of repeating one template. Only facts already in
+ * the branch pages instead of repeating one template. Only facts already in
  * `branches.ts` are used — nothing here is inferred beyond what that file
  * already flags as client-verifiable.
  */
@@ -155,7 +156,7 @@ export function BranchPage({ locale, b }: { locale: Locale; b: Branch }) {
         </div>
 
         <BranchGallery
-          photos={[b.photo, ...(b.photos ?? [])]}
+          photos={[...(b.photo ? [b.photo] : []), ...(b.photos ?? [])]}
           alt={fmt(k.galleryAlt, { name: f.name, city: f.city, state: f.state })}
         />
       </div>
@@ -199,6 +200,17 @@ export function BranchPage({ locale, b }: { locale: Locale; b: Branch }) {
           />
         </div>
       </div>
+
+      {f.about && (
+        <section className="mt-12 max-w-[68ch]">
+          <h2 className="h-sub mb-4">{f.about.heading}</h2>
+          <div className="space-y-4 leading-relaxed text-ink-700">
+            {f.about.body.map((p) => (
+              <p key={p}>{p}</p>
+            ))}
+          </div>
+        </section>
+      )}
 
       {here.length > 0 && (
         <section className="mt-12">
@@ -288,7 +300,7 @@ export function BranchPage({ locale, b }: { locale: Locale; b: Branch }) {
       </section>
 
       {/* Branch FAQ. Every answer is drawn from this branch's own data, so the
-          nine pages differ rather than repeating one template — which is the
+          branch pages differ rather than repeating one template — which is the
           actual local-SEO risk, not word count. No FAQPage JSON-LD, per the
           schema rule in lib/schema.ts. A translated FAQ keeps the English ids. */}
       <section className="mt-14">
@@ -310,7 +322,7 @@ export function BranchPage({ locale, b }: { locale: Locale; b: Branch }) {
               <li key={n.slug}>
                 <Link
                   href={lhref(locale, `/locations/${n.slug}`)}
-                  className="inline-flex rounded-full border border-hairline bg-surface px-4 py-2 text-sm text-ink-700 transition-colors hover:border-mocha hover:text-espresso"
+                  className="inline-flex min-h-[36px] items-center rounded-full border border-hairline bg-surface px-4 py-2 text-sm text-ink-700 sm:min-h-0 transition-colors hover:border-mocha hover:text-espresso"
                 >
                   {term(locale, "branch", n.slug, n.name)}
                 </Link>
@@ -319,7 +331,7 @@ export function BranchPage({ locale, b }: { locale: Locale; b: Branch }) {
             <li>
               <Link
                 href={lhref(locale, "/locations")}
-                className="inline-flex rounded-full border border-hairline bg-surface px-4 py-2 text-sm font-medium text-accent transition-colors hover:border-mocha"
+                className="inline-flex min-h-[36px] items-center rounded-full border border-hairline bg-surface px-4 py-2 text-sm font-medium text-accent sm:min-h-0 transition-colors hover:border-mocha"
               >
                 {k.allBranches}
               </Link>
