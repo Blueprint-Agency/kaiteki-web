@@ -353,7 +353,7 @@ export const doctors: Doctor[] = [
     credentials: "MD",
     mmc: "MMC 64902",
     role: "Aesthetic Physician",
-    photo: "https://cdn.kaiteki.my/images/doctors/dr-hong-peiyi.jpg",
+    photo: "https://cdn.kaiteki.my/images/doctors/dr-hong-peiyi-2.jpg",
     branches: [],
     bio: [
       "Dr Hong Peiyi graduated from Universiti Putra Malaysia (UPM) and subsequently completed advanced training in Family Medicine. With more than a decade of experience in primary care, she has developed a strong foundation in comprehensive and patient-centred healthcare.",
@@ -371,7 +371,7 @@ export const doctors: Doctor[] = [
     credentials: "MD, MAC",
     mmc: "MMC 86679",
     role: "Aesthetic Physician",
-    photo: "https://cdn.kaiteki.my/images/doctors/dr-yeoh-yu-jing.jpg",
+    photo: "https://cdn.kaiteki.my/images/doctors/dr-yeoh-yu-jing-2.jpg",
     branches: [],
     bio: [
       "\"Beauty beyond the surface. Confidence beyond appearance.\"",
@@ -382,6 +382,23 @@ export const doctors: Doctor[] = [
     seoTitle: "Dr Yeoh Yu Jing, Aesthetic Physician, Kaiteki Clinic",
     seoDescription:
       "Dr Yeoh Yu Jing (MD, MAC), Kaiteki aesthetic physician with an interest in skin health and facial rejuvenation. Book a free WhatsApp consultation.",
+  },
+  {
+    slug: "dr-caitlyn-lau",
+    fullName: "Dr Caitlyn Lau Chin Ling",
+    credentials: "MD, BSc, LCP Board Certified, MSAM",
+    mmc: "MMC 80894",
+    role: "Aesthetic Physician",
+    photo: "https://cdn.kaiteki.my/images/doctors/dr-caitlyn-lau.jpg",
+    branches: [],
+    bio: [
+      "Dr Caitlyn is a medical aesthetic doctor with a keen interest in aesthetic dermatology, skin health and facial rejuvenation. She holds a Bachelor of Science (Honours) in Biohealth Science from the University of Malaya and a Medical Degree from Perdana University Graduate School of Medicine. She began her medical career serving as a Medical Officer at Hospital Sultanah Nur Zahirah and Hospital Selayang.",
+      "Known for her gentle, patient and attentive approach, Dr Caitlyn believes in taking the time to listen and understand each patient's concerns. She strives to make every treatment experience as comfortable and reassuring as possible, approaching each procedure with a gentle touch and careful attention to detail.",
+      "She believes that good results begin with an honest conversation. To her, building trust means ensuring every patient feels heard, understood and well cared for.",
+    ],
+    seoTitle: "Dr Caitlyn Lau, Aesthetic Physician, Kaiteki Clinic",
+    seoDescription:
+      "Dr Caitlyn Lau (MD, MSAM), Kaiteki aesthetic physician with an interest in aesthetic dermatology and skin health. Book a free WhatsApp consultation.",
   },
 ];
 
