@@ -687,6 +687,10 @@ export interface Post {
   authorName?: string;
   /** Doctor slug of the medical reviewer. Defaults to the author when unset. */
   reviewedBy?: string;
+  /** Information only: leave out the "Book a free consultation" block and its WhatsApp
+   *  message. For a page on a prescription medicine, which a clinic may not advertise to
+   *  the public, a booking prompt under the article reads as an offer of the medicine. */
+  hideBooking?: boolean;
   /** ISO date first published. */
   publishedAt: string;
   /** ISO date last substantively updated / medically re-reviewed. */

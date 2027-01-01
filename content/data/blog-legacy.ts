@@ -925,7 +925,7 @@ export const legacyPosts: Post[] = [
     "slug": "accutane-malaysia",
     "title": "Accutane Malaysia (Isotretinoin): A Comprehensive Guide",
     "seoTitle": "Accutane Malaysia (Isotretinoin): A Comprehensive Guide - Kaiteki Blog | Skin Care | Updates",
-    "description": "Accutane (isotretinoin) is a prescription medication in Malaysia for severe acne, available only through dermatologists. Contact Kaiteki Clinic offers expert guidance.",
+    "description": "Accutane (isotretinoin) is a prescription medicine for severe acne. In Malaysia, only dermatologists may prescribe it. How it works, side effects and risks.",
     "category": "Skin Concerns",
     "tags": [
       "Dermatology",
@@ -936,6 +936,7 @@ export const legacyPosts: Post[] = [
     "author": "dr-lucas-chew",
     "publishedAt": "2025-01-12",
     "readingMinutes": 4,
+    "hideBooking": true,
     "legacy": true,
     "legacyPath": "/accutane-malaysia/"
   },
