@@ -53,7 +53,9 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
   if (!post) notFound();
 
   const author = doctorBySlug(post.author);
-  const reviewer = doctorBySlug(post.reviewedBy ?? post.author);
+  // Only a named reviewer counts. Writing a post is not reviewing it, so the author never
+  // stands in for one, on the page or in the structured data.
+  const reviewer = post.reviewPending || !post.reviewedBy ? undefined : doctorBySlug(post.reviewedBy);
   const headings = await postHeadings(post.slug);
   const related = relatedPosts(post);
   const reviewedIso = post.updatedAt ?? post.publishedAt;
@@ -93,6 +95,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
           // A legacy author with no profile here is still named, just unlinked.
           author: author ?? { fullName: post.authorName ?? "Kaiteki" },
           reviewer: reviewer,
+          reviewPending: !reviewer,
         })}
       />
 
@@ -124,6 +127,19 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
             </h1>
             {!author && post.authorName && (
               <p className="ledger mt-6">By {post.authorName}</p>
+            )}
+            {!reviewer && author && (
+              <div className="mt-6 max-w-md">
+                <ReviewByline
+                  doctorName={author.fullName}
+                  mmc={author.mmc}
+                  date={formatPostDate(reviewedIso)}
+                  photo={author.photo}
+                  href={`/doctors/${author.slug}`}
+                  label="Written by"
+                  byAuthor
+                />
+              </div>
             )}
             {reviewer && (
               <div className="mt-6 max-w-md">
@@ -246,7 +262,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
                   { label: "Published", value: formatPostDate(post.publishedAt) },
                   ...(post.tags?.length ? [{ label: "Topics", value: post.tags.join(", ") }] : []),
                   ...(post.updatedAt
-                    ? [{ label: "Last reviewed", value: formatPostDate(post.updatedAt) }]
+                    ? [{ label: reviewer ? "Last reviewed" : "Last updated", value: formatPostDate(post.updatedAt) }]
                     : []),
                 ]}
               />

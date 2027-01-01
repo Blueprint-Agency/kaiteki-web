@@ -991,7 +991,8 @@ const authored: Post[] = [
     imageAlt:
       "Line illustration of a young man with his fingertips near his jaw, with a small round area on the lower cheek shaded",
     author: "dr-jen-meng",
-    reviewedBy: "dr-chew-yuhhui",
+    // Text changed on 1 January 2027; doctor review pending, so no reviewer is shown.
+    reviewPending: true,
     publishedAt: "2026-12-06",
     readingMinutes: 7,
     leadAnswer:

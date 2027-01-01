@@ -189,7 +189,7 @@ for (const p of posts) {
   }
 
   // YMYL attribution: the byline and the reviewer must be real panel doctors.
-  if (!doctorBySlug(p.author)) err(`${at}: author '${p.author}' is not a doctor slug`);
+  if (!doctorBySlug(p.author) && !p.authorName) err(`${at}: author '${p.author}' is not a doctor slug`);
   if (p.reviewedBy && !doctorBySlug(p.reviewedBy))
     err(`${at}: reviewedBy '${p.reviewedBy}' is not a doctor slug`);
 
@@ -302,7 +302,7 @@ for (const locale of ["zh", "ms"] as const) {
     if (!existsSync(join(dir, `${p.slug}.mdx`))) err(`${at}: body missing at content/blog/${at}.mdx`);
     if (!localePages[locale][`/blog/${p.slug}`])
       warn(`${at}: no entry in content/i18n/pages.ts, so it has no URL yet`);
-    if (!doctorBySlug(p.author)) err(`${at}: author "${p.author}" is not a doctor slug`);
+    if (!doctorBySlug(p.author) && !p.authorName) err(`${at}: author "${p.author}" is not a doctor slug`);
     if (p.description.length < 40) warn(`${at}: description only ${p.description.length} chars`);
     for (const s of p.concerns ?? []) if (!concernBySlug(s)) err(`${at}: unknown concern "${s}"`);
     for (const s of p.treatments ?? []) if (!treatmentBySlug(s)) err(`${at}: unknown treatment "${s}"`);

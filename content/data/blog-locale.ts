@@ -695,7 +695,8 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       description: "囊肿型痘痘是长在皮肤深处的暗疮，所以又硬又痛，也较容易留疤。了解它为什么不能挤、医生可能开哪些处方药，以及什么情况该尽早看医生。",
       category: "Skin Concerns",
       author: "dr-jen-meng",
-      reviewedBy: "dr-chew-yuhhui",
+      // Text changed on 1 January 2027; doctor review pending, so no reviewer is shown.
+      reviewPending: true,
       publishedAt: "2026-12-06",
       readingMinutes: 6,
       leadAnswer: "囊肿型痘痘会痛，是因为发炎发生在皮肤深处，肿胀被困住、无处排出，压迫周围的组织和神经。这类深层痘痘很少靠药房产品就能改善，也比一般暗疮更容易留下痘疤。如果它反复出现、很痛或开始留印，应尽早看医生。",
@@ -1426,7 +1427,8 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       description: "Jerawat batu terbentuk jauh dalam kulit, jadi ia keras, sakit dan mudah berparut. Kenapa jangan picit, ubat yang doktor mungkin beri, dan bila jumpa doktor.",
       category: "Skin Concerns",
       author: "dr-jen-meng",
-      reviewedBy: "dr-chew-yuhhui",
+      // Text changed on 1 January 2027; doctor review pending, so no reviewer is shown.
+      reviewPending: true,
       publishedAt: "2026-12-06",
       readingMinutes: 7,
       leadAnswer: "Jerawat batu sakit kerana keradangannya berlaku jauh di dalam kulit. Bengkaknya terperangkap tanpa jalan keluar, lalu menekan tisu dan saraf di sekelilingnya. Ketulan dalam ini jarang pulih dengan produk farmasi dan lebih mudah meninggalkan parut berbanding jerawat biasa. Jumpa doktor awal, terutamanya jika ia kerap berulang, sakit atau meninggalkan bekas.",
