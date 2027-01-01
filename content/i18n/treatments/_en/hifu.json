@@ -21,7 +21,7 @@
   "device": "HIFU",
   "typicalSessions": "1 to a few, with review",
   "summary": "Focused ultrasound used for non-surgical skin-lifting and tightening concerns.",
-  "leadAnswer": "HIFU (high-intensity focused ultrasound) is a non-surgical treatment that delivers focused ultrasound energy to deeper skin layers. How much laxity there is, and how deep it sits, is what decides whether it applies to you at all — so a doctor examines your face before any plan is made.",
+  "leadAnswer": "HIFU treatment (high-intensity focused ultrasound) is a non-surgical option for early to moderate sagging along the jaw, lower face and neck. It sends focused ultrasound to deeper skin layers, which respond by making new collagen, so any change is gradual. A doctor examines your face first, because heavy sagging or lost volume needs a different approach.",
   "facts": [
     {
       "value": "2 ultrasound platforms",
@@ -108,7 +108,7 @@
       "body": ""
     },
     {
-      "lead": "Certain medications and medical conditions.",
+      "lead": "Certain medicines and medical conditions, such as blood thinners or a bleeding disorder. Do not stop a prescribed medicine yourself.",
       "body": ""
     }
   ],
@@ -157,6 +157,7 @@
     "disclose": "Tell your doctor about anything listed under who should postpone it."
   },
   "costFactors": {
+    "heading": "HIFU price in Malaysia: what affects it",
     "intro": "Kaiteki does not quote HIFU prices online; the plan is set by examining your face. What moves it:",
     "factors": [
       "The areas treated. A jawline-and-neck plan is a different amount of work from a full face and neck.",
@@ -187,10 +188,10 @@
     "skin-booster": "Considered where the concern is skin quality and hydration rather than laxity, which HIFU does not address.",
     "botulinum-toxin": "Used for lines caused by muscle movement, which focused ultrasound does not treat."
   },
-  "reviewedBy": "dr-yvonne-chuah",
-  "lastReviewed": "2026-06-18",
-  "seoTitle": "HIFU Malaysia | Non-Surgical Lifting Treatment | Kaiteki",
-  "seoDescription": "HIFU treatment in Malaysia for non-surgical skin lifting and tightening concerns. Book a free consultation with a Kaiteki doctor to check suitability.",
+  "reviewedBy": "",
+  "lastReviewed": "",
+  "seoTitle": "HIFU Treatment Malaysia: Price Factors & Sessions | Kaiteki",
+  "seoDescription": "HIFU treatment in Malaysia for early sagging along the jaw, lower face and neck: how it works, what to expect afterwards, risks, sessions and price factors.",
   "sections": [
     {
       "heading": "What is HIFU?",
@@ -222,6 +223,22 @@
     {
       "q": "Does HIFU hurt?",
       "a": "Numbing cream and adjusted settings keep it tolerable, so say if it is uncomfortable."
+    },
+    {
+      "q": "What can I expect before and after HIFU treatment?",
+      "a": "Before treatment, a doctor checks where your skin is loose and whether HIFU suits it. Straight after, you may see mild redness or swelling. Any firming comes gradually as the skin makes new collagen. It differs from person to person and is not comparable to surgery. The patient photos on this page may involve other treatments."
+    },
+    {
+      "q": "Is HIFU the same as a facial?",
+      "a": "No. Some people search for a “HIFU facial”, but it is a medical treatment. A facial works on the surface of the skin. HIFU places heat at set depths beneath it, which is why a registered doctor should assess you and deliver it."
+    },
+    {
+      "q": "How long does HIFU last?",
+      "a": "It is not permanent, and nobody can promise a fixed period. Skin keeps ageing after treatment, so any result fades with time. Your doctor reviews your face and tells you whether another session is worth having."
+    },
+    {
+      "q": "How much does HIFU treatment cost in Malaysia?",
+      "a": "Kaiteki gives the figure at consultation, once a doctor has examined your face. It depends on the areas treated, the number of shots or lines, the device and cartridges, and whether HIFU is combined with anything else. Ask what the quote includes before you agree."
     },
     {
       "q": "Is cheap HIFU safe?",

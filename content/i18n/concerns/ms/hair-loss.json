@@ -6,14 +6,14 @@
   "group": "Hair & Body",
   "image": "https://cdn.kaiteki.my/concerns/hair-loss/card.jpg",
   "summary": "Rambut menipis, garis rambut yang makin ke belakang dan botak bertompok masing-masing mempunyai punca yang berbeza.",
-  "leadAnswer": "Rambut gugur ialah perubahan daripada corak biasa anda: rambut menipis keturunan yang beransur-ansur, keguguran tiba-tiba selepas sakit, bersalin atau tekanan, rambut gugur bertompok, atau rambut gugur akibat masalah kulit kepala atau masalah kesihatan seperti penyakit tiroid atau kekurangan zat besi.",
+  "leadAnswer": "Punca rambut gugur yang biasa ialah keturunan, perubahan hormon, tekanan atau sakit, masalah kulit kepala, kekurangan zat besi dan penyakit tiroid. Jumpa doktor dahulu jika rambut gugur dengan teruk, bermula tiba-tiba atau bertompok, jika kulit kepala merah atau sakit, atau jika anda juga letih. Rawatannya bergantung pada punca, bukan pada banyaknya rambut yang gugur.",
   "treatments": [
     "exosome-therapy"
   ],
   "reviewedBy": "dr-tim-chua",
   "lastReviewed": "2026-06-06",
-  "seoTitle": "Rawatan Rambut Gugur & Rambut Menipis di Malaysia | Kaiteki",
-  "seoDescription": "Rambut gugur, menipis atau bertompok? Doktor mencari puncanya dahulu, dengan ujian darah jika perlu, sebelum sebarang rawatan. Tempah konsultasi percuma di Kaiteki.",
+  "seoTitle": "Punca Rambut Gugur & Rawatan di Malaysia | Kaiteki",
+  "seoDescription": "Punca rambut gugur: keturunan, hormon, tekanan, kulit kepala, kurang zat besi atau tiroid. Kenali bila perlu jumpa doktor dan cara puncanya dicari di Kaiteki.",
   "banner": {
     "src": "https://cdn.kaiteki.my/concerns/hair-loss/banner-skin.jpg",
     "sm": "https://cdn.kaiteki.my/concerns/hair-loss/banner-skin-mobile.jpg",
@@ -73,7 +73,7 @@
     }
   ],
   "drivers": {
-    "heading": "Punca rambut gugur",
+    "heading": "Kenapa rambut gugur? Punca yang biasa",
     "intro": "Biasanya lebih daripada satu punca berlaku serentak:",
     "items": [
       {
@@ -159,10 +159,10 @@
     }
   },
   "seeDoctor": {
-    "heading": "Bila perlu berjumpa doktor",
-    "intro": "Sedikit keguguran rambut adalah normal, jadi persoalannya ialah apa yang menjadikannya berbaloi untuk berjumpa doktor. Mana-mana yang berikut ialah sebabnya:",
+    "heading": "Rambut gugur tanda penyakit apa, dan bila perlu jumpa doktor?",
+    "intro": "Rambut gugur boleh menjadi tanda penyakit tiroid, kekurangan zat besi, penyakit autoimun atau jangkitan kulit kepala. Hanya pemeriksaan doktor, kadangkala dengan ujian darah, boleh memastikannya. Rambut gugur sedikit adalah normal. Jumpa doktor jika:",
     "triggers": [
-      "Rambut gugur bermula secara tiba-tiba, atau keguguran bertambah dengan ketara dalam beberapa minggu.",
+      "Rambut gugur bermula secara tiba-tiba, bertompok, atau bertambah dengan ketara dalam beberapa minggu.",
       "Ia berlaku selepas bersalin, sakit, pembedahan, berat badan turun dengan cepat atau pertukaran ubat.",
       "Anda juga perasan keletihan, perubahan berat badan, atau perubahan pada kuku atau kulit."
     ]

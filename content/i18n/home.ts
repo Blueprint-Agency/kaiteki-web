@@ -231,7 +231,7 @@ const en: HomeCopy = {
   },
   doctors: {
     h2: "Meet the doctors behind your care",
-    body: "20 LCP-certified, MMC-registered physicians across ten branches. We name the doctor on every treatment page because we’d rather you trust credentials than testimonials.",
+    body: "20 LCP-certified, MMC-registered physicians across ten branches. Where a doctor has reviewed a page, we name them, because we’d rather you trust credentials than testimonials.",
     teamLabel: "Medical team",
     teamValue: "{n} aesthetic physicians",
     credLabel: "Credentials",

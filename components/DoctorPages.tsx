@@ -19,7 +19,7 @@ import { doctorCopy, staticPages } from "@/content/i18n/static-pages";
 import { concernUi } from "@/content/i18n/concern-ui";
 import { fmt } from "@/content/i18n/chrome";
 import { term } from "@/content/i18n/terms";
-import { lhref } from "@/lib/locale-pages";
+import { lhref, localeReviewer } from "@/lib/locale-pages";
 import { localePath, type Locale } from "@/lib/i18n";
 import { waForDoctor, waLink } from "@/lib/wa";
 import { pageMeta } from "@/lib/seo";
@@ -122,16 +122,19 @@ export function doctorMeta(locale: Locale, d: Doctor) {
 /** The guides a doctor reviewed, named and linked in `locale`. */
 function reviewedIn(locale: Locale, slug: string) {
   if (locale === "en") return pagesReviewedBy(slug);
+  // The ledger decides, not the English reviewer: a page published in this language before a
+  // doctor read it credits nobody.
+  const byDoctor = (path: string) => localeReviewer(locale, path)?.doctor.slug === slug;
   return [
     ...treatments
-      .filter((t) => t.reviewedBy === slug)
+      .filter((t) => t.reviewedBy === slug && byDoctor(`/treatments/${t.slug}`))
       .map((t) => ({ name: term(locale, "treatment", t.slug, t.name), href: lhref(locale, treatmentHref(t)) })),
     ...concerns
-      .filter((c) => c.reviewedBy === slug)
+      .filter((c) => c.reviewedBy === slug && byDoctor(`/concerns/${c.slug}`))
       .map((c) => ({ name: term(locale, "concern", c.slug, c.name), href: lhref(locale, `/concerns/${c.slug}`) })),
     // Device and injectable names are brands and stay in Latin script.
     ...technology
-      .filter((x) => x.reviewedBy === slug)
+      .filter((x) => x.reviewedBy === slug && byDoctor(`/technology/${x.slug}`))
       .map((x) => ({ name: x.name, href: lhref(locale, `/technology/${x.slug}`) })),
   ];
 }

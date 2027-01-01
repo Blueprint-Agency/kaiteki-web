@@ -49,6 +49,7 @@ export function isLive(locale: Locale, path: string): boolean {
   const entry = localePages[locale][path];
   if (!entry) return false;
   if (entry.status === "signed") return signer(path, entry) !== undefined;
+  if (entry.status === "published") return true;
   return LOCALE_PREVIEW;
 }
 
@@ -60,12 +61,12 @@ export function liveLocalePaths(): Record<NonDefaultLocale, string[]> {
 }
 
 /** Every live non-English (locale, path) pair for the sitemap, with the date
- *  its doctor signed it (drafts have none). */
+ *  its doctor signed it or it was published (drafts have none). */
 export function liveLocaleEntries(): { locale: NonDefaultLocale; path: string; signed?: string }[] {
   return nonDefaultLocales.flatMap((locale) =>
     Object.entries(localePages[locale])
       .filter(([path]) => isLive(locale, path))
-      .map(([path, e]) => ({ locale, path, signed: e.status === "signed" ? e.date : undefined })),
+      .map(([path, e]) => ({ locale, path, signed: e.status === "draft" ? undefined : e.date })),
   );
 }
 
@@ -83,8 +84,8 @@ export function hreflangFor(path: string): Record<string, string> | undefined {
   };
 }
 
-/** The doctor who signed a locale page, and when. Drafts have none, so a draft
- *  never shows a reviewer byline. */
+/** The doctor who signed a locale page, and when. A draft or an unread `published`
+ *  page has none, so neither shows a reviewer byline or a review date. */
 export function localeReviewer(locale: NonDefaultLocale, path: string) {
   const entry = localePages[locale][path];
   if (entry?.status !== "signed") return undefined;

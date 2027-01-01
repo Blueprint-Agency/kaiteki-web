@@ -3,7 +3,7 @@
 //
 // The rule (docs/15 item 4.4, docs/15a §7): a page without a signed translation
 // has no locale URL and no hreflang. Never machine translation, never English
-// under a prefix. So in production only `signed` entries resolve; a `draft`
+// under a prefix. So in production only `signed` and `published` entries resolve; a `draft`
 // renders in dev and on the noindexed staging host (NEXT_PUBLIC_NOINDEX=1) so
 // the reviewer can read it in place, and 404s everywhere else.
 //
@@ -21,6 +21,10 @@ import type { NonDefaultLocale } from "@/lib/i18n";
 
 export type LocalePageEntry =
   | { status: "draft"; doctor?: string }
+  /** Live, doctor review pending. `date` is the day it was published, never a review
+   *  date, and the page shows no reviewer. When a doctor has read it, change the entry
+   *  to "signed" with that day's date. */
+  | { status: "published"; date: string }
   | { status: "signed"; date: string; doctor?: string };
 
 /** Keyed by the locale-neutral path, exactly as the English page's URL. */
@@ -67,11 +71,12 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
   zh: {
     // Blog (kt105-kt110): each post signed by its reviewer, the hub by Dr Chew
     // like the other hubs, all reported read by the owner on 2026-11-10.
+    // The hub's intro and description changed on 1 January 2027; review pending.
     "/blog": { status: "signed", date: "2026-11-10", doctor: "dr-chew-yuhhui" },
     "/blog/after-facial-laser-aftercare": { status: "signed", date: "2026-11-10" },
-    "/blog/melasma-vs-pigmentation": { status: "signed", date: "2026-11-10" },
+    "/blog/melasma-vs-pigmentation": { status: "published", date: "2027-01-01" },
     "/blog/darkening-after-laser": { status: "signed", date: "2026-11-10" },
-    "/blog/nasolabial-folds": { status: "signed", date: "2026-11-10" },
+    "/blog/nasolabial-folds": { status: "published", date: "2027-01-01" },
     "/blog/fat-freezing-aftercare": { status: "signed", date: "2026-11-10" },
     "/blog/skin-booster-vs-microneedling": { status: "signed", date: "2026-11-10" },
     // kt102 and kt104: drafted 2026-11-20 from the signed English posts and
@@ -95,6 +100,21 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     "/blog/thermage-vs-ultherapy": { status: "signed", date: "2026-12-16" },
     "/blog/lifting-facial-vs-hifu-vs-rf": { status: "signed", date: "2026-12-16" },
     "/blog/nctf-vs-rejuran": { status: "signed", date: "2026-12-16" },
+    // January 2027 batch: published 1 January 2027; doctor review pending. No page below
+    // shows a reviewer until its entry becomes "signed".
+    "/blog/tips-to-reduce-belly-fat-without-surgery": { status: "published", date: "2027-01-01" },
+    "/blog/cellulite": { status: "published", date: "2027-01-01" },
+    "/blog/mounjaro-face": { status: "published", date: "2027-01-01" },
+    "/blog/male-pattern-hair-loss": { status: "published", date: "2027-01-01" },
+    "/blog/hair-loss-which-doctor": { status: "published", date: "2027-01-01" },
+    "/blog/tear-trough-filler": { status: "published", date: "2027-01-01" },
+    "/blog/keloid-scar-treatment-malaysia": { status: "published", date: "2027-01-01" },
+    "/blog/botulinum-toxin-by-area": { status: "published", date: "2027-01-01" },
+    "/blog/profhilo": { status: "published", date: "2027-01-01" },
+    "/blog/skin-bumps": { status: "published", date: "2027-01-01" },
+    "/blog/mounjaro": { status: "published", date: "2027-01-01" },
+    "/blog/rejuran-healer": { status: "published", date: "2027-01-01" },
+    "/blog/accutane-malaysia": { status: "published", date: "2027-01-01" },
     "/": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/concerns": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/treatments": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
@@ -189,7 +209,9 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     "/treatments/facial-treatments": { status: "signed", date: "2026-10-28" },
     "/treatments/fat-freezing": { status: "signed", date: "2026-10-28" },
     "/treatments/fotona-4d": { status: "signed", date: "2026-10-28" },
-    "/treatments/hifu": { status: "signed", date: "2026-10-28" },
+    // kt137: published 1 January 2027; doctor review pending (new lead answer, cost heading,
+    // title, description and FAQs). Was signed 2026-10-28.
+    "/treatments/hifu": { status: "published", date: "2027-01-01" },
     "/treatments/k-premium-lifting": { status: "draft", doctor: "dr-chew-yuhhui" },
     "/treatments/laser-hair-removal": { status: "signed", date: "2026-10-28" },
     "/treatments/microneedling": { status: "signed", date: "2026-10-28" },
@@ -205,7 +227,9 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     // treatmentsNote drafted earlier that day (English, 中文 and BM). Send those
     // to each page's reviewer.
     "/treatments/panda-eye-treatment": { status: "draft", doctor: "dr-jacqueline-tan" },
-    "/treatments/pico-laser": { status: "signed", date: "2026-10-28" },
+    // kt136: published 1 January 2027; doctor review pending (new title, description and
+    // before-and-after FAQ). Was signed 2026-10-28.
+    "/treatments/pico-laser": { status: "published", date: "2027-01-01" },
     "/treatments/radiofrequency": { status: "signed", date: "2026-10-28" },
     "/treatments/resurfacing-laser": { status: "signed", date: "2026-10-28" },
     "/treatments/skin-booster": { status: "signed", date: "2026-10-28" },
@@ -239,11 +263,12 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
   ms: {
     // Blog (kt105-kt110): each post signed by its reviewer, the hub by Dr Chew
     // like the other hubs, all reported read by the owner on 2026-11-10.
+    // The hub's intro and description changed on 1 January 2027; review pending.
     "/blog": { status: "signed", date: "2026-11-10", doctor: "dr-chew-yuhhui" },
     "/blog/after-facial-laser-aftercare": { status: "signed", date: "2026-11-10" },
-    "/blog/melasma-vs-pigmentation": { status: "signed", date: "2026-11-10" },
+    "/blog/melasma-vs-pigmentation": { status: "published", date: "2027-01-01" },
     "/blog/darkening-after-laser": { status: "signed", date: "2026-11-10" },
-    "/blog/nasolabial-folds": { status: "signed", date: "2026-11-10" },
+    "/blog/nasolabial-folds": { status: "published", date: "2027-01-01" },
     "/blog/fat-freezing-aftercare": { status: "signed", date: "2026-11-10" },
     "/blog/skin-booster-vs-microneedling": { status: "signed", date: "2026-11-10" },
     // kt102 and kt104: drafted 2026-11-20 from the signed English posts and
@@ -267,6 +292,21 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     "/blog/thermage-vs-ultherapy": { status: "signed", date: "2026-12-16" },
     "/blog/lifting-facial-vs-hifu-vs-rf": { status: "signed", date: "2026-12-16" },
     "/blog/nctf-vs-rejuran": { status: "signed", date: "2026-12-16" },
+    // January 2027 batch: published 1 January 2027; doctor review pending. No page below
+    // shows a reviewer until its entry becomes "signed".
+    "/blog/tips-to-reduce-belly-fat-without-surgery": { status: "published", date: "2027-01-01" },
+    "/blog/cellulite": { status: "published", date: "2027-01-01" },
+    "/blog/mounjaro-face": { status: "published", date: "2027-01-01" },
+    "/blog/male-pattern-hair-loss": { status: "published", date: "2027-01-01" },
+    "/blog/hair-loss-which-doctor": { status: "published", date: "2027-01-01" },
+    "/blog/tear-trough-filler": { status: "published", date: "2027-01-01" },
+    "/blog/keloid-scar-treatment-malaysia": { status: "published", date: "2027-01-01" },
+    "/blog/botulinum-toxin-by-area": { status: "published", date: "2027-01-01" },
+    "/blog/profhilo": { status: "published", date: "2027-01-01" },
+    "/blog/skin-bumps": { status: "published", date: "2027-01-01" },
+    "/blog/mounjaro": { status: "published", date: "2027-01-01" },
+    "/blog/rejuran-healer": { status: "published", date: "2027-01-01" },
+    "/blog/accutane-malaysia": { status: "published", date: "2027-01-01" },
     "/": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/concerns": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/treatments": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
@@ -360,7 +400,9 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     "/treatments/facial-treatments": { status: "signed", date: "2026-10-28" },
     "/treatments/fat-freezing": { status: "signed", date: "2026-10-28" },
     "/treatments/fotona-4d": { status: "signed", date: "2026-10-28" },
-    "/treatments/hifu": { status: "signed", date: "2026-10-28" },
+    // kt137: published 1 January 2027; doctor review pending (new lead answer, cost heading,
+    // title, description and FAQs). Was signed 2026-10-28.
+    "/treatments/hifu": { status: "published", date: "2027-01-01" },
     "/treatments/k-premium-lifting": { status: "draft", doctor: "dr-chew-yuhhui" },
     "/treatments/laser-hair-removal": { status: "signed", date: "2026-10-28" },
     "/treatments/microneedling": { status: "signed", date: "2026-10-28" },
@@ -376,7 +418,9 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     // treatmentsNote drafted earlier that day (English, 中文 and BM). Send those
     // to each page's reviewer.
     "/treatments/panda-eye-treatment": { status: "draft", doctor: "dr-jacqueline-tan" },
-    "/treatments/pico-laser": { status: "signed", date: "2026-10-28" },
+    // kt136: published 1 January 2027; doctor review pending (new title, description and
+    // before-and-after FAQ). Was signed 2026-10-28.
+    "/treatments/pico-laser": { status: "published", date: "2027-01-01" },
     "/treatments/radiofrequency": { status: "signed", date: "2026-10-28" },
     "/treatments/resurfacing-laser": { status: "signed", date: "2026-10-28" },
     "/treatments/skin-booster": { status: "signed", date: "2026-10-28" },
@@ -393,7 +437,9 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     "/concerns/face-contouring": { status: "signed", date: "2026-10-28" },
     "/concerns/face-lifting": { status: "signed", date: "2026-10-28" },
     "/concerns/fine-lines-wrinkles": { status: "signed", date: "2026-10-28" },
-    "/concerns/hair-loss": { status: "signed", date: "2026-10-28" },
+    // kt134, BM only: published 1 January 2027; doctor review pending (new title,
+    // description, lead answer and two headings). Was signed 2026-10-28.
+    "/concerns/hair-loss": { status: "published", date: "2027-01-01" },
     "/concerns/melasma": { status: "signed", date: "2026-10-28" },
     // kt101: Dr Chew signed the English and both translations, 2026-11-09.
     "/concerns/skin-tags-moles": { status: "signed", date: "2026-11-09" },

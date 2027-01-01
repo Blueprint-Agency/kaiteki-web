@@ -21,7 +21,7 @@
   "device": "HIFU",
   "typicalSessions": "1 hingga beberapa sesi, dengan semakan",
   "summary": "Ultrabunyi berfokus yang digunakan untuk masalah tegang dan angkat kulit tanpa pembedahan.",
-  "leadAnswer": "HIFU (high-intensity focused ultrasound, atau ultrabunyi berfokus berintensiti tinggi) ialah rawatan tanpa pembedahan yang menghantar tenaga ultrabunyi berfokus ke lapisan kulit yang lebih dalam. Tahap kekenduran dan sedalam mana ia berlaku yang menentukan sama ada rawatan ini sesuai untuk anda atau tidak, jadi doktor memeriksa muka anda dahulu sebelum sebarang pelan dibuat.",
+  "leadAnswer": "Rawatan HIFU (high-intensity focused ultrasound) ialah pilihan tanpa pembedahan untuk kulit kendur tahap awal hingga sederhana di garis rahang, bahagian bawah muka dan leher. Ia menghantar ultrabunyi berfokus ke lapisan kulit yang lebih dalam untuk merangsang kolagen baharu, jadi sebarang perubahan berlaku beransur-ansur. Doktor memeriksa muka anda dahulu, kerana kulit yang sangat kendur atau volum yang hilang memerlukan cara lain.",
   "facts": [
     {
       "value": "2 platform ultrabunyi",
@@ -108,7 +108,7 @@
       "body": ""
     },
     {
-      "lead": "Ubat-ubatan dan keadaan perubatan tertentu.",
+      "lead": "Ubat-ubatan dan keadaan perubatan tertentu, seperti ubat pencair darah atau masalah pembekuan darah. Jangan berhenti mengambil ubat preskripsi sendiri.",
       "body": ""
     }
   ],
@@ -157,6 +157,7 @@
     "disclose": "Beritahu doktor anda tentang apa-apa yang tersenarai di atas bagi mereka yang perlu menangguhkan rawatan."
   },
   "costFactors": {
+    "heading": "Harga HIFU di Malaysia: apa yang mempengaruhinya",
     "intro": "Kaiteki tidak memberikan harga HIFU dalam talian; pelan ditetapkan selepas muka anda diperiksa. Faktor yang mempengaruhi kos:",
     "factors": [
       "Kawasan yang dirawat. Pelan untuk garis rahang dan leher melibatkan jumlah kerja yang berbeza daripada seluruh muka dan leher.",
@@ -187,10 +188,10 @@
     "skin-booster": "Dipertimbangkan apabila masalahnya ialah kualiti kulit dan kelembapan, bukan kekenduran, yang tidak dirawat oleh HIFU.",
     "botulinum-toxin": "Digunakan untuk garis akibat pergerakan otot, yang tidak dirawat oleh ultrabunyi berfokus."
   },
-  "reviewedBy": "dr-yvonne-chuah",
-  "lastReviewed": "2026-06-18",
-  "seoTitle": "HIFU Malaysia | Tegang Muka Tanpa Pembedahan | Kaiteki",
-  "seoDescription": "Rawatan HIFU di Malaysia untuk masalah kulit kendur dan tegang muka tanpa pembedahan. Tempah konsultasi percuma dengan doktor Kaiteki untuk semak kesesuaian.",
+  "reviewedBy": "",
+  "lastReviewed": "",
+  "seoTitle": "Rawatan HIFU Malaysia: Sesi dan Faktor Harga | Kaiteki",
+  "seoDescription": "Rawatan HIFU di Malaysia untuk kulit kendur awal di rahang, bawah muka dan leher: apa itu HIFU, keadaan selepas rawatan, risiko, bilangan sesi dan faktor harga.",
   "sections": [
     {
       "heading": "Apa itu HIFU?",
@@ -222,6 +223,22 @@
     {
       "q": "HIFU sakit tak?",
       "a": "Krim kebas dan tetapan yang diubah membantu menjadikannya boleh ditahan, jadi beritahu jika anda rasa tidak selesa."
+    },
+    {
+      "q": "Apa yang boleh dijangka sebelum dan selepas HIFU?",
+      "a": "Sebelum rawatan, doktor memeriksa bahagian yang kendur dan sama ada HIFU sesuai. Sejurus selepas itu, muka mungkin sedikit merah atau bengkak. Jika kulit menjadi lebih tegang, ia berlaku secara beransur-ansur apabila kolagen baharu terbentuk. Perubahannya berbeza antara individu dan tidak setanding dengan pembedahan face lift. Gambar pesakit di halaman ini mungkin melibatkan rawatan lain."
+    },
+    {
+      "q": "HIFU sama dengan facial ke?",
+      "a": "Tidak. Ada orang mencari “HIFU facial”, tetapi ia rawatan perubatan. Facial biasa bertindak pada permukaan kulit. HIFU menghantar haba pada kedalaman tertentu di bawah permukaan kulit, jadi doktor berdaftar perlu menilai anda dan melakukannya."
+    },
+    {
+      "q": "Kesan HIFU tahan berapa lama?",
+      "a": "Ia tidak kekal, dan tiada siapa boleh menjanjikan tempoh yang tetap. Kulit terus menua selepas rawatan, jadi sebarang kesan akan berkurang dengan masa. Doktor akan menyemak muka anda dan memberitahu sama ada sesi lain berbaloi."
+    },
+    {
+      "q": "Berapa harga rawatan HIFU di Malaysia?",
+      "a": "Kaiteki memberikan harga semasa konsultasi, selepas doktor memeriksa muka anda. Ia bergantung pada kawasan yang dirawat, bilangan shot atau garisan, mesin dan kartrij, dan sama ada HIFU digabungkan dengan rawatan lain. Tanya apa yang termasuk dalam sebut harga sebelum bersetuju."
     },
     {
       "q": "HIFU murah selamat ke?",

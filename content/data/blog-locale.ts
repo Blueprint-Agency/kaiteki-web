@@ -136,23 +136,30 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       ],
     },
     {
-      // kt106, see the English entry in content/data/blog.ts for sources.
+      // kt106, see the English entry in content/data/blog.ts for sources. kt153, see the English
+      // entry. Published 1 January 2027; doctor review pending.
       slug: "melasma-vs-pigmentation",
       image: "https://cdn.kaiteki.my/blog/melasma-vs-pigmentation/melasma-vs-pigmentation-cover.png",
       imageAlt:
         "线条插图：一名女子用手镜查看脸颊，上脸颊几处色斑以粉色标示",
       title: "黄褐斑和色斑有什么区别？一次分清黄褐斑、晒斑和痘印",
       seoTitle: "黄褐斑和色斑有什么区别？| Kaiteki",
-      description: "黄褐斑、晒斑和痘印看起来很像，处理方式却不同。教你从分布和变化分辨黄褐斑与其他色斑，以及为什么做激光前要先分清楚。",
+      description: "黄褐斑、晒斑和痘印看起来很像，处理方式却各不相同。教你从分布和变化分辨黄褐斑（jeragat）与其他色斑，以及为什么做激光之前一定要先分清楚。",
       category: "Skin Concerns",
-      author: "dr-lim-xiao-chien",
-      reviewedBy: "dr-jacqueline-tan",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
       publishedAt: "2026-11-09",
-      readingMinutes: 3,
+      updatedAt: "2027-01-01",
+      readingMinutes: 4,
       leadAnswer: "黄褐斑是色斑的一种，多是两颊、上唇或额头左右对称、边缘模糊的一片，会随日晒、高温和荷尔蒙变化。晒斑是长年日晒形成的独立斑点，痘印是发炎后留下的印记。三者处理方式不同，医生会先确认类型。",
       concerns: ["melasma", "pigmentation", "acne"],
       treatments: ["pico-laser"],
       faqs: [
+        {
+          q: "Jeragat 中文是什么？",
+          a: "多数情况下指黄褐斑。不过日常马来文里，雀斑、晒斑和痘印也常被叫作 jeragat，所以要看斑的样子才能确定。",
+        },
         {
           q: "黄褐斑和色斑是一样的吗？",
           a: "黄褐斑是色斑的一种。色斑还包括晒斑、雀斑，以及痘痘或发炎后留下的印记。",
@@ -306,18 +313,21 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       ],
     },
     {
-      // kt108, see the English entry in content/data/blog.ts for sources.
+      // kt108, see the English entry in content/data/blog.ts for sources. kt139, see the English
+      // entry. Published 1 January 2027; doctor review pending.
       slug: "nasolabial-folds",
       image: "https://cdn.kaiteki.my/blog/nasolabial-folds/nasolabial-folds-cover.png",
       imageAlt:
         "线条插图：一名女子拿着手镜、轻触脸颊，从鼻翼到嘴角的法令纹以粉色标示",
-      title: "法令纹可以消除吗？成因与非手术改善选择",
-      seoTitle: "法令纹怎么消除？成因与非手术改善选择 | Kaiteki",
-      description: "法令纹可以消除吗？了解法令纹变深的成因、医生如何判断，以及填充、胶原蛋白再生针与提拉仪器各适合哪种情况，还有这个部位的填充风险。",
+      title: "法令纹为什么会变深？成因、在家改善与治疗选择",
+      seoTitle: "法令纹怎么改善？3大成因与对应方法 | Kaiteki",
+      description: "法令纹变深，多半是脸颊容量流失、组织下移或皮肤松弛。教你用镜子自测是哪一种，在家可以做什么，填充和提拉各适合谁，以及在这个部位打填充剂的风险。",
       category: "Skin Concerns",
-      author: "dr-yvonne-chuah",
-      reviewedBy: "dr-lucas-chew",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
       publishedAt: "2026-11-09",
+      updatedAt: "2027-01-01",
       readingMinutes: 4,
       leadAnswer: "法令纹是脸颊与嘴唇交界的正常折痕，治疗可以淡化变深的法令纹，但无法让它消除。方案取决于成因：脸颊容量流失、组织下移或皮肤松弛。选择包括玻尿酸填充、胶原蛋白再生针和提拉仪器；这个部位的填充有已知的血管风险。",
       concerns: ["fine-lines-wrinkles", "face-lifting"],
@@ -339,6 +349,14 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
         {
           q: "HIFU 或射频可以改善法令纹吗？",
           a: "它们针对的是皮肤松弛，这是法令纹变深的其中一个原因，但无法补回流失的容量。是否适合你，要看你的法令纹背后是什么原因。",
+        },
+        {
+          q: "几岁开始会有法令纹？",
+          a: "没有固定的年龄。这条折痕从小就有，起初多半在笑的时候才明显，随着年龄增长，不笑也看得到。长期日晒、抽烟或大幅减重可能让它更早出现。脸型是遗传的，也有影响。",
+        },
+        {
+          q: "法令纹按摩有用吗？",
+          a: "按摩可以让浮肿暂时消退，纹路看起来浅一点，但只维持几个小时。它补不回流失的容量，也不能收紧松弛的皮肤。",
         },
       ],
     },
@@ -742,6 +760,567 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
         { q: "Sculptra 和 Radiesse 适合亚洲肤色吗？", a: "两者靠生物反应起作用，不是靠光，所以肤色不像激光那样是限制因素。是否适合，取决于你的脸部结构、部位和病史。" },
       ],
     },
+    {
+      // kt146, see the English entry for sources. Published 1 January 2027; doctor review
+      // pending.
+      slug: "tips-to-reduce-belly-fat-without-surgery",
+      image: "https://cdn.kaiteki.my/blog/tips-to-reduce-belly-fat-without-surgery/belly-fat-cover.png",
+      imageAlt:
+        "线条插图：一名男子用手捏起下腹软软的一圈，肚脐以下以粉色标示",
+      title: "肚腩怎么消除？先分清是哪一种肚子，再选不开刀的方法",
+      seoTitle: "肚腩怎么消除？先分清5种小肚子 | Kaiteki",
+      description:
+        "肚腩是脂肪、胀气、腹直肌分离还是皮肤松弛？教你自己分辨，说明怎么减小肚子、哪些不开刀的疗程适合捏得起来的脂肪，以及肚子胀大时什么情况要先看医生。",
+      category: "Weight & Wellness",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      publishedAt: "2027-01-01",
+      readingMinutes: 5,
+      leadAnswer:
+        "肚腩能不能不开刀改善，要看是哪一种。捏得起来的皮下脂肪，体重稳定后可考虑冷冻溶脂或微波塑形；又圆又硬的内脏脂肪，要靠饮食、运动和睡眠；胀气、腹直肌分离和皮肤松弛则要另外处理。医生会先检查再建议，效果因人而异。",
+      concerns: ["body-slimming"],
+      treatments: ["fat-freezing", "microwave-contouring", "muscle-stimulation"],
+      technology: ["coolsculpting", "cooltech", "onda-coolwaves", "schwarzy"],
+      faqs: [
+        {
+          q: "为什么我不胖，肚子却很大？",
+          a: "脂肪长在哪里受基因、年龄和荷尔蒙影响，瘦的人肚子也可能有脂肪。也可能是胀气、产后腹直肌分离或姿势的关系。先量腰围，再看看肚子一天里有没有变化。",
+        },
+        {
+          q: "怎么分辨肚子是胀气还是脂肪？",
+          a: "胀气会随时间变化，早上较平，晚上或吃了某些食物后变紧。脂肪从早到晚都一样，皮下脂肪还可以用手捏起来。",
+        },
+        {
+          q: "仰卧起坐能减肚腩吗？",
+          a: "单靠它不行。它练的是脂肪下面的肌肉，对姿势和线条有帮助，但肚子的脂肪要随着整体体重下降才会减少。",
+        },
+        {
+          q: "产后肚子一直消不下去，是什么原因？",
+          a: "常常是脂肪、撑开的皮肤和还没合拢的腹直肌混在一起。平躺抬头时，中间如果隆起一条，可能就是腹直肌分离。做高强度腹肌运动或预约疗程之前，先让医生或物理治疗师检查。",
+        },
+        {
+          q: "冷冻溶脂后，肚子多久会有变化？",
+          a: "身体需要几周清除受影响的脂肪细胞，通常约两个月后评估。刚做完时，部位反而可能看起来有点肿。效果因人而异。",
+        },
+      ],
+    },
+    {
+      // kt145, see the English entry for sources. Published 1 January 2027; doctor review
+      // pending.
+      slug: "cellulite",
+      image: "https://cdn.kaiteki.my/blog/cellulite/cellulite-cover.png",
+      imageAlt:
+        "线条插图：一名女子穿着运动短裤的背影，大腿后侧以粉色标示",
+      title: "橘皮组织怎么消除？先看凹洞怎么来，再看疗程能改变什么",
+      seoTitle: "橘皮组织怎么消除？成因与疗程能做到什么 | Kaiteki",
+      description:
+        "橘皮组织怎么形成？怎么分辨橘皮、皮肤松弛和脂肪？说明微波、射频、乳霜等橘皮疗程能改变和不能改变什么，以及腿部发热、肿痛时，什么情况要马上就医。",
+      category: "Weight & Wellness",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      publishedAt: "2027-01-01",
+      readingMinutes: 4,
+      leadAnswer:
+        "橘皮组织是纤维把皮肤往下拉、脂肪又从中间往上顶所造成的，没有疗程能让它完全消失。微波等热能治疗做了几次之后，凹洞可能没那么明显；练肌肉也有帮助。冷冻溶脂减少的是脂肪，并不处理橘皮组织。效果因人而异。",
+      concerns: ["body-slimming"],
+      treatments: ["microwave-contouring", "fat-freezing"],
+      technology: ["onda-coolwaves"],
+      faqs: [
+        {
+          q: "橘皮组织可以完全消除吗？",
+          a: "不可以。疗程可能让凹洞一段时间内没那么明显，但造成凹洞的纤维是皮肤结构的一部分。如果有人保证完全消除，要小心。",
+        },
+        {
+          q: "为什么我很瘦也有橘皮组织？",
+          a: "因为它和纤维、脂肪、皮肤的排列方式有关，主要由基因、性别和荷尔蒙决定。瘦的人皮肤下面也有脂肪，也有同样的纤维。",
+        },
+        {
+          q: "减肥能让橘皮组织消失吗？",
+          a: "如果是体重增加让凸起变大，减重后可能没那么明显；但皮肤如果变松，凹洞反而会更清楚。慢慢减，同时练肌肉，看起来会比较平滑。",
+        },
+        {
+          q: "冷冻溶脂可以治疗橘皮组织吗？",
+          a: "不可以。冷冻溶脂减少的是治疗头吸得住的一团脂肪，不作用在纤维或皮肤。针对橘皮外观，Kaiteki 的医生可能会讨论微波塑形或射频。",
+        },
+        {
+          q: "橘皮组织和蜂窝性组织炎一样吗？",
+          a: "不一样。橘皮组织是无害的凹凸；蜂窝性组织炎是细菌感染，皮肤会又热又肿又痛，当天就要看医生。",
+        },
+      ],
+    },
+    {
+      // kt140, see the English entry for sources. Published 1 January 2027; doctor review
+      // pending.
+      slug: "mounjaro-face",
+      image: "https://cdn.kaiteki.my/blog/mounjaro-face/mounjaro-face-cover.png",
+      imageAlt:
+        "线条插图：一名脸颊偏瘦的女子手扶着脸，太阳穴和颧骨下方的凹陷以粉色标示",
+      title: "减肥后脸凹、脸垮怎么办？Mounjaro face 的成因与改善方法",
+      seoTitle: "减肥后脸凹、脸垮怎么办？成因与改善方法 | Kaiteki",
+      description:
+        "减肥后脸凹、脸垮，是因为脸部脂肪流失太快，不是药物直接作用在脸上。说明 Mounjaro face 的成因、怎么降低机会、为什么要等体重稳定，以及凹陷和松弛分别适合哪些疗程。",
+      category: "Weight & Wellness",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      hideBooking: true,
+      publishedAt: "2027-01-01",
+      readingMinutes: 4,
+      leadAnswer:
+        "减肥后脸凹，是因为脸部脂肪流失太快，皮肤来不及回缩，不是药物直接作用在脸上。慢慢减、吃够蛋白质、做肌力训练可以降低机会。体重稳定后，凹陷可考虑玻尿酸或胶原蛋白刺激剂，松弛可考虑紧致疗程，由医生先判断。效果因人而异。",
+      concerns: ["aging", "face-contouring"],
+      treatments: ["dermal-fillers", "bio-stimulator", "skin-booster", "hifu", "radiofrequency"],
+      technology: ["sculptra", "radiesse"],
+      faqs: [
+        {
+          q: "减肥后脸凹会自己恢复吗？",
+          a: "如果维持减下来的体重，不会完全恢复，因为脂肪已经少了。皮肤几个月内可能稍微收紧一点。体重回升的话，脸通常会再饱满起来。",
+        },
+        {
+          q: "用 Mounjaro 减重的人都会脸凹吗？",
+          a: "不会。瘦得快、瘦得多、年龄较大，或本来脸就瘦的人比较容易。任何方式的快速减重都可能这样。",
+        },
+        {
+          q: "为了脸，我应该停药吗？",
+          a: "不要自己改药或停药，先和开药的医生商量。脸部变化不会伤害健康，也可能有安全的方法让减重慢一点。剧烈而且不缓解的腹痛则不同：要停药并马上就医。",
+        },
+        {
+          q: "脸凹该打玻尿酸还是胶原蛋白刺激剂？",
+          a: "看部位。玻尿酸可以马上补明显的凹陷，有些可以溶解；胶原蛋白刺激剂在较大范围慢慢建立支撑，不能溶解。医生可能建议其中一种、两种，或都不需要。",
+        },
+        {
+          q: "体重要稳定多久才适合做疗程？",
+          a: "一般是几个月，这样计划才符合你之后的样子。医生可以提早帮你看，再建议要不要等。",
+        },
+      ],
+    },
+    {
+      // kt142, see the English entry for sources. Published 1 January 2027; doctor review
+      // pending.
+      slug: "male-pattern-hair-loss",
+      image: "https://cdn.kaiteki.my/blog/male-pattern-hair-loss/male-pattern-hair-loss-cover.png",
+      imageAlt:
+        "线条插图：一名男子微微低头，后退的额角和变稀的头顶以粉色标示",
+      title: "雄性秃有哪些阶段？成因，以及诊所能做到和做不到什么",
+      seoTitle: "雄性秃的阶段、成因与处理方法 | Kaiteki",
+      description:
+        "发际线后退或头顶变稀，是雄性秃吗？说明怎么判断男性型脱发、四个阶段、遗传与荷尔蒙的关系，以及药物、头皮疗程和植发在每个阶段各自能做到、做不到什么。",
+      category: "Skin Concerns",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      publishedAt: "2027-01-01",
+      readingMinutes: 4,
+      leadAnswer:
+        "雄性秃是遗传性的脱发，从额角或头顶开始变稀，后脑和两侧仍然浓密，由基因和荷尔蒙 DHT 引起。它无法治好：药物在使用期间可能减慢速度，诊所的头皮疗程只是辅助，植发则是把头发移到秃的地方。先让医生检查，确认是不是雄性秃。",
+      concerns: ["hair-loss"],
+      treatments: ["exosome-therapy"],
+      faqs: [
+        {
+          q: "雄性秃几岁开始？",
+          a: "青春期之后任何时候都可能。有人二十出头就发现额角后退，有人五十岁以后才开始。年轻就开始的，通常会发展得比较远，但速度因人而异。",
+        },
+        {
+          q: "雄性秃可以恢复吗？",
+          a: "不能完全恢复。有些男性用药后，变细的头发可能变粗，剩下的头发也可能留得更久。光滑了好几年的头皮，不做手术长不出头发。",
+        },
+        {
+          q: "戴帽子或头盔会导致秃头吗？",
+          a: "不会。毛囊在皮肤下面，不需要外面的空气。长年绑得太紧或拉扯头发，才可能引起另一种叫牵引性脱发的问题。",
+        },
+        {
+          q: "秃头是遗传自妈妈那边吗？",
+          a: "两边都有可能。牵涉的基因不止一个，所以不能只看外公就下定论。",
+        },
+        {
+          q: "洗发水可以防止雄性秃吗？",
+          a: "没有洗发水能阻止雄性秃。洗头时掉的，是本来就快要掉的头发。如果同时有头皮屑或头皮痒，药用洗发水会有帮助。",
+        },
+      ],
+    },
+    {
+      // kt141, see the English entry for sources. Published 1 January 2027; doctor review
+      // pending.
+      slug: "hair-loss-which-doctor",
+      image: "https://cdn.kaiteki.my/blog/hair-loss-which-doctor/hair-loss-which-doctor-cover.png",
+      imageAlt:
+        "线条插图：一名女子低头，双手拨开头发，变宽的中分线以粉色标示",
+      title: "脱发看什么科？全科、皮肤科还是医美，先看谁",
+      seoTitle: "脱发看什么科？全科、皮肤科还是医美医生 | Kaiteki",
+      description:
+        "马来西亚脱发看什么科？说明全科医生、皮肤科医生和医美医生各能做什么，哪些掉发情况要先看皮肤科，验血查什么，以及怎么查医生的注册和专科资格。看之前先读这里。",
+      category: "Skin Concerns",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      publishedAt: "2027-01-01",
+      readingMinutes: 4,
+      leadAnswer:
+        "大多数脱发先看全科医生，由医生检查并验血，找缺铁、甲状腺等原因。一块块地掉、头皮疼痛脱屑，或秃的地方光滑发亮，要看皮肤科。确定是遗传性变稀后，可以找医美医生讨论。Kaiteki 的医生是医美医生，不是皮肤科专科医生。",
+      concerns: ["hair-loss"],
+      treatments: ["exosome-therapy"],
+      faqs: [
+        {
+          q: "看皮肤科需要转介信吗？",
+          a: "政府医院通常需要，由政府诊所或全科医生开。私人医疗一般可以直接预约。不管哪一种，带上信和最近的验血报告都有帮助。",
+        },
+        {
+          q: "脱发要验什么血？",
+          a: "看你的情况。常见的是铁储存量（铁蛋白）、全血计数和甲状腺功能。月经不规律、长痘或长胡须的女性，可能会加验荷尔蒙。",
+        },
+        {
+          q: "毛发学家是医生吗？",
+          a: "单凭这个称呼不是。毛发学家研究头发和头皮护理，除非同时有医学学位并在马来西亚医药理事会注册，否则不是医生。",
+        },
+        {
+          q: "掉头发多久才需要看医生？",
+          a: "掉得很多、很突然，或身体不舒服，就不要等。生产、生病或压力之后的掉发，通常六个月内会缓和；超过这个时间，就看全科医生。",
+        },
+        {
+          q: "Kaiteki 的医生是皮肤科医生吗？",
+          a: "不是。他们是从事医美的注册医生。如果你的头皮需要皮肤科医生，我们会请你去看。",
+        },
+      ],
+    },
+    {
+      // kt143, see the English entry for sources. Published 1 January 2027; doctor review
+      // pending.
+      slug: "tear-trough-filler",
+      image: "https://cdn.kaiteki.my/blog/tear-trough-filler/tear-trough-filler-cover.png",
+      imageAlt:
+        "线条插图：一名女子的四分之三侧脸，两边内眼角往脸颊方向的泪沟以粉色标示",
+      title: "泪沟填充适合谁？风险有哪些，还有什么选择",
+      seoTitle: "泪沟填充适合谁？风险与其他选择 | Kaiteki",
+      description:
+        "泪沟填充适合真正有凹陷、皮肤紧致的人，不适合眼袋、浮肿或色素型黑眼圈。说明怎么分辨、哪些人要避免、从浮肿到影响视力的各种风险，以及其他选择。",
+      category: "Device & Injectables",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      publishedAt: "2027-01-01",
+      readingMinutes: 4,
+      leadAnswer:
+        "泪沟填充适合真正有凹陷、皮肤紧致、不容易浮肿的人。它不能处理眼袋、色素或松弛的皮肤，还可能让浮肿更明显。瘀青和肿胀常见；罕见的情况是填充剂堵住血管，伤害皮肤或视力，这是急症。先让医生判断是不是真的凹陷。",
+      concerns: ["dark-eye-circles"],
+      treatments: ["dermal-fillers", "skin-booster", "panda-eye-treatment"],
+      technology: ["restylane", "belotero", "deusaderm"],
+      faqs: [
+        {
+          q: "泪沟填充可以维持多久？",
+          a: "差别很大。有些人大约一年就慢慢消退，有些人更久之后还在。所以再补之前，医生会先看还剩多少。",
+        },
+        {
+          q: "泪沟填充会让眼袋更严重吗？",
+          a: "有可能。凝胶会吸水，部位可能看起来更肿，有时几周或几个月后才出现。早上眼皮本来就会肿的人更容易这样。玻尿酸可以溶解。",
+        },
+        {
+          q: "泪沟填充可以去黑眼圈吗？",
+          a: "只能改善因为凹陷产生的阴影。褐色素和看得到的血管不会改变，阴影淡了之后反而可能更明显。",
+        },
+        {
+          q: "打泪沟会失明吗？",
+          a: "非常罕见，但脸上很多部位打填充剂都有过报告。注射时或之后视力有任何改变，都是急症：还在诊所，就马上告诉医生；已经离开，就立刻去医院急诊。",
+        },
+        {
+          q: "几岁适合做泪沟填充？",
+          a: "只适合成年人。成年之后，结构比年龄更重要。有些人二十多岁就有遗传的凹陷。年纪大了，皮肤松弛和眼袋更常见，适合的人反而比较少。",
+        },
+      ],
+    },
+    {
+      // kt149, see the English entry for sources. Published 1 January 2027; doctor review
+      // pending.
+      slug: "keloid-scar-treatment-malaysia",
+      image: "https://cdn.kaiteki.my/blog/keloid-scar-treatment-malaysia/keloid-scar-cover.png",
+      imageAlt:
+        "线条插图：一名男子低头看着肩膀上凸起的疤，周围以粉色标示",
+      title: "蟹足肿为什么会复发？治疗方法与能做到的程度",
+      seoTitle: "蟹足肿治疗：为什么会复发、有哪些方法 | Kaiteki",
+      description:
+        "蟹足肿为什么切掉又长？教你分辨蟹足肿和增生性疤痕，说明类固醇注射、硅胶、加压、冷冻、激光和手术各能做到什么，以及平时要注意什么，才能降低再长一颗的机会。",
+      category: "Skin Concerns",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      publishedAt: "2027-01-01",
+      readingMinutes: 4,
+      leadAnswer:
+        "蟹足肿会复发，是因为体质容易过度长疤，新的伤口又会引发一次。治疗可以让它变平、变软、没那么痒，但不能保证不再长。通常先用类固醇注射，配合硅胶或加压；只做手术，复发机会很高。新长的小蟹足肿，尽早请医生检查，先确认是不是蟹足肿。",
+      concerns: ["acne-scars", "skin-tags-moles"],
+      faqs: [
+        {
+          q: "蟹足肿可以完全消除吗？",
+          a: "没有方法能保证。很多可以变平、没那么痒，有些能维持好几年，但任何一颗都可能再长。后续追踪和第一次治疗一样重要。",
+        },
+        {
+          q: "蟹足肿不处理会怎样？",
+          a: "确诊的蟹足肿并不危险，但可能继续长几个月到几年，然后停下来。有些会一直痒或痛；长在关节上的大颗蟹足肿，可能让活动变得不灵活。",
+        },
+        {
+          q: "打蟹足肿针会很痛吗？",
+          a: "可能会痛，因为疤很硬。可以先敷麻或冰敷。通常要打几次，每次隔几周。",
+        },
+        {
+          q: "有过蟹足肿，还可以再穿耳洞吗？",
+          a: "最好不要。长过一次的人更容易再长，耳垂又是常见的位置。",
+        },
+        {
+          q: "蟹足肿是癌症吗？",
+          a: "不是。但有少数皮肤肿瘤看起来很像。如果流血、溃烂、快速变大，或没有受伤就长出来，要让医生检查。",
+        },
+      ],
+    },
+    {
+      // kt148, see the English entry for sources. Published 1 January 2027; doctor review
+      // pending.
+      slug: "botulinum-toxin-by-area",
+      image: "https://cdn.kaiteki.my/blog/botulinum-toxin-by-area/upper-face-lines-cover.png",
+      imageAlt:
+        "线条插图：一名额头有横纹的女子，额头、两眉之间和眼角外侧以粉色标示",
+      title: "抬头纹、川字纹、鱼尾纹：肉毒杆菌素怎么按部位规划",
+      seoTitle: "抬头纹、川字纹、鱼尾纹：肉毒杆菌素怎么做 | Kaiteki",
+      description:
+        "抬头纹、川字纹和鱼尾纹各由哪块肌肉造成？说明肉毒杆菌素在每个部位的目标、眉毛沉重和眼皮下垂等风险、多久见效、维持多久，以及哪些皱纹它改善不了。",
+      category: "Device & Injectables",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      publishedAt: "2027-01-01",
+      readingMinutes: 4,
+      leadAnswer:
+        "上半脸的肉毒杆菌素，主要用在抬头纹、川字纹和鱼尾纹。它让造成皱纹的肌肉放松，所以适合做表情时才出现的纹。医生会一起规划，因为只放松额头，眉毛可能会觉得沉重。它是处方药，要由医生检查后决定适不适合。",
+      concerns: ["fine-lines-wrinkles"],
+      treatments: ["botulinum-toxin", "dermal-fillers", "skin-booster"],
+      faqs: [
+        {
+          q: "可以只做鱼尾纹吗？",
+          a: "通常可以，这块肌肉和额头比较独立。医生会先看你怎么笑，因为打得太靠近脸颊，可能会改变笑容。",
+        },
+        {
+          q: "做完额头，眉毛会掉下来吗？",
+          a: "如果额肌放松太多，或眉毛本来就低，可能会有一阵子觉得沉重，几周内会慢慢消退。额头和眉间一起规划，可以降低机会。",
+        },
+        {
+          q: "停了之后，皱纹会变得更深吗？",
+          a: "不会。动作恢复后，皱纹回到原本应有的样子，不会因为做过而变深。",
+        },
+        {
+          q: "上半脸多久可以做一次？",
+          a: "两次之间至少隔大约三个月，很多人隔更久。医生会看动作恢复了多少再决定。",
+        },
+        {
+          q: "肉毒杆菌素和玻尿酸有什么不同？",
+          a: "肉毒杆菌素放松肌肉，适合做表情时出现的纹；玻尿酸是增加容量的凝胶，适合凹陷和皱褶。两者的风险也不一样。",
+        },
+      ],
+    },
+    {
+      // kt151, see the English entry for sources. Published 1 January 2027; doctor review
+      // pending.
+      slug: "profhilo",
+      title: "Profhilo 是什么？打完每周会怎样，和 Structura 有什么不同",
+      seoTitle: "Profhilo 是什么？时间、次数与 Structura 分别 | Kaiteki",
+      description:
+        "Profhilo 适合干燥或有点松的皮肤。说明从当天到第三个月会有什么变化、要打几次、和 Profhilo Structura 有什么不同、风险，以及哪些人适合。",
+      category: "Device & Injectables",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      publishedAt: "2027-01-01",
+      readingMinutes: 3,
+      leadAnswer:
+        "Profhilo 是会在皮肤里散开的玻尿酸注射，用于干燥或轻微松弛的皮肤。小鼓包约一天消退，大约一个月后打第二次，两到三个月时再判断变化。它不能填补凹陷，也不能提起下垂的皮肤。适不适合由医生评估，效果因人而异。",
+      concerns: ["fine-lines-wrinkles", "aging"],
+      treatments: ["skin-booster"],
+      technology: ["profhilo"],
+      faqs: [
+        {
+          q: "Profhilo 是填充剂吗？",
+          a: "一般来说不算。两者都是玻尿酸，但填充剂是能撑住形状、增加容量的凝胶；Profhilo 会散开，用来改善肤质。",
+        },
+        {
+          q: "打 Profhilo 会痛吗？",
+          a: "大多数人觉得每个点刺一下，每边约五个点。可以先敷麻药膏，压痛通常一两天内消失。",
+        },
+        {
+          q: "打完 Profhilo 可以马上上班吗？",
+          a: "通常可以，只要你不介意一两天的小鼓包和可能的瘀青。剧烈运动、桑拿和揉脸，按医生建议的时间避免。",
+        },
+        {
+          q: "Profhilo Structura 是做什么的？",
+          a: "针对脸侧、耳朵前方支撑力开始变少的情况。它比 Profhilo 浓、打得更深，不适合很深的凹陷或皮肤多出很多的人。",
+        },
+        {
+          q: "脸上有填充剂，还可以打 Profhilo 吗？",
+          a: "很多时候可以，但医生要知道打在哪里、是什么、什么时候打的。通常会安排在不同部位或不同日子。",
+        },
+      ],
+    },
+    {
+      // kt154, see the English entry for sources. Published 1 January 2027; doctor review
+      // pending.
+      slug: "skin-bumps",
+      title: "脸上长小颗粒，不是痘痘？教你分辨是哪一种",
+      seoTitle: "脸上长小颗粒不是痘痘？10种情况对照表 | Kaiteki",
+      description:
+        "脸上长小颗粒又不像痘痘？用位置、触感和会不会痒来分辨：闭口粉刺、脂肪粒、汗管瘤、真菌痘、痱子、扁平疣等，并说明在家可以怎么做、哪些要尽快给医生检查。",
+      category: "Skin Concerns",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      publishedAt: "2027-01-01",
+      readingMinutes: 4,
+      leadAnswer:
+        "脸上的小颗粒如果不是痘痘，最常见的是闭口粉刺、脂肪粒、痱子或马拉色菌毛囊炎。眼周硬硬的小白点多半是脂肪粒；额头大小一致又会痒的，多半和酵母菌有关。如果有一颗会变大、流血、像珍珠发亮或一直不愈合，要尽快看医生。",
+      concerns: ["acne", "skin-tags-moles"],
+      faqs: [
+        {
+          q: "为什么脸上突然长很多小颗粒？",
+          a: "通常有诱因：天气热和流汗、新产品、口罩、抗生素或类固醇药膏。先回到最简单的保养；如果扩散、发痒或两周左右都没有缓和，就看医生。",
+        },
+        {
+          q: "真菌痘长什么样子？",
+          a: "很多大小差不多的小颗粒，常常会痒，长在额头、发际线、胸口或背部，几乎没有黑头。它是毛囊里的酵母菌引起的，要用抗真菌治疗，不是祛痘药膏。",
+        },
+        {
+          q: "脸上的小颗粒可以挤吗？",
+          a: "最好不要。大多数里面没有东西可以挤，挤了可能感染、留疤，或留下好几个月的深色印。",
+        },
+        {
+          q: "小颗粒会自己消失吗？",
+          a: "有些会。痱子凉下来几天就退，脂肪粒可能几周到几个月消失。汗管瘤和皮脂腺增生通常会一直在，疣则可能随时间消退。",
+        },
+        {
+          q: "脸上的小颗粒会是皮肤癌吗？",
+          a: "少见，但有可能。如果单独一颗像珍珠发亮、变大、容易流血，或有一直不好的伤口，要尽快检查。",
+        },
+      ],
+    },
+    {
+      // kt150, see the English entry for sources. Published 1 January 2027; doctor review
+      // pending.
+      slug: "mounjaro",
+      title: "Mounjaro 是什么？哪些人不能用、有什么副作用",
+      seoTitle: "Mounjaro 是什么？副作用与不适合人群 | Kaiteki",
+      description:
+        "介绍处方药 Mounjaro（替尔泊肽）：它怎么起作用、在马来西亚由谁决定能不能用、哪些人不能用、常见和严重的副作用，以及哪些征兆要立刻去医院。",
+      category: "Weight & Wellness",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      hideBooking: true,
+      publishedAt: "2027-01-01",
+      readingMinutes: 4,
+      leadAnswer:
+        "Mounjaro 是替尔泊肽的品牌名，每周注射一次，必须有医生处方。它用于 2 型糖尿病，也用于部分成人的体重管理，并要配合饮食和运动。它不适合每个人，肠胃副作用很常见；出现严重腹痛或视力突然丧失，要立刻去医院。",
+      faqs: [
+        {
+          q: "Mounjaro 在马来西亚有注册吗？",
+          a: "有。它是处方药，必须先由注册医生评估。任何药物的 MAL 注册号，都可以在 NPRA 网站查询。",
+        },
+        {
+          q: "Mounjaro 和胰岛素一样吗？",
+          a: "不一样。两者都是皮下注射，但替尔泊肽作用于肠道激素受体。如果同时使用胰岛素或某些降糖药，低血糖的风险会更高，医生可能要调整那些药。",
+        },
+        {
+          q: "Mounjaro 最严重的副作用是什么？",
+          a: "严重的情况不常见，包括胰腺炎、胆囊问题、严重过敏、脱水引起的肾损伤，以及罕见的视力突然丧失。剧烈腹痛、视力突然改变或呼吸困难，都要去急诊。",
+        },
+        {
+          q: "只想瘦几公斤，可以用 Mounjaro 吗？",
+          a: "单凭这一点，通常不足以开药。医生会看你的体重、健康状况和风险。调整饮食、运动、睡眠，或者不治疗，可能更合适。",
+        },
+        {
+          q: "怀孕或哺乳期间可以用 Mounjaro 吗？",
+          a: "怀孕期间不使用，开始备孕前至少一个月要停药。哺乳的话先问医生。如果用药期间发现怀孕，要马上联系医生。",
+        },
+      ],
+    },
+    {
+      // kt135, see the English entry for sources. Published 1 January 2027; doctor review
+      // pending.
+      slug: "rejuran-healer",
+      title: "Rejuran Healer 是什么？作用、四种类型和哪些人不适合",
+      seoTitle: "Rejuran Healer 是什么？HB、i、S 怎么选 | Kaiteki",
+      description:
+        "Rejuran Healer 是用三文鱼 DNA 制成的水光类针剂。本文说明它能改善什么、不能做什么，Healer、HB、i、S 四种有什么分别，以及谁要避免。",
+      category: "Device & Injectables",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      publishedAt: "2027-01-01",
+      readingMinutes: 3,
+      leadAnswer:
+        "Rejuran Healer 是用提纯三文鱼 DNA（多核苷酸）制成的水光类针剂，以许多小针点打进皮肤，用来改善细纹、粗糙和脆弱的屏障，变化是慢慢出现的。HB 加了玻尿酸，适合偏干的皮肤；i 用于眼周薄皮；S 用于凹疤。对鱼过敏或怀孕的人可能不适合。",
+      concerns: ["fine-lines-wrinkles", "enlarged-pores", "acne-scars"],
+      treatments: ["skin-booster"],
+      technology: ["rejuran"],
+      faqs: [
+        {
+          q: "Rejuran 的效果能维持多久？",
+          a: "没有固定时间。变化在几个星期内出现，之后会随皮肤老化慢慢减退。很多人先做几次，之后如果医生觉得值得，每隔几个月补一次。",
+        },
+        {
+          q: "打 Rejuran 会痛吗？",
+          a: "就算敷了麻药膏也会刺痛，因为针点很多。眼下和上唇通常最敏感。HB 本身含有局部麻药。",
+        },
+        {
+          q: "对海鲜过敏可以打 Rejuran 吗？",
+          a: "要先告诉医生。Rejuran 来自三文鱼，对鱼过敏的人通常不建议打。对虾蟹过敏是另一种过敏，但医生也可能建议你不要打。还没和医生谈清楚之前，不要打。",
+        },
+        {
+          q: "Rejuran 可以治疗痘疤吗？",
+          a: "它可能让浅的凹疤柔和一点，Rejuran S 就是为这个用途做的。又深又窄的疤，通常要按类型选择其他治疗。",
+        },
+        {
+          q: "Rejuran 和填充剂一样吗？",
+          a: "不一样。填充剂增加体积，可以改变轮廓。Rejuran 是为了改善皮肤本身，不能填平凹陷。",
+        },
+      ],
+    },
+    {
+      // kt138, see the English entry for sources. Published 1 January 2027; doctor review
+      // pending.
+      slug: "accutane-malaysia",
+      title: "马来西亚 Accutane（异维A酸）：谁能开、副作用与安全须知",
+      seoTitle: "Accutane 异维A酸：副作用、谁能开药 | Kaiteki",
+      description:
+        "马来西亚的 Accutane（异维A酸）：治疗哪种痘痘、为什么只有皮肤科专科医生能开、怀孕禁忌、常见与严重副作用、抽血检查，以及什么情况要马上就医。",
+      category: "Skin Concerns",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      hideBooking: true,
+      publishedAt: "2027-01-01",
+      readingMinutes: 4,
+      leadAnswer:
+        "Accutane 是异维A酸的品牌名，是用于其他治疗无效的严重痘痘的处方胶囊。在马来西亚，只有皮肤科专科医生可以开。怀孕期间绝对不能吃。嘴唇和皮肤干燥非常常见。抽血、检查情绪和可靠避孕，都是治疗的一部分。",
+      concerns: ["acne", "acne-scars"],
+      faqs: [
+        {
+          q: "在马来西亚，没有处方可以买 Accutane 吗？",
+          a: "不可以。异维A酸是处方药，用于皮肤病只能由皮肤科专科医生开。网上不要求处方的胶囊，可能是假药，也可能对你不安全。",
+        },
+        {
+          q: "Accutane 要吃多久？",
+          a: "一般是几个月。皮肤科专科医生会根据皮肤、副作用和抽血结果决定。吃完最后一颗之后，皮肤还可能继续改善几个星期。",
+        },
+        {
+          q: "吃完 Accutane，痘痘会复发吗？",
+          a: "有可能。很多人可以长时间不再长，但有些人之后还需要治疗。请问医生停药后要用什么来维持。",
+        },
+        {
+          q: "准备要孩子的男性可以吃 Accutane 吗？",
+          a: "目前的建议认为，精液里的含量太低，不足以伤害胎儿。治疗期间和停药后一个月内，不要把药分给别人，也不要捐血。如果担心，请问皮肤科专科医生。",
+        },
+        {
+          q: "在马来西亚，谁可以开 Accutane？",
+          a: "用于皮肤病时，只有国家专科医生名册上的皮肤科专科医生，或政府医疗机构的皮肤科专科医生可以开。预约之前，先在名册上查医生的名字。全科医生可以把你转介到政府皮肤专科门诊。",
+        },
+      ],
+    },
   ],
   ms: [
     {
@@ -864,23 +1443,30 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       ],
     },
     {
-      // kt106, see the English entry in content/data/blog.ts for sources.
+      // kt106, see the English entry in content/data/blog.ts for sources. kt153, see the English
+      // entry. Published 1 January 2027; doctor review pending.
       slug: "melasma-vs-pigmentation",
       image: "https://cdn.kaiteki.my/blog/melasma-vs-pigmentation/melasma-vs-pigmentation-cover.png",
       imageAlt:
         "Ilustrasi garis seorang wanita memeriksa pipinya dengan cermin tangan, dengan beberapa tompok lembut di pipi atas diwarnakan merah jambu",
-      title: "Jeragat vs pigmentasi: apa bezanya, dan kenapa ia penting",
-      seoTitle: "Jeragat vs Pigmentasi: Apa Bezanya? | Kaiteki",
-      description: "Jeragat (melasma), tompok matahari dan tanda selepas jerawat nampak serupa tetapi berbeza. Cara membezakannya, dan kenapa ia penting sebelum rawatan laser.",
+      title: "Jeragat muka: jenis, punca dan bezanya dengan pigmentasi lain",
+      seoTitle: "Jeragat Muka: Jenis & Beza dengan Pigmentasi | Kaiteki",
+      description: "Jeragat muka ada beberapa jenis: melasma, bintik halus, jeragat matahari, Hori dan bekas jerawat. Cara membezakannya, dan kenapa ia penting sebelum laser.",
       category: "Skin Concerns",
-      author: "dr-lim-xiao-chien",
-      reviewedBy: "dr-jacqueline-tan",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
       publishedAt: "2026-11-09",
-      readingMinutes: 3,
-      leadAnswer: "Jeragat (melasma) ialah satu jenis pigmentasi. Ia membentuk tompok bertepi lembut dan simetri di kedua-dua pipi, atas bibir atau dahi, dan berubah mengikut matahari, haba dan hormon. Tompok matahari pula bintik berasingan bertepi jelas, manakala tanda gelap muncul selepas jerawat. Setiap jenis dirawat berbeza, jadi doktor sahkan dahulu.",
+      updatedAt: "2027-01-01",
+      readingMinutes: 5,
+      leadAnswer: "Jeragat muka ialah tompok perang di wajah. Doktor biasanya maksudkan melasma: tompok bertepi lembut dan sepadan di kedua-dua pipi, atas bibir atau dahi. Ramai juga memanggil bintik halus, bintik matahari dan bekas jerawat sebagai jeragat. Puncanya termasuk matahari, hormon, keturunan dan keradangan. Setiap jenis dirawat secara berbeza, jadi biar doktor sahkan jenisnya sebelum sebarang laser.",
       concerns: ["melasma", "pigmentation", "acne"],
       treatments: ["pico-laser"],
       faqs: [
+        {
+          q: "Jeragat dalam bahasa Inggeris apa?",
+          a: "Tiada satu perkataan yang tepat. Doktor biasanya menterjemahkannya sebagai \"melasma\". Jika yang dimaksudkan bintik kecil sejak kanak-kanak, perkataannya \"freckles\". Bintik kerana matahari ialah \"sun spots\", dan bekas jerawat ialah \"post-acne marks\".",
+        },
         {
           q: "Adakah jeragat sama dengan pigmentasi?",
           a: "Jeragat ialah satu jenis pigmentasi. Pigmentasi juga termasuk tompok matahari, bintik dan tanda gelap selepas jerawat atau kerengsaan.",
@@ -896,6 +1482,10 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
         {
           q: "Tanda gelap selepas jerawat boleh hilang sendiri ke?",
           a: "Selalunya ia pudar dalam beberapa bulan selepas jerawat reda, terutama dengan pelindung matahari setiap hari. Kulit lebih gelap mungkin mengambil masa lebih lama.",
+        },
+        {
+          q: "Jeragat boleh hilang sepenuhnya ke?",
+          a: "Jeragat melasma dikawal, bukan dihilangkan buat selamanya. Ia boleh menjadi lebih pudar dengan pelindung matahari setiap hari dan rawatan yang sesuai, tetapi cenderung kembali. Bekas jerawat selalunya pudar dengan masa, manakala bintik matahari biasanya kekal lebih lama.",
         },
       ],
     },
@@ -1035,18 +1625,21 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       ],
     },
     {
-      // kt108, see the English entry in content/data/blog.ts for sources.
+      // kt108, see the English entry in content/data/blog.ts for sources. kt139, see the English
+      // entry. Published 1 January 2027; doctor review pending.
       slug: "nasolabial-folds",
       image: "https://cdn.kaiteki.my/blog/nasolabial-folds/nasolabial-folds-cover.png",
       imageAlt:
         "Ilustrasi garis seorang wanita memegang cermin tangan dan menyentuh pipinya, dengan garis dari hidung ke hujung mulut diwarnakan merah jambu",
-      title: "Cara hilangkan garis senyuman: punca dan pilihan rawatan tanpa pembedahan",
-      seoTitle: "Cara Hilangkan Garis Senyuman: Punca & Rawatan | Kaiteki",
-      description: "Kenapa garis senyuman semakin dalam, bagaimana doktor menentukan puncanya, dan pilihan rawatan tanpa pembedahan untuk setiap punca, termasuk risiko filler.",
+      title: "Cara hilangkan garis senyuman: punca, penjagaan di rumah dan rawatan",
+      seoTitle: "Cara Hilangkan Garis Senyum di Pipi & Puncanya | Kaiteki",
+      description: "Garis senyuman di pipi semakin dalam? Kenali puncanya dengan cermin, apa yang membantu di rumah, rawatan untuk setiap punca, dan risiko filler di kawasan ini.",
       category: "Skin Concerns",
-      author: "dr-yvonne-chuah",
-      reviewedBy: "dr-lucas-chew",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
       publishedAt: "2026-11-09",
+      updatedAt: "2027-01-01",
       readingMinutes: 4,
       leadAnswer: "Garis senyuman ialah lipatan normal tempat pipi bertemu bibir, jadi rawatan boleh melembutkan garis yang semakin dalam tetapi tidak menghilangkannya. Punca menentukan pelan: isipadu pipi berkurang, tisu turun atau kulit kendur. Pilihan termasuk filler, bio-stimulator dan rawatan tenaga, dan filler di kawasan ini ada risiko vaskular yang diketahui.",
       concerns: ["fine-lines-wrinkles", "face-lifting"],
@@ -1068,6 +1661,14 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
         {
           q: "Bolehkah HIFU atau radiofrekuensi merawat garis senyuman?",
           a: "Ia digunakan untuk kulit kendur, iaitu salah satu punca garis menjadi dalam. Ia tidak menggantikan isipadu yang hilang, jadi kesesuaiannya bergantung pada punca garis anda.",
+        },
+        {
+          q: "Umur berapa garis senyuman mula nampak?",
+          a: "Tiada umur yang tetap. Lipatan ini ada sejak kecil. Pada mulanya ia nampak semasa anda senyum, dan lama-kelamaan ia kekal nampak walaupun anda tidak senyum. Matahari, merokok atau turun berat badan dengan banyak boleh mempercepatkannya. Bentuk muka yang diwarisi juga berperanan.",
+        },
+        {
+          q: "Urutan muka boleh hilangkan garis senyuman?",
+          a: "Urutan boleh mengurangkan sembap, jadi garis nampak lebih cetek untuk beberapa jam. Ia tidak mengembalikan isipadu yang hilang atau menegangkan kulit yang kendur.",
         },
       ],
     },
@@ -1471,6 +2072,567 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
         { q: "Mana tahan lebih lama, Sculptra atau Radiesse?", a: "Tempohnya berbeza antara individu, kerana bahan itu dikeluarkan oleh badan dan tisu anda terus menua. Doktor akan terangkan apa yang realistik untuk anda, bukan memberi satu angka." },
         { q: "Bolehkah Sculptra dan Radiesse digunakan bersama?", a: "Kadangkala, di kawasan berbeza atau pada peringkat berbeza dalam pelan. Sama ada ia sesuai untuk anda diputuskan semasa penilaian." },
         { q: "Adakah Sculptra dan Radiesse sesuai untuk kulit Asia?", a: "Kedua-duanya bekerja secara biologi, bukan dengan cahaya, jadi warna kulit bukan faktor pengehad seperti pada laser. Kesesuaian bergantung pada anatomi, kawasan dan sejarah perubatan anda." },
+      ],
+    },
+    {
+      // kt146, see the English entry for sources. Published 1 January 2027; doctor review
+      // pending.
+      slug: "tips-to-reduce-belly-fat-without-surgery",
+      image: "https://cdn.kaiteki.my/blog/tips-to-reduce-belly-fat-without-surgery/belly-fat-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang lelaki mencubit lipatan lembut di perut bawahnya, dengan kawasan di bawah pusat diwarnakan merah jambu",
+      title: "Perut buncit: kenapa ia degil dan pilihan tanpa pembedahan",
+      seoTitle: "Perut Buncit: Punca, Jenis & Cara Kempiskan | Kaiteki",
+      description:
+        "Perut buncit kerana lemak, angin, otot terpisah atau kulit kendur? Cara kenal jenisnya, apa yang mengempiskannya, dan pilihan rawatan tanpa pembedahan.",
+      category: "Weight & Wellness",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      publishedAt: "2027-01-01",
+      readingMinutes: 6,
+      leadAnswer:
+        "Perut buncit boleh berpunca daripada lemak bawah kulit, lemak dalam, angin, otot terpisah atau kulit kendur. Ia degil kerana genetik, jantina dan umur banyak menentukan tempat lemak disimpan. Lemak dalam berkurang dengan pemakanan, senaman dan tidur. Lemak yang boleh dicubit mungkin berkurang dengan fat freezing atau gelombang mikro apabila berat badan stabil. Hasil berbeza antara individu.",
+      concerns: ["body-slimming"],
+      treatments: ["fat-freezing", "microwave-contouring", "muscle-stimulation"],
+      technology: ["coolsculpting", "cooltech", "onda-coolwaves", "schwarzy"],
+      faqs: [
+        {
+          q: "Kenapa perut buncit walaupun badan kurus?",
+          a: "Genetik, umur dan hormon menentukan tempat lemak disimpan, jadi orang kurus pun boleh ada lemak di perut. Ia juga mungkin kembung, otot perut yang terpisah selepas bersalin, atau postur. Ukur lilitan pinggang dan semak sama ada perut anda berubah sepanjang hari.",
+        },
+        {
+          q: "Macam mana nak tahu perut buncit sebab angin atau lemak?",
+          a: "Kembung berubah mengikut masa: kempis waktu pagi, ketat waktu malam atau selepas makan makanan tertentu. Lemak sama sahaja dari pagi hingga malam, dan lemak bawah kulit boleh dicubit.",
+        },
+        {
+          q: "Boleh ke kempiskan perut dalam 3 hari?",
+          a: "Tidak, jika yang dimaksudkan ialah lemak. Dalam tiga hari, yang berkurang hanyalah angin dan air. Lemak mengambil masa berminggu-minggu hingga berbulan-bulan untuk berkurang.",
+        },
+        {
+          q: "Apa punca perut buncit di bawah pusat?",
+          a: "Selalunya lemak bawah kulit yang memang disimpan di situ mengikut genetik, kadangkala bersama kulit yang meregang atau otot yang terpisah selepas bersalin. Ujian cubit oleh doktor membezakannya.",
+        },
+        {
+          q: "Adakah fat freezing boleh menurunkan berat badan?",
+          a: "Tidak. Ia mengurangkan satu kawasan lemak yang boleh dicubit, bukan berat badan keseluruhan. Ia dipertimbangkan apabila berat badan anda sudah stabil.",
+        },
+      ],
+    },
+    {
+      // kt145, see the English entry for sources. Published 1 January 2027; doctor review
+      // pending.
+      slug: "cellulite",
+      image: "https://cdn.kaiteki.my/blog/cellulite/cellulite-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang wanita dari belakang memakai seluar pendek sukan, dengan bahagian belakang pahanya diwarnakan merah jambu",
+      title: "Selulit: punca kulit berlekuk dan apa yang rawatan boleh ubah",
+      seoTitle: "Selulit: Punca & Rawatan di Paha dan Punggung | Kaiteki",
+      description:
+        "Apa punca selulit di paha dan punggung, cara bezakan selulit dengan kulit kendur atau lemak, dan apa yang rawatan selulit boleh dan tidak boleh ubah.",
+      category: "Weight & Wellness",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      publishedAt: "2027-01-01",
+      readingMinutes: 5,
+      leadAnswer:
+        "Selulit berlaku apabila jalur tisu menarik kulit ke bawah sementara lemak menolak ke atas di antaranya. Tiada rawatan yang membuangnya sepenuhnya. Rawatan haba seperti gelombang mikro mungkin menjadikan lekuk kurang ketara selepas beberapa sesi, dan membina otot juga membantu. Fat freezing tidak merawat selulit. Hasil berbeza antara individu.",
+      concerns: ["body-slimming"],
+      treatments: ["microwave-contouring", "fat-freezing"],
+      technology: ["onda-coolwaves"],
+      faqs: [
+        {
+          q: "Selulit boleh hilang ke?",
+          a: "Tidak sepenuhnya. Rawatan boleh menjadikan lekuk kurang ketara untuk sementara, tetapi jalur tisu yang menyebabkannya ialah sebahagian daripada struktur kulit. Berhati-hati dengan sesiapa yang menjanjikan sebaliknya.",
+        },
+        {
+          q: "Kenapa orang kurus pun ada selulit?",
+          a: "Kerana ia bergantung pada susunan jalur tisu, lemak dan kulit, yang banyak ditentukan oleh genetik, jantina dan hormon. Orang kurus juga ada lemak di bawah kulit.",
+        },
+        {
+          q: "Adakah turun berat badan menghilangkan selulit?",
+          a: "Ia mungkin menjadi kurang ketara jika berat berlebihan membesarkan bonjolan. Jika kulit menjadi kendur, lekuk boleh nampak lebih jelas. Turunkan berat perlahan-lahan dan bina otot pada masa yang sama.",
+        },
+        {
+          q: "Boleh ke fat freezing merawat selulit?",
+          a: "Tidak. Fat freezing mengurangkan lemak setempat yang boleh dipegang aplikator. Ia tidak bertindak pada jalur tisu atau kulit. Untuk rupa selulit, doktor Kaiteki mungkin membincangkan gelombang mikro atau radiofrekuensi.",
+        },
+        {
+          q: "Apa beza selulit dengan selulitis?",
+          a: "Bunyinya hampir sama, tetapi puncanya lain. Selulit cuma rupa kulit yang berlekuk dan tidak memudaratkan. Selulitis pula berlaku apabila kuman menjangkiti kulit: kawasan itu panas, bengkak dan sakit, dan anda perlu berjumpa doktor pada hari yang sama.",
+        },
+      ],
+    },
+    {
+      // kt140, see the English entry for sources. Published 1 January 2027; doctor review
+      // pending.
+      slug: "mounjaro-face",
+      image: "https://cdn.kaiteki.my/blog/mounjaro-face/mounjaro-face-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang wanita berpipi kurus menyentuh mukanya, dengan pelipis dan lekuk di bawah tulang pipi diwarnakan merah jambu",
+      title: "Muka cengkung selepas turun berat badan: punca dan apa yang membantu",
+      seoTitle: "Muka Cengkung Selepas Turun Berat Badan | Kaiteki",
+      description:
+        "Kenapa muka cengkung dan pipi kempis selepas berat badan turun cepat, cara mengelaknya, dan rawatan yang sesuai untuk pipi cengkung atau kulit kendur.",
+      category: "Weight & Wellness",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      hideBooking: true,
+      publishedAt: "2027-01-01",
+      readingMinutes: 5,
+      leadAnswer:
+        "Muka cengkung selepas turun berat badan berlaku kerana lemak muka hilang dan kulit tidak sempat mengecut. Turunkan berat perlahan-lahan, ambil protein yang cukup dan bina otot untuk mengurangkan kemungkinannya. Apabila berat stabil, filler, bio-stimulator atau penegangan kulit mungkin membantu, bergantung pada puncanya. Hasil berbeza antara individu.",
+      concerns: ["aging", "face-contouring"],
+      treatments: ["dermal-fillers", "bio-stimulator", "skin-booster", "hifu", "radiofrequency"],
+      technology: ["sculptra", "radiesse"],
+      faqs: [
+        {
+          q: "Boleh ke muka cengkung kembali seperti biasa?",
+          a: "Tidak sepenuhnya jika berat badan anda kekal rendah, kerana lemaknya sudah tiada. Kulit mungkin mengecut sedikit dalam beberapa bulan. Jika berat naik semula, muka biasanya berisi semula.",
+        },
+        {
+          q: "Adakah semua orang yang guna Mounjaro akan dapat muka cengkung?",
+          a: "Tidak. Ia lebih mungkin berlaku jika berat turun cepat atau banyak, jika anda lebih berusia, atau memang berwajah kurus. Apa-apa penurunan berat yang cepat boleh memberi kesan yang sama.",
+        },
+        {
+          q: "Perlukah saya berhenti ambil ubat berat badan kerana muka cengkung?",
+          a: "Jangan ubah atau hentikan ubat tanpa berbincang dengan doktor yang memberinya. Perubahan muka tidak berbahaya, dan mungkin ada cara selamat untuk memperlahankan penurunan berat. Sakit perut yang kuat dan berterusan pula berbeza: hentikan ubat dan dapatkan rawatan segera.",
+        },
+        {
+          q: "Filler atau bio-stimulator, mana lebih sesuai untuk pipi cengkung?",
+          a: "Bergantung pada kawasannya. Filler menambah isi serta-merta pada lekuk yang jelas, dan sesetengahnya boleh dilarutkan. Bio-stimulator membina sokongan perlahan-lahan di kawasan lebih luas dan tidak boleh dilarutkan. Doktor mungkin mencadangkan satu, kedua-duanya atau tiada.",
+        },
+        {
+          q: "Makan apa untuk kurangkan muka cengkung?",
+          a: "Tiada makanan yang mengisi pipi secara khusus. Protein yang cukup, makan secara teratur dan tidak menurunkan berat terlalu cepat membantu mengekalkan otot dan kulit.",
+        },
+      ],
+    },
+    {
+      // kt142, see the English entry for sources. Published 1 January 2027; doctor review
+      // pending.
+      slug: "male-pattern-hair-loss",
+      image: "https://cdn.kaiteki.my/blog/male-pattern-hair-loss/male-pattern-hair-loss-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang lelaki menundukkan kepala, dengan pelipis yang berundur dan tengah kepala diwarnakan merah jambu",
+      title: "Rambut gugur lelaki dan botak tengah: peringkat, punca dan apa yang klinik boleh buat",
+      seoTitle: "Rambut Gugur Lelaki & Botak Tengah: Punca | Kaiteki",
+      description:
+        "Pelipis semakin dalam atau botak tengah mula kelihatan? Kenali punca rambut gugur lelaki, peringkatnya, dan apa yang klinik boleh serta tidak boleh buat.",
+      category: "Skin Concerns",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      publishedAt: "2027-01-01",
+      readingMinutes: 5,
+      leadAnswer:
+        "Rambut gugur lelaki yang bermula di pelipis atau tengah kepala biasanya kebotakan corak lelaki, yang berpunca daripada genetik dan hormon DHT. Ia tidak boleh disembuhkan. Ubat mungkin melambatkannya selagi digunakan, rawatan klinik hanya tambahan, dan pemindahan rambut mengalihkan rambut ke kawasan botak. Dapatkan pemeriksaan doktor untuk memastikan puncanya.",
+      concerns: ["hair-loss"],
+      treatments: ["exosome-therapy"],
+      faqs: [
+        {
+          q: "Umur berapa rambut lelaki mula gugur?",
+          a: "Bila-bila masa selepas akil baligh. Ada yang perasan pelipis berundur pada awal 20-an, ada yang selepas 50 tahun. Bermula muda selalunya bermakna ia pergi lebih jauh, tetapi kelajuannya berbeza.",
+        },
+        {
+          q: "Botak tengah boleh tumbuh semula ke?",
+          a: "Tidak sepenuhnya. Pada sesetengah lelaki, rambut yang sudah halus mungkin menebal dengan ubat. Kulit yang licin bertahun-tahun tidak akan menumbuhkan rambut tanpa pembedahan.",
+        },
+        {
+          q: "Betul ke pakai topi atau helmet menyebabkan botak?",
+          a: "Tidak. Folikel berada di bawah kulit dan tidak memerlukan udara dari luar. Ikatan atau penutup kepala yang terlalu ketat dan menarik rambut bertahun-tahun boleh menyebabkan jenis gugur yang lain.",
+        },
+        {
+          q: "Adakah botak diwarisi daripada sebelah ibu?",
+          a: "Boleh daripada sebelah ibu, bapa atau kedua-duanya. Banyak gen terlibat, jadi ia tidak boleh diramal daripada seorang datuk sahaja.",
+        },
+        {
+          q: "Syampu boleh hentikan rambut gugur lelaki ke?",
+          a: "Tiada syampu yang menghentikan kebotakan corak lelaki. Mencuci hanya menanggalkan rambut yang memang akan gugur. Syampu berubat berguna jika anda juga ada kelemumur atau kulit kepala gatal.",
+        },
+      ],
+    },
+    {
+      // kt141, see the English entry for sources. Published 1 January 2027; doctor review
+      // pending.
+      slug: "hair-loss-which-doctor",
+      image: "https://cdn.kaiteki.my/blog/hair-loss-which-doctor/hair-loss-which-doctor-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang wanita menundukkan kepala dan membelah rambutnya dengan kedua-dua tangan, dengan belahan tengah yang melebar diwarnakan merah jambu",
+      title: "Rambut gugur: jumpa doktor am, pakar kulit atau doktor estetik dahulu?",
+      seoTitle: "Rambut Gugur Perlu Jumpa Doktor Mana? | Kaiteki",
+      description:
+        "Rambut gugur perlu jumpa doktor mana? Apa yang doktor am, pakar kulit dan doktor estetik boleh buat, tanda yang perlukan pakar, dan cara semak pendaftaran.",
+      category: "Skin Concerns",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      publishedAt: "2027-01-01",
+      readingMinutes: 4,
+      leadAnswer:
+        "Untuk kebanyakan kes rambut gugur, jumpa doktor am dahulu untuk pemeriksaan dan ujian darah. Jumpa pakar kulit jika ada tompok, kulit kepala sakit atau bersisik, atau kawasan licin berkilat. Doktor estetik sesuai apabila penipisan corak sudah dipastikan. Doktor Kaiteki ialah doktor estetik, bukan pakar dermatologi.",
+      concerns: ["hair-loss"],
+      treatments: ["exosome-therapy"],
+      faqs: [
+        {
+          q: "Perlu surat rujukan ke untuk jumpa pakar kulit?",
+          a: "Untuk hospital kerajaan, biasanya ya, daripada Klinik Kesihatan atau doktor am. Di swasta, anda biasanya boleh membuat temu janji terus. Surat dan keputusan darah terkini tetap membantu.",
+        },
+        {
+          q: "Ujian darah apa untuk rambut gugur?",
+          a: "Bergantung pada sejarah anda. Yang biasa ialah simpanan zat besi (ferritin), kiraan darah penuh dan fungsi tiroid. Ujian hormon mungkin ditambah bagi wanita yang haidnya tidak teratur, berjerawat atau tumbuh bulu di muka.",
+        },
+        {
+          q: "Adakah trikologis seorang doktor?",
+          a: "Gelaran itu sahaja tidak menjadikannya doktor. Trikologis mempelajari penjagaan rambut dan kulit kepala, tetapi bukan doktor perubatan kecuali memiliki ijazah perubatan dan berdaftar dengan Majlis Perubatan Malaysia.",
+        },
+        {
+          q: "Berapa lama boleh tunggu sebelum jumpa doktor?",
+          a: "Jika gugur sangat banyak, mendadak atau anda tidak sihat, jangan tunggu. Rambut gugur selepas bersalin, sakit atau tekanan selalunya reda dalam enam bulan. Jumpa doktor am jika lebih lama.",
+        },
+        {
+          q: "Adakah doktor Kaiteki pakar dermatologi?",
+          a: "Tidak. Mereka doktor berdaftar yang mengamalkan perubatan estetik. Jika kulit kepala anda memerlukan pakar dermatologi, kami akan meminta anda berjumpa pakar tersebut.",
+        },
+      ],
+    },
+    {
+      // kt143, see the English entry for sources. Published 1 January 2027; doctor review
+      // pending.
+      slug: "tear-trough-filler",
+      image: "https://cdn.kaiteki.my/blog/tear-trough-filler/tear-trough-filler-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang wanita dari sudut tiga suku, dengan alur dari sudut dalam setiap mata ke arah pipi diwarnakan merah jambu",
+      title: "Filler bawah mata: siapa yang sesuai, risikonya dan pilihan lain",
+      seoTitle: "Filler Bawah Mata: Siapa Sesuai & Risikonya | Kaiteki",
+      description:
+        "Filler bawah mata sesuai untuk lekuk sebenar, bukan eyebag atau kulit gelap. Siapa yang patut elak, risiko termasuk penglihatan, dan pilihan selain filler.",
+      category: "Device & Injectables",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      publishedAt: "2027-01-01",
+      readingMinutes: 5,
+      leadAnswer:
+        "Filler bawah mata sesuai untuk orang yang benar-benar ada lekuk, kulitnya tegang dan matanya tidak mudah sembap. Ia tidak merawat eyebag, pigmen atau kulit kendur, dan boleh memburukkan sembap. Lebam dan bengkak biasa berlaku. Jarang-jarang, filler menyekat salur darah dan merosakkan kulit atau penglihatan, iaitu satu kecemasan.",
+      concerns: ["dark-eye-circles"],
+      treatments: ["dermal-fillers", "skin-booster", "panda-eye-treatment"],
+      technology: ["restylane", "belotero", "deusaderm"],
+      faqs: [
+        {
+          q: "Berapa lama filler bawah mata bertahan?",
+          a: "Sangat berbeza. Pada sesetengah orang ia berkurang dalam kira-kira setahun, pada yang lain ia masih ada lama selepas itu. Sebab itu doktor memeriksa baki yang tinggal sebelum menambah.",
+        },
+        {
+          q: "Bolehkah filler membuat eyebag lebih teruk?",
+          a: "Boleh. Gel menarik air, jadi kawasan itu boleh nampak lebih sembap, kadangkala berminggu-minggu atau berbulan-bulan kemudian. Ia lebih mungkin jika kelopak anda memang bengkak waktu pagi. Filler asid hialuronik boleh dilarutkan jika ia berlaku.",
+        },
+        {
+          q: "Adakah filler menghilangkan lingkaran gelap bawah mata?",
+          a: "Hanya bahagian yang merupakan bayang daripada lekuk. Pigmen coklat dan salur darah kekal sama, dan mungkin lebih jelas apabila bayang sudah berkurang.",
+        },
+        {
+          q: "Bolehkah filler bawah mata menyebabkan buta?",
+          a: "Ia sangat jarang, tetapi pernah dilaporkan dengan filler di pelbagai bahagian muka. Sebarang perubahan penglihatan semasa atau selepas rawatan ialah kecemasan. Jika anda masih di klinik, beritahu doktor serta-merta. Jika sudah pulang, pergi ke jabatan kecemasan hospital serta-merta.",
+        },
+        {
+          q: "Umur berapa sesuai untuk filler bawah mata?",
+          a: "Ia untuk orang dewasa sahaja. Selepas itu, bentuk kawasan lebih penting daripada umur. Ada yang mewarisi lekuk sejak 20-an. Apabila usia meningkat, kulit kendur dan eyebag lebih biasa, jadi lebih sedikit orang yang sesuai.",
+        },
+      ],
+    },
+    {
+      // kt149, see the English entry for sources. Published 1 January 2027; doctor review
+      // pending.
+      slug: "keloid-scar-treatment-malaysia",
+      image: "https://cdn.kaiteki.my/blog/keloid-scar-treatment-malaysia/keloid-scar-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang lelaki memandang parut timbul di bahunya, dengan kawasan sekelilingnya diwarnakan merah jambu",
+      title: "Parut keloid: kenapa ia tumbuh semula dan pilihan rawatan",
+      seoTitle: "Parut Keloid: Punca & Pilihan Rawatan | Kaiteki",
+      description:
+        "Kenapa parut keloid tumbuh semula, cara bezakan keloid dengan parut timbul biasa, dan apa yang suntikan, silikon, laser dan pembedahan boleh lakukan.",
+      category: "Skin Concerns",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      publishedAt: "2027-01-01",
+      readingMinutes: 4,
+      leadAnswer:
+        "Parut keloid tumbuh semula kerana kecenderungannya ada pada kulit, jadi luka baharu boleh memulakan keloid lain. Rawatan boleh meratakan dan mengurangkan gatal, tetapi tidak menjamin ia tidak kembali. Suntikan steroid selalunya dicuba dahulu, bersama silikon atau tekanan. Pembedahan sahaja berisiko tinggi tumbuh semula. Dapatkan pemeriksaan awal bagi keloid yang kecil dan baharu.",
+      concerns: ["acne-scars", "skin-tags-moles"],
+      faqs: [
+        {
+          q: "Parut keloid boleh hilang ke?",
+          a: "Jarang hilang sendiri, dan tiada rawatan yang menjamin ia tidak kembali. Banyak keloid boleh diratakan dan dikurangkan gatalnya, dan ada yang kekal begitu bertahun-tahun.",
+        },
+        {
+          q: "Bahaya ke kalau keloid dibiarkan?",
+          a: "Keloid yang telah disahkan tidak berbahaya. Ia mungkin terus membesar berbulan-bulan atau bertahun-tahun, kemudian berhenti. Ada yang kekal gatal atau sakit, dan yang besar di atas sendi boleh menyukarkan pergerakan.",
+        },
+        {
+          q: "Suntikan keloid sakit ke?",
+          a: "Boleh terasa sakit kerana parutnya padat. Krim kebas atau penyejukan boleh digunakan dahulu. Biasanya beberapa suntikan dibuat selang beberapa minggu.",
+        },
+        {
+          q: "Boleh ke tindik telinga semula jika pernah dapat keloid?",
+          a: "Lebih baik tidak. Orang yang pernah mendapat keloid lebih mudah mendapat yang baharu, dan cuping telinga ialah tempat yang biasa.",
+        },
+        {
+          q: "Adakah keloid sejenis kanser?",
+          a: "Tidak. Namun beberapa ketumbuhan kulit boleh kelihatan sepertinya. Dapatkan pemeriksaan jika ia berdarah, menjadi luka, cepat membesar atau muncul tanpa kecederaan.",
+        },
+      ],
+    },
+    {
+      // kt148, see the English entry for sources. Published 1 January 2027; doctor review
+      // pending.
+      slug: "botulinum-toxin-by-area",
+      image: "https://cdn.kaiteki.my/blog/botulinum-toxin-by-area/upper-face-lines-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang wanita dengan kedut di dahi. Dahi, ruang antara kening dan hujung luar mata diwarnakan merah jambu",
+      title: "Toksin botulinum mengikut kawasan: kedut dahi, antara kening dan hujung mata",
+      seoTitle: "Toksin Botulinum: Kedut Dahi & Hujung Mata | Kaiteki",
+      description:
+        "Bagaimana toksin botulinum dirancang untuk kedut dahi, garis antara kening dan kedut hujung mata: otot yang terlibat, risikonya, dan bila ia tidak membantu.",
+      category: "Device & Injectables",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      publishedAt: "2027-01-01",
+      readingMinutes: 4,
+      leadAnswer:
+        "Di bahagian atas muka, toksin botulinum digunakan untuk kedut dahi, garis antara kening dan kedut hujung mata. Ia melemahkan otot di sebaliknya, jadi ia sesuai untuk kedut yang muncul semasa bergerak. Doktor merancang kawasan ini bersama kerana merawat dahi sahaja boleh membuat kening terasa berat. Ia ubat preskripsi.",
+      concerns: ["fine-lines-wrinkles"],
+      treatments: ["botulinum-toxin", "dermal-fillers", "skin-booster"],
+      faqs: [
+        {
+          q: "Boleh ke rawat kedut hujung mata sahaja?",
+          a: "Selalunya boleh. Otot itu bekerja agak berasingan daripada dahi. Doktor melihat cara anda senyum dahulu, kerana rawatan yang terlalu rendah di pipi boleh mengubah senyuman.",
+        },
+        {
+          q: "Adakah kening saya akan jatuh selepas rawatan dahi?",
+          a: "Kening boleh terasa berat untuk seketika jika otot dahi dilemahkan terlalu banyak, atau jika kening anda memang rendah. Ia hilang dalam beberapa minggu. Merancang dahi dan kawasan antara kening bersama-sama mengurangkan kemungkinannya.",
+        },
+        {
+          q: "Kedut jadi lebih teruk ke kalau berhenti?",
+          a: "Tidak. Pergerakan kembali dan kedut menjadi seperti yang sepatutnya. Rawatan tidak menjadikannya lebih dalam.",
+        },
+        {
+          q: "Berapa kerap bahagian atas muka boleh dirawat?",
+          a: "Tidak lebih kerap daripada kira-kira setiap tiga bulan, dan ramai yang menunggu lebih lama. Doktor menentukan selepas melihat berapa banyak pergerakan sudah kembali.",
+        },
+        {
+          q: "Apa beza toksin botulinum dengan filler untuk kedut?",
+          a: "Toksin botulinum melemahkan otot, jadi ia untuk kedut yang muncul semasa bergerak. Filler ialah gel yang menambah isi, jadi ia untuk lekuk dan lipatan. Risikonya juga berbeza.",
+        },
+      ],
+    },
+    {
+      // kt151, see the English entry for sources. Published 1 January 2027; doctor review
+      // pending.
+      slug: "profhilo",
+      title: "Profhilo: apa yang dijangka minggu demi minggu, dan beza dengan Structura",
+      seoTitle: "Profhilo: Apa Itu, Hasil & Beza Structura | Kaiteki",
+      description:
+        "Apa itu suntikan Profhilo untuk kulit kering atau sedikit longgar, apa yang dijangka dari hari pertama hingga bulan ketiga, beza Structura dan risikonya.",
+      category: "Device & Injectables",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      publishedAt: "2027-01-01",
+      readingMinutes: 4,
+      leadAnswer:
+        "Profhilo ialah suntikan asid hialuronik yang merebak di dalam kulit untuk kelembapan dan kulit yang sedikit longgar. Bonjol kecil reda dalam kira-kira sehari, kunjungan kedua selepas sebulan, dan perubahannya dinilai pada bulan kedua atau ketiga. Ia tidak mengisi lekuk atau mengangkat kulit kendur. Hasil berbeza antara individu.",
+      concerns: ["fine-lines-wrinkles", "aging"],
+      treatments: ["skin-booster"],
+      technology: ["profhilo"],
+      faqs: [
+        {
+          q: "Profhilo ialah filler ke?",
+          a: "Bukan dalam erti kata biasa. Kedua-duanya asid hialuronik, tetapi filler ialah gel yang mengekalkan bentuk untuk menambah isi. Profhilo merebak dan digunakan untuk kualiti kulit.",
+        },
+        {
+          q: "Sakit ke suntikan Profhilo?",
+          a: "Kebanyakan orang berasa pedih sekejap di setiap titik, kira-kira lima di setiap belah. Krim kebas boleh disapu dahulu. Rasa sakit biasanya hilang dalam sehari dua.",
+        },
+        {
+          q: "Boleh terus kerja selepas Profhilo?",
+          a: "Biasanya boleh, jika anda tidak kisah dengan bonjol kecil dan mungkin lebam untuk sehari dua. Elakkan senaman berat, sauna dan menggosok muka mengikut tempoh yang doktor nasihatkan.",
+        },
+        {
+          q: "Profhilo Structura untuk apa?",
+          a: "Untuk sokongan yang mula berkurang di sisi muka, di hadapan telinga. Ia lebih pekat daripada Profhilo dan diletakkan lebih dalam. Ia bukan untuk lekuk yang dalam atau banyak kulit berlebihan.",
+        },
+        {
+          q: "Boleh buat Profhilo jika sudah ada filler?",
+          a: "Selalunya boleh, tetapi doktor perlu tahu di mana filler itu, jenisnya dan bila ia dibuat. Kedua-duanya biasanya dirancang untuk kawasan atau hari yang berbeza.",
+        },
+      ],
+    },
+    {
+      // kt154, see the English entry for sources. Published 1 January 2027; doctor review
+      // pending.
+      slug: "skin-bumps",
+      title: "Bintik kecil di muka tapi bukan jerawat: apa jenisnya?",
+      seoTitle: "Bintik Kecil di Muka Bukan Jerawat: Apa Dia? | Kaiteki",
+      description:
+        "Bintik kecil di muka tapi bukan jerawat? Kenal pasti mengikut kawasan, rasa dan gatal: milia, liang tersumbat, yis, ruam panas, ketuat, dan bila perlu doktor.",
+      category: "Skin Concerns",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      publishedAt: "2027-01-01",
+      readingMinutes: 5,
+      leadAnswer:
+        "Bintik kecil di muka yang bukan jerawat selalunya liang pori tersumbat, milia, ruam panas atau folikulitis yis. Titik putih yang keras di sekeliling mata biasanya milia. Bintik gatal yang sama saiz di dahi biasanya kerana yis. Jumpa doktor untuk mana-mana bintik yang membesar, berdarah, berkilat seperti mutiara atau tidak sembuh.",
+      concerns: ["acne", "skin-tags-moles"],
+      faqs: [
+        {
+          q: "Kenapa tiba-tiba banyak bintik kecil di muka?",
+          a: "Biasanya ada pencetusnya: panas dan peluh, produk baharu, pelitup muka, antibiotik atau krim steroid. Kembali kepada rutin yang ringkas, dan jumpa doktor jika ia merebak, gatal atau tidak reda dalam dua minggu.",
+        },
+        {
+          q: "Macam mana rupa fungal acne?",
+          a: "Banyak bintik kecil yang hampir sama saiz, selalunya gatal, di dahi, garis rambut, dada atau belakang, dengan sedikit atau tiada blackhead. Ia berpunca daripada yis dalam folikel rambut dan memerlukan rawatan antikulat, bukan krim jerawat.",
+        },
+        {
+          q: "Boleh picit bintik kecil di muka ke?",
+          a: "Lebih baik jangan. Kebanyakannya tiada apa untuk dikeluarkan, dan memicit boleh menyebabkan jangkitan, parut atau kesan gelap yang kekal berbulan-bulan.",
+        },
+        {
+          q: "Bintik kecil di muka boleh hilang sendiri?",
+          a: "Ada yang boleh. Ruam panas hilang dalam beberapa hari apabila badan sejuk, dan milia mungkin hilang dalam beberapa minggu hingga bulan. Syringoma dan kelenjar minyak yang membesar biasanya kekal, manakala ketuat boleh hilang dengan masa.",
+        },
+        {
+          q: "Bolehkah bintik kecil di muka menjadi tanda kanser kulit?",
+          a: "Jarang, tetapi boleh. Perhatikan satu bintik yang berkilat seperti mutiara, membesar, mudah berdarah atau ada luka yang tidak sembuh, dan dapatkan pemeriksaan segera.",
+        },
+      ],
+    },
+    {
+      // kt150, see the English entry for sources. Published 1 January 2027; doctor review
+      // pending.
+      slug: "mounjaro",
+      title: "Mounjaro: apa itu, siapa yang tidak boleh guna, dan kesan sampingan",
+      seoTitle: "Apa Itu Mounjaro? Kesan Sampingan dan Risiko | Kaiteki",
+      description:
+        "Maklumat tentang Mounjaro (tirzepatide) di Malaysia: cara ia berfungsi, siapa yang menentukan, siapa yang tidak boleh guna, kesan sampingan dan tanda kecemasan.",
+      category: "Weight & Wellness",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      hideBooking: true,
+      publishedAt: "2027-01-01",
+      readingMinutes: 4,
+      leadAnswer:
+        "Mounjaro ialah nama jenama tirzepatide, suntikan mingguan yang memerlukan preskripsi doktor. Ia digunakan untuk diabetes jenis 2 dan, bagi sesetengah orang dewasa, untuk pengurusan berat badan bersama perubahan pemakanan dan aktiviti. Ia tidak sesuai untuk semua orang. Kesan sampingan pada perut kerap berlaku, dan sakit perut teruk atau hilang penglihatan tiba-tiba memerlukan rawatan hospital.",
+      faqs: [
+        {
+          q: "Adakah Mounjaro berdaftar di Malaysia?",
+          a: "Ya. Ia ubat preskripsi, jadi doktor berdaftar perlu memeriksa anda dahulu. Anda boleh menyemak nombor MAL mana-mana produk di laman web NPRA.",
+        },
+        {
+          q: "Mounjaro sama dengan insulin ke?",
+          a: "Tidak. Kedua-duanya disuntik di bawah kulit, tetapi tirzepatide bertindak pada reseptor hormon usus. Jika digunakan bersama insulin atau sesetengah pil diabetes, risiko gula darah rendah lebih tinggi, jadi doktor mungkin perlu melaraskan ubat itu.",
+        },
+        {
+          q: "Apakah kesan sampingan Mounjaro yang paling serius?",
+          a: "Kesan serius jarang berlaku. Antaranya keradangan pankreas, masalah pundi hempedu, alahan teruk, kerosakan buah pinggang akibat kekurangan air, dan hilang penglihatan tiba-tiba. Sakit perut teruk, perubahan penglihatan mendadak atau sukar bernafas perlu rawatan kecemasan.",
+        },
+        {
+          q: "Boleh guna Mounjaro kalau hanya mahu turun beberapa kilogram?",
+          a: "Itu sahaja biasanya bukan alasan untuk memberi preskripsi. Doktor melihat berat, kesihatan dan risiko anda. Perubahan makanan, aktiviti atau tidur, atau tiada rawatan, mungkin lebih sesuai.",
+        },
+        {
+          q: "Boleh ambil Mounjaro semasa mengandung atau menyusu?",
+          a: "Ia tidak digunakan semasa mengandung, dan perlu dihentikan sekurang-kurangnya satu bulan sebelum cuba mengandung. Jika menyusu, tanya doktor dahulu. Jika anda mendapati diri mengandung semasa menggunakannya, hubungi doktor segera.",
+        },
+      ],
+    },
+    {
+      // kt135, see the English entry for sources. Published 1 January 2027; doctor review
+      // pending.
+      slug: "rejuran-healer",
+      title: "Apa itu Rejuran Healer? Fungsi, jenis dan siapa yang tidak sesuai",
+      seoTitle: "Apa Itu Rejuran Healer? Fungsi dan Jenis | Kaiteki",
+      description:
+        "Apa itu Rejuran Healer? Fungsi suntikan DNA salmon, beza jenis Rejuran Healer, HB, i dan S, siapa yang perlu mengelaknya, serta keadaan kulit selepas suntikan.",
+      category: "Device & Injectables",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      publishedAt: "2027-01-01",
+      readingMinutes: 4,
+      leadAnswer:
+        "Rejuran Healer ialah skin booster daripada DNA salmon yang ditulenkan, disuntik sedikit demi sedikit ke dalam kulit. Ia digunakan untuk garis halus, tekstur kasar dan pelindung kulit yang lemah, dan perubahannya perlahan. HB menambah asid hialuronik, i untuk kulit nipis dekat mata, dan S untuk parut jerawat yang cetek. Ia mungkin tidak sesuai jika anda alah kepada ikan atau mengandung.",
+      concerns: ["fine-lines-wrinkles", "enlarged-pores", "acne-scars"],
+      treatments: ["skin-booster"],
+      technology: ["rejuran"],
+      faqs: [
+        {
+          q: "Berapa lama kesan Rejuran bertahan?",
+          a: "Tiada tempoh yang tetap. Perubahan muncul dalam beberapa minggu dan berkurang apabila kulit terus menua. Ramai orang membuat beberapa sesi, kemudian satu sesi ulangan setiap beberapa bulan jika doktor rasa berbaloi.",
+        },
+        {
+          q: "Suntikan Rejuran sakit ke?",
+          a: "Ia terasa pedih walaupun dengan krim kebas, kerana banyak suntikan kecil. Bawah mata dan atas bibir biasanya paling sensitif. HB mengandungi ubat bius setempat.",
+        },
+        {
+          q: "Boleh buat Rejuran kalau alah makanan laut?",
+          a: "Beritahu doktor dahulu. Rejuran berasal daripada salmon, jadi orang yang alah kepada ikan biasanya dinasihatkan supaya tidak menjalaninya. Alahan udang atau ketam ialah alahan yang berbeza, tetapi doktor mungkin tetap menasihatkan supaya tidak menjalaninya. Jangan teruskan sebelum hal ini dibincangkan.",
+        },
+        {
+          q: "Rejuran boleh hilangkan parut jerawat?",
+          a: "Ia mungkin melembutkan lekuk yang cetek, dan Rejuran S dibuat untuk tujuan itu. Parut dalam atau sempit biasanya memerlukan rawatan lain mengikut jenis parut.",
+        },
+        {
+          q: "Rejuran sama dengan filler?",
+          a: "Tidak. Filler menambah isi padu dan boleh mengubah bentuk. Rejuran bertujuan memperbaiki kulit itu sendiri dan tidak mengisi bahagian cengkung.",
+        },
+      ],
+    },
+    {
+      // kt138, see the English entry for sources. Published 1 January 2027; doctor review
+      // pending.
+      slug: "accutane-malaysia",
+      title: "Accutane di Malaysia: siapa boleh beri, kesan sampingan dan bahaya",
+      seoTitle: "Accutane Malaysia: Kesan Sampingan & Preskripsi | Kaiteki",
+      description:
+        "Ubat jerawat Accutane (isotretinoin) di Malaysia: untuk jerawat jenis apa, kenapa hanya pakar kulit boleh memberinya, kesan sampingan dan larangan mengandung.",
+      category: "Skin Concerns",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      hideBooking: true,
+      publishedAt: "2027-01-01",
+      readingMinutes: 4,
+      leadAnswer:
+        "Accutane ialah jenama isotretinoin, kapsul preskripsi untuk jerawat teruk yang tidak reda dengan rawatan lain. Di Malaysia, hanya pakar kulit boleh memberi preskripsinya. Ia tidak boleh diambil semasa mengandung. Bibir dan kulit kering sangat biasa. Ujian darah, pemeriksaan emosi dan pencegahan kehamilan ialah sebahagian daripada rawatan.",
+      concerns: ["acne", "acne-scars"],
+      faqs: [
+        {
+          q: "Boleh beli Accutane tanpa preskripsi di Malaysia?",
+          a: "Tidak boleh. Isotretinoin ialah ubat preskripsi, dan hanya pakar kulit boleh memberinya untuk penyakit kulit. Kapsul yang dijual dalam talian tanpa preskripsi mungkin palsu atau tidak selamat untuk anda.",
+        },
+        {
+          q: "Berapa lama perlu makan Accutane?",
+          a: "Biasanya beberapa bulan. Pakar kulit menentukan tempohnya mengikut keadaan kulit, kesan sampingan dan ujian darah. Kulit boleh terus bertambah baik beberapa minggu selepas kapsul terakhir.",
+        },
+        {
+          q: "Jerawat boleh datang balik selepas Accutane?",
+          a: "Boleh. Ramai orang bebas jerawat untuk tempoh yang lama, tetapi ada yang memerlukan rawatan lagi. Tanya pakar kulit apa yang perlu digunakan selepas itu.",
+        },
+        {
+          q: "Selamatkah Accutane untuk lelaki yang mahu anak?",
+          a: "Nasihat semasa menyatakan jumlahnya dalam air mani terlalu sedikit untuk membahayakan bayi. Jangan berkongsi kapsul atau menderma darah semasa rawatan dan sebulan selepasnya, dan tanya pakar kulit jika anda risau.",
+        },
+        {
+          q: "Siapa yang boleh memberi preskripsi Accutane di Malaysia?",
+          a: "Untuk penyakit kulit, hanya pakar kulit dalam Daftar Pakar Kebangsaan, atau pakar kulit di fasiliti kesihatan kerajaan. Semak nama pakar itu dalam daftar sebelum membuat temu janji. Doktor am boleh merujuk anda ke klinik kulit kerajaan.",
+        },
       ],
     },
   ],

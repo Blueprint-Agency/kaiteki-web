@@ -86,11 +86,14 @@ export function AskCta({
   heading,
   body,
   topic,
+  message,
   label = "Ask a doctor on WhatsApp",
 }: {
   heading: string;
   body: string;
   topic?: string;
+  /** The whole pre-filled message, for 中文 and BM posts: `topic` alone is wrapped in English. */
+  message?: string;
   label?: string;
 }) {
   return (
@@ -100,9 +103,8 @@ export function AskCta({
       <div className="mt-5">
         <WhatsAppButton
           href={waLink(
-            topic
-              ? `Hi Kaiteki, I'd like a free consultation about ${topic}.`
-              : undefined,
+            message ??
+              (topic ? `Hi Kaiteki, I'd like a free consultation about ${topic}.` : undefined),
           )}
           label={label}
           position="mid"
