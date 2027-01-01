@@ -39,8 +39,8 @@ export const blogUi: Record<NonDefaultLocale, BlogUi> = {
     blog: "医美知识",
     indexTitle: "医美知识：皮肤问题与疗程解说 | Kaiteki",
     indexDescription:
-      "由 Kaiteki 医生撰写与审阅的医美知识：皮肤问题成因、疗程差异、术后护理与注意事项。WhatsApp 预约免费咨询。",
-    indexIntro: "由我们的医生撰写与审阅，帮助你在咨询前先了解皮肤问题与疗程。",
+      "Kaiteki 的医美知识：皮肤问题成因、疗程差异、术后护理与注意事项。WhatsApp 预约免费咨询。",
+    indexIntro: "帮助你在咨询前先了解皮肤问题与疗程，包括多数诊所网页没有说的部分。经医生审阅的文章，会显示医生的名字。",
     onThisPage: "本页内容",
     minRead: "{n} 分钟阅读",
     commonQuestions: "常见问题",
@@ -71,9 +71,9 @@ export const blogUi: Record<NonDefaultLocale, BlogUi> = {
     blog: "Panduan Kulit",
     indexTitle: "Panduan Kulit & Rawatan Estetik | Kaiteki",
     indexDescription:
-      "Artikel dalam Bahasa Melayu yang ditulis dan disemak oleh doktor Kaiteki: punca masalah kulit, beza rawatan dan penjagaan selepas rawatan. Konsultasi percuma.",
+      "Artikel Kaiteki dalam Bahasa Melayu: punca masalah kulit, beza rawatan, apa yang rawatan tidak boleh buat, dan penjagaan selepas rawatan. Konsultasi percuma.",
     indexIntro:
-      "Ditulis dan disemak oleh doktor kami, supaya anda faham masalah kulit dan pilihan rawatan sebelum konsultasi.",
+      "Supaya anda faham masalah kulit dan pilihan rawatan sebelum konsultasi, termasuk perkara yang jarang disebut di laman klinik. Jika doktor telah menyemak sesuatu artikel, namanya dipaparkan.",
     onThisPage: "Kandungan",
     minRead: "{n} min bacaan",
     commonQuestions: "Soalan lazim",

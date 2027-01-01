@@ -34,7 +34,7 @@ const HUB_TITLE = "Skin & Aesthetic Blog | Kaiteki Malaysia";
 // description is advertising copy (docs/02 §8) — so this describes the writing,
 // not the results.
 const HUB_DESCRIPTION =
-  "Treatments, devices and skin concerns explained by the MMC-registered doctors at Kaiteki. Plain-English guides written to help you ask better questions at consultation.";
+  "Treatments, devices and skin concerns explained in plain English by Kaiteki in Malaysia. Guides written to help you ask better questions at your consultation.";
 
 export function hubPage(raw?: string): number {
   return raw === undefined ? 1 : pageParam(raw, hubPosts().length);
@@ -46,7 +46,7 @@ export function hubMetadata(page: number): Metadata {
     title: page > 1 ? `Skin & Aesthetic Blog${suffix} | Kaiteki Malaysia` : HUB_TITLE,
     description:
       page > 1
-        ? `More doctor-written guides to treatments, devices and skin concerns from Kaiteki${suffix}.`
+        ? `More guides to treatments, devices and skin concerns from Kaiteki${suffix}.`
         : HUB_DESCRIPTION,
     path: page > 1 ? `/blog/page/${page}` : "/blog",
   });
@@ -73,9 +73,9 @@ export function BlogHubPage({ page }: { page: number }) {
 
       <PageHeader
         crumbs={page > 1 ? [{ label: "Blog", href: "/blog" }, { label: `Page ${page}` }] : [{ label: "Blog" }]}
-        eyebrow={page > 1 ? `Page ${page}` : "Written by our doctors"}
+        eyebrow={page > 1 ? `Page ${page}` : "From Kaiteki"}
         title="Skin &amp; Aesthetic Blog"
-        description="What a treatment actually does, who it suits, and what it cannot do. Every article is written and reviewed by an MMC-registered doctor at Kaiteki, including the parts most clinic pages leave out."
+        description="What a treatment actually does, who it suits, and what it cannot do. We include the parts most clinic pages leave out. Where a doctor has reviewed an article, their name is shown on it."
       />
 
       <BlogListing all={all} page={page} basePath="/blog" featured={featured} />
@@ -86,9 +86,8 @@ export function BlogHubPage({ page }: { page: number }) {
           <p className="mt-3 leading-relaxed text-ink-700">
             Aesthetic content online tends to oversell. We would rather tell you what a treatment
             realistically does, how many sessions it usually takes, who it is not appropriate for,
-            and where a different option would serve you better. Every article carries the name and
-            MMC registration of the doctor who wrote it, so you know exactly whose judgement you are
-            reading.
+            and where a different option would serve you better. Each article says who wrote it, and
+            where a doctor has reviewed it, their name is shown.
           </p>
           <p className="mt-3 leading-relaxed text-ink-700">
             Articles are general information, not medical advice. Nothing here replaces an
@@ -147,7 +146,7 @@ function categoryCopy(category: string, count: number, page: number) {
   const suffix = pageSuffix(page, count);
   return {
     title: `${category} Articles${suffix} | Kaiteki Blog`,
-    description: `${count} article${count === 1 ? "" : "s"} on ${category.toLowerCase()}, written and medically reviewed by the MMC-registered doctors at Kaiteki Skin Aesthetic Clinic${suffix ? `.${suffix}` : "."}`,
+    description: `${count} article${count === 1 ? "" : "s"} on ${category.toLowerCase()} from Kaiteki Skin Aesthetic Clinic in Malaysia, with the parts most clinic pages leave out${suffix ? `.${suffix}` : "."}`,
   };
 }
 

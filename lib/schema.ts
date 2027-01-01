@@ -29,7 +29,6 @@ export function organizationNode() {
     // docs/02 §3 lists telephone as a P1 Organization property. The clinic is
     // WhatsApp-only, so the WhatsApp line IS the published contact number.
     telephone: `+${WHATSAPP_NUMBER}`,
-    medicalSpecialty: "Dermatology",
     areaServed: { "@type": "Country", name: "Malaysia" },
     address: { "@type": "PostalAddress", addressCountry: "MY" },
     sameAs: [site.instagram, site.facebook],
@@ -338,6 +337,16 @@ function personNode(d: { fullName: string; slug?: string; credentials?: string; 
 
 type PostPerson = Parameters<typeof personNode>[0];
 
+/** Byline of a post the clinic publishes in its own name (Post.authorName). */
+export const CLINIC_AUTHOR = "Kaiteki Skin Aesthetic Clinic";
+
+/** The clinic is an organisation, never a Person with a medical type. */
+function authorNode(a: PostPerson) {
+  return a.fullName === CLINIC_AUTHOR
+    ? { "@type": "Organization", "@id": orgId, name: CLINIC_AUTHOR, url: site.url }
+    : personNode(a);
+}
+
 /**
  * A /blog article. Typed BlogPosting *and* MedicalWebPage: the content is
  * editorial (BlogPosting is what Google's article guidance reads) but the
@@ -356,6 +365,7 @@ export function blogPostingGraph({
   dateModified,
   author,
   reviewer,
+  reviewPending,
   section,
   inLanguage = "en-MY",
   blogPath = "/blog",
@@ -371,6 +381,8 @@ export function blogPostingGraph({
   dateModified?: string;
   author: PostPerson;
   reviewer?: PostPerson;
+  /** No doctor has read the text yet: emit no review date (Post.reviewPending). */
+  reviewPending?: boolean;
   /** Blog category, emitted as articleSection. */
   section: string;
   /** BCP 47 language of this render (lib/i18n localeMeta.bcp47). */
@@ -396,8 +408,8 @@ export function blogPostingGraph({
     isPartOf: { "@id": `${site.url}${blogPath}#blog` },
     datePublished,
     dateModified: modified,
-    lastReviewed: modified,
-    author: personNode(author),
+    ...(reviewPending ? {} : { lastReviewed: modified }),
+    author: authorNode(author),
     ...(reviewer ? { reviewedBy: personNode(reviewer) } : {}),
     publisher: { "@id": orgId },
   };

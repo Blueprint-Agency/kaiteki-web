@@ -44,6 +44,7 @@ export function ReviewByline({
   photo,
   href,
   label = "Medically reviewed",
+  byAuthor = false,
 }: {
   doctorName: string;
   mmc?: string;
@@ -51,10 +52,12 @@ export function ReviewByline({
   photo?: string;
   href?: string;
   label?: string;
+  /** The doctor wrote the post and nobody has reviewed it yet. */
+  byAuthor?: boolean;
 }) {
   const avatar = photo ? (
     <span className="relative size-11 shrink-0 overflow-hidden rounded-full bg-tint">
-      <Image src={photo} alt={`${doctorName}, medical reviewer at Kaiteki Skin Aesthetic Clinic`} fill sizes="44px" className="object-cover object-top" />
+      <Image src={photo} alt={byAuthor ? doctorName : `${doctorName}, medical reviewer at Kaiteki Skin Aesthetic Clinic`} fill sizes="44px" className="object-cover object-top" />
     </span>
   ) : (
     <span className="flex size-11 shrink-0 items-center justify-center rounded-full bg-tint text-accent">

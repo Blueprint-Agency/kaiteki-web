@@ -166,7 +166,11 @@ export async function BlogLocalePost({ locale, slug }: { locale: NonDefaultLocal
   const ui = blogUi[locale];
   const author = doctorBySlug(post.author);
   // The signer from the ledger, never the data file's intention.
-  const review = localeReviewer(locale, postPath(slug));
+  // A post no doctor has read keeps its "written by" byline even after the ledger is
+  // signed to publish it (Post.reviewPending).
+  // Nor does the author stand in for a reviewer: the post must name one.
+  const review =
+    post.reviewPending || !post.reviewedBy ? undefined : localeReviewer(locale, postPath(slug));
   const headings = await postHeadings(slug, locale);
   const { default: Body } = await import(`@/content/blog/${locale}/${slug}.mdx`);
 
@@ -208,6 +212,7 @@ export async function BlogLocalePost({ locale, slug }: { locale: NonDefaultLocal
           section: ui.categories[post.category],
           author: author ?? { fullName: post.authorName ?? "Kaiteki" },
           reviewer: review?.doctor,
+          reviewPending: !review,
           inLanguage: localeMeta[locale].bcp47,
           blogPath: localePath(locale, "/blog"),
         })}
@@ -232,6 +237,22 @@ export async function BlogLocalePost({ locale, slug }: { locale: NonDefaultLocal
               <h1 className="mt-4 font-display text-[1.75rem] font-medium leading-[1.2] tracking-tight text-espresso sm:text-[2.75rem]">
                 {post.title}
               </h1>
+              {!author && post.authorName && (
+                <p className="ledger mt-6">{ui.writtenBy} {post.authorName}</p>
+              )}
+              {!review && author && (
+                <div className="mt-6 max-w-md">
+                  <ReviewByline
+                    doctorName={author.fullName}
+                    mmc={author.mmc}
+                    date={date(locale, post.updatedAt ?? post.publishedAt)}
+                    photo={author.photo}
+                    href={lhref(locale, `/doctors/${author.slug}`)}
+                    label={ui.writtenBy}
+                    byAuthor
+                  />
+                </div>
+              )}
               {review && (
                 <div className="mt-6 max-w-md">
                   <ReviewByline
@@ -285,17 +306,19 @@ export async function BlogLocalePost({ locale, slug }: { locale: NonDefaultLocal
                 </section>
               )}
 
-              <section className="rounded-2xl border border-hairline bg-tint p-6 sm:p-8">
-                <h2 className="font-display text-xl font-medium text-espresso">{ui.bookHeading}</h2>
-                <p className="mt-2 leading-relaxed text-ink-700">{ui.bookBody}</p>
-                <div className="mt-5">
-                  <WhatsAppButton
-                    href={waLink(fmt(ui.waMessage, { title: post.title }))}
-                    label={ui.waLabel}
-                    position="bottom"
-                  />
-                </div>
-              </section>
+              {!post.hideBooking && (
+                <section className="rounded-2xl border border-hairline bg-tint p-6 sm:p-8">
+                  <h2 className="font-display text-xl font-medium text-espresso">{ui.bookHeading}</h2>
+                  <p className="mt-2 leading-relaxed text-ink-700">{ui.bookBody}</p>
+                  <div className="mt-5">
+                    <WhatsAppButton
+                      href={waLink(fmt(ui.waMessage, { title: post.title }))}
+                      label={ui.waLabel}
+                      position="bottom"
+                    />
+                  </div>
+                </section>
+              )}
 
               {nextSteps.length > 0 && (
                 <section className="rounded-2xl border border-hairline bg-surface p-6 sm:p-8">
@@ -322,7 +345,11 @@ export async function BlogLocalePost({ locale, slug }: { locale: NonDefaultLocal
               <div className="space-y-6 px-2">
                 <Ledger
                   rows={[
-                    ...(author ? [{ label: ui.writtenBy, value: reviewerByline(author) }] : []),
+                    ...(author
+                      ? [{ label: ui.writtenBy, value: reviewerByline(author) }]
+                      : post.authorName
+                        ? [{ label: ui.writtenBy, value: post.authorName }]
+                        : []),
                     ...(review && review.doctor.slug !== author?.slug
                       ? [{ label: ui.reviewedBy, value: reviewerByline(review.doctor) }]
                       : []),
@@ -330,7 +357,7 @@ export async function BlogLocalePost({ locale, slug }: { locale: NonDefaultLocal
                     ...(review ? [{ label: ui.lastReviewed, value: date(locale, review.date) }] : []),
                   ]}
                 />
-                <Disclaimer locale={locale} />
+                <Disclaimer locale={locale} medicine={post.hideBooking} />
               </div>
             </div>
           </article>

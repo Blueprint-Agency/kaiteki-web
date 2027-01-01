@@ -659,8 +659,7 @@ export type PostCategory =
  * so long-form prose keeps inline links, tables and emphasis.
  *
  * YMYL note: `author` and `reviewedBy` are doctor slugs from content/data/doctors.
- * Every post carries a named, MMC-registered medical author — the E-E-A-T signal
- * Google's health guidance leans on (docs/02 §5).
+ * A post no doctor has agreed to put their name to carries `authorName`, the clinic.
  */
 export interface Post {
   slug: string;
@@ -685,8 +684,14 @@ export interface Post {
   /** Byline for a legacy author with no doctor profile (e.g. "Dr Lee Jin").
    *  Shown as plain text: no profile link, photo or MMC number to show. */
   authorName?: string;
-  /** Doctor slug of the medical reviewer. Defaults to the author when unset. */
+  /** Doctor slug of the medical reviewer. Unset means nobody has reviewed the post, and
+   *  the page shows no reviewer: the author is never shown as one. */
   reviewedBy?: string;
+  /** No doctor has read this text yet. The page then shows "Written by", and neither
+   *  the byline, the ledger nor the JSON-LD claims a medical review, even once the
+   *  locale ledger is signed for publication. Remove it, and set `reviewedBy`, when a
+   *  doctor has read the post. */
+  reviewPending?: boolean;
   /** Information only: leave out the "Book a free consultation" block and its WhatsApp
    *  message. For a page on a prescription medicine, which a clinic may not advertise to
    *  the public, a booking prompt under the article reads as an offer of the medicine. */
