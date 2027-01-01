@@ -183,23 +183,6 @@ export const legacyPosts: Post[] = [
     "legacyPath": "/tips-to-slow-down-skin-ageing-with-preventive-aesthetic-treatments/"
   },
   {
-    "slug": "tips-to-reduce-belly-fat-without-surgery",
-    "title": "Tips to Reduce Belly Fat Without Surgery",
-    "description": "Struggling with stubborn belly fat? Learn causes, lifestyle tips, and effective non-surgical treatments like fat freezing, RF, and ultrasound safely.",
-    "category": "Weight & Wellness",
-    "tags": [
-      "Slimming",
-      "Slimming & Body Contouring"
-    ],
-    "image": "https://cdn.kaiteki.my/blog/tips-to-reduce-belly-fat-without-surgery/kaiteki-cover-1.png",
-    "imageAlt": "Tips and Treats to Reduce Belly Fat",
-    "author": "dr-jamie-gan",
-    "publishedAt": "2026-01-17",
-    "readingMinutes": 6,
-    "legacy": true,
-    "legacyPath": "/tips-to-reduce-belly-fat-without-surgery/"
-  },
-  {
     "slug": "profhilo-structura",
     "title": "Profhilo Structura: Rejuvenation That Goes Beyond the Skin",
     "description": "Profhilo Structura is an advanced injectable that improves skin firmness, hydration, and facial support for natural, subtle rejuvenation.",
@@ -236,23 +219,6 @@ export const legacyPosts: Post[] = [
     "readingMinutes": 2,
     "legacy": true,
     "legacyPath": "/pico-laser-vs-carbon-laser/"
-  },
-  {
-    "slug": "mounjaro",
-    "title": "Mounjaro: The New Weight Loss Injection",
-    "description": "Learn what Mounjaro is, how it helps weight loss, what to expect, side effects, who it suits, and cost and availability in Malaysia.",
-    "category": "Device & Injectables",
-    "tags": [
-      "Injectables"
-    ],
-    "image": "https://cdn.kaiteki.my/blog/mounjaro/mounjaro.jpg",
-    "imageAlt": "mounjaro injection",
-    "author": "dr-jacqueline-tan",
-    "publishedAt": "2025-10-19",
-    "updatedAt": "2025-10-31",
-    "readingMinutes": 3,
-    "legacy": true,
-    "legacyPath": "/mounjaro/"
   },
   {
     "slug": "onda-face-vs-ultherapy",
@@ -883,26 +849,6 @@ export const legacyPosts: Post[] = [
     "legacyPath": "/pico-laser/"
   },
   {
-    "slug": "keloid-scar-treatment-malaysia",
-    "title": "Keloid Scar Treatment Malaysia: Surgical Options",
-    "seoTitle": "Keloid Scar Treatment Malaysia: Surgical Options - Kaiteki Blog | Skin Care | Updates",
-    "description": "Explore the best keloid scar treatment options in Malaysia. Learn about the removal, treatment, and how Kaiteki Clinic can help.",
-    "category": "Skin Concerns",
-    "tags": [
-      "Acne Scars",
-      "Dermatology",
-      "Lasers",
-      "Skin Bumps"
-    ],
-    "image": "https://cdn.kaiteki.my/blog/keloid-scar-treatment-malaysia/keloid.jpg",
-    "imageAlt": "keloid scar treatment",
-    "author": "dr-chew-yuhhui",
-    "publishedAt": "2025-01-28",
-    "readingMinutes": 3,
-    "legacy": true,
-    "legacyPath": "/keloid-scar-treatment-malaysia/"
-  },
-  {
     "slug": "belotero-revive",
     "title": "Belotero Revive: How It Works, Treatment & Aftercare",
     "seoTitle": "Belotero Revive: How It Works, Treatment & Aftercare - Kaiteki Blog | Skin Care | Updates",
@@ -920,26 +866,6 @@ export const legacyPosts: Post[] = [
     "readingMinutes": 6,
     "legacy": true,
     "legacyPath": "/belotero-revive/"
-  },
-  {
-    "slug": "accutane-malaysia",
-    "title": "Accutane Malaysia (Isotretinoin): A Comprehensive Guide",
-    "seoTitle": "Accutane Malaysia (Isotretinoin): A Comprehensive Guide - Kaiteki Blog | Skin Care | Updates",
-    "description": "Accutane (isotretinoin) is a prescription medicine for severe acne. In Malaysia, only dermatologists may prescribe it. How it works, side effects and risks.",
-    "category": "Skin Concerns",
-    "tags": [
-      "Dermatology",
-      "Sensitive skin"
-    ],
-    "image": "https://cdn.kaiteki.my/blog/accutane-malaysia/accutane.jpg",
-    "imageAlt": "accutane malaysia",
-    "author": "",
-    "authorName": "Kaiteki Skin Aesthetic Clinic",
-    "publishedAt": "2025-01-12",
-    "readingMinutes": 4,
-    "hideBooking": true,
-    "legacy": true,
-    "legacyPath": "/accutane-malaysia/"
   },
   {
     "slug": "juvelook-skin-booster",
@@ -1018,23 +944,6 @@ export const legacyPosts: Post[] = [
     "readingMinutes": 3,
     "legacy": true,
     "legacyPath": "/plinest-before-and-after/"
-  },
-  {
-    "slug": "rejuran-healer",
-    "title": "Rejuran Healer Explained: Everything You Should Know!",
-    "description": "Rejuran Healer can help with your acne scars, big pores and rough skin texture. Find out how it can achieve baby smooth skin!",
-    "category": "Device & Injectables",
-    "tags": [
-      "Injectables",
-      "Skin Boosters"
-    ],
-    "image": "https://cdn.kaiteki.my/blog/rejuran-healer/rejuran.jpg",
-    "imageAlt": "Rejuran healer cover",
-    "author": "dr-jessie-lim",
-    "publishedAt": "2024-12-23",
-    "readingMinutes": 2,
-    "legacy": true,
-    "legacyPath": "/rejuran-healer/"
   },
   {
     "slug": "plinest-vs-rejuran",
@@ -1816,24 +1725,6 @@ export const legacyPosts: Post[] = [
     "legacyPath": "/what-does-potenza-rf-microneedling-do/"
   },
   {
-    "slug": "profhilo",
-    "title": "Profhilo Skin Treatment – The 9 Must-Know Facts!",
-    "seoTitle": "Profhilo Skin Treatment - The 9 Must-Know Facts!",
-    "description": "Uncover the secrets of Profhilo, the best skin treatment that can transform your appearance. Learn about its 9 incredible benefits!",
-    "category": "Device & Injectables",
-    "tags": [
-      "Injectables"
-    ],
-    "image": "https://cdn.kaiteki.my/blog/profhilo/ellanse-1440---1080px.gif",
-    "imageAlt": "profhilo cover",
-    "author": "dr-chew-yuhhui",
-    "publishedAt": "2024-02-01",
-    "updatedAt": "2024-10-19",
-    "readingMinutes": 5,
-    "legacy": true,
-    "legacyPath": "/profhilo/"
-  },
-  {
     "slug": "how-microneedling-make-you-look-younger",
     "title": "How Does Microneedling Make Your Skin Look Younger and Fresher?",
     "description": "Dive into microneending's transformative power! Say goodbye to aging signs as it unveils a younger, fresher you!",
@@ -2080,24 +1971,6 @@ export const legacyPosts: Post[] = [
     "readingMinutes": 1,
     "legacy": true,
     "legacyPath": "/overfilled-face/"
-  },
-  {
-    "slug": "skin-bumps",
-    "title": "Skin Bumps Decoded: Know Your Bumps, Find the Right Solutions",
-    "description": "Explore the world of skin bumps in our comprehensive guide. Learn what causes these pesky bumps, effective treatments, and prevention tips.",
-    "category": "Treatments Explained",
-    "tags": [
-      "Dermatology"
-    ],
-    "image": "https://cdn.kaiteki.my/blog/skin-bumps/63.png",
-    "imageAlt": "Skin bumps",
-    "author": "",
-    "authorName": "Dr Lee Jin",
-    "publishedAt": "2023-07-09",
-    "updatedAt": "2024-03-05",
-    "readingMinutes": 4,
-    "legacy": true,
-    "legacyPath": "/skin-bumps/"
   },
   {
     "slug": "rosacea",

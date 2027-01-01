@@ -71,7 +71,7 @@ const ms: ConcernsHubCopy = {
   eyebrow: "Mula di sini",
   h1: "Apa masalah kulit anda?",
   intro:
-    "Beritahu kami masalahnya. Setiap panduan di bawah disemak oleh doktor dan menerangkan apa yang doktor perhatikan, pilihan yang ada, dan apa yang boleh dijangka secara realistik.",
+    "Beritahu kami masalahnya. Setiap panduan di bawah menerangkan apa yang doktor perhatikan, pilihan yang ada, dan apa yang boleh dijangka secara realistik.",
   approachHeading: "Cara kami menangani masalah kulit anda",
   approachBody:
     "Setiap masalah kulit berbeza, begitu juga kulit setiap orang. Di Kaiteki, rawatan sentiasa bermula dengan penilaian doktor. Kami melihat jenis kulit, sejarah dan matlamat anda sebelum mencadangkan sebarang pilihan. Ini terpakai di kesemua sepuluh cawangan, dengan standard penjagaan yang sama.",

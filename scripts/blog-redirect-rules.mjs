@@ -21,6 +21,14 @@ export const MOVED = {
   "oligio-vs-density": "/blog/xerf-vs-oligio-vs-density",
   // Rewritten in place under the same slug, now an authored post (kt133, 2026-12-06).
   "dull-skin": "/blog/dull-skin",
+  // Rewritten in place under the same slug in the January 2027 batch.
+  "tips-to-reduce-belly-fat-without-surgery": "/blog/tips-to-reduce-belly-fat-without-surgery", // kt146
+  "keloid-scar-treatment-malaysia": "/blog/keloid-scar-treatment-malaysia", // kt149
+  "profhilo": "/blog/profhilo", // kt151
+  "skin-bumps": "/blog/skin-bumps", // kt154
+  "mounjaro": "/blog/mounjaro", // kt150
+  "rejuran-healer": "/blog/rejuran-healer", // kt135
+  "accutane-malaysia": "/blog/accutane-malaysia", // kt138
   // Malay posts whose topic now has a signed BM edition (kt128, kt133, 2026-12-07).
   "cara-hilangkan-eyebag": "/ms/blog/eye-bags",
   "kulit-muka-kusam": "/ms/blog/dull-skin",

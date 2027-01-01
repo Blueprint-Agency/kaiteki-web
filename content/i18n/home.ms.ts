@@ -106,7 +106,7 @@ export const homeMs: HomeCopy = {
   },
   doctors: {
     h2: "Kenali doktor yang merawat anda",
-    body: "{n} doktor estetik bertauliah LCP dan berdaftar MMC di 10 cawangan. Kami namakan doktor di setiap halaman rawatan kerana kami mahu anda menilai kelayakan, bukan testimoni.",
+    body: "{n} doktor estetik bertauliah LCP dan berdaftar MMC di 10 cawangan. Jika doktor telah menyemak sesuatu halaman, kami paparkan namanya, kerana kami mahu anda menilai kelayakan, bukan testimoni.",
     teamLabel: "Pasukan perubatan",
     teamValue: "{n} doktor estetik",
     credLabel: "Kelayakan",

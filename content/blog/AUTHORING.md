@@ -95,8 +95,10 @@ array does not matter; every page sorts by `publishedAt`.
 | `description` | yes | Meta description, **140–160 characters** (the gate errors outside 120–170). Describes what the reader gets. No "Learn more", no clickbait. |
 | `category` | yes | Exactly one of: `Treatments Explained`, `Skin Concerns`, `Device & Injectables`, `Weight & Wellness`, `Skincare`. |
 | `image` / `imageAlt` | optional pair | 1440×1080 (4:3). Always a `https://cdn.kaiteki.my/blog/...` URL with the file staged under `content/blog/media/` (§3). Alt describes the picture for someone who cannot see it. Omit both and the post renders a generated motif instead, which is fine. |
-| `author` | yes | Doctor slug from `content/data/doctors.ts`. The byline: a real doctor, never "Kaiteki team". |
-| `reviewedBy` | recommended | A second doctor slug. Spread reviews across the panel rather than piling them on one name. |
+| `author` | yes | Doctor slug from `content/data/doctors.ts`, and only if that doctor has agreed to it. Otherwise `""`, with `authorName: "Kaiteki Skin Aesthetic Clinic"`. |
+| `reviewPending` | until reviewed | `true` while no doctor has read the text. The page then shows no reviewer and no review date. |
+| `hideBooking` | medicine pages | `true` on an information-only page about a prescription medicine: no booking block. |
+| `reviewedBy` | after the review | The slug of the doctor who read it. Never the author by default. Spread reviews across the panel rather than piling them on one name. |
 | `publishedAt` | yes | `YYYY-MM-DD`. |
 | `updatedAt` | on rewrite | `YYYY-MM-DD` of a substantive edit or medical re-review. Bumping this is what tells Google the post is maintained; do not bump it for a typo. |
 | `readingMinutes` | yes | Body words ÷ 225, rounded. The gate warns if it is off by more than 3. |

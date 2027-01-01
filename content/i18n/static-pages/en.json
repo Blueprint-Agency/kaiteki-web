@@ -6,7 +6,7 @@
       "crumb": "Doctors",
       "eyebrow": "MMC-registered",
       "h1": "Our doctors",
-      "intro": "Every treatment at Kaiteki is assessed and carried out by an MMC-registered doctor, and every treatment guide names the doctor who reviewed it. It is the foundation of how we work, and why we don’t rely on testimonials or before-and-after photos."
+      "intro": "Every treatment at Kaiteki is assessed and carried out by an MMC-registered doctor, and where a doctor has reviewed a guide, their name is shown on it. It is the foundation of how we work, and why we don’t rely on testimonials or before-and-after photos."
     },
     "card": {
       "alt": "{name}, {credentials}, aesthetic doctor at Kaiteki Skin Aesthetic Clinic",
@@ -24,7 +24,7 @@
       "waConsult": "Hi Kaiteki, I'd like to book a free consultation with {name}.",
       "bioFallback": "{name} is a {role} at Kaiteki Skin Aesthetic Clinic. Every treatment at Kaiteki is assessed and carried out by an MMC-registered doctor.",
       "reviewedHeading": "Guides reviewed by {short}",
-      "reviewedBody": "{short} is the named medical reviewer for the treatment and concern guides below. Every clinical page on this site carries the name of the MMC-registered doctor who checked it, so you can see who stands behind what you are reading.",
+      "reviewedBody": "{short} is the named medical reviewer for the treatment and concern guides below. Where a doctor has reviewed a page, their name is shown on it, so you can see who stands behind what you are reading.",
       "allDoctors": "All doctors"
     },
     "roles": {

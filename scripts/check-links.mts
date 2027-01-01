@@ -50,6 +50,8 @@ const EXEMPT: Record<string, string> = {
   // 28 Nov 2026, new treatment page (moved from /technology the same day).
   "treatment:k-premium-lifting:concerns":
     "no concern page lists the plan yet; adding it to /concerns/face-lifting needs a treatmentWhy line its reviewer has not read",
+  "treatment:pico-laser:reviewer": "new lines published 1 January 2027; doctor review pending, so no byline",
+  "treatment:hifu:reviewer": "new lines published 1 January 2027; doctor review pending, so no byline",
   "treatment:k-premium-lifting:reviewer": "Dr Chew is assigned but has not read the page; no byline until she has",
   "treatment:laser-hair-removal:concerns": "no unwanted-hair concern page yet",
   "technology:alma:concerns": "powers laser hair removal only, which has no concern page yet",

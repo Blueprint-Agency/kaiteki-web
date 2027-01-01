@@ -6,7 +6,7 @@
       "crumb": "Doktor",
       "eyebrow": "Berdaftar MMC",
       "h1": "Doktor kami",
-      "intro": "Setiap rawatan di Kaiteki dinilai dan dilaksanakan oleh doktor berdaftar MMC, dan setiap panduan rawatan menamakan doktor yang menyemaknya. Inilah asas cara kami bekerja, dan sebab kami tidak bergantung pada testimoni atau gambar sebelum dan selepas."
+      "intro": "Setiap rawatan di Kaiteki dinilai dan dilaksanakan oleh doktor berdaftar MMC, dan nama doktor dipaparkan pada panduan yang telah disemaknya. Inilah asas cara kami bekerja, dan sebab kami tidak bergantung pada testimoni atau gambar sebelum dan selepas."
     },
     "card": {
       "alt": "{name}, {credentials}, doktor estetik di Kaiteki Skin Aesthetic Clinic",
@@ -24,7 +24,7 @@
       "waConsult": "Hai Kaiteki, saya nak tempah konsultasi percuma dengan {name}.",
       "bioFallback": "{name} ialah {role} di Kaiteki Skin Aesthetic Clinic. Setiap rawatan di Kaiteki dinilai dan dilaksanakan oleh doktor berdaftar MMC.",
       "reviewedHeading": "Panduan yang disemak oleh {short}",
-      "reviewedBody": "{short} ialah penyemak perubatan yang dinamakan bagi panduan rawatan dan masalah kulit di bawah. Setiap halaman klinikal di laman ini memaparkan nama doktor berdaftar MMC yang menyemaknya, supaya anda tahu siapa yang bertanggungjawab atas maklumat yang anda baca.",
+      "reviewedBody": "{short} ialah penyemak perubatan yang dinamakan bagi panduan rawatan dan masalah kulit di bawah. Jika doktor telah menyemak sesuatu halaman, namanya dipaparkan di situ, supaya anda tahu siapa yang bertanggungjawab atas maklumat yang anda baca.",
       "allDoctors": "Semua doktor"
     },
     "roles": {

@@ -180,7 +180,7 @@ const nextConfig: NextConfig = {
     // Derived from the English legacy rules above so the two maps cannot drift;
     // `pnpm test:redirects` checks every one has its /cn twin.
     const zh = (path: string) =>
-      localePages.zh[path]?.status === "signed" ? (path === "/" ? "/zh" : `/zh${path}`) : path;
+      ["signed", "published"].includes(localePages.zh[path]?.status) ? (path === "/" ? "/zh" : `/zh${path}`) : path;
     const legacyFile = /^\/[a-z0-9-]+\.(html|php)$/;
     const cn: Redirect[] = rules
       .filter((r) => !r.has && legacyFile.test(r.source) && !r.destination.startsWith("/ads/"))

@@ -254,25 +254,6 @@ const authored: Post[] = [
     ],
   },
   {
-    slug: "alma-titanium-lifting",
-    title: "Alma Titanium Lifting: is this non-surgical facelift worth it?",
-    seoTitle: "Alma Titanium Lifting: Non-Surgical Lifting | Kaiteki",
-    description:
-      "How Alma Titanium Lifting works, the areas it treats, who it suits and how many sessions a course usually takes, explained by a Kaiteki doctor.",
-    category: "Treatments Explained",
-    image: "https://cdn.kaiteki.my/blog/alma-titanium-lifting/alma-titanium-lifting.jpg",
-    imageAlt:
-      "Alma Titanium Lifting, a triple-wavelength laser lifting treatment at Kaiteki Skin Aesthetic Clinic",
-    author: "dr-calvin-tan",
-    publishedAt: "2026-07-04",
-    readingMinutes: 4,
-    leadAnswer:
-      "Titanium Lifting is a non-invasive laser treatment. It uses three wavelengths (755nm, 810nm and 1064nm) to work across several skin depths at once, with the aim of tightening skin, supporting collagen and refining facial contour without surgery or significant downtime.",
-    concerns: ["face-lifting", "aging", "face-contouring"],
-    treatments: ["hifu", "ultherapy", "radiofrequency"],
-    legacyPath: "/alma-titanium-lifting-is-this-non-surgical-facelift-worth-it/",
-  },
-  {
     slug: "picocare-vs-picosure",
     title: "Picocare vs PicoSure: which laser delivers better results?",
     seoTitle: "Picocare vs PicoSure: An Honest Comparison | Kaiteki",
@@ -1029,15 +1010,17 @@ const authored: Post[] = [
     ],
   },
   {
-    // kt106 · Melasma vs pigmentation. BM lead "jeragat vs pigmentasi" (head term
-    // jeragat 5,400/mo; docs/03d §3, docs/19 melasma.md); 中文 黄褐斑 vs 色斑 /
-    // 黄褐斑和晒斑的区别 (docs/18 §5.1, docs/19 melasma.md); EN "melasma vs
-    // pigmentation". EN links to melasma-treatment-malaysia-causes-skincare rather
-    // than repeating its treatment plan (no cannibalisation).
-    // Sources: Ogbechie-Godec & Elbuluk, "Melasma: an Up-to-Date Comprehensive
-    // Review", Dermatology and Therapy 2017 (PMC5574745); Davis & Callender, J Clin
-    // Aesthet Dermatol 2010 (PIH in skin of colour); AAD, Melasma overview.
-    // Author dr-lim-xiao-chien, reviewer dr-jacqueline-tan (both proposed).
+    // kt106 · Melasma vs pigmentation. BM lead "jeragat vs pigmentasi" (head term jeragat
+    // 5,400/mo; docs/03d §3, docs/19 melasma.md); 中文 黄褐斑 vs 色斑 / 黄褐斑和晒斑的区别 (docs/18 §5.1,
+    // docs/19 melasma.md); EN "melasma vs pigmentation". EN links to
+    // melasma-treatment-malaysia-causes-skincare rather than repeating its treatment plan (no
+    // cannibalisation). Sources: Ogbechie-Godec & Elbuluk, "Melasma: an Up-to-Date
+    // Comprehensive Review", Dermatology and Therapy 2017 (PMC5574745); Davis & Callender, J
+    // Clin Aesthet Dermatol 2010 (PIH in skin of colour); AAD, Melasma overview. Author
+    // dr-lim-xiao-chien, reviewer dr-jacqueline-tan (both proposed). kt153: jeragat section
+    // and types table added. Published 1 January 2027; doctor review pending (clinic byline,
+    // no reviewer). Once a doctor has read it, set reviewedBy and drop reviewPending. Sources
+    // added: DermNet, melasma, brown spots and freckles; PMC4037954.
     slug: "melasma-vs-pigmentation",
     image: "https://cdn.kaiteki.my/blog/melasma-vs-pigmentation/melasma-vs-pigmentation-cover.png",
     imageAlt:
@@ -1046,15 +1029,21 @@ const authored: Post[] = [
     seoTitle: "Melasma vs Pigmentation: How to Tell Them Apart | Kaiteki",
     description: "Melasma, sun spots and post-inflammatory marks look alike but behave differently. How to tell melasma from other pigmentation, and why it matters before laser.",
     category: "Skin Concerns",
-    author: "dr-lim-xiao-chien",
-    reviewedBy: "dr-jacqueline-tan",
+    author: "",
+    authorName: "Kaiteki Skin Aesthetic Clinic",
+    reviewPending: true,
     publishedAt: "2026-11-09",
-    readingMinutes: 4,
+    updatedAt: "2027-01-01",
+    readingMinutes: 5,
     leadAnswer: "Melasma is one type of pigmentation. It forms soft-edged, symmetrical patches on both cheeks, the upper lip or forehead, and shifts with sun, heat and hormones. Sun spots are discrete, sharp-edged spots from years of sun, and post-inflammatory marks follow acne or irritation. Each is managed differently, so a doctor confirms the type first.",
     concerns: ["melasma", "pigmentation", "acne"],
     treatments: ["pico-laser"],
     related: ["melasma-treatment-malaysia-causes-skincare", "after-facial-laser-aftercare"],
     faqs: [
+      {
+        q: "What is jeragat called in English?",
+        a: "Usually melasma. In everyday Malay, jeragat can also mean freckles, sun spots or marks left by acne, so the right English word depends on what the patch looks like.",
+      },
       {
         q: "Is melasma the same as pigmentation?",
         a: "Melasma is one kind of pigmentation. Pigmentation also includes sun spots, freckles and the marks left after acne or irritation.",
@@ -1181,28 +1170,33 @@ const authored: Post[] = [
   },
   {
     // kt108 · Nasolabial folds. 中文 lead: 法令纹怎么消除 (docs/18 §5.1, docs/19
-    // fine-lines-wrinkles.md); BM: cara hilangkan garis senyuman; EN: nasolabial
-    // folds treatment. Spoke of /concerns/fine-lines-wrinkles.
-    // Bodies: content/blog/nasolabial-folds.mdx, content/blog/zh/…, content/blog/ms/….
-    // Sources: Rohrich & Pessa, Plast Reconstr Surg 2007;119:2219 (facial fat
-    // compartments; nasolabial fat a discrete unit); Beleznay et al., Dermatol Surg
-    // 2015 (blindness from fillers: nasolabial fold 13.3% of reported sites).
-    // Facts agree with the signed dermal-fillers, bio-stimulator, hifu, ultherapy and
-    // radiofrequency pages and the fine-lines-wrinkles concern page ("support placed
-    // above the fold"). Author dr-yvonne-chuah, reviewer dr-lucas-chew, both proposed.
+    // fine-lines-wrinkles.md); BM: cara hilangkan garis senyuman; EN: nasolabial folds
+    // treatment. Spoke of /concerns/fine-lines-wrinkles. Bodies:
+    // content/blog/nasolabial-folds.mdx, content/blog/zh/…, content/blog/ms/…. Sources:
+    // Rohrich & Pessa, Plast Reconstr Surg 2007;119:2219 (facial fat compartments; nasolabial
+    // fat a discrete unit); Beleznay et al., Dermatol Surg 2015 (blindness from fillers:
+    // nasolabial fold 13.3% of reported sites). Facts agree with the signed dermal-fillers,
+    // bio-stimulator, hifu, ultherapy and radiofrequency pages and the fine-lines-wrinkles
+    // concern page ("support placed above the fold"). Author dr-yvonne-chuah, reviewer
+    // dr-lucas-chew, both proposed. kt139: retargeted to smile lines, with an at-home section
+    // and what to do after filler. Published 1 January 2027; doctor review pending (clinic
+    // byline, no reviewer). Once a doctor has read it, set reviewedBy and drop reviewPending.
+    // Source added: Cleveland Clinic, nasolabial folds (smile lines).
     slug: "nasolabial-folds",
     image: "https://cdn.kaiteki.my/blog/nasolabial-folds/nasolabial-folds-cover.png",
     imageAlt:
       "Line illustration of a woman holding a hand mirror and touching her cheek, with the folds from her nose to the corners of her mouth shaded pink",
-    title: "Nasolabial folds: why they deepen and the non-surgical options a doctor considers",
-    seoTitle: "Nasolabial Folds Treatment: Causes & Options | Kaiteki",
-    description: "Why nasolabial folds deepen, how a doctor finds the cause, and which non-surgical options are considered for each, with the filler risks in this area.",
+    title: "Smile lines (nasolabial folds): why they deepen and what can soften them",
+    seoTitle: "Smile Lines: Causes & Treatment Options | Kaiteki",
+    description: "Smile lines, or nasolabial folds, deepen when the cheek loses volume or skin loosens. What helps at home, which treatment fits each cause, and the filler risks.",
     category: "Skin Concerns",
-    author: "dr-yvonne-chuah",
-    reviewedBy: "dr-lucas-chew",
+    author: "",
+    authorName: "Kaiteki Skin Aesthetic Clinic",
+    reviewPending: true,
     publishedAt: "2026-11-09",
+    updatedAt: "2027-01-01",
     readingMinutes: 4,
-    leadAnswer: "Nasolabial folds are a normal crease where the cheek meets the lip, so treatment can soften a deepened fold but not remove it. The cause decides the plan: lost cheek volume, descended tissue or loose skin. Options include fillers, bio-stimulators and energy-based lifting, and filler here carries a recognised vascular risk.",
+    leadAnswer: "Smile lines (nasolabial folds) are a normal crease where the cheek meets the lip, so treatment can soften a deep line but not remove it. The cause decides the plan: lost cheek volume, tissue that has dropped, or loose skin. Options include fillers, bio-stimulators and energy-based lifting. Filler here carries a known blood-vessel risk.",
     concerns: ["fine-lines-wrinkles", "face-lifting"],
     treatments: ["dermal-fillers", "bio-stimulator", "hifu", "ultherapy", "radiofrequency"],
     technology: ["sculptra", "radiesse"],
@@ -1223,6 +1217,14 @@ const authored: Post[] = [
       {
         q: "Can HIFU or radiofrequency treat nasolabial folds?",
         a: "They are used for skin laxity, which is one cause of a deeper fold. They do not replace lost volume, so whether they suit you depends on what is behind your fold.",
+      },
+      {
+        q: "Are smile lines and nasolabial folds the same thing?",
+        a: "Yes. Smile lines and laugh lines are everyday names for nasolabial folds, the creases from nose to mouth. Lines at the outer corners of the eyes are crow’s feet, and lines from the mouth down to the chin are marionette lines.",
+      },
+      {
+        q: "At what age do smile lines appear?",
+        a: "There is no set age. Everyone has the crease from childhood. At first it shows mostly when you smile, and over the years it stays visible at rest. Sun, smoking or a large weight loss can bring that on sooner. The shape of your face, which is inherited, matters too.",
       },
     ],
   },
@@ -1488,6 +1490,650 @@ const authored: Post[] = [
       {
         q: "Can I switch from one device to another for my next session?",
         a: "Yes, if your doctor thinks another platform suits your skin or the area better. Tell them which device you had before, the settings if you know them, and how it felt.",
+      },
+    ],
+  },
+  {
+    // kt146 · Belly fat, rewritten under the same slug. Published 1 January 2027; doctor
+    // review pending (clinic byline, no reviewer). Once a doctor has read it, set reviewedBy
+    // and drop reviewPending. Sources: Malaysian CPG Management of Obesity, 2nd ed. 2023; Mayo
+    // Clinic, belly fat in women; Cleveland Clinic, visceral fat and diastasis recti; NHS,
+    // bloating; FDA, non-invasive body contouring.
+    slug: "tips-to-reduce-belly-fat-without-surgery",
+    image: "https://cdn.kaiteki.my/blog/tips-to-reduce-belly-fat-without-surgery/belly-fat-cover.png",
+    imageAlt:
+      "Line illustration of a man pinching the soft fold of his lower belly, with the area below the navel shaded pink",
+    title: "Belly fat removal without surgery: find out which kind you have first",
+    seoTitle: "Belly Fat Removal Without Surgery: What Works | Kaiteki",
+    description:
+      "Belly fat removal without surgery suits only fat you can pinch. Tell it from bloating, muscle or loose skin, and see what helps each and when to see a doctor.",
+    category: "Weight & Wellness",
+    author: "",
+    authorName: "Kaiteki Skin Aesthetic Clinic",
+    reviewPending: true,
+    publishedAt: "2026-01-17",
+    updatedAt: "2027-01-01",
+    readingMinutes: 6,
+    leadAnswer:
+      "Belly fat can shrink without surgery, but how depends on which kind you have. Deep fat responds to food, movement and sleep. A pocket of soft fat you can pinch may also be reduced with fat freezing or microwave contouring once your weight is steady. Bloating, separated muscles and loose skin need different care. Results vary.",
+    concerns: ["body-slimming"],
+    treatments: ["fat-freezing", "microwave-contouring", "muscle-stimulation"],
+    technology: ["coolsculpting", "cooltech", "onda-coolwaves", "schwarzy"],
+    related: ["fat-freezing-aftercare", "onda-coolwave-vs-coolsculpting-fat-cellulite", "double-chin"],
+    legacyPath: "/tips-to-reduce-belly-fat-without-surgery/",
+    faqs: [
+      {
+        q: "How can I tell if my belly is fat or bloating?",
+        a: "Bloating changes through the day: flatter in the morning, tighter by evening or after certain foods. Fat stays the same size from morning to night. If you can hold a soft fold between finger and thumb, that part is fat under the skin.",
+      },
+      {
+        q: "Can belly fat be removed without surgery?",
+        a: "A pocket of pinchable fat can sometimes be reduced with fat freezing or microwave contouring. Neither removes all of it, reaches the deep fat around your organs, or lowers your weight. A doctor checks first whether the area can be treated.",
+      },
+      {
+        q: "Do sit-ups get rid of belly fat?",
+        a: "Not by themselves. They strengthen the muscle underneath, which helps posture and tone. Fat around the belly shrinks when your overall weight comes down.",
+      },
+      {
+        q: "Why is my belly still big months after giving birth?",
+        a: "Often because of a mix of fat, stretched skin and abdominal muscles that have not closed again. Lying down and lifting your head can show a ridge in the middle if the muscles are apart. See a doctor or physiotherapist before starting hard core exercises or booking a treatment.",
+      },
+      {
+        q: "How long after fat freezing will I see a change in my belly?",
+        a: "Any change builds over several weeks as the body clears the treated cells, and it is usually assessed about two months after the session. The area may look swollen at first.",
+      },
+    ],
+  },
+  {
+    // kt145 · Cellulite. Published 1 January 2027; doctor review pending (clinic byline, no
+    // reviewer). Once a doctor has read it, set reviewedBy and drop reviewPending. Sources:
+    // DermNet, cellulite; AAD, cellulite treatments; Cleveland Clinic, cellulite; FDA,
+    // non-invasive body contouring.
+    slug: "cellulite",
+    image: "https://cdn.kaiteki.my/blog/cellulite/cellulite-cover.png",
+    imageAlt:
+      "Line illustration of a woman seen from behind in sports shorts, with the backs of her thighs shaded pink",
+    title: "Cellulite: what causes the dimples and what treatment can change",
+    seoTitle: "Cellulite Treatment Malaysia: What It Can Change | Kaiteki",
+    description:
+      "What causes cellulite, how to tell it from loose skin or fat, and what each cellulite treatment in Malaysia can and cannot change on thighs and buttocks.",
+    category: "Weight & Wellness",
+    author: "",
+    authorName: "Kaiteki Skin Aesthetic Clinic",
+    reviewPending: true,
+    publishedAt: "2027-01-01",
+    readingMinutes: 5,
+    leadAnswer:
+      "Cellulite is caused by fibrous bands pulling the skin down while fat pushes up between them. No treatment removes it. Heat-based treatments such as microwave contouring may make dimples less noticeable over a course, building muscle helps the area look smoother, and fat freezing does not treat it. Results vary between individuals.",
+    concerns: ["body-slimming"],
+    treatments: ["microwave-contouring", "fat-freezing"],
+    technology: ["onda-coolwaves"],
+    related: ["onda-coolwave-vs-coolsculpting-fat-cellulite", "tips-to-reduce-belly-fat-without-surgery", "fat-freezing-aftercare"],
+    faqs: [
+      {
+        q: "Can cellulite be removed completely?",
+        a: "No. Treatment can make dimples less noticeable for a time, but the bands that cause them are part of how the skin is built. Be careful with anyone who promises otherwise.",
+      },
+      {
+        q: "Why do I have cellulite when I am slim?",
+        a: "Because it comes from the way bands, fat and skin are arranged, which is mostly set by genes, sex and hormones. Slim women have fat under the skin too, and the same bands hold it in place.",
+      },
+      {
+        q: "Does losing weight get rid of cellulite?",
+        a: "It can make it less obvious if extra weight was adding to the bulges. If the skin becomes loose, dimples can look clearer. Losing weight slowly and building muscle at the same time may help the area look smoother.",
+      },
+      {
+        q: "Does fat freezing treat cellulite?",
+        a: "No. Fat freezing reduces a pocket of fat that an applicator can hold. It does not act on the bands or the skin. For the look of cellulite, Kaiteki's doctors may discuss microwave contouring or radiofrequency.",
+      },
+      {
+        q: "Is cellulite the same as cellulitis?",
+        a: "No. Cellulite is harmless dimpling. Cellulitis is a bacterial infection that makes the skin hot, swollen and painful, and it needs medical care the same day.",
+      },
+    ],
+  },
+  {
+    // kt140 · Facial volume loss after fast weight loss. Information only: no dose, price or
+    // offer, and no message that names a medicine. Published 1 January 2027; doctor review
+    // pending (clinic byline, no reviewer). Once a doctor has read it, set reviewedBy and drop
+    // reviewPending. Sources: Cleveland Clinic, Ozempic face; FDA, dermal fillers; NHS,
+    // tirzepatide; Mounjaro patient leaflet.
+    slug: "mounjaro-face",
+    image: "https://cdn.kaiteki.my/blog/mounjaro-face/mounjaro-face-cover.png",
+    imageAlt:
+      "Line illustration of a woman with slim cheeks touching her face, with the temple and the hollow below the cheekbone shaded pink",
+    title: "\"Mounjaro face\": why fast weight loss hollows the face, and what helps",
+    seoTitle: "Mounjaro Face: Why It Happens and What Helps | Kaiteki",
+    description:
+      "Mounjaro face means hollow cheeks and looser skin after fast weight loss. Why it happens, how to lower the chance, and which treatments suit hollows or laxity.",
+    category: "Weight & Wellness",
+    author: "",
+    authorName: "Kaiteki Skin Aesthetic Clinic",
+    reviewPending: true,
+    hideBooking: true,
+    publishedAt: "2027-01-01",
+    readingMinutes: 5,
+    leadAnswer:
+      "\"Mounjaro face\" means hollow cheeks, sunken eyes and looser skin after losing weight quickly. It comes from losing facial fat, not from the medicine acting on the face. Slower weight loss, enough protein and strength training lower the chance. Once weight is steady, fillers, bio-stimulators or skin tightening may help, depending on the cause.",
+    concerns: ["aging", "face-contouring"],
+    treatments: ["dermal-fillers", "bio-stimulator", "skin-booster", "hifu", "radiofrequency"],
+    technology: ["sculptra", "radiesse"],
+    related: ["sculptra-vs-radiesse", "nasolabial-folds"],
+    faqs: [
+      {
+        q: "Does Mounjaro face go away?",
+        a: "Not fully by itself if you keep the weight off, because the fat is gone. Skin may tighten a little over several months. If you regain weight, the face usually fills out again.",
+      },
+      {
+        q: "Does everyone who loses weight on Mounjaro get a hollow face?",
+        a: "No. It is more likely if you lose weight fast, lose a lot, are older, or had a slim face to begin with. The same change can follow any fast weight loss.",
+      },
+      {
+        q: "Should I stop my weight-loss medicine because of my face?",
+        a: "Do not change or stop it without talking to the doctor who prescribed it. Facial change is not harmful, and there may be ways to slow the rate of loss safely. Severe stomach pain that does not go away is different: stop the medicine and get urgent help.",
+      },
+      {
+        q: "Is filler or a bio-stimulator better for a hollow face?",
+        a: "It depends on the area. Filler adds volume at once where there is a clear hollow, and some fillers can be dissolved. A bio-stimulator builds support slowly over a wider area and cannot be dissolved. A doctor may suggest one, both or neither.",
+      },
+      {
+        q: "How long should my weight be steady before treatment?",
+        a: "A few months is a common rule, so the plan matches the face you will keep. Your doctor may look at you sooner and advise waiting.",
+      },
+    ],
+  },
+  {
+    // kt142 · Male pattern hair loss, by stage. Medicines are described with their side
+    // effects, never recommended. Published 1 January 2027; doctor review pending (clinic
+    // byline, no reviewer). Once a doctor has read it, set reviewedBy and drop reviewPending.
+    // Sources: DermNet, male pattern hair loss; NHS, hair loss; AAD, male pattern hair loss;
+    // MHRA Drug Safety Update on finasteride, April 2024; MedlinePlus, androgenetic alopecia.
+    slug: "male-pattern-hair-loss",
+    image: "https://cdn.kaiteki.my/blog/male-pattern-hair-loss/male-pattern-hair-loss-cover.png",
+    imageAlt:
+      "Line illustration of a man with his head tilted forward, with the receding temples and the crown shaded pink",
+    title: "Male pattern hair loss: the stages, the causes, and what a clinic can and can’t do",
+    seoTitle: "Male Pattern Hair Loss: Stages, Causes, Options | Kaiteki",
+    description:
+      "Receding temples or a thin crown? How to recognise male pattern hair loss, what causes it, the stages, and what a clinic can and cannot do at each one.",
+    category: "Skin Concerns",
+    author: "",
+    authorName: "Kaiteki Skin Aesthetic Clinic",
+    reviewPending: true,
+    publishedAt: "2027-01-01",
+    readingMinutes: 6,
+    leadAnswer:
+      "Male pattern hair loss is inherited thinning that begins at the temples or crown while the back and sides stay thick. It is driven by genes and the hormone DHT. It cannot be cured. Medicines may slow it while you take them, clinic treatments are only an addition, and a transplant moves hair to bare areas.",
+    concerns: ["hair-loss"],
+    treatments: ["exosome-therapy"],
+    related: ["hair-loss-which-doctor", "hair-loss-treatment-malaysia-options-how-to-choose"],
+    faqs: [
+      {
+        q: "At what age does male pattern hair loss start?",
+        a: "Any time after puberty. Some men notice the temples moving in their early twenties, others not until their fifties. Starting young often means it will go further, but the speed varies a lot.",
+      },
+      {
+        q: "Can male pattern hair loss be reversed?",
+        a: "Not fully. Hairs that have become fine may thicken with medicine in some men, and what is there may be kept for longer. Skin that has been smooth for years does not regrow hair without surgery.",
+      },
+      {
+        q: "Does wearing a cap or helmet cause baldness?",
+        a: "No. The follicle is under the skin and does not need air from outside. Very tight headwear or hairstyles that pull for years can cause a different kind of loss called traction alopecia.",
+      },
+      {
+        q: "Does male pattern baldness come from the mother’s side?",
+        a: "It can come from either side, or both. Several genes are involved, so you cannot predict it from one grandfather.",
+      },
+      {
+        q: "Will shampoo stop male pattern hair loss?",
+        a: "No shampoo stops it. Washing removes hairs that were already about to fall. A medicated shampoo is useful if you also have dandruff or an itchy scalp.",
+      },
+    ],
+  },
+  {
+    // kt141 · Hair loss: who to see first. Published 1 January 2027; doctor review pending
+    // (clinic byline, no reviewer). Once a doctor has read it, set reviewedBy and drop
+    // reviewPending. Sources: NHS, hair loss; AAD, hair loss causes and diagnosis; DermNet,
+    // telogen effluvium; Cleveland Clinic, hair loss; MMC and National Specialist Register.
+    slug: "hair-loss-which-doctor",
+    image: "https://cdn.kaiteki.my/blog/hair-loss-which-doctor/hair-loss-which-doctor-cover.png",
+    imageAlt:
+      "Line illustration of a woman bowing her head and parting her hair with both hands, with the widened centre parting shaded pink",
+    title: "Hair loss: GP, dermatologist or aesthetic doctor? Who to see first",
+    seoTitle: "Dermatologist or GP for Hair Loss? Who to See | Kaiteki",
+    description:
+      "Should you see a GP, a dermatologist or an aesthetic doctor for hair loss in Malaysia? What each can do, which signs need a specialist, and how to check one.",
+    category: "Skin Concerns",
+    author: "",
+    authorName: "Kaiteki Skin Aesthetic Clinic",
+    reviewPending: true,
+    publishedAt: "2027-01-01",
+    readingMinutes: 5,
+    leadAnswer:
+      "See a GP first for most hair loss: they can examine you and order blood tests for iron and thyroid problems. See a dermatologist for bald patches, a sore or scaly scalp, or smooth shiny areas. An aesthetic doctor can advise once pattern thinning is confirmed. Kaiteki’s doctors are aesthetic doctors, not dermatologists.",
+    concerns: ["hair-loss"],
+    treatments: ["exosome-therapy"],
+    related: ["male-pattern-hair-loss", "hair-loss-treatment-malaysia-options-how-to-choose"],
+    faqs: [
+      {
+        q: "Do I need a referral to see a dermatologist for hair loss in Malaysia?",
+        a: "For a government hospital, usually yes, from a Klinik Kesihatan or GP. In private care you can normally book directly. A letter and recent blood results help either way.",
+      },
+      {
+        q: "Which blood tests are done for hair loss?",
+        a: "It depends on your history. Common ones are iron stores (ferritin), a full blood count and thyroid function. Hormone tests may be added for women with irregular periods, acne or extra facial hair.",
+      },
+      {
+        q: "Is a trichologist a doctor?",
+        a: "Not by that title alone. A trichologist studies hair and scalp care but is not a medical doctor unless they also hold a medical degree and are registered with the Malaysian Medical Council.",
+      },
+      {
+        q: "How long should I wait before seeing someone about shedding?",
+        a: "If it is heavy, sudden or you feel unwell, do not wait. Shedding after childbirth, illness or stress often settles within six months. See a GP if it goes on longer.",
+      },
+      {
+        q: "Are Kaiteki’s doctors dermatologists?",
+        a: "No. They are registered doctors who practise aesthetic medicine. If your scalp needs a dermatologist, we will tell you to see one.",
+      },
+    ],
+  },
+  {
+    // kt143 · Tear trough filler: who suits it, risks, alternatives. Published 1 January 2027;
+    // doctor review pending (clinic byline, no reviewer). Once a doctor has read it, set
+    // reviewedBy and drop reviewPending. Sources: FDA, dermal fillers and the under-eye
+    // approvals of 2021 and 2023; American Academy of Ophthalmology, tear trough deformities;
+    // PMC7583139; Cleveland Clinic, dermal fillers.
+    slug: "tear-trough-filler",
+    image: "https://cdn.kaiteki.my/blog/tear-trough-filler/tear-trough-filler-cover.png",
+    imageAlt:
+      "Line illustration of a woman in three-quarter view with the groove from the inner corner of each eye towards the cheek shaded pink",
+    title: "Tear trough filler: who suits it, the risks, and what to consider instead",
+    seoTitle: "Tear Trough Filler: Who It Suits and the Risks | Kaiteki",
+    description:
+      "Tear trough filler suits a true hollow with firm skin, not bags or dark pigment. Who should avoid it, the risks including sight loss, and the alternatives.",
+    category: "Device & Injectables",
+    author: "",
+    authorName: "Kaiteki Skin Aesthetic Clinic",
+    reviewPending: true,
+    publishedAt: "2027-01-01",
+    readingMinutes: 5,
+    leadAnswer:
+      "Tear trough filler suits people with a true hollow under the eye, firm skin and little puffiness. It does not treat eye bags, pigment or loose skin, and it can make puffy eyes worse. Bruising and swelling are common. Rarely, filler blocks a blood vessel and can damage skin or sight, which is an emergency.",
+    concerns: ["dark-eye-circles"],
+    treatments: ["dermal-fillers", "skin-booster", "panda-eye-treatment"],
+    technology: ["restylane", "belotero", "deusaderm"],
+    related: ["eye-bags", "nasolabial-folds", "darkening-after-laser"],
+    faqs: [
+      {
+        q: "How long does tear trough filler last?",
+        a: "It varies a great deal. In some people it fades within a year or so, in others it is still there much later. That is why the doctor checks what is left before adding more.",
+      },
+      {
+        q: "Can tear trough filler make eye bags worse?",
+        a: "Yes. The gel attracts water, so the area can look puffier, sometimes weeks or months later. This is more likely if your eyelids already swell in the morning. Hyaluronic acid filler can be dissolved if that happens.",
+      },
+      {
+        q: "Does under-eye filler get rid of dark circles?",
+        a: "Only the part that is a shadow from a hollow. Brown pigment and visible blood vessels stay the same, and may look clearer once the shadow has gone.",
+      },
+      {
+        q: "Can under-eye filler cause blindness?",
+        a: "It is very rare, but it has been reported with filler in many parts of the face. Any change in vision during or after treatment is an emergency. If you are still at the clinic, tell the doctor at once. If you have left, go to a hospital emergency department at once.",
+      },
+      {
+        q: "How old should I be for tear trough filler?",
+        a: "It is for adults only. After that, anatomy matters more than age. Some people have an inherited hollow in their twenties. Later in life, loose skin and bags are more common, and filler suits fewer people.",
+      },
+    ],
+  },
+  {
+    // kt149 · Keloid scars, rewritten under the same slug. The table is general, not a list of
+    // what the clinic offers. Published 1 January 2027; doctor review pending (clinic byline,
+    // no reviewer). Once a doctor has read it, set reviewedBy and drop reviewPending. Sources:
+    // DermNet, keloid and hypertrophic scar; NHS, keloid scars; AAD, keloid scars; Mayo
+    // Clinic, keloid scar.
+    slug: "keloid-scar-treatment-malaysia",
+    image: "https://cdn.kaiteki.my/blog/keloid-scar-treatment-malaysia/keloid-scar-cover.png",
+    imageAlt:
+      "Line illustration of a man looking down at a raised scar on his shoulder, with the area around it shaded pink",
+    title: "Keloid treatment in Malaysia: why keloids come back and what helps",
+    seoTitle: "Keloid Treatment in Malaysia: Options & Limits | Kaiteki",
+    description:
+      "Why keloid scars grow back, how to tell one from a raised scar, and what injections, silicone, freezing, laser and surgery can and cannot do in Malaysia.",
+    category: "Skin Concerns",
+    author: "",
+    authorName: "Kaiteki Skin Aesthetic Clinic",
+    reviewPending: true,
+    publishedAt: "2025-01-28",
+    updatedAt: "2027-01-01",
+    readingMinutes: 5,
+    leadAnswer:
+      "Keloids come back because the tendency is in the skin, so a new wound, even from surgery, can start another. Keloid treatment can flatten a keloid and calm the itch, but cannot promise it will not return. Steroid injections are often tried first, with silicone or pressure. Have a small, new keloid looked at early.",
+    concerns: ["acne-scars", "skin-tags-moles"],
+    related: ["ice-pick-scars", "cystic-acne", "best-laser-for-acne-scars"],
+    legacyPath: "/keloid-scar-treatment-malaysia/",
+    faqs: [
+      {
+        q: "Can a keloid be removed permanently?",
+        a: "No treatment can guarantee that. Many keloids can be made flatter and less itchy, and some stay that way for years, but any of them can grow again. Follow-up matters as much as the first treatment.",
+      },
+      {
+        q: "What happens if I leave a keloid alone?",
+        a: "A confirmed keloid is not dangerous. It may keep growing for months or years, then stop. Some stay itchy or sore, and a large one over a joint can make movement stiff. An early check gives you more options.",
+      },
+      {
+        q: "Are keloid injections painful?",
+        a: "They can hurt, because the scar is dense. Numbing or cooling can be used first. Several injections some weeks apart are usual.",
+      },
+      {
+        q: "Can I get my ears pierced again if I have had a keloid?",
+        a: "It is better not to. Anyone who has had one keloid is more likely to form another, and earlobes are a common place for it.",
+      },
+      {
+        q: "Is a keloid cancer?",
+        a: "No. But a few skin growths can look like one. Have it checked if it bleeds, breaks down, grows fast or came without any injury.",
+      },
+    ],
+  },
+  {
+    // kt148 · Botulinum toxin by area. No dose, units, price or brand name. Published 1
+    // January 2027; doctor review pending (clinic byline, no reviewer). Once a doctor has read
+    // it, set reviewedBy and drop reviewPending. Sources: FDA label for cosmetic
+    // onabotulinumtoxinA, 2024; DermNet, botulinum toxin; Cleveland Clinic, botulinum toxin
+    // injections.
+    slug: "botulinum-toxin-by-area",
+    image: "https://cdn.kaiteki.my/blog/botulinum-toxin-by-area/upper-face-lines-cover.png",
+    imageAlt:
+      "Line illustration of a woman with lines across her forehead. The forehead, the space between the brows and the outer corners of the eyes are shaded pink",
+    title: "Botulinum toxin by area: forehead, frown lines, crow’s feet and brow",
+    seoTitle: "Crow’s Feet, Forehead & Frown Lines: Toxin Guide | Kaiteki",
+    description:
+      "How botulinum toxin is planned for crow’s feet, forehead lines, frown lines and brow shape: the muscle behind each, what can go wrong, and when it won’t help.",
+    category: "Device & Injectables",
+    author: "",
+    authorName: "Kaiteki Skin Aesthetic Clinic",
+    reviewPending: true,
+    publishedAt: "2027-01-01",
+    readingMinutes: 5,
+    leadAnswer:
+      "On the upper face, botulinum toxin is used for forehead lines, frown lines between the brows and crow’s feet. It relaxes the muscle behind each, so it suits lines that appear with movement. Doctors plan the areas together, because relaxing the forehead alone can make the brows feel heavy. It is a prescription medicine.",
+    concerns: ["fine-lines-wrinkles"],
+    treatments: ["botulinum-toxin", "dermal-fillers", "skin-booster"],
+    related: ["masseter-toxin", "nasolabial-folds"],
+    faqs: [
+      {
+        q: "Can I treat only my crow’s feet?",
+        a: "Often, yes. That muscle works fairly separately from the forehead. The doctor checks how you smile first, because treating too low on the cheek can change your smile.",
+      },
+      {
+        q: "Will my eyebrows drop after forehead treatment?",
+        a: "They can feel heavy for a while if the forehead muscle is relaxed too much, or if your brows were low to begin with. It wears off over weeks. Planning the forehead and frown area together lowers the chance.",
+      },
+      {
+        q: "Do the lines get worse if I stop?",
+        a: "No. Movement comes back and the lines return to how they would have been. You have not made them deeper by treating them.",
+      },
+      {
+        q: "How often can the upper face be treated?",
+        a: "Not more often than about every three months, and many people leave it longer. Your doctor decides after seeing how much movement has returned.",
+      },
+      {
+        q: "What is the difference between botulinum toxin and filler for lines?",
+        a: "Botulinum toxin relaxes a muscle, so it suits lines that appear when you move. Filler is a gel that adds volume, so it suits hollows and folds. They carry different risks.",
+      },
+    ],
+  },
+  {
+    slug: "alma-titanium-lifting",
+    title: "Alma Titanium Lifting: is this non-surgical facelift worth it?",
+    seoTitle: "Alma Titanium Lifting: Non-Surgical Lifting | Kaiteki",
+    description:
+      "How Alma Titanium Lifting works, the areas it treats, who it suits and how many sessions a course usually takes, explained by a Kaiteki doctor.",
+    category: "Treatments Explained",
+    image: "https://cdn.kaiteki.my/blog/alma-titanium-lifting/alma-titanium-lifting.jpg",
+    imageAlt:
+      "Alma Titanium Lifting, a triple-wavelength laser lifting treatment at Kaiteki Skin Aesthetic Clinic",
+    author: "dr-calvin-tan",
+    publishedAt: "2026-07-04",
+    readingMinutes: 4,
+    leadAnswer:
+      "Titanium Lifting is a non-invasive laser treatment. It uses three wavelengths (755nm, 810nm and 1064nm) to work across several skin depths at once, with the aim of tightening skin, supporting collagen and refining facial contour without surgery or significant downtime.",
+    concerns: ["face-lifting", "aging", "face-contouring"],
+    treatments: ["hifu", "ultherapy", "radiofrequency"],
+    legacyPath: "/alma-titanium-lifting-is-this-non-surgical-facelift-worth-it/",
+  },
+  {
+    // kt151 · Profhilo, rewritten under the same slug. Structura stock is not confirmed, so
+    // the copy says to ask. Published 1 January 2027; doctor review pending (clinic byline, no
+    // reviewer). Once a doctor has read it, set reviewedBy and drop reviewPending. Sources:
+    // Profhilo patient leaflet; PMC10801275 (Structura); PMID 39028477; FDA, dermal fillers.
+    slug: "profhilo",
+    title: "Profhilo: what to expect week by week, and how Structura differs",
+    seoTitle: "Profhilo: What to Expect, Structura and Risks | Kaiteki",
+    description:
+      "What Profhilo does for dry or slightly loose skin, what to expect from day one to month three, how Profhilo Structura differs, the risks, and who it suits.",
+    category: "Device & Injectables",
+    author: "",
+    authorName: "Kaiteki Skin Aesthetic Clinic",
+    reviewPending: true,
+    publishedAt: "2024-02-01",
+    updatedAt: "2027-01-01",
+    readingMinutes: 4,
+    leadAnswer:
+      "Profhilo is an injectable hyaluronic acid that spreads through the skin and is used for dry or slightly loose skin. Small bumps settle in about a day, a second visit follows at around a month, and any change is judged at two to three months. It does not fill hollows or lift jowls. Results vary between individuals.",
+    concerns: ["fine-lines-wrinkles", "aging"],
+    treatments: ["skin-booster"],
+    technology: ["profhilo"],
+    related: ["profhilo-vs-rejuran", "juvelook-vs-profhilo", "plinest-vs-profhilo"],
+    legacyPath: "/profhilo/",
+    faqs: [
+      {
+        q: "Is Profhilo a filler?",
+        a: "Not in the usual sense. Both are hyaluronic acid, but filler is a gel that holds its shape to add volume. Profhilo spreads out and is used for skin quality.",
+      },
+      {
+        q: "Does Profhilo hurt?",
+        a: "Most people feel a sting at each point, with about five on each side. A numbing cream can be used first. Tenderness usually passes within a day or two.",
+      },
+      {
+        q: "Can I go to work after Profhilo?",
+        a: "Usually, if you do not mind small bumps and a possible bruise for a day or so. Avoid heavy exercise, saunas and rubbing your face for the time your doctor advises.",
+      },
+      {
+        q: "What is Profhilo Structura used for?",
+        a: "For early loss of support at the side of the face, in front of the ear. It is more concentrated than Profhilo and is placed deeper. It is not for deep hollows or a lot of loose skin.",
+      },
+      {
+        q: "Can I have Profhilo if I already have filler?",
+        a: "Often, but the doctor needs to know where the filler is, what it was and when it was placed. The two are usually planned for different areas or different days.",
+      },
+    ],
+  },
+  {
+    // kt154 · Tiny bumps on the face, rewritten under the same slug. Published 1 January 2027;
+    // doctor review pending (clinic byline, no reviewer). Once a doctor has read it, set
+    // reviewedBy and drop reviewPending. Sources: DermNet on milium, syringoma, malassezia
+    // folliculitis, sebaceous hyperplasia, seborrhoeic keratosis, comedonal acne,
+    // periorificial dermatitis, miliaria, viral wart, keratosis pilaris and basal cell
+    // carcinoma; NHS, heat rash.
+    slug: "skin-bumps",
+    title: "Tiny bumps on your face that aren’t pimples: which one is it?",
+    seoTitle: "Tiny Bumps on Face: Which Bump Is It? Guide | Kaiteki",
+    description:
+      "Tiny bumps on your face that aren’t pimples? Match them by place, feel and itch: blocked pores, milia, yeast, heat rash, warts, and when to see a doctor.",
+    category: "Skin Concerns",
+    author: "",
+    authorName: "Kaiteki Skin Aesthetic Clinic",
+    reviewPending: true,
+    publishedAt: "2023-07-09",
+    updatedAt: "2027-01-01",
+    readingMinutes: 5,
+    leadAnswer:
+      "Tiny bumps on the face are most often blocked pores, milia, heat rash or yeast folliculitis. Hard white dots around the eyes suggest milia. Even-sized itchy bumps on the forehead suggest yeast. Rough outer cheeks suggest keratosis pilaris. See a doctor for any single bump that grows, bleeds, looks pearly or will not heal.",
+    concerns: ["acne", "skin-tags-moles"],
+    related: ["milia-seeds", "cystic-acne", "dull-skin"],
+    legacyPath: "/skin-bumps/",
+    faqs: [
+      {
+        q: "Why do I suddenly have tiny bumps all over my face?",
+        a: "A sudden crop usually follows something: heat and sweat, a new product, a mask, antibiotics, or a steroid cream. Go back to a plain routine and see a doctor if it is spreading, itchy or not settling in a couple of weeks.",
+      },
+      {
+        q: "What does fungal acne look like?",
+        a: "Many small bumps of nearly the same size, often itchy, on the forehead, hairline, chest or back, with few or no blackheads. It is a yeast overgrowth in hair follicles, and it needs antifungal treatment, not acne cream.",
+      },
+      {
+        q: "Can I squeeze tiny bumps on my face?",
+        a: "It is better not to. Most have nothing to release, and squeezing can cause infection, a scar or a dark mark that lasts for months.",
+      },
+      {
+        q: "Do tiny bumps on the face go away by themselves?",
+        a: "Some do. Heat rash clears in days once you cool down, and milia may go over weeks to months. Syringomas, warts and enlarged oil glands tend to stay, although warts can clear with time.",
+      },
+      {
+        q: "Can a tiny bump on the face be skin cancer?",
+        a: "Rarely, but yes. Watch for a single bump that is pearly, grows, bleeds easily or has a sore that will not heal, and have it examined soon.",
+      },
+    ],
+  },
+  {
+    // kt150 · Mounjaro, information only, rewritten under the same slug. No dose, price,
+    // comparison or offer. Published 1 January 2027; doctor review pending (clinic byline, no
+    // reviewer). Once a doctor has read it, set reviewedBy and drop reviewPending. Sources:
+    // NHS, tirzepatide; US label, 2025; MedlinePlus, tirzepatide, December 2026; NPRA alert on
+    // acute pancreatitis, July 2026; NICE TA1026 guides; Malaysian patient leaflet, July 2026.
+    slug: "mounjaro",
+    title: "Mounjaro: what it is, who should not use it, and side effects",
+    seoTitle: "Mounjaro in Malaysia: Use, Risks, Who Decides | Kaiteki",
+    description:
+      "Plain facts on Mounjaro (tirzepatide) in Malaysia: how the prescription medicine works, who decides, who should not use it, side effects and emergency signs.",
+    category: "Weight & Wellness",
+    author: "",
+    authorName: "Kaiteki Skin Aesthetic Clinic",
+    reviewPending: true,
+    hideBooking: true,
+    publishedAt: "2025-10-19",
+    updatedAt: "2027-01-01",
+    readingMinutes: 5,
+    leadAnswer:
+      "Mounjaro is the brand name of tirzepatide, a weekly injection that needs a doctor’s prescription. It is used for type 2 diabetes and, in some adults, for weight management with changes to food and activity. It does not suit everyone. Stomach side effects are common, and severe stomach pain or sudden sight loss needs hospital care.",
+    related: ["mounjaro-face", "tips-to-reduce-belly-fat-without-surgery", "cellulite"],
+    legacyPath: "/mounjaro/",
+    faqs: [
+      {
+        q: "Is Mounjaro registered in Malaysia?",
+        a: "Yes. It is a prescription medicine, so a registered doctor has to assess you first. You can check any product’s MAL number on the NPRA website.",
+      },
+      {
+        q: "Is Mounjaro the same as insulin?",
+        a: "No. Both are injected under the skin, but tirzepatide acts on gut-hormone receptors. People who use insulin or some diabetes tablets with it have a higher chance of low blood sugar, so a doctor may need to adjust those medicines.",
+      },
+      {
+        q: "What is the most serious side effect of Mounjaro?",
+        a: "Serious effects are uncommon. They include an inflamed pancreas, gallbladder problems, severe allergy, kidney injury from dehydration and a rare sudden loss of sight. Severe stomach pain, a sudden change in sight or trouble breathing needs emergency care.",
+      },
+      {
+        q: "Can I use Mounjaro if I only want to lose a few kilograms?",
+        a: "That alone is not usually a reason to prescribe it. A doctor looks at your weight, your health and the risks. Changes to food, activity or sleep, or no treatment, may be the better answer.",
+      },
+      {
+        q: "Can I take Mounjaro while pregnant or breastfeeding?",
+        a: "It is not used in pregnancy, and should be stopped at least one month before you start trying. If you are breastfeeding, ask your doctor first. If you find out you are pregnant while using it, call your doctor straight away.",
+      },
+    ],
+  },
+  {
+    // kt135 · Rejuran Healer and its versions, rewritten under the same slug. Which versions a
+    // branch keeps is not confirmed, so the copy says to ask. Published 1 January 2027; doctor
+    // review pending (clinic byline, no reviewer). Once a doctor has read it, set reviewedBy
+    // and drop reviewPending. Sources: HB Plus leaflet, December 2024; clinic and distributor
+    // guides to the four versions; EyeWiki on polynucleotides.
+    slug: "rejuran-healer",
+    title: "Rejuran Healer: benefits, the four types and who should avoid it",
+    seoTitle: "Rejuran Healer: Benefits and Types (HB, i, S) | Kaiteki",
+    description:
+      "Rejuran Healer explained: what salmon DNA injections can and cannot do, how Healer, HB, i and S differ, who should avoid them, and what the first days are like.",
+    category: "Device & Injectables",
+    author: "",
+    authorName: "Kaiteki Skin Aesthetic Clinic",
+    reviewPending: true,
+    publishedAt: "2024-12-23",
+    updatedAt: "2027-01-01",
+    readingMinutes: 5,
+    leadAnswer:
+      "Rejuran Healer is a skin booster made of purified salmon DNA (polynucleotides), placed in the skin with tiny injections for fine lines, rough texture and a weak skin barrier. HB adds hyaluronic acid for dryness, i is for thin skin near the eyes, and S is for shallow acne scars. A fish allergy or pregnancy may rule it out.",
+    concerns: ["fine-lines-wrinkles", "enlarged-pores", "acne-scars"],
+    treatments: ["skin-booster"],
+    technology: ["rejuran"],
+    related: ["profhilo-vs-rejuran", "plinest-vs-rejuran", "juvelook-vs-rejuran"],
+    legacyPath: "/rejuran-healer/",
+    faqs: [
+      {
+        q: "How long does Rejuran Healer last?",
+        a: "There is no fixed period. Any change builds over weeks and fades as skin keeps ageing. Many people have a short course and then a top-up every few months, if the doctor thinks it is worthwhile.",
+      },
+      {
+        q: "Is Rejuran Healer painful?",
+        a: "It stings, even with numbing cream, because there are many small injections. The under-eye area and upper lip tend to be the most tender. HB contains a local anaesthetic.",
+      },
+      {
+        q: "Can I have Rejuran if I am allergic to seafood?",
+        a: "Tell the doctor first. Rejuran comes from salmon, so a fish allergy usually rules it out. A prawn or crab allergy is a different allergy, but the doctor may still advise against it. Do not go ahead until it has been discussed.",
+      },
+      {
+        q: "Is Rejuran good for acne scars?",
+        a: "It may soften shallow dips, and Rejuran S is made for that purpose. Deep or narrow scars usually need other treatment, such as subcision or laser, chosen by scar type.",
+      },
+      {
+        q: "Is Rejuran the same as a filler?",
+        a: "No. A filler adds volume and can change shape. Rejuran is meant to improve the skin itself and does not fill a hollow.",
+      },
+    ],
+  },
+  {
+    // kt138 · Accutane (isotretinoin), information only, rewritten under the same slug. No
+    // dose, price or offer. Published 1 January 2027; doctor review pending (clinic byline, no
+    // reviewer). Once a doctor has read it, set reviewedBy and drop reviewPending. Sources:
+    // NPRA alert, 13 October 2023 (who may prescribe); NPRA, 2025; NHS, isotretinoin; DermNet,
+    // isotretinoin; UK Roaccutane leaflet.
+    slug: "accutane-malaysia",
+    title: "Accutane in Malaysia: who can prescribe it, side effects and safety",
+    seoTitle: "Accutane Malaysia: Who Can Prescribe It & Risks | Kaiteki",
+    description:
+      "Accutane (isotretinoin) in Malaysia: what it treats, why only a dermatologist can prescribe it, pregnancy rules, side effects, blood tests and when to get help.",
+    category: "Skin Concerns",
+    author: "",
+    authorName: "Kaiteki Skin Aesthetic Clinic",
+    reviewPending: true,
+    hideBooking: true,
+    publishedAt: "2025-01-12",
+    updatedAt: "2027-01-01",
+    readingMinutes: 4,
+    leadAnswer:
+      "Accutane is a brand name for isotretinoin, a prescription capsule for severe acne that other treatments have not controlled. In Malaysia only dermatologists may prescribe it. It must never be taken in pregnancy. Dry lips and skin are very common. Blood tests, mood checks and reliable contraception are part of treatment.",
+    concerns: ["acne", "acne-scars"],
+    related: ["cystic-acne", "ice-pick-scars", "skin-bumps"],
+    legacyPath: "/accutane-malaysia/",
+    faqs: [
+      {
+        q: "Can I buy Accutane in Malaysia without a prescription?",
+        a: "No. Isotretinoin is a prescription medicine, and only dermatologists may prescribe it for skin disease. Capsules sold online without a prescription may be fake or unsafe for you.",
+      },
+      {
+        q: "How long does an Accutane course take?",
+        a: "Usually several months. The dermatologist decides the length from your skin, side effects and blood tests. Improvement can continue for some weeks after the last capsule.",
+      },
+      {
+        q: "Does acne come back after Accutane?",
+        a: "It can. Many people stay clear for a long time, but some need more treatment later. Ask your dermatologist what to use afterwards to keep skin settled.",
+      },
+      {
+        q: "Is Accutane safe for men who want a baby?",
+        a: "Current advice is that the amount in semen is too small to harm a baby. Do not share capsules or give blood during treatment and for a month afterwards, and ask your dermatologist if you are worried.",
+      },
+      {
+        q: "Who can prescribe Accutane in Malaysia?",
+        a: "For skin disease, only dermatologists on the National Specialist Register, or dermatologists in government health facilities. Look up the specialist's name on the register before you book. A GP can refer you to a government skin clinic.",
       },
     ],
   },

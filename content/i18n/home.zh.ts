@@ -107,7 +107,7 @@ export const homeZh: HomeCopy = {
   },
   doctors: {
     h2: "认识为你看诊的医生",
-    body: "{n}位持有LCP认证、MMC注册的医美医生，分布在全马10间分店。每个疗程页面都写明负责医生，我们宁愿你看资历，而不是看见证。",
+    body: "{n}位持有LCP认证、MMC注册的医美医生，分布在全马10间分店。经医生审阅的页面会注明医生的名字，我们宁愿你看资历，而不是看见证。",
     teamLabel: "医疗团队",
     teamValue: "{n}位医美医生",
     credLabel: "资历",

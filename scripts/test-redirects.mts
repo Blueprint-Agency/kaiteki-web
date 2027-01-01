@@ -55,7 +55,8 @@ try {
 // The /zh twin of an English path once its translation is signed, else the
 // English path itself: the rule next.config.ts applies to /cn.
 function zh(path: string) {
-  if (localePages.zh[path]?.status !== "signed") return path;
+  const status = localePages.zh[path]?.status;
+  if (status !== "signed" && status !== "published") return path;
   return path === "/" ? "/zh" : `/zh${path}`;
 }
 

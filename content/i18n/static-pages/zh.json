@@ -2,11 +2,11 @@
   "doctors": {
     "hub": {
       "title": "Kaiteki 医美医生团队｜MMC注册医生",
-      "description": "Kaiteki 在全马10间分店共有20位持有LCP认证、MMC注册的医美医生。每一个疗程方案，都由注册医生亲自评估与执行，每一篇疗程指南也注明审阅医生。",
+      "description": "Kaiteki 在全马10间分店共有20位持有LCP认证、MMC注册的医美医生。每一个疗程方案，都由注册医生亲自评估与执行。",
       "crumb": "医生团队",
       "eyebrow": "MMC注册",
       "h1": "我们的医生",
-      "intro": "在 Kaiteki，每一个疗程都由 MMC 注册医生评估并亲自执行，每一篇疗程指南也都注明审阅医生的名字。这是我们做事的根本，也是我们不依靠顾客见证或治疗前后对比照片的原因。"
+      "intro": "在 Kaiteki，每一个疗程都由 MMC 注册医生评估并亲自执行，经医生审阅的指南，会注明医生的名字。这是我们做事的根本，也是我们不依靠顾客见证或治疗前后对比照片的原因。"
     },
     "card": {
       "alt": "{name}，{credentials}，Kaiteki 皮肤医美诊所医美医生",
@@ -24,7 +24,7 @@
       "waConsult": "你好 Kaiteki，我想预约 {name} 的免费咨询。",
       "bioFallback": "{name} 是 Kaiteki 皮肤医美诊所的{role}。在 Kaiteki，每一个疗程都由 MMC 注册医生评估并执行。",
       "reviewedHeading": "{short} 审阅的指南",
-      "reviewedBody": "{short} 是以下疗程与皮肤问题指南的署名医学审阅人。本网站每一个临床页面都注明负责审核的 MMC 注册医生，让你清楚知道你所阅读的内容由谁把关。",
+      "reviewedBody": "{short} 是以下疗程与皮肤问题指南的署名医学审阅人。经医生审阅的页面，会注明医生的名字，让你清楚知道内容由谁把关。",
       "allDoctors": "全部医生"
     },
     "roles": {

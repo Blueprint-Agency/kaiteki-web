@@ -234,15 +234,19 @@ export const treatments: Treatment[] = [
         "A fractional CO2 approach, considered for deeper scarring and significant texture change.",
     },
 
-    reviewedBy: "dr-chew-yuhhui",
-    lastReviewed: "2026-06-20",
+    // New lines published 1 January 2027; doctor review pending, so no reviewer is shown. Set
+    // both again, and delete the check:links exemption, once the page has been read.
+    reviewedBy: "",
+    lastReviewed: "",
     // Title drops "Tattoo" so /concerns/tattoo-removal owns tattoo queries (OV-00c).
     // kt112 (Nov 2026): "pico laser for pigmentation" sits at pos 2.7 with 825 MY
     // impressions and a 0.12% CTR, and "dark spot removal laser malaysia" at 17.9,
     // so the title leads with the pigment intent the page already ranks for.
-    seoTitle: "Pico Laser Malaysia for Pigmentation & Dark Spots | Kaiteki",
+    // kt136: title and description name the treatment; one FAQ describes skin before and
+    // after in words, restated from this page's own blocks.
+    seoTitle: "Pico Laser Treatment Malaysia for Pigmentation | Kaiteki",
     seoDescription:
-      "Pico laser for pigmentation, dark spots and uneven tone at Kaiteki: which device suits your skin, sessions, downtime, risks and what affects the price.",
+      "Pico laser treatment at Kaiteki for pigmentation and dark spots: which device suits your skin, what to expect afterwards, sessions, downtime, risks and price.",
     sections: [
       {
         // T-04 — para 2 is what earns the snippet / AI-answer citation.
@@ -289,8 +293,8 @@ export const treatments: Treatment[] = [
         a: "Facial pigment sessions are commonly spaced a few weeks apart, so the skin has time to clear the pigment fragments broken up at the last visit. Tattoo sessions are usually spaced further apart to allow full healing. Your doctor sets the interval for your skin and reviews it at each visit.",
       },
       {
-        q: "Will I see a difference after one session?",
-        a: "Not reliably. Your body clears fragmented pigment gradually, so change develops over the weeks after each session. Progress is reviewed at each visit.",
+        q: "What does skin look like before and after Pico laser?",
+        a: "Straight after, treated spots often look darker, and small crusts can form and flake away over one to two weeks. Any fading is gradual, over the following weeks, and one session may not be enough. In some people the skin darkens instead. Photos, including those here, show one person and may follow more than one type of treatment.",
       },
       {
         q: "Can Pico laser treat melasma?",
@@ -332,7 +336,7 @@ export const treatments: Treatment[] = [
     typicalSessions: "1 to a few, with review",
     summary: "Focused ultrasound used for non-surgical skin-lifting and tightening concerns.",
     leadAnswer:
-      "HIFU (high-intensity focused ultrasound) is a non-surgical treatment that delivers focused ultrasound energy to deeper skin layers. How much laxity there is, and how deep it sits, is what decides whether it applies to you at all — so a doctor examines your face before any plan is made.",
+      "HIFU treatment (high-intensity focused ultrasound) is a non-surgical option for early to moderate sagging along the jaw, lower face and neck. It sends focused ultrasound to deeper skin layers, which respond by making new collagen, so any change is gradual. A doctor examines your face first, because heavy sagging or lost volume needs a different approach.",
 
     // docs/15 item 1.4 (2026-09-24): the v2 block set, applied under docs/16 R1.
     // Seven shared prose sections became typed blocks and were deleted. Every
@@ -410,7 +414,7 @@ export const treatments: Treatment[] = [
       },
       { lead: "A tendency to keloid scarring.", body: "" },
       {
-        lead: "Certain medications and medical conditions.",
+        lead: "Certain medicines and medical conditions, such as blood thinners or a bleeding disorder. Do not stop a prescribed medicine yourself.",
         body: "",
       },
     ],
@@ -472,6 +476,7 @@ export const treatments: Treatment[] = [
 
     // T-13 — factors only, no figures (settled 2026-09-20).
     costFactors: {
+      heading: "HIFU price in Malaysia: what affects it",
       intro:
         "Kaiteki does not quote HIFU prices online; the plan is set by examining your face. What moves it:",
       factors: [
@@ -505,11 +510,15 @@ export const treatments: Treatment[] = [
       "botulinum-toxin":
         "Used for lines caused by muscle movement, which focused ultrasound does not treat.",
     },
-    reviewedBy: "dr-yvonne-chuah",
-    lastReviewed: "2026-06-18",
-    seoTitle: "HIFU Malaysia | Non-Surgical Lifting Treatment | Kaiteki",
+    // New lines published 1 January 2027; doctor review pending, so no reviewer is shown. Set
+    // both again, and delete the check:links exemption, once the page has been read.
+    reviewedBy: "",
+    lastReviewed: "",
+    // kt137: title, lead and cost heading name the treatment and price searches; four FAQs
+    // added, restated from this page's own blocks. No figure.
+    seoTitle: "HIFU Treatment Malaysia: Price Factors & Sessions | Kaiteki",
     seoDescription:
-      "HIFU treatment in Malaysia for non-surgical skin lifting and tightening concerns. Book a free consultation with a Kaiteki doctor to check suitability.",
+      "HIFU treatment in Malaysia for early sagging along the jaw, lower face and neck: how it works, what to expect afterwards, risks, sessions and price factors.",
     sections: [
       {
         heading: "What is HIFU?",
@@ -541,6 +550,22 @@ export const treatments: Treatment[] = [
       {
         q: "Does HIFU hurt?",
         a: "Numbing cream and adjusted settings keep it tolerable, so say if it is uncomfortable.",
+      },
+      {
+        q: "What can I expect before and after HIFU treatment?",
+        a: "Before treatment, a doctor checks where your skin is loose and whether HIFU suits it. Straight after, you may see mild redness or swelling. Any firming comes gradually as the skin makes new collagen. It differs from person to person and is not comparable to surgery. The patient photos on this page may involve other treatments.",
+      },
+      {
+        q: "Is HIFU the same as a facial?",
+        a: "No. Some people search for a “HIFU facial”, but it is a medical treatment. A facial works on the surface of the skin. HIFU places heat at set depths beneath it, which is why a registered doctor should assess you and deliver it.",
+      },
+      {
+        q: "How long does HIFU last?",
+        a: "It is not permanent, and nobody can promise a fixed period. Skin keeps ageing after treatment, so any result fades with time. Your doctor reviews your face and tells you whether another session is worth having.",
+      },
+      {
+        q: "How much does HIFU treatment cost in Malaysia?",
+        a: "Kaiteki gives the figure at consultation, once a doctor has examined your face. It depends on the areas treated, the number of shots or lines, the device and cartridges, and whether HIFU is combined with anything else. Ask what the quote includes before you agree.",
       },
       {
         q: "Is cheap HIFU safe?",
