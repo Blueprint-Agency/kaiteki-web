@@ -61,6 +61,14 @@ function zh(path: string) {
 }
 
 const want: Record<string, string> = {
+  // January 2027 consolidation.
+  "/blog/profhilo-before-and-after": "/blog/profhilo",
+  "/blog/profhilo-structura": "/blog/profhilo",
+  "/blog/rejuran-hb-the-skin-booster-for-sensitive-and-dry-skin": "/blog/rejuran-healer",
+  "/blog/rejuran-i-vs-rejuran-s": "/blog/rejuran-healer",
+  "/blog/pico-laser": "/treatments/pico-laser",
+  "/blog/hifu": "/treatments/hifu",
+  "/blog/drastic-weight-loss-effects-on-facial-and-body-aesthetics": "/blog/mounjaro-face",
   "/treatments/coolsculpting": "/technology/coolsculpting",
   "/treatments/onda": "/technology/onda-coolwaves",
   "/treatments/dermav": "/technology/dermav",

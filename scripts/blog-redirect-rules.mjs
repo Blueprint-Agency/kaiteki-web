@@ -29,9 +29,18 @@ export const MOVED = {
   "mounjaro": "/blog/mounjaro", // kt150
   "rejuran-healer": "/blog/rejuran-healer", // kt135
   "accutane-malaysia": "/blog/accutane-malaysia", // kt138
+  // Consolidated into the page that covers the topic (January 2027).
+  "profhilo-before-and-after": "/blog/profhilo",
+  "profhilo-structura": "/blog/profhilo",
+  "rejuran-hb-the-skin-booster-for-sensitive-and-dry-skin": "/blog/rejuran-healer",
+  "rejuran-i-vs-rejuran-s": "/blog/rejuran-healer",
+  "pico-laser": "/treatments/pico-laser",
+  "hifu": "/treatments/hifu",
+  "drastic-weight-loss-effects-on-facial-and-body-aesthetics": "/blog/mounjaro-face",
   // Malay posts whose topic now has a signed BM edition (kt128, kt133, 2026-12-07).
   "cara-hilangkan-eyebag": "/ms/blog/eye-bags",
   "kulit-muka-kusam": "/ms/blog/dull-skin",
+  "punca-rambut-gugur-kenali-sebab-dan-cara-mengatasinya": "/ms/concerns/hair-loss",
 };
 
 /** Old slugs that posts still link to. WordPress 301s the first three; the rest

@@ -110,23 +110,6 @@ export const legacyPosts: Post[] = [
     "legacyPath": "/early-signs-of-ageing-you-shouldnt-ignore/"
   },
   {
-    "slug": "rejuran-hb-the-skin-booster-for-sensitive-and-dry-skin",
-    "title": "What Is Rejuran HB? The Skin Booster for Sensitive & Dry Skin",
-    "description": "Wondering if Rejuran HB is right for you? Learn what makes it different, who it suits best, and what to expect from this gentle skin booster.",
-    "category": "Device & Injectables",
-    "tags": [
-      "Skin Boosters",
-      "Skin texture & elasticity"
-    ],
-    "image": "https://cdn.kaiteki.my/blog/rejuran-hb-the-skin-booster-for-sensitive-and-dry-skin/165.png",
-    "imageAlt": "Rejuran Healer",
-    "author": "dr-chew-yuhhui",
-    "publishedAt": "2026-04-10",
-    "readingMinutes": 5,
-    "legacy": true,
-    "legacyPath": "/rejuran-hb-the-skin-booster-for-sensitive-and-dry-skin/"
-  },
-  {
     "slug": "oligio-x-malaysia-the-next-gen-rf-lifting-treatment-thats-taking-over",
     "title": "Oligio X Malaysia: The Next-Gen RF Lifting Treatment That’s Taking Over",
     "seoTitle": "Oligio X Malaysia: The Next-Gen RF Lifting Treatment That's Taking Over",
@@ -181,26 +164,6 @@ export const legacyPosts: Post[] = [
     "readingMinutes": 2,
     "legacy": true,
     "legacyPath": "/tips-to-slow-down-skin-ageing-with-preventive-aesthetic-treatments/"
-  },
-  {
-    "slug": "profhilo-structura",
-    "title": "Profhilo Structura: Rejuvenation That Goes Beyond the Skin",
-    "description": "Profhilo Structura is an advanced injectable that improves skin firmness, hydration, and facial support for natural, subtle rejuvenation.",
-    "category": "Device & Injectables",
-    "tags": [
-      "Skin Boosters",
-      "Sagging",
-      "Skin rejuvenation",
-      "Skin texture & elasticity"
-    ],
-    "image": "https://cdn.kaiteki.my/blog/profhilo-structura/profhilo-structura.jpg",
-    "imageAlt": "profhilo structura",
-    "author": "dr-lim-xiao-chien",
-    "publishedAt": "2025-12-26",
-    "updatedAt": "2025-12-27",
-    "readingMinutes": 2,
-    "legacy": true,
-    "legacyPath": "/profhilo-structura/"
   },
   {
     "slug": "pico-laser-vs-carbon-laser",
@@ -508,27 +471,6 @@ export const legacyPosts: Post[] = [
     "legacyPath": "/silkpeel-dermalinfusion/"
   },
   {
-    "slug": "rejuran-i-vs-rejuran-s",
-    "title": "Rejuran I vs Rejuran S: Which One to Choose?",
-    "seoTitle": "Rejuran I vs Rejuran S: Which One to Choose? - Kaiteki Blog | Skin Care | Updates",
-    "description": "Understand the difference between Rejuran I vs Rejuran S—two targeted treatments designed to tackle fine lines, scars, and restore skin's youthful glow.",
-    "category": "Treatments Explained",
-    "tags": [
-      "Treatment vs Treatment",
-      "Acne",
-      "Acne Scars",
-      "Skin Boosters"
-    ],
-    "image": "https://cdn.kaiteki.my/blog/rejuran-i-vs-rejuran-s/119.jpg",
-    "imageAlt": "Rejuran i vs rejuran s",
-    "author": "dr-william-yap",
-    "publishedAt": "2025-04-23",
-    "updatedAt": "2025-04-29",
-    "readingMinutes": 3,
-    "legacy": true,
-    "legacyPath": "/rejuran-i-vs-rejuran-s/"
-  },
-  {
     "slug": "juvelook-vs-rejuran",
     "title": "Juvelook vs Rejuran: What’s the Difference?",
     "seoTitle": "Juvelook vs Rejuran: What’s the Difference? - Kaiteki Blog | Skin Care | Updates",
@@ -824,31 +766,6 @@ export const legacyPosts: Post[] = [
     "legacyPath": "/fotona-4d-laser/"
   },
   {
-    "slug": "pico-laser",
-    "title": "Pico Laser 2025: Before and After Photos + Benefits",
-    "seoTitle": "Pico Laser Before and After Treatment with Photos",
-    "description": "Explore before and after photos, client testimonials, and learn about the longevity and affordability of this pico laser treatment.",
-    "category": "Device & Injectables",
-    "tags": [
-      "Lasers",
-      "Acne",
-      "Acne Scars",
-      "Pigmentation",
-      "Sensitive skin",
-      "Skin rejuvenation",
-      "Tattoo Removal",
-      "Wrinkles"
-    ],
-    "image": "https://cdn.kaiteki.my/blog/pico-laser/whatsapp-image-2024-11-01-at-23.19.11_ea0d750c.jpg",
-    "imageAlt": "Pico laser before and after",
-    "author": "dr-chew-yuhhui",
-    "publishedAt": "2025-02-05",
-    "updatedAt": "2025-06-05",
-    "readingMinutes": 5,
-    "legacy": true,
-    "legacyPath": "/pico-laser/"
-  },
-  {
     "slug": "belotero-revive",
     "title": "Belotero Revive: How It Works, Treatment & Aftercare",
     "seoTitle": "Belotero Revive: How It Works, Treatment & Aftercare - Kaiteki Blog | Skin Care | Updates",
@@ -1097,29 +1014,6 @@ export const legacyPosts: Post[] = [
     "legacyPath": "/skin-brightening-treatment/"
   },
   {
-    "slug": "profhilo-before-and-after",
-    "title": "Profhilo Before and After, See The Differences!",
-    "seoTitle": "Profhilo Before and After: See The Differences",
-    "description": "Explore the before and after results of Profhilo. Discover how this revolutionary treatment can rejuvenate your skin, leaving you with a radiant glow.",
-    "category": "Device & Injectables",
-    "tags": [
-      "Skin Boosters",
-      "Sagging",
-      "Skin rejuvenation",
-      "Skin texture & elasticity",
-      "Uneven skin tone",
-      "Wrinkles"
-    ],
-    "image": "https://cdn.kaiteki.my/blog/profhilo-before-and-after/whatsapp-image-2024-11-01-at-00.11.14_e4bcd6f2.jpg",
-    "imageAlt": "profhilo before and after",
-    "author": "dr-calvin-tan",
-    "publishedAt": "2024-09-15",
-    "updatedAt": "2024-11-01",
-    "readingMinutes": 2,
-    "legacy": true,
-    "legacyPath": "/profhilo-before-and-after/"
-  },
-  {
     "slug": "profhilo-side-effects",
     "title": "Profhilo Side Effects That You Should Know",
     "description": "Learn about Profhilo’s potential side effects and how to minimize them for a safe and rejuvenating experience.",
@@ -1301,25 +1195,6 @@ export const legacyPosts: Post[] = [
     "readingMinutes": 4,
     "legacy": true,
     "legacyPath": "/plinest-vs-profhilo/"
-  },
-  {
-    "slug": "drastic-weight-loss-effects-on-facial-and-body-aesthetics",
-    "title": "The Complex Relationship Between Drastic Weight Loss and Facial & Body Aesthetics",
-    "description": "Learn about the intricate relationship between significant weight loss and changes in facial and body aesthetics, including the effects on skin, muscle tone, and body contour.",
-    "category": "Weight & Wellness",
-    "tags": [
-      "CoolSculpting",
-      "Fotona Tightsculpting",
-      "Slimming & Body Contouring"
-    ],
-    "image": "https://cdn.kaiteki.my/blog/drastic-weight-loss-effects-on-facial-and-body-aesthetics/whatsapp-image-2024-11-01-at-23.19.10_8bfe08d0.jpg",
-    "imageAlt": "weight loss",
-    "author": "dr-calvin-tan",
-    "publishedAt": "2024-08-21",
-    "updatedAt": "2024-11-01",
-    "readingMinutes": 2,
-    "legacy": true,
-    "legacyPath": "/drastic-weight-loss-effects-on-facial-and-body-aesthetics/"
   },
   {
     "slug": "fotona-pqx-treatment-why-is-it-trending-in-2024",
@@ -2159,25 +2034,6 @@ export const legacyPosts: Post[] = [
     "readingMinutes": 3,
     "legacy": true,
     "legacyPath": "/dermal-fillers/"
-  },
-  {
-    "slug": "hifu",
-    "title": "HIFU Treatment: The 9 Important Concerns",
-    "seoTitle": "HIFU Treatment: The 9 Important Concerns - Kaiteki Blog | Skin Care | Updates",
-    "description": "High intensity focused ultrasound, otherwise known as HIFU, is a non invasive facelift. It does not involve any needles or downtime.",
-    "category": "Treatments Explained",
-    "tags": [
-      "Lifting",
-      "Sagging"
-    ],
-    "image": "https://cdn.kaiteki.my/blog/hifu/hifu-treatment.jpg",
-    "imageAlt": "hifu",
-    "author": "dr-jessie-lim",
-    "publishedAt": "2023-02-05",
-    "updatedAt": "2023-09-11",
-    "readingMinutes": 4,
-    "legacy": true,
-    "legacyPath": "/hifu/"
   },
   {
     "slug": "ceramide",
