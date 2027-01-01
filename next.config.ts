@@ -92,6 +92,14 @@ const nextConfig: NextConfig = {
       // validated" / "safe for all skin types" copy) consolidated into the new
       // three-device comparison requested by Dr Chew.
       { source: "/blog/oligio-vs-density", destination: "/blog/xerf-vs-oligio-vs-density", statusCode: 301 },
+      // January 2027: seven older posts consolidated into the page that now covers each topic.
+      { source: "/blog/profhilo-before-and-after", destination: "/blog/profhilo", statusCode: 301 },
+      { source: "/blog/profhilo-structura", destination: "/blog/profhilo", statusCode: 301 },
+      { source: "/blog/rejuran-hb-the-skin-booster-for-sensitive-and-dry-skin", destination: "/blog/rejuran-healer", statusCode: 301 },
+      { source: "/blog/rejuran-i-vs-rejuran-s", destination: "/blog/rejuran-healer", statusCode: 301 },
+      { source: "/blog/pico-laser", destination: "/treatments/pico-laser", statusCode: 301 },
+      { source: "/blog/hifu", destination: "/treatments/hifu", statusCode: 301 },
+      { source: "/blog/drastic-weight-loss-effects-on-facial-and-body-aesthetics", destination: "/blog/mounjaro-face", statusCode: 301 },
       // Page 1 of a blog listing is its base URL; never a second copy of it.
       { source: "/blog/page/1", destination: "/blog", statusCode: 301 },
       { source: "/blog/category/:slug/page/1", destination: "/blog/category/:slug", statusCode: 301 },

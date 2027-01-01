@@ -2176,7 +2176,6 @@ const legacyLinks: Record<string, Pick<Post, "concerns" | "treatments" | "techno
   // and on the pico page itself five newer authored posts fill all three slots.
   // So the archive wording, which predates the MAB house style, is never
   // surfaced on a signed page.
-  "pico-laser": { treatments: ["pico-laser"] },
   "pico-laser-side-effects": { treatments: ["pico-laser"] },
   "picosure-laser": { treatments: ["pico-laser"] },
   "picosure-laser-vs-picolaser-which-is-right-for-you": { treatments: ["pico-laser"] },
