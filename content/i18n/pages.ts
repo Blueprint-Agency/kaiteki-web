@@ -103,6 +103,7 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     // January 2027 batch: published 1 January 2027; doctor review pending. No page below
     // shows a reviewer until its entry becomes "signed".
     "/blog/tips-to-reduce-belly-fat-without-surgery": { status: "published", date: "2027-01-01" },
+    "/blog/love-handles": { status: "published", date: "2027-01-01" },
     "/blog/cellulite": { status: "published", date: "2027-01-01" },
     "/blog/mounjaro-face": { status: "published", date: "2027-01-01" },
     "/blog/male-pattern-hair-loss": { status: "published", date: "2027-01-01" },
@@ -295,6 +296,7 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     // January 2027 batch: published 1 January 2027; doctor review pending. No page below
     // shows a reviewer until its entry becomes "signed".
     "/blog/tips-to-reduce-belly-fat-without-surgery": { status: "published", date: "2027-01-01" },
+    "/blog/love-handles": { status: "published", date: "2027-01-01" },
     "/blog/cellulite": { status: "published", date: "2027-01-01" },
     "/blog/mounjaro-face": { status: "published", date: "2027-01-01" },
     "/blog/male-pattern-hair-loss": { status: "published", date: "2027-01-01" },

@@ -806,6 +806,51 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       ],
     },
     {
+      // kt186, see the English entry for sources. Published 1 January 2027; doctor review
+      // pending.
+      slug: "love-handles",
+      image: "https://cdn.kaiteki.my/blog/love-handles/love-handles-cover.png",
+      imageAlt:
+        "线条插图：一名女子掀起T恤一侧，用手捏起腰侧软软的赘肉，以粉色标示",
+      title: "腰间赘肉怎么减？先分清是脂肪、皮肤松弛还是身形",
+      seoTitle: "腰间赘肉怎么减？原因与改善方法 | Kaiteki",
+      description:
+        "腰间赘肉是胯骨上方捏得起来的脂肪。教你自己分辨脂肪、皮肤松弛和骨架，并说明运动能做到什么、哪种适合冷冻溶脂或微波塑形，以及什么情况要先看医生。",
+      category: "Weight & Wellness",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      publishedAt: "2027-01-01",
+      readingMinutes: 5,
+      leadAnswer:
+        "腰间赘肉是腰部两侧、胯骨上方软软的脂肪。整体体重下降时，它通常也会变小，只是往往比较慢。如果体重已经稳定，又捏得起来，可以考虑冷冻溶脂或微波塑形；皮肤松弛或骨架的问题则要另外处理。医生会先检查再建议，效果因人而异。",
+      concerns: ["body-slimming"],
+      treatments: ["fat-freezing", "microwave-contouring"],
+      technology: ["coolsculpting", "cooltech", "onda-coolwaves"],
+      faqs: [
+        {
+          q: "Love handles 是什么意思？",
+          a: "这是英文的日常说法，指腰部两侧软软的脂肪，中文多叫腰间赘肉。它不是医学名词，也不是一种病。医生称这个部位为侧腰。",
+        },
+        {
+          q: "瘦下来之后，腰间赘肉会消失吗？",
+          a: "通常会变小，但腰侧可能是比较晚才瘦的地方，顺序也不能自己选。如果体重稳定了几个月，还是捏得起一折，可以让医生检查适不适合做疗程。",
+        },
+        {
+          q: "腰间赘肉和胯部凹陷（hip dips）一样吗？",
+          a: "不一样。腰间赘肉在胯骨上方往外鼓，是脂肪。Hip dips 是胯骨下方往内凹的弧度，主要由骨骼和肌肉的形状造成，所以减脂不会把它填平。",
+        },
+        {
+          q: "为什么一边的腰比另一边粗？",
+          a: "小小的差别是正常的，可能和站姿、背包习惯或天生身形有关。如果是最近才出现、越来越明显，或摸起来像单独一颗肿块，就要看医生。",
+        },
+        {
+          q: "冷冻溶脂之后，腰间赘肉会再长回来吗？",
+          a: "有可能。留下来的脂肪细胞还是会变大，体重上升时，腰侧会再变厚。做完之后保持体重稳定，和做之前一样重要。",
+        },
+      ],
+    },
+    {
       // kt145, see the English entry for sources. Published 1 January 2027; doctor review
       // pending.
       slug: "cellulite",
@@ -2116,6 +2161,51 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
         {
           q: "Adakah fat freezing boleh menurunkan berat badan?",
           a: "Tidak. Ia mengurangkan satu kawasan lemak yang boleh dicubit, bukan berat badan keseluruhan. Ia dipertimbangkan apabila berat badan anda sudah stabil.",
+        },
+      ],
+    },
+    {
+      // kt186, see the English entry for sources. Published 1 January 2027; doctor review
+      // pending.
+      slug: "love-handles",
+      image: "https://cdn.kaiteki.my/blog/love-handles/love-handles-cover.png",
+      imageAlt:
+        "Ilustrasi garisan seorang wanita mengangkat sisi baju-T dan mencubit lipatan lembut di pinggangnya yang diwarnakan merah jambu",
+      title: "Love handles atau lemak pinggang: punca dan cara mengurangkannya",
+      seoTitle: "Love Handles (Lemak Pinggang): Cara Kurangkan | Kaiteki",
+      description:
+        "Love handles ialah lemak pinggang di atas tulang pinggul. Bezakannya daripada kulit kendur, ketahui kesan senaman, dan bila mesin atau doktor diperlukan.",
+      category: "Weight & Wellness",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      publishedAt: "2027-01-01",
+      readingMinutes: 6,
+      leadAnswer:
+        "Love handles, atau lemak pinggang, ialah lemak lembut di atas tulang pinggul. Genetik dan hormon menentukan tempat lemak disimpan, jadi ia selalunya lambat mengecil walaupun berat badan turun. Jika berat sudah stabil dan lipatan itu boleh dicubit, fat freezing atau kontur gelombang mikro mungkin dapat mengurangkannya. Kulit kendur memerlukan jawapan lain. Hasil berbeza bagi setiap orang.",
+      concerns: ["body-slimming"],
+      treatments: ["fat-freezing", "microwave-contouring"],
+      technology: ["coolsculpting", "cooltech", "onda-coolwaves"],
+      faqs: [
+        {
+          q: "Apakah maksud love handles?",
+          a: "Ia nama harian bagi lemak lembut di kiri dan kanan pinggang. Ia bukan istilah perubatan atau penyakit. Doktor biasanya memanggil kawasan ini flank.",
+        },
+        {
+          q: "Adakah love handles hilang apabila berat badan turun?",
+          a: "Selalunya ia mengecil, tetapi tepi pinggang boleh menjadi antara tempat terakhir yang berubah, dan anda tidak boleh memilih urutannya. Jika lipatan yang boleh dicubit masih ada selepas berat anda stabil beberapa bulan, doktor boleh memeriksa sama ada ia sesuai dirawat.",
+        },
+        {
+          q: "Adakah love handles sama dengan hip dips?",
+          a: "Tidak. Love handles menonjol keluar di atas tulang pinggul dan terdiri daripada lemak. Hip dips melengkung ke dalam di bawah tulang pinggul, dan kebanyakannya berpunca daripada bentuk tulang dan otot, jadi mengurangkan lemak tidak mengisinya.",
+        },
+        {
+          q: "Kenapa sebelah pinggang lebih besar?",
+          a: "Perbezaan kecil adalah normal dan boleh berpunca daripada cara berdiri, cara membawa beg atau bentuk badan. Jumpa doktor jika perbezaan itu baharu, semakin besar atau terasa seperti ketulan yang berasingan.",
+        },
+        {
+          q: "Bolehkah love handles kembali selepas fat freezing?",
+          a: "Boleh. Sel lemak yang tinggal masih boleh membesar, jadi tepi pinggang boleh berisi semula jika berat badan naik. Berat yang stabil sama penting selepas rawatan seperti sebelumnya.",
         },
       ],
     },
