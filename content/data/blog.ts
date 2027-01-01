@@ -1545,6 +1545,55 @@ const authored: Post[] = [
     ],
   },
   {
+    // kt186. Sources opened for this page: Healthline (love handles: causes; exercises),
+    // WebMD, Cleveland Clinic (fat freezing), FDA (body contouring), NHS (lumps, lipoma, kidney
+    // infection, Cushing's syndrome), Malaysian CPG Management of Obesity 2023 (waist limits),
+    // and this site's own fat-freezing and microwave-contouring data. Published
+    // 1 January 2027; doctor review pending.
+    slug: "love-handles",
+    image: "https://cdn.kaiteki.my/blog/love-handles/love-handles-cover.png",
+    imageAlt:
+      "Line illustration of a woman lifting the side of her T-shirt and pinching the soft fold at her waist, shaded pink",
+    title: "Love handles: what they are, why they stay and what can reduce them",
+    seoTitle: "Love Handles: Causes and How to Reduce Them | Kaiteki",
+    description:
+      "Love handles are soft fat just above the hip bones. Tell them from loose skin or posture, see what exercise can do, and when a device or a doctor makes sense.",
+    category: "Weight & Wellness",
+    author: "",
+    authorName: "Kaiteki Skin Aesthetic Clinic",
+    reviewPending: true,
+    publishedAt: "2027-01-01",
+    readingMinutes: 6,
+    leadAnswer:
+      "Love handles are soft fat at the sides of the waist, above the hip bones. Genes and hormones decide where fat sits, so this fat often shrinks late as weight comes down. If your weight is steady and you can pinch the fold, fat freezing or microwave contouring may reduce it. Loose skin needs a different answer. Results vary.",
+    concerns: ["body-slimming"],
+    treatments: ["fat-freezing", "microwave-contouring"],
+    technology: ["coolsculpting", "cooltech", "onda-coolwaves"],
+    related: ["tips-to-reduce-belly-fat-without-surgery", "fat-freezing-aftercare", "onda-coolwave-vs-coolsculpting-fat-cellulite"],
+    faqs: [
+      {
+        q: "What does \"love handles\" mean?",
+        a: "It is the everyday name for the soft fat at the sides of the waist. It is not a medical term or a diagnosis. Doctors usually call the area the flanks.",
+      },
+      {
+        q: "Do love handles go away when you lose weight?",
+        a: "They often get smaller, but the sides can be among the last places to change, and you cannot choose the order. If a fold you can pinch is still there after your weight has been steady for some months, a doctor can check whether it suits treatment.",
+      },
+      {
+        q: "Are love handles and hip dips the same thing?",
+        a: "No. Love handles bulge outwards above the hip bones and are made of fat. Hip dips curve inwards below the hip bones and come mostly from the shape of your bones and muscles, so reducing fat does not fill them.",
+      },
+      {
+        q: "Why is one love handle bigger than the other?",
+        a: "A small difference is normal and can come from posture, the way you carry a bag or how you are built. See a doctor if the difference is new, is growing or feels like a separate lump.",
+      },
+      {
+        q: "Can love handles come back after fat freezing?",
+        a: "Yes. The fat cells that remain can still grow, so the sides can fill out again if you gain weight. A steady weight matters as much after treatment as before it.",
+      },
+    ],
+  },
+  {
     // kt145 · Cellulite. Published 1 January 2027; doctor review pending (clinic byline, no
     // reviewer). Once a doctor has read it, set reviewedBy and drop reviewPending. Sources:
     // DermNet, cellulite; AAD, cellulite treatments; Cleveland Clinic, cellulite; FDA,
