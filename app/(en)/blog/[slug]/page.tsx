@@ -189,24 +189,26 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
               </section>
             )}
 
-            <section className="rounded-2xl border border-hairline bg-tint p-6 sm:p-8">
-              <h2 className="font-display text-xl font-medium text-espresso">
-                Book a free consultation
-              </h2>
-              <p className="mt-2 leading-relaxed text-ink-700">
-                A doctor will assess your skin and tell you honestly whether this is the right
-                option for you, including when it is not.
-              </p>
-              <div className="mt-5">
-                <WhatsAppButton
-                  href={waLink(
-                    `Hi Kaiteki, I read your article "${post.title}" and I'd like a free consultation.`,
-                  )}
-                  label="Ask about this on WhatsApp"
-                  position="bottom"
-                />
-              </div>
-            </section>
+            {!post.hideBooking && (
+              <section className="rounded-2xl border border-hairline bg-tint p-6 sm:p-8">
+                <h2 className="font-display text-xl font-medium text-espresso">
+                  Book a free consultation
+                </h2>
+                <p className="mt-2 leading-relaxed text-ink-700">
+                  A doctor will assess your skin and tell you honestly whether this is the right
+                  option for you, including when it is not.
+                </p>
+                <div className="mt-5">
+                  <WhatsAppButton
+                    href={waLink(
+                      `Hi Kaiteki, I read your article "${post.title}" and I'd like a free consultation.`,
+                    )}
+                    label="Ask about this on WhatsApp"
+                    position="bottom"
+                  />
+                </div>
+              </section>
+            )}
 
             {nextSteps.length > 0 && (
               <section className="rounded-2xl border border-hairline bg-surface p-6 sm:p-8">
@@ -248,7 +250,7 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
                     : []),
                 ]}
               />
-              <Disclaimer />
+              <Disclaimer medicine={post.hideBooking} />
             </div>
             </div>
           </article>
