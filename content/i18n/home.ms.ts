@@ -223,4 +223,11 @@ export const homeMs: HomeCopy = {
     viewProducts: "Lihat produk",
     waMessage: "Hai Kaiteki, saya nak tahu lebih lanjut tentang promosi Skincare Mix & Match RM699.",
   },
+  // The artwork prints "Botox"; docs/18 §7 keeps that brand name out of ms copy.
+  banner: {
+    label: "Promosi rawatan Mix & Match",
+    imageAlt:
+      "Promosi Kaiteki 全年都漂亮 (cantik sepanjang tahun), 4 Januari hingga 4 Februari 2027. Mix & Match dari RM1,888, 2 rawatan setiap pakej: MediFacial, Skinbooster, toksin botulinum, Filler, perangsang kolagen, RF Lifting, HIFU, Ulthera. Fit Fit 过瘦年 (pelangsingan badan): diskaun sehingga 38%. 祛黄提亮针 (suntikan pencerah): RM3,?00 sahaja. 轻薄脸 GET! (muka lebih tirus): jimat sehingga RM1,000. 轮廓针 (suntikan kontur): jimat RM1,200.",
+    waMessage: "Hai Kaiteki, saya nak tahu lebih lanjut tentang pakej rawatan Mix & Match dari RM1,888.",
+  },
 };
