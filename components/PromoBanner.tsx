@@ -8,7 +8,7 @@ import type { HomeCopy } from "@/content/i18n/home";
 // Mix & Match campaign, 4 January to 4 February 2027 (dates as printed on the
 // artwork). To run another campaign, change these three values and
 // homeCopy[locale].banner.
-const SRC = "/images/promos/cny-2027-mix-match.webp";
+const SRC = "https://cdn.kaiteki.my/images/promos/cny-2027-mix-match.webp";
 const STARTS_AT = Date.parse("2027-01-04T00:00:00+08:00");
 /** Exclusive end: midnight after 4 February, Malaysia time. */
 const ENDS_AT = Date.parse("2027-02-05T00:00:00+08:00");
