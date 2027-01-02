@@ -15,6 +15,7 @@ import { BranchStrip } from "@/components/BranchStrip";
 import { GoogleReviews } from "@/components/GoogleReviews";
 import { ClosingCta } from "@/components/ClosingCta";
 import { HomeFaq } from "@/components/HomeFaq";
+import { PromoBanner } from "@/components/PromoBanner";
 import { PromoModal } from "@/components/PromoModal";
 import { ArrowRight, MapPin } from "@/components/icons";
 import { doctors } from "@/content/data/doctors";
@@ -68,6 +69,9 @@ export function HomePage({ locale }: { locale: Locale }) {
       <section className="hero-warm relative -mt-[var(--header-h)] overflow-hidden">
         <WarmSlide locale={locale} />
       </section>
+
+      {/* Dated campaign banner: renders only between its start and end dates. */}
+      <PromoBanner copy={copy.banner} />
 
       {/* Post-hero narrative: concerns → treatments → the doctors who stand
           behind them → why (E-E-A-T) → recognition → branches → invitation. */}

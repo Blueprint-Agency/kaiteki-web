@@ -224,4 +224,11 @@ export const homeZh: HomeCopy = {
     viewProducts: "查看护肤产品",
     waMessage: "你好 Kaiteki，我想了解 Skincare Mix & Match RM699 优惠。",
   },
+  // The artwork prints "Botox"; docs/18 §7 keeps that brand name out of zh copy.
+  banner: {
+    label: "Mix & Match 疗程优惠",
+    imageAlt:
+      "Kaiteki 全年都漂亮优惠，2027年1月4日至2月4日。Mix & Match 配套 RM1,888 起，每个配套含2项疗程：MediFacial、水光针（Skinbooster）、肉毒杆菌素、填充剂（Filler）、胶原蛋白刺激剂、RF 提拉、HIFU、Ulthera。Fit Fit 过瘦年：折扣高达38%。祛黄提亮针：只需 RM3,?00。轻薄脸 GET!：节省高达 RM1,000。轮廓针：节省 RM1,200。",
+    waMessage: "你好 Kaiteki，我想了解 RM1,888 起的 Mix & Match 疗程配套。",
+  },
 };

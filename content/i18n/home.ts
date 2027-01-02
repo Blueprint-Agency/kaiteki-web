@@ -137,6 +137,9 @@ export type HomeCopy = {
     viewProducts: string;
     waMessage: string;
   };
+  /** Campaign banner under the hero (components/PromoBanner.tsx, which holds the
+   *  artwork and the dates). `imageAlt` carries everything printed on it. */
+  banner: { label: string; imageAlt: string; waMessage: string };
 };
 
 const en: HomeCopy = {
@@ -347,6 +350,12 @@ const en: HomeCopy = {
     enquire: "Enquire on WhatsApp",
     viewProducts: "View products",
     waMessage: "I'd like to know more about the Skincare Mix & Match RM699 promotion.",
+  },
+  banner: {
+    label: "Mix & Match treatment promotion",
+    imageAlt:
+      "Kaiteki 全年都漂亮 (beautiful all year round) promotion, 4 January to 4 February 2027. Mix & Match from RM1,888, 2 treatments per package: MediFacial, Skinbooster, Botox, Filler, Collagen Biostimulator, RF Lifting, HIFU, Ulthera. Fit Fit 过瘦年 (body slimming): up to 38% off. 祛黄提亮针 (brightening injection): RM3,?00 only. 轻薄脸 GET! (slimmer face): save up to RM1,000. 轮廓针 (contour injection): save RM1,200.",
+    waMessage: "Hi Kaiteki, I'd like to know more about the Mix & Match treatment packages from RM1,888.",
   },
 };
 
