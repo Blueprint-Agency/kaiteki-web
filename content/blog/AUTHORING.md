@@ -98,6 +98,7 @@ array does not matter; every page sorts by `publishedAt`.
 | `author` | yes | Doctor slug from `content/data/doctors.ts`, and only if that doctor has agreed to it. Otherwise `""`, with `authorName: "Kaiteki Skin Aesthetic Clinic"`. |
 | `reviewPending` | until reviewed | `true` while no doctor has read the text. The page then shows no reviewer and no review date. |
 | `hideBooking` | medicine pages | `true` on an information-only page about a prescription medicine: no booking block. |
+| `informationOnly` | general-information pages | `true` leaves out the booking block. Put no `AskCta` in the body either. |
 | `reviewedBy` | after the review | The slug of the doctor who read it. Never the author by default. Spread reviews across the panel rather than piling them on one name. |
 | `publishedAt` | yes | `YYYY-MM-DD`. |
 | `updatedAt` | on rewrite | `YYYY-MM-DD` of a substantive edit or medical re-review. Bumping this is what tells Google the post is maintained; do not bump it for a typo. |

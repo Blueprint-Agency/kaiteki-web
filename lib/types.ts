@@ -134,6 +134,13 @@ export interface Treatment {
     cannotDo: string[];
     disclose: string;
   };
+  /** T-12b when to get help afterwards: emergency signs first, then same-day signs.
+   *  General advice, for a procedure whose complications need fast treatment. */
+  warningSigns?: {
+    heading: string;
+    intro: string;
+    groups: { title: string; items: string[]; note: string }[];
+  };
   /** T-13 cost factors. Factors only — no figures, no ranges, no "from RM".
    *  `heading` replaces the shared "What affects the number of sessions, and
    *  the cost" where a page has a price query worth naming in its H2 (kt112). */
@@ -696,6 +703,10 @@ export interface Post {
    *  message. For a page on a prescription medicine, which a clinic may not advertise to
    *  the public, a booking prompt under the article reads as an offer of the medicine. */
   hideBooking?: boolean;
+  /** General information only: leave out the booking block, as `hideBooking` does, but keep
+   *  the standing disclaimer. For a page whose clinic details (machine, branches, plan) are
+   *  not confirmed. */
+  informationOnly?: boolean;
   /** ISO date first published. */
   publishedAt: string;
   /** ISO date last substantively updated / medically re-reviewed. */

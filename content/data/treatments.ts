@@ -3899,8 +3899,10 @@ export const treatments: Treatment[] = [
     leadAnswer:
       "A nose thread lift places fine absorbable threads under the skin of the nose, usually along the bridge and into the tip, to add height and definition without surgery. It is done under local anaesthetic, and the threads are gradually absorbed. It cannot change the bone, reduce a hump or narrow the nostrils, so the nose is assessed first.",
     related: ["dermal-fillers", "botulinum-toxin"],
-    reviewedBy: "dr-chin-wei-horng",
-    lastReviewed: "2026-11-20",
+    // New lines published 2 January 2027; doctor review pending, so no reviewer is shown. Set
+    // both again, and delete the check:links exemption, once the page has been read.
+    reviewedBy: "",
+    lastReviewed: "",
     seoTitle: "Nose Thread Lift Malaysia | Non-Surgical Nose | Kaiteki",
     seoDescription:
       "Nose thread lift in Malaysia: how absorbable threads add bridge and tip definition, what it cannot change, recovery and side effects. Free consultation on WhatsApp.",
@@ -3973,6 +3975,39 @@ export const treatments: Treatment[] = [
         "It is not a replacement for surgical rhinoplasty where surgery is what the nose needs.",
       ],
       disclose: "Tell your doctor about every medication you take and any previous treatment on your nose.",
+    },
+    // Warning signs, 2 January 2027. Sources read: FDA "Dermal fillers" (sight, skin colour, pain,
+    // stroke signs); NHS stroke, cellulitis, sepsis and anaphylaxis pages (999, do not drive, fever); PMC10818120,
+    // PMC8610882, PMC9441499 and PMC11702150 on nose and facial threads (infection, abscess, skin
+    // loss, threads breaking through skin, nose lining or mouth). Kept in step with
+    // content/blog/nose-filler-vs-nose-thread-lift.mdx. Not shown on the page.
+    warningSigns: {
+      heading: "When to get help after a nose thread lift",
+      intro: "This is general advice. Some swelling, tenderness and bruising are expected. The signs below are not. They can start during the procedure, within hours, or days, weeks or even months later.",
+      groups: [
+        {
+          title: "Call 999 or go to the nearest hospital emergency department at once",
+          items: [
+            "Any change in your sight, or a drooping eyelid",
+            "Skin on the nose or face turning white, grey, dusky blue, blotchy purple or dark. This can look like a bruise at first: if you are not sure, treat it as an emergency",
+            "Sudden, severe or growing pain, including in the eye or head",
+            "Swollen lips, tongue or throat, or trouble breathing",
+            "A drooping face, sudden weakness or numbness in the face, an arm or a leg, trouble speaking or walking, or sudden dizziness or confusion",
+            "A fever together with a hot nose, spreading redness, worsening swelling or pus; or feeling very unwell, shivery or confused",
+          ],
+          note: "Do not drive yourself. Say that you have had threads placed in your nose. Do not wait to see if it settles, and go even if the sign has already passed. If you are still at the clinic, tell the doctor at once, so treatment starts while an ambulance is called.",
+        },
+        {
+          title: "Call the clinic or see a doctor the same day",
+          items: [
+            "Redness that is spreading, or skin that feels hot",
+            "Pus, or a lump that is growing",
+            "A fever on its own, with none of the signs above",
+            "A thread you can see, or one poking through the skin or inside the nose or mouth. Do not pull or cut it",
+          ],
+          note: "If the clinic is closed, see another doctor the same day.",
+        },
+      ],
     },
     costFactors: {
       heading: "Nose thread lift price in Malaysia: what affects it",

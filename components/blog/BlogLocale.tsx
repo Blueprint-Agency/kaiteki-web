@@ -306,7 +306,7 @@ export async function BlogLocalePost({ locale, slug }: { locale: NonDefaultLocal
                 </section>
               )}
 
-              {!post.hideBooking && (
+              {!post.hideBooking && !post.informationOnly && (
                 <section className="rounded-2xl border border-hairline bg-tint p-6 sm:p-8">
                   <h2 className="font-display text-xl font-medium text-espresso">{ui.bookHeading}</h2>
                   <p className="mt-2 leading-relaxed text-ink-700">{ui.bookBody}</p>

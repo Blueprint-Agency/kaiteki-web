@@ -100,6 +100,7 @@ export function treatmentToc(
     !!t.procedureImages?.length && h("in-the-treatment-room", L.roomHeading),
     !!t.afterSession && h("after-a-session", L.afterHeading),
     !!t.risks && h("risks", n(L.risksHeading)),
+    !!t.warningSigns && h("when-to-get-help", t.warningSigns.heading),
     !!t.costFactors && h("sessions-cost", t.costFactors.heading ?? L.costHeading),
     !!t.manufacturerImages?.length && h("manufacturer", L.manufacturerHeading),
     !!t.areas?.length && h("treatment-areas", L.areasHeading),
