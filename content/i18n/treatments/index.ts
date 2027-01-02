@@ -14,6 +14,7 @@ import zh_laser_hair_removal from "./zh/laser-hair-removal.json";
 import zh_microneedling from "./zh/microneedling.json";
 import zh_microwave_contouring from "./zh/microwave-contouring.json";
 import zh_muscle_stimulation from "./zh/muscle-stimulation.json";
+import zh_nose_thread_lift from "./zh/nose-thread-lift.json";
 import zh_panda_eye_treatment from "./zh/panda-eye-treatment.json";
 import zh_pico_laser from "./zh/pico-laser.json";
 import zh_radiofrequency from "./zh/radiofrequency.json";
@@ -35,6 +36,7 @@ import ms_laser_hair_removal from "./ms/laser-hair-removal.json";
 import ms_microneedling from "./ms/microneedling.json";
 import ms_microwave_contouring from "./ms/microwave-contouring.json";
 import ms_muscle_stimulation from "./ms/muscle-stimulation.json";
+import ms_nose_thread_lift from "./ms/nose-thread-lift.json";
 import ms_panda_eye_treatment from "./ms/panda-eye-treatment.json";
 import ms_pico_laser from "./ms/pico-laser.json";
 import ms_radiofrequency from "./ms/radiofrequency.json";
@@ -59,6 +61,7 @@ export const translations: Record<"zh" | "ms", Record<string, unknown>> = {
     "microneedling": zh_microneedling,
     "microwave-contouring": zh_microwave_contouring,
     "muscle-stimulation": zh_muscle_stimulation,
+    "nose-thread-lift": zh_nose_thread_lift,
     "panda-eye-treatment": zh_panda_eye_treatment,
     "pico-laser": zh_pico_laser,
     "radiofrequency": zh_radiofrequency,
@@ -82,6 +85,7 @@ export const translations: Record<"zh" | "ms", Record<string, unknown>> = {
     "microneedling": ms_microneedling,
     "microwave-contouring": ms_microwave_contouring,
     "muscle-stimulation": ms_muscle_stimulation,
+    "nose-thread-lift": ms_nose_thread_lift,
     "panda-eye-treatment": ms_panda_eye_treatment,
     "pico-laser": ms_pico_laser,
     "radiofrequency": ms_radiofrequency,

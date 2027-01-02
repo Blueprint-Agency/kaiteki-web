@@ -46,12 +46,12 @@ const EXEMPT: Record<string, string> = {
   // kt103 (20 Nov 2026), new treatment page.
   "treatment:nose-thread-lift:concerns": "no nose concern page; nose shape is not a skin concern",
   "treatment:nose-thread-lift:technology": "PDO threads (client, 20 Nov); a thread material, no device or product page",
-  "treatment:nose-thread-lift:posts": "the two archive thread-lift posts were 301d into this page (2026-11-20); no spoke post written yet",
   // 28 Nov 2026, new treatment page (moved from /technology the same day).
   "treatment:k-premium-lifting:concerns":
     "no concern page lists the plan yet; adding it to /concerns/face-lifting needs a treatmentWhy line its reviewer has not read",
   "treatment:pico-laser:reviewer": "new lines published 1 January 2027; doctor review pending, so no byline",
   "treatment:hifu:reviewer": "new lines published 1 January 2027; doctor review pending, so no byline",
+  "treatment:nose-thread-lift:reviewer": "new lines published 2 January 2027; doctor review pending, so no byline",
   "treatment:k-premium-lifting:reviewer": "Dr Chew is assigned but has not read the page; no byline until she has",
   "treatment:laser-hair-removal:concerns": "no unwanted-hair concern page yet",
   "technology:alma:concerns": "powers laser hair removal only, which has no concern page yet",

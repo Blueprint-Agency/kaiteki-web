@@ -1162,6 +1162,92 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
       ],
     },
     {
+      // kt144 · 玻尿酸隆鼻, 线雕隆鼻 (unmeasured). Doctor review pending. Notes and sources: see the
+      // English entry.
+      slug: "nose-filler-vs-nose-thread-lift",
+      image: "https://cdn.kaiteki.my/blog/nose-filler-vs-nose-thread-lift/nose-bridge-and-tip-cover.png",
+      imageAlt:
+        "线条插图：一名女子的侧脸，鼻梁和鼻尖以粉色标示为两个分开的区域",
+      title: "玻尿酸隆鼻和线雕隆鼻的区别：哪一种适合你的鼻子",
+      seoTitle: "玻尿酸隆鼻和线雕隆鼻的区别：哪种适合你 | Kaiteki",
+      description:
+        "玻尿酸隆鼻还是线雕隆鼻？比较两种方法对鼻梁和鼻尖各能做到什么、能不能溶解还原、对皮肤和视力有什么罕见但严重的风险，以及哪些鼻子两种都不适合。",
+      category: "Device & Injectables",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      publishedAt: "2027-01-02",
+      readingMinutes: 4,
+      leadAnswer:
+        "玻尿酸隆鼻适合鼻梁低或有小凹陷的人，玻尿酸可能可以溶解，但溶解也有风险。线雕隆鼻还能给鼻尖一点支撑，但线不能溶解，也可能感染或穿出皮肤。两种都不能让鼻子变小、变窄。鼻子打填充剂有罕见但严重的皮肤和视力风险，要先让医生评估。",
+      concerns: ["face-contouring"],
+      treatments: ["nose-thread-lift", "dermal-fillers"],
+      faqs: [
+        {
+          q: "玻尿酸隆鼻和线雕隆鼻，哪个维持比较久？",
+          a: "两种都不是永久的，而且差别很大，如果有人保证一定能维持多少个月，就要小心。线一般在几个月内吸收，有时更久，形状也会慢慢退。",
+        },
+        {
+          q: "玻尿酸或线雕可以让鼻子变小吗？",
+          a: "不可以，两种都是增加东西。线条变直，侧面看起来会比较利落，但没有变小。只有手术能缩小鼻子。",
+        },
+        {
+          q: "鼻子打玻尿酸比其他部位危险吗？",
+          a: "鼻子是风险较高的部位之一，因为血管细，又和眼睛的血管相通。这种情况罕见，但后果严重，所以要问诊所怎么处理血管阻塞。",
+        },
+        {
+          q: "做完可以戴眼镜吗？",
+          a: "还没稳定时，重的眼镜会压到鼻梁。问医生要避免多久，可以考虑隐形眼镜或轻的镜框。",
+        },
+        {
+          q: "打过玻尿酸，还可以做线雕吗？",
+          a: "可能可以，但医生要先检查还剩多少，可能要先溶解。一定要说明用过什么、什么时候做的。",
+        },
+      ],
+    },
+    {
+      // kt152 · 钛提升 (unmeasured; autocomplete 钛提升是什么, 钛提升副作用). Information only. Doctor
+      // review pending. Sources: see the English entry.
+      slug: "alma-titanium-lifting",
+      title: "钛提升（Titanium Lifting）是什么？原理、副作用和先要问的事",
+      seoTitle: "钛提升是什么？原理、次数与副作用 | Kaiteki",
+      description:
+        "钛提升是用激光加热皮肤的做法，针对脸颊和下颌线的轻微松弛。说明它的原理、诊所常说的次数、副作用和风险、和 HIFU、射频有什么分别，以及付钱之前该问什么。",
+      category: "Treatments Explained",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      informationOnly: true,
+      publishedAt: "2027-01-02",
+      readingMinutes: 3,
+      leadAnswer:
+        "按一般的说明，钛提升是用755、810和1064纳米三种波长的激光加热皮肤，目标是让脸颊和下颌线的轻微松弛紧致一些。这类激光原本是为脱毛设计的。诊所常见的说法是做三到六次，每次隔两到四周。它不能代替拉皮手术，也可能让脸上的毛发变少。效果因人而异。",
+      concerns: ["face-lifting", "aging", "face-contouring"],
+      treatments: ["hifu", "ultherapy", "radiofrequency"],
+      faqs: [
+        {
+          q: "钛提升可以维持多久？",
+          a: "因人而异，而且不是永久的。皮肤会继续老化，所以诊所一般以月来说。有些诊所会建议第一个疗程之后单次维持。",
+        },
+        {
+          q: "嘴边肉下垂，适合做钛提升吗？",
+          a: "初期、轻微的可能有帮助。如果下垂明显或皮肤多出很多，通常不够，可以向医生了解其他选择，包括手术。",
+        },
+        {
+          q: "亚洲人的皮肤做钛提升安全吗？",
+          a: "参数保守、配合冷却，可以用在亚洲人的皮肤上。主要担心的是反黑，刚晒黑或有黄褐斑的人比较容易发生。刚晒黑要等肤色恢复，有黄褐斑可能要换别的疗程。",
+        },
+        {
+          q: "钛提升和 HIFU 一样吗？",
+          a: "不一样。钛提升用激光，加热皮肤和紧贴在下面的一层；HIFU 用聚焦超声波，作用在更深的点。",
+        },
+        {
+          q: "留胡子的男士可以做钛提升吗？",
+          a: "可以，但激光经过的地方，毛发可能变细或不再长。想保留胡子要先告诉医生，可以避开或换别的疗程。",
+        },
+      ],
+    },
+    {
       // kt151, see the English entry for sources. Published 1 January 2027; doctor review
       // pending.
       slug: "profhilo",
@@ -2517,6 +2603,92 @@ export const localePosts: Record<NonDefaultLocale, Post[]> = {
         {
           q: "Apa beza toksin botulinum dengan filler untuk kedut?",
           a: "Toksin botulinum melemahkan otot, jadi ia untuk kedut yang muncul semasa bergerak. Filler ialah gel yang menambah isi, jadi ia untuk lekuk dan lipatan. Risikonya juga berbeza.",
+        },
+      ],
+    },
+    {
+      // kt144 · BM on filler hidung (90/14), thread lift hidung, hidung mancung (1,600/20). Doctor
+      // review pending. Notes and sources: see the English entry.
+      slug: "nose-filler-vs-nose-thread-lift",
+      image: "https://cdn.kaiteki.my/blog/nose-filler-vs-nose-thread-lift/nose-bridge-and-tip-cover.png",
+      imageAlt:
+        "Ilustrasi garis seorang wanita dari sisi, dengan batang hidung dan hujung hidung diwarnakan merah jambu sebagai dua kawasan berasingan",
+      title: "Filler hidung atau thread lift hidung: yang mana sesuai dengan hidung anda?",
+      seoTitle: "Filler Hidung atau Thread Lift Hidung? | Kaiteki",
+      description:
+        "Filler hidung atau thread lift hidung untuk hidung mancung? Apa yang setiap satu boleh ubah, yang mana boleh dilarutkan, dan risiko kepada kulit dan mata.",
+      category: "Device & Injectables",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      publishedAt: "2027-01-02",
+      readingMinutes: 5,
+      leadAnswer:
+        "Filler hidung sesuai untuk batang hidung rendah atau lekuk kecil, dan mungkin boleh dilarutkan jika ia asid hialuronik. Thread lift hidung juga boleh menyokong hujung hidung, tetapi benang tidak boleh dilarutkan dan boleh menyebabkan jangkitan atau menembusi kulit. Kedua-duanya tidak mengecilkan hidung. Filler di hidung ada risiko yang jarang berlaku tetapi serius terhadap kulit dan penglihatan.",
+      concerns: ["face-contouring"],
+      treatments: ["nose-thread-lift", "dermal-fillers"],
+      faqs: [
+        {
+          q: "Mana lebih tahan lama, filler hidung atau thread lift?",
+          a: "Kedua-duanya tidak kekal dan sangat berbeza antara individu, jadi berhati-hati dengan sesiapa yang menjanjikan tempoh tertentu. Benang biasanya diserap dalam beberapa bulan, kadangkala lebih lama, dan perubahannya juga berkurang.",
+        },
+        {
+          q: "Boleh ke filler atau thread mengecilkan hidung?",
+          a: "Tidak. Kedua-duanya menambah bahan. Garis yang lebih lurus boleh membuat hidung nampak lebih kemas dari sisi, tetapi ia tidak lebih kecil. Hanya pembedahan mengecilkan hidung.",
+        },
+        {
+          q: "Filler hidung lebih bahaya ke daripada filler di tempat lain?",
+          a: "Hidung antara kawasan yang lebih berisiko kerana salur darahnya kecil dan bersambung dengan salur darah mata. Risikonya jarang tetapi serius, jadi tanya bagaimana klinik menguruskan salur tersumbat.",
+        },
+        {
+          q: "Boleh pakai cermin mata selepas filler atau thread?",
+          a: "Cermin mata yang berat boleh menekan batang hidung semasa ia menyesuaikan diri. Tanya doktor berapa lama perlu dielakkan, dan pertimbangkan kanta sentuh atau bingkai yang ringan.",
+        },
+        {
+          q: "Boleh buat thread lift jika pernah buat filler hidung?",
+          a: "Mungkin, selepas doktor memeriksa bakinya. Filler mungkin perlu dilarutkan dahulu. Beritahu apa yang digunakan dan bila.",
+        },
+      ],
+    },
+    {
+      // kt152 · BM on "titanium lifting" (people search the English name; unmeasured). Information
+      // only. Doctor review pending. Sources: see the English entry.
+      slug: "alma-titanium-lifting",
+      title: "Titanium lifting: cara ia berfungsi, risikonya dan apa yang perlu ditanya",
+      seoTitle: "Titanium Lifting: Apa Itu, Sesi & Risikonya | Kaiteki",
+      description:
+        "Apa itu titanium lifting? Kaedah laser untuk pipi dan garis rahang yang mula kendur. Bilangan sesi, risiko, beza dengan HIFU dan soalan penting.",
+      category: "Treatments Explained",
+      author: "",
+      authorName: "Kaiteki Skin Aesthetic Clinic",
+      reviewPending: true,
+      informationOnly: true,
+      publishedAt: "2027-01-02",
+      readingMinutes: 4,
+      leadAnswer:
+        "Seperti yang biasa diterangkan, titanium lifting memanaskan kulit dengan laser tiga gelombang, 755, 810 dan 1064 nm, dengan tujuan menegangkan pipi dan garis rahang yang mula kendur. Laser jenis ini direka untuk membuang bulu. Klinik selalunya menyebut tiga hingga enam sesi, selang dua hingga empat minggu. Ia tidak menggantikan facelift dan boleh menipiskan bulu muka. Hasil berbeza antara individu.",
+      concerns: ["face-lifting", "aging", "face-contouring"],
+      treatments: ["hifu", "ultherapy", "radiofrequency"],
+      faqs: [
+        {
+          q: "Berapa lama titanium lifting bertahan?",
+          a: "Berbeza-beza, dan ia tidak kekal. Klinik biasanya menyebut tempoh beberapa bulan, kerana kulit terus menua. Ada yang mencadangkan satu sesi ulangan selepas siri pertama.",
+        },
+        {
+          q: "Sesuai ke titanium lifting untuk pipi yang kendur di rahang?",
+          a: "Untuk kendur yang awal dan ringan, ia mungkin membantu. Untuk yang teruk, ia biasanya tidak mencukupi, dan elok bertanya kepada doktor tentang pilihan lain, termasuk pembedahan.",
+        },
+        {
+          q: "Selamat ke titanium lifting untuk kulit Asia?",
+          a: "Ia boleh digunakan pada kulit Asia dengan tetapan yang berhati-hati dan penyejukan. Kebimbangan utama ialah kulit menjadi gelap, yang lebih mungkin jika kulit anda baru gelap kerana matahari atau ada jeragat. Jika kulit baru gelap kerana matahari, rawatan ditangguhkan. Jika ada jeragat, rawatan lain mungkin lebih sesuai.",
+        },
+        {
+          q: "Sama ke titanium lifting dengan HIFU?",
+          a: "Tidak. Titanium lifting menggunakan cahaya laser dan memanaskan kulit serta lapisan betul-betul di bawahnya. HIFU menggunakan ultrasound berfokus pada titik yang lebih dalam.",
+        },
+        {
+          q: "Boleh ke lelaki berjanggut buat titanium lifting?",
+          a: "Boleh, tetapi laser ini boleh menipiskan atau membuang bulu di laluannya. Beritahu doktor jika anda mahu mengekalkan janggut supaya kawasan itu dielakkan atau rawatan lain dipilih.",
         },
       ],
     },

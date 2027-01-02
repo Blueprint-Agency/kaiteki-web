@@ -1933,23 +1933,113 @@ const authored: Post[] = [
     ],
   },
   {
+    // kt152 · Titanium lifting, general information (`informationOnly`: no booking block). Published
+    // 2 January 2027; doctor review pending (clinic byline, no reviewer). Once a doctor has read it,
+    // set reviewedBy and drop reviewPending.
+    // The clinic offers the treatment. Its machine, branches and session plan are not confirmed, so
+    // the copy does not state them, and does not say the named device is the one used here.
+    // Search Console, 3 to 30 Dec 2026: 49 clicks, 5,784 impressions, position 7.7; "titanium
+    // lifting" 4,043 at 9. Ubersuggest has no volume.
+    // Sources opened 2 Jan 2027: US FDA 510(k) summaries K222064 and K230371 (Soprano Titanium:
+    // hair reduction, benign vascular lesions, topical heating; no lifting or firming use).
+    // Session range 3 to 6, two to four weeks apart: published by clinics in Seoul and Malaysia.
     slug: "alma-titanium-lifting",
-    title: "Alma Titanium Lifting: is this non-surgical facelift worth it?",
-    seoTitle: "Alma Titanium Lifting: Non-Surgical Lifting | Kaiteki",
+    title: "Titanium lifting: how it works, the risks and what to ask first",
+    seoTitle: "Titanium Lifting: How It Works, Sessions, Risks | Kaiteki",
     description:
-      "How Alma Titanium Lifting works, the areas it treats, who it suits and how many sessions a course usually takes, explained by a Kaiteki doctor.",
+      "Titanium lifting is a laser method for mild looseness of the cheeks and jaw. How it works, the sessions clinics often suggest, the risks and what to ask first.",
     category: "Treatments Explained",
-    image: "https://cdn.kaiteki.my/blog/alma-titanium-lifting/alma-titanium-lifting.jpg",
-    imageAlt:
-      "Alma Titanium Lifting, a triple-wavelength laser lifting treatment at Kaiteki Skin Aesthetic Clinic",
-    author: "dr-calvin-tan",
+    author: "",
+    authorName: "Kaiteki Skin Aesthetic Clinic",
+    reviewPending: true,
+    informationOnly: true,
     publishedAt: "2026-07-04",
-    readingMinutes: 4,
+    updatedAt: "2027-01-02",
+    readingMinutes: 5,
     leadAnswer:
-      "Titanium Lifting is a non-invasive laser treatment. It uses three wavelengths (755nm, 810nm and 1064nm) to work across several skin depths at once, with the aim of tightening skin, supporting collagen and refining facial contour without surgery or significant downtime.",
+      "As usually described, titanium lifting warms the skin with a three-wavelength laser (755, 810 and 1064 nm), aiming to firm mild looseness of the cheeks and jawline. Such lasers were designed for hair removal. Clinics often describe three to six sessions, two to four weeks apart. It does not replace a facelift, and it can thin facial hair. Results vary.",
     concerns: ["face-lifting", "aging", "face-contouring"],
     treatments: ["hifu", "ultherapy", "radiofrequency"],
+    related: ["ultherapy-vs-hifu-difference-which-suits-you", "lifting-facial-vs-hifu-vs-rf", "onda-face-vs-ultherapy"],
     legacyPath: "/alma-titanium-lifting-is-this-non-surgical-facelift-worth-it/",
+    faqs: [
+      {
+        q: "How long does titanium lifting last?",
+        a: "It varies, and it is not permanent. Clinics usually speak of months, because skin keeps ageing. Some suggest single upkeep sessions after the first course.",
+      },
+      {
+        q: "Is titanium lifting good for sagging jowls?",
+        a: "For early, mild jowls it may help. For heavy jowls or a lot of loose skin it is unlikely to be enough, and other options, including surgery, are worth asking a doctor about.",
+      },
+      {
+        q: "Is titanium lifting safe for Asian skin?",
+        a: "It can be used on Asian skin with careful settings and cooling. The main concern is darkening, which is more likely if you are tanned or have melasma. A tan means waiting, and melasma may mean a different treatment.",
+      },
+      {
+        q: "Is titanium lifting the same as HIFU?",
+        a: "No. Titanium lifting uses laser light and heats the skin and the layer just below. HIFU uses focused ultrasound at deeper points. They feel different and are planned differently.",
+      },
+      {
+        q: "Can men with beards have titanium lifting?",
+        a: "Yes, but the laser can thin or remove hair where it passes. Tell the doctor if you want to keep your beard, so the area is avoided or another treatment is chosen.",
+      },
+    ],
+  },
+  {
+    // kt144 · Nose filler vs nose thread lift. Published 2 January 2027; doctor review pending
+    // (clinic byline, no reviewer). Once a doctor has read it, set reviewedBy and drop reviewPending.
+    // EN "nose filler" 260/8, "fillers nose" 260/11. 中文 线雕隆鼻, 玻尿酸隆鼻 unmeasured. BM filler
+    // hidung 90/14; "hidung mancung" 1,600/20 is named once. Ubersuggest MY, 1 Jan 2027.
+    // Takes back the intent of the retired rhinoplasty-vs-nose-thread-lift post (301 to
+    // /treatments/nose-thread-lift stays as it is).
+    // The copy names no product, thread brand, branch or doctor, and does not say what is kept
+    // in the treatment room: readers are told to ask.
+    // Sources opened: FDA "Dermal fillers" (not approved for, and advised against in, the nose;
+    // when to seek help), again 2 Jan 2027; "Nonsurgical rhinoplasty" (PMC10541163);
+    // "Presentation patterns and surgical management of the complications of thread rhinoplasty"
+    // (PMC9441499); AAO EyeNet on filler and sight. Site facts: content/data/treatments.ts
+    // (nose-thread-lift: PDO, 15-30 min, bridge and tip; dermal-fillers: nose bridge, 15-30 min).
+    slug: "nose-filler-vs-nose-thread-lift",
+    image: "https://cdn.kaiteki.my/blog/nose-filler-vs-nose-thread-lift/nose-bridge-and-tip-cover.png",
+    imageAlt:
+      "Line illustration of a woman in profile with the bridge of her nose and the tip shaded pink as two separate areas",
+    title: "Nose filler vs nose thread lift: which one suits your nose, and when neither does",
+    seoTitle: "Nose Filler vs Nose Thread Lift: Which Suits You? | Kaiteki",
+    description:
+      "Nose filler or nose thread lift? What each can change on the bridge and tip, which can be undone, the risks to skin and sight, and when neither suits your nose.",
+    category: "Device & Injectables",
+    author: "",
+    authorName: "Kaiteki Skin Aesthetic Clinic",
+    reviewPending: true,
+    publishedAt: "2027-01-02",
+    readingMinutes: 5,
+    leadAnswer:
+      "Nose filler suits a low bridge or small dip, and may be dissolved if it is hyaluronic acid. A nose thread lift can also support the tip, but threads cannot be dissolved and can get infected or come through the skin. Neither makes a nose smaller or narrower. Filler carries a rare but serious risk to skin and sight.",
+    concerns: ["face-contouring"],
+    treatments: ["nose-thread-lift", "dermal-fillers"],
+    related: ["tear-trough-filler", "chin-filler-before-and-after"],
+    faqs: [
+      {
+        q: "Which lasts longer, nose filler or a nose thread lift?",
+        a: "Neither is permanent, and both vary a great deal between people, so be careful with anyone who promises a number of months. Threads are usually absorbed over months, sometimes longer, and the change fades too.",
+      },
+      {
+        q: "Can filler or threads make my nose smaller?",
+        a: "No. Both add material. A straighter line can make a nose look neater from the side, but it is not smaller. Only surgery reduces a nose.",
+      },
+      {
+        q: "Is nose filler more dangerous than filler elsewhere?",
+        a: "The nose is one of the higher-risk areas, because its blood vessels are small and connect with those of the eye. The risk is rare but serious, so ask how the clinic handles a blocked vessel.",
+      },
+      {
+        q: "Can I wear glasses after nose filler or threads?",
+        a: "Heavy glasses can press on the bridge while it settles. Ask your doctor how long to avoid them, and think about contact lenses or a light frame.",
+      },
+      {
+        q: "Can I have a thread lift if I have had nose filler?",
+        a: "Possibly, after the doctor has checked what is left. Filler may need to be dissolved first. Always say what was used and when.",
+      },
+    ],
   },
   {
     // kt151 · Profhilo, rewritten under the same slug. Structura stock is not confirmed, so

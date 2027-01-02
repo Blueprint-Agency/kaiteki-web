@@ -116,6 +116,8 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     "/blog/mounjaro": { status: "published", date: "2027-01-01" },
     "/blog/rejuran-healer": { status: "published", date: "2027-01-01" },
     "/blog/accutane-malaysia": { status: "published", date: "2027-01-01" },
+    "/blog/nose-filler-vs-nose-thread-lift": { status: "published", date: "2027-01-02" },
+    "/blog/alma-titanium-lifting": { status: "published", date: "2027-01-02" },
     "/": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/concerns": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/treatments": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
@@ -218,6 +220,8 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     "/treatments/microneedling": { status: "signed", date: "2026-10-28" },
     "/treatments/microwave-contouring": { status: "signed", date: "2026-10-28" },
     "/treatments/muscle-stimulation": { status: "signed", date: "2026-10-28" },
+    // kt103: published 2 January 2027; doctor review pending.
+    "/treatments/nose-thread-lift": { status: "published", date: "2027-01-02" },
     // 2026-11-28: Deusaderm for panda eyes, the under-eye use of
     // /technology/deusaderm, a draft for that page's doctor. Written the same
     // day as /technology/deusaderm-panda-eye and moved to the treatment type
@@ -309,6 +313,8 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     "/blog/mounjaro": { status: "published", date: "2027-01-01" },
     "/blog/rejuran-healer": { status: "published", date: "2027-01-01" },
     "/blog/accutane-malaysia": { status: "published", date: "2027-01-01" },
+    "/blog/nose-filler-vs-nose-thread-lift": { status: "published", date: "2027-01-02" },
+    "/blog/alma-titanium-lifting": { status: "published", date: "2027-01-02" },
     "/": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/concerns": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
     "/treatments": { status: "signed", date: "2026-10-28", doctor: "dr-chew-yuhhui" },
@@ -410,6 +416,8 @@ export const localePages: Record<NonDefaultLocale, Record<string, LocalePageEntr
     "/treatments/microneedling": { status: "signed", date: "2026-10-28" },
     "/treatments/microwave-contouring": { status: "signed", date: "2026-10-28" },
     "/treatments/muscle-stimulation": { status: "signed", date: "2026-10-28" },
+    // kt103: published 2 January 2027; doctor review pending.
+    "/treatments/nose-thread-lift": { status: "published", date: "2027-01-02" },
     // 2026-11-28: Deusaderm for panda eyes, the under-eye use of
     // /technology/deusaderm, a draft for that page's doctor. Written the same
     // day as /technology/deusaderm-panda-eye and moved to the treatment type

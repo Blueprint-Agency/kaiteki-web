@@ -339,6 +339,31 @@ export function RisksBlock({
 }
 
 /**
+ * T-12b · When to get help afterwards. Each group opens with what to do, then
+ * lists the signs, so a reader in a hurry sees the action before the detail.
+ */
+export function WarningSigns({ w }: { w?: Treatment["warningSigns"] }) {
+  if (!w) return null;
+  return (
+    <Section id="when-to-get-help">
+      <SectionHead heading={w.heading} intro={w.intro} />
+      <List>
+        {w.groups.map((g) => (
+          <Item key={g.title} title={g.title}>
+            <ul className="list-disc space-y-2 pl-5 marker:text-ink-500">
+              {g.items.map((i) => (
+                <li key={i}>{i}</li>
+              ))}
+            </ul>
+            <p className="mt-3">{g.note}</p>
+          </Item>
+        ))}
+      </List>
+    </Section>
+  );
+}
+
+/**
  * T-13 · Sessions and cost factors. Factors only, no figures (rule R-03), and
  * a list rather than prose so it can become a price table later without a
  * rebuild. Closes with the secondary (ghost) variant of the same CTA.

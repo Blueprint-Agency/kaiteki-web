@@ -24,6 +24,7 @@ import {
   ProcedurePhotos,
   AfterSession,
   RisksBlock,
+  WarningSigns,
   CostFactors,
   ManufacturerImages,
   AreasBlock,
@@ -346,6 +347,9 @@ export function TreatmentView({
 
         {/* T-12 — the safety notice, on page ground. */}
         <RisksBlock r={t.risks} name={t.name} ui={ui} />
+
+        {/* T-12b */}
+        <WarningSigns w={t.warningSigns} />
 
         {/* T-13 */}
         <CostFactors c={t.costFactors} href={wa} ui={ui} />

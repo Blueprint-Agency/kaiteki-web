@@ -1,0 +1,190 @@
+{
+  "slug": "nose-thread-lift",
+  "durationDowntime": "15-30 min · Swelling for a few days",
+  "name": "Nose Thread Lift",
+  "category": "Lifting & Tightening",
+  "summary": "Absorbable threads placed along the nose to add definition to the bridge and tip, without surgery.",
+  "leadAnswer": "A nose thread lift places fine absorbable threads under the skin of the nose, usually along the bridge and into the tip, to add height and definition without surgery. It is done under local anaesthetic, and the threads are gradually absorbed. It cannot change the bone, reduce a hump or narrow the nostrils, so the nose is assessed first.",
+  "related": [
+    "dermal-fillers",
+    "botulinum-toxin"
+  ],
+  "reviewedBy": "",
+  "lastReviewed": "",
+  "seoTitle": "Nose Thread Lift Malaysia | Non-Surgical Nose | Kaiteki",
+  "seoDescription": "Nose thread lift in Malaysia: how absorbable threads add bridge and tip definition, what it cannot change, recovery and side effects. Free consultation on WhatsApp.",
+  "typicalSessions": "One procedure, then a review",
+  "facts": [
+    {
+      "value": "Absorbable PDO threads",
+      "label": "Placed under the skin of the bridge and tip"
+    },
+    {
+      "value": "Local anaesthetic",
+      "label": "You stay awake; the nose is numbed"
+    },
+    {
+      "value": "Assessment first",
+      "label": "Your first visit is a consultation, not a treatment"
+    }
+  ],
+  "ctaMid": {
+    "heading": "Not sure whether threads can do what you want for your nose?",
+    "body": "A doctor can tell you what threads can and cannot change for your nose, and whether another option suits better."
+  },
+  "avoidIf": [
+    {
+      "lead": "Pregnancy or breastfeeding.",
+      "body": "Treatment is deferred."
+    },
+    {
+      "lead": "Active infection, acne or broken skin",
+      "body": "on or around the nose."
+    },
+    {
+      "lead": "A nasal implant or previous nose surgery,",
+      "body": "which changes what can be placed and where, so it is assessed first."
+    },
+    {
+      "lead": "Bleeding disorders or blood-thinning medication,",
+      "body": "which your doctor goes through with you."
+    },
+    {
+      "lead": "A history of keloid scarring or poor wound healing.",
+      "body": ""
+    }
+  ],
+  "bringToConsult": "Bring photos of the nose you are hoping for, and tell the doctor about any previous filler, threads or surgery on the nose.",
+  "sessionSteps": [
+    {
+      "title": "Consultation and assessment",
+      "body": "Your first visit is a consultation, not a treatment. The doctor looks at your nose from the front and side, talks through what you want to change, and tells you whether threads can do it."
+    },
+    {
+      "title": "Planning and marking",
+      "body": "If you go ahead, the entry points and the path of each thread are marked on the nose with you, checking the bridge and tip from several angles."
+    },
+    {
+      "title": "Local anaesthetic",
+      "body": "The area is cleansed and numbed with local anaesthetic. You stay awake throughout."
+    },
+    {
+      "title": "Placing the threads",
+      "body": "Each thread is passed under the skin through a fine cannula or needle, usually along the bridge and into the tip. The doctor checks the shape as the threads go in."
+    },
+    {
+      "title": "Review",
+      "body": "A review appointment checks how the nose is settling. The early shape changes as swelling goes down."
+    }
+  ],
+  "afterSession": {
+    "intro": "Most people go back to everyday activities soon afterwards, with some swelling for the first days.",
+    "bands": [
+      {
+        "title": "The first days",
+        "body": "Swelling, tenderness and sometimes bruising around the nose and between the eyes are expected and usually settle within days to a couple of weeks."
+      },
+      {
+        "title": "The first weeks",
+        "body": "The nose can feel firm or tight while it settles. Avoid pressing, rubbing or massaging it, and avoid heavy glasses resting on the bridge for the period your doctor advises."
+      }
+    ],
+    "aftercare": "Keep the entry points clean, sleep on your back for the first nights if you can, and avoid strenuous exercise, saunas and facial treatments on the nose for the period your doctor sets."
+  },
+  "risks": {
+    "intro": "Every procedure that places material under the skin carries risks. The doctor goes through them before you consent.",
+    "common": "Swelling, tenderness, bruising and a feeling of firmness or tightness while the nose settles.",
+    "lessCommon": "Infection, a thread becoming visible or working its way out through the skin, asymmetry, and thread movement. Rarely, problems with blood supply to the skin of the nose, which is why the procedure is done by a doctor.",
+    "cannotDo": [
+      "It cannot reduce a hump or change the bone and cartilage of the nose.",
+      "It cannot narrow wide nostrils or a broad nasal base.",
+      "It is not permanent: the threads are absorbed, and how long the change holds differs between individuals.",
+      "It is not a replacement for surgical rhinoplasty where surgery is what the nose needs."
+    ],
+    "disclose": "Tell your doctor about every medication you take and any previous treatment on your nose."
+  },
+  "warningSigns": {
+    "heading": "When to get help after a nose thread lift",
+    "intro": "This is general advice. Some swelling, tenderness and bruising are expected. The signs below are not. They can start during the procedure, within hours, or days, weeks or even months later.",
+    "groups": [
+      {
+        "title": "Call 999 or go to the nearest hospital emergency department at once",
+        "items": [
+          "Any change in your sight, or a drooping eyelid",
+          "Skin on the nose or face turning white, grey, dusky blue, blotchy purple or dark. This can look like a bruise at first: if you are not sure, treat it as an emergency",
+          "Sudden, severe or growing pain, including in the eye or head",
+          "Swollen lips, tongue or throat, or trouble breathing",
+          "A drooping face, sudden weakness or numbness in the face, an arm or a leg, trouble speaking or walking, or sudden dizziness or confusion",
+          "A fever together with a hot nose, spreading redness, worsening swelling or pus; or feeling very unwell, shivery or confused"
+        ],
+        "note": "Do not drive yourself. Say that you have had threads placed in your nose. Do not wait to see if it settles, and go even if the sign has already passed. If you are still at the clinic, tell the doctor at once, so treatment starts while an ambulance is called."
+      },
+      {
+        "title": "Call the clinic or see a doctor the same day",
+        "items": [
+          "Redness that is spreading, or skin that feels hot",
+          "Pus, or a lump that is growing",
+          "A fever on its own, with none of the signs above",
+          "A thread you can see, or one poking through the skin or inside the nose or mouth. Do not pull or cut it"
+        ],
+        "note": "If the clinic is closed, see another doctor the same day."
+      }
+    ]
+  },
+  "costFactors": {
+    "heading": "Nose thread lift price in Malaysia: what affects it",
+    "intro": "The cost is set at consultation, once the doctor knows what your nose needs. What moves it:",
+    "factors": [
+      "The number of threads needed for the bridge and the tip.",
+      "Whether the bridge, the tip or both are treated.",
+      "Whether threads are combined with another treatment in the same plan."
+    ]
+  },
+  "relatedReasons": {
+    "dermal-fillers": "Fillers add volume, for example along the nose bridge, rather than lifting the tip with threads; some plans consider one, the other or both.",
+    "botulinum-toxin": "Used for muscle-driven lines and features, not for nose shape; sometimes asked about in the same consultation."
+  },
+  "sections": [
+    {
+      "heading": "What is a nose thread lift?",
+      "body": [
+        "A nose thread lift is a non-surgical nose procedure. At Kaiteki the threads are made of polydioxanone (PDO), an absorbable medical material, and are placed under the skin of the nose. Along the bridge they add height and a straighter line; placed into the tip they can give it more lift and definition.",
+        "There is no incision and no general anaesthetic. The threads are absorbed by the body over time, and the support they give comes partly from the threads themselves and partly from the tissue that forms around them as they dissolve."
+      ],
+      "list": [
+        "A low or flat nose bridge",
+        "A tip that lacks definition or droops slightly",
+        "People who want a change without nose surgery"
+      ]
+    },
+    {
+      "heading": "Nose thread lift or rhinoplasty?",
+      "body": [
+        "Surgical rhinoplasty reshapes the bone and cartilage of the nose under general anaesthetic, with a longer recovery, and its change is permanent. A thread lift works only on the soft tissue: it can add height and definition, but it cannot remove a hump, straighten a deviated nose or narrow the nostrils, and its change is temporary.",
+        "Which suits you depends on what you want changed. If the answer is something threads cannot reach, the doctor will say so rather than place them anyway."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long does a nose thread lift last?",
+      "a": "It is not permanent. The threads are absorbed over months, and how long the change holds differs between individuals, so no specific duration can be promised."
+    },
+    {
+      "q": "Is a nose thread lift painful?",
+      "a": "The nose is numbed with local anaesthetic, so most people feel pressure rather than pain during the procedure. Tenderness and swelling afterwards are common and usually settle within days."
+    },
+    {
+      "q": "How long does the swelling last after a nose thread lift?",
+      "a": "Swelling and tenderness are usually most noticeable in the first few days and settle over days to a couple of weeks. The early shape is not the final one while swelling goes down."
+    },
+    {
+      "q": "What are the side effects of a nose thread lift?",
+      "a": "Swelling, tenderness and bruising are common. Less often, infection, asymmetry or a thread becoming visible or working its way out can happen. Rarely, problems with the skin's blood supply occur, which is why it is a doctor-performed procedure."
+    },
+    {
+      "q": "Can a nose thread lift make my nose smaller?",
+      "a": "No. Threads can add height and definition to the bridge and tip, but they cannot reduce a hump or narrow the nostrils. Those changes need surgery."
+    }
+  ]
+}
